@@ -3,6 +3,7 @@ title: Jeu du furet：传递戒指的法国游戏
 type: knowledge-card
 verification: 需更正
 tags:
+  - 研讨班V
   - 研讨班XIXb
   - 领域/文学艺术与文化/文化游戏与民俗
   - 地区/法国
@@ -20,7 +21,11 @@ verified_at: 2026-07-28
 ## 来源
 
 - [Il court, il court, le furet（chanson de jeu）](https://fr.wikisource.org/wiki/Chansons_et_rondes_enfantines/Il_court%2C_il_court%2C_le_furet)（法文；1870 年游戏说明与歌谣）
+- [[texts/s5-les-formations-de-l-inconscient/original/Leçon-11.md#s5-11-0021|s5-11-0021]]、[[texts/s19b-le-savoir-du-psychanalyste/original/Leçon-03.md#s19b-03-0243|s19b-03-0243]]（法文；《研讨班 V》的“像传递游戏中的小物件一样”与《分析家的知识》的“鼬鼠追逐游戏”均用 *furet*）
 
 ## 关联
 
+[[知识库/欲望的转喻性.md|欲望的转喻性]]
+
+[[texts/s5-les-formations-de-l-inconscient/translation/Leçon-11.md#s5-11-0021|s5-11-0021]]
 [[texts/s19b-le-savoir-du-psychanalyste/translation/Leçon-03.md#s19b-03-0243|s19b-03-0243]]

@@ -9,7 +9,7 @@ tags:
   - 领域/精神分析/话语社会与伦理
   - 人物/弗洛伊德
   - 人物/拉康
-verified_at: 2026-08-28
+verified_at: 2026-12-12
 ---
 
 弗洛伊德在《精神分析新论》第三十一讲末尾写道：*Wo Es war, soll Ich werden.* 德语中的 *Es* 与 *Ich* 既是普通代词“它／我”，也是第二地形学的术语“本我／自我”；*soll* 则带有应当、任务或要求的语气。任何中文译法都必须在句法回响与既有术语之间作选择。
@@ -24,6 +24,8 @@ verified_at: 2026-08-28
 
 拉康的读法也不是对弗洛伊德句子的中性直译。他把问题转到主体如何在陌生的超我命令、无意识欲望与自身行动之间承担位置。阅读时应区分三层：德语句法、弗洛伊德对自我工作的说明，以及拉康将其重新置入分析伦理的解释。
 
+第十四期第六课还要求在刻写这句话时去掉逗号，把重心转到 *Ich* 的来临；这是拉康对书写和停顿的重新安排，不是说弗洛伊德通行德文的逗号是误字，也不是建议德语从句改用无逗号的标点规则。第十五课继续回到这句公式；译文按德文通行写法保存原句。
+
 ## 来源
 
 - [Neue Folge der Vorlesungen zur Einführung in die Psychoanalyse，第三十一讲](https://www.freudedition.net/en/werke/xxxi-die-zerlegung-der-psychischen-personlichkeit/druckschrift)（德文；“Wo Es war…”及围海造田的原始上下文）
@@ -31,6 +33,8 @@ verified_at: 2026-08-28
 - [[texts/s1-les-ecrits-techniques-de-freud/original/Leçon-19.md#s1-19-0148|《研讨班 I》第十九课 s1-19-0148]]（法文；从自我扩张转向言说行动中的移位）
 - [[texts/s7-l-ethique-de-la-psychanalyse/original/Leçon-01.md#s7-01-0043|本地法语原文 s7-01-0043]]、[[texts/s7-l-ethique-de-la-psychanalyse/original/Leçon-01.md#s7-01-0044|s7-01-0044]]（法文；拉康的“弗洛伊德式苦修”与主体到来之读法）
 - [[texts/s14-la-logique-du-fantasme/original/Leçon-06.md#s14-06-0032|《研讨班 XIV》第六课 s14-06-0032—s14-06-0034]]（法文；*Ich*、*das Ich* 与 *seconde topique* 的区分）
+- [[texts/s14-la-logique-du-fantasme/original/Leçon-06.md#s14-06-0037|s14-06-0037]]（法文；第十四期相应语境）
+- [[texts/s14-la-logique-du-fantasme/original/Leçon-15.md#s14-15-0050|s14-15-0050]]（法文；第十四期相应语境）
 
 ## 关联
 
@@ -47,3 +51,5 @@ verified_at: 2026-08-28
 [[texts/s14-la-logique-du-fantasme/translation/Leçon-06.md#s14-06-0032|s14-06-0032]]
 [[texts/s14-la-logique-du-fantasme/translation/Leçon-06.md#s14-06-0033|s14-06-0033]]
 [[texts/s14-la-logique-du-fantasme/translation/Leçon-06.md#s14-06-0034|s14-06-0034]]
+[[texts/s14-la-logique-du-fantasme/translation/Leçon-06.md#s14-06-0037|s14-06-0037]]
+[[texts/s14-la-logique-du-fantasme/translation/Leçon-15.md#s14-15-0050|s14-15-0050]]

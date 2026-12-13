@@ -1,5 +1,8 @@
 ---
 title: 整体体感（cénesthésie）：弥散的内部身体感觉
+aliases:
+  - "cénesthésie"
+  - "cœnesthésie"
 type: knowledge-card
 verification: 已核实
 tags:
@@ -19,10 +22,11 @@ verified_at: 2026-10-10
 
 - [法兰西学术院词典：整体体感（Dictionnaire de l’Académie française : cénesthésie）](https://www.dictionnaire-academie.fr/article/A9C1282)（法文；内部感觉汇成身体总体感的定义）
 - [魁北克法语局术语库：整体体感（GDT : cénesthésie）](https://vitrinelinguistique.oqlf.gouv.qc.ca/fiche-gdt/fiche/17031382/cenesthesie)（法文；器官活动所产生的弥散总体感及cœnesthésie异拼）
-- [[texts/Écricts/original/Article-23.md|〈关于丹尼尔·拉加什〈精神分析与人格结构〉报告的评论（Remarque sur le rapport de Daniel Lagache : « Psychanalyse et structure de la personnalité »）〉，载《文集》（Écrits）]]（法文；作者：雅克·拉康（Jacques Lacan）；时间：文本自述定稿于1960年复活节；《文集》1966年出版）
+- [[texts/Écricts/original/Article-23.md#ecrits-23-0161|〈关于丹尼尔·拉加什〈精神分析与人格结构〉报告的评论（Remarque sur le rapport de Daniel Lagache : « Psychanalyse et structure de la personnalité »）〉，载《文集》（Écrits）]]（法文；作者：雅克·拉康（Jacques Lacan）；时间：文本自述定稿于1960年复活节；《文集》1966年出版）
 
 ## 关联
 
 [[知识库/身体作为大他者之所：标记、瘢痕与诸身体.md|身体作为大他者之所：标记、瘢痕与诸身体]]
 
+[[texts/Écricts/translation/Article-23.md#ecrits-23-0161|ecrits-23-0161]]
 [[texts/Écricts/translation/Article-23.md|雅克·拉康（Jacques Lacan）：〈关于丹尼尔·拉加什报告的评论（Remarque sur le rapport de Daniel Lagache）〉，载《文集》（Écrits）]]

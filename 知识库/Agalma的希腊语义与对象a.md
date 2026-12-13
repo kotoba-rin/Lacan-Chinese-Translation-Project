@@ -75,7 +75,7 @@ Reeve 又把这场交换同《会饮》的“满杯流入空杯”（175c—e）
 
 - [[texts/s8-le-transfert/original/Leçon-15.md#s8-15-0004|本地法语原文 s8-15-0004]]、[[texts/s8-le-transfert/original/Leçon-15.md#s8-15-0005|本地法语原文 s8-15-0005]]、[[texts/s8-le-transfert/original/Leçon-15.md#s8-15-0046|本地法语原文 s8-15-0046]]、[[texts/s8-le-transfert/original/Leçon-15.md#s8-15-0047|本地法语原文 s8-15-0047]]（法文；乳头的回溯性爱欲价值与孩子内部珍珠的比喻）
 
-- [[texts/l-amour-lacan-jean-allouch-extraits/original/Prologue.md|让·阿卢什（Jean Allouch）：《拉康之爱》（L’amour Lacan），〈序言〉（Prologue）]]（法文；第47段，allouch-amour-fr-prologue-0047；agalma的归属、被爱对象与转移算法）
+- [[texts/l-amour-lacan-jean-allouch-extraits/original/Prologue.md#allouch-amour-fr-prologue-0047|让·阿卢什（Jean Allouch）：《拉康之爱》（L’amour Lacan），〈序言〉（Prologue）]]（法文；第47段，allouch-amour-fr-prologue-0047；agalma的归属、被爱对象与转移算法）
 
 ## 关联
 
@@ -88,11 +88,11 @@ Reeve 又把这场交换同《会饮》的“满杯流入空杯”（175c—e）
 [[知识库/色诺芬与柏拉图的两部《会饮》.md|色诺芬与柏拉图的两部《会饮》]]
 [[知识库/苏格拉底与分析家话语的回溯性比较.md|苏格拉底与分析家话语的回溯性比较]]
 [[知识库/苏格拉底式解释：爱之三角与Agalma的替代.md|苏格拉底式解释：爱之三角与 Agalma 的替代]]
+[[知识库/被假定知道的主体与移情.md|被假定知道的主体与移情]]
 [[知识库/西勒诺斯、马西亚斯与苏格拉底的双重比喻.md|西勒诺斯、马西亚斯与苏格拉底的双重比喻]]
 [[知识库/部分对象与对象a.md|部分对象与对象 a]]
 [[知识库/阿多尼斯花园：短暂发芽与阿尔西比亚德的教育失败.md|阿多尼斯花园：短暂发芽与阿尔西比亚德的教育失败]]
 [[知识库/鲍萨尼亚与两位阿佛洛狄忒.md|鲍萨尼亚与两位阿佛洛狄忒]]
-[[知识库/被假定知道的主体与移情.md|被假定知道的主体与移情]]
 
 [[texts/s8-le-transfert/translation/Leçon-10.md#s8-10-0001|s8-10-0001]]
 [[texts/s8-le-transfert/translation/Leçon-10.md#s8-10-0002|s8-10-0002]]
@@ -116,3 +116,4 @@ Reeve 又把这场交换同《会饮》的“满杯流入空杯”（175c—e）
 [[texts/s8-le-transfert/translation/Leçon-15.md#s8-15-0046|s8-15-0046]]
 [[texts/s8-le-transfert/translation/Leçon-15.md#s8-15-0047|s8-15-0047]]
 [[texts/l-amour-lacan-jean-allouch-extraits/translation/Prologue.md|让·阿卢什（Jean Allouch）：《拉康之爱》（L’amour Lacan），〈序言〉（Prologue）]]
+[[texts/l-amour-lacan-jean-allouch-extraits/translation/Prologue.md#allouch-amour-fr-prologue-0047|allouch-amour-fr-prologue-0047]]

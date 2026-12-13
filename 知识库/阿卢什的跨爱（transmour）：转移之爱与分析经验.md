@@ -1,5 +1,9 @@
 ---
 title: 阿卢什的跨爱（transmour）：转移之爱与分析经验
+aliases:
+  - "transmour"
+  - "transamor"
+  - "跨爱"
 type: knowledge-card
 verification: 已核实
 tags:
@@ -23,20 +27,25 @@ verified_at: 2026-10-11
 ## 来源
 
 - [让·阿卢什《拉康之爱》〈序言〉（Jean Allouch, L’amour Lacan, Prologue）](https://ecole-lacanienne.net/wp-content/uploads/2016/04/ALP.pdf)（法文；第10页直接使用transmour，并区分它与分析经验）
-- [[texts/el-amor-lacan-jean-allouch/original/Prologue.md|〈序言〉（Prologue），载《拉康之爱》（L’amour Lacan）]]（西班牙文；作者：让·阿卢什（Jean Allouch）；时间：写作时间未单独考定；法文版2009年出版，所据西语版2011年出版）
+- [[texts/el-amor-lacan-jean-allouch/original/Prologue.md#allouch-amor-02-0007|〈序言〉（Prologue），载《拉康之爱》（L’amour Lacan）]]（西班牙文；作者：让·阿卢什（Jean Allouch）；时间：写作时间未单独考定；法文版2009年出版，所据西语版2011年出版）
 
-- [[texts/l-amour-lacan-jean-allouch-extraits/original/Prologue.md|让·阿卢什（Jean Allouch）：《拉康之爱》（L’amour Lacan），〈序言〉（Prologue）]]（法文；第3—5、9、114段，尤其allouch-amour-fr-prologue-0004与allouch-amour-fr-prologue-0005；跨爱、自我限定、独处与结尾问题）
+- [[texts/l-amour-lacan-jean-allouch-extraits/original/Prologue.md#allouch-amour-fr-prologue-0003|让·阿卢什（Jean Allouch）：《拉康之爱》（L’amour Lacan），〈序言〉（Prologue）]]（法文；第3—5、9、114段，尤其allouch-amour-fr-prologue-0004与allouch-amour-fr-prologue-0005；跨爱、自我限定、独处与结尾问题）
 
 ## 关联
 
-[[知识库/被假定知道的主体与移情.md|被假定知道的主体与移情]]
-[[知识库/阿卢什的灵性修习（exercice spirituel）与spycanalyse.md|阿卢什的灵性修习（exercice spirituel）与spycanalyse]]
-[[知识库/温尼科特的独处能力：在他人在场时独处.md|温尼科特的独处能力：在他人在场时独处]]
-[[知识库/鲁塞洛的物理之爱与出神之爱.md|鲁塞洛的物理之爱与出神之爱]]
-[[知识库/爱、恨与无知：拉康的存在之激情.md|爱、恨与无知：拉康的存在之激情]]
-[[知识库/阿卢什的燃耗（consumation）：分析家的爱与克制.md|阿卢什的燃耗（consumation）：分析家的爱与克制]]
-[[知识库/重复、移情与“把过去活在现在”.md|重复、移情与“把过去活在现在”]]
 [[知识库/Lettre d’a-mur：情书、对象a与墙.md|Lettre d’a-mur：情书、对象 a 与墙]]
+[[知识库/温尼科特的独处能力：在他人在场时独处.md|温尼科特的独处能力：在他人在场时独处]]
+[[知识库/爱、恨与无知：拉康的存在之激情.md|爱、恨与无知：拉康的存在之激情]]
+[[知识库/被假定知道的主体与移情.md|被假定知道的主体与移情]]
+[[知识库/重复、移情与“把过去活在现在”.md|重复、移情与“把过去活在现在”]]
+[[知识库/阿卢什的灵性修习（exercice spirituel）与spycanalyse.md|阿卢什的灵性修习（exercice spirituel）与spycanalyse]]
+[[知识库/阿卢什的燃耗（consumation）：分析家的爱与克制.md|阿卢什的燃耗（consumation）：分析家的爱与克制]]
+[[知识库/鲁塞洛的物理之爱与出神之爱.md|鲁塞洛的物理之爱与出神之爱]]
 
+[[texts/el-amor-lacan-jean-allouch/translation/Prologue.md#allouch-amor-02-0007|allouch-amor-02-0007]]
 [[texts/el-amor-lacan-jean-allouch/translation/Prologue.md|让·阿卢什（Jean Allouch）：〈序言〉（Prologue），载《拉康之爱》（L’amour Lacan）]]
+[[texts/l-amour-lacan-jean-allouch-extraits/translation/Prologue.md#allouch-amour-fr-prologue-0003|allouch-amour-fr-prologue-0003]]
+[[texts/l-amour-lacan-jean-allouch-extraits/translation/Prologue.md#allouch-amour-fr-prologue-0004|allouch-amour-fr-prologue-0004]]
+[[texts/l-amour-lacan-jean-allouch-extraits/translation/Prologue.md#allouch-amour-fr-prologue-0005|allouch-amour-fr-prologue-0005]]
+[[texts/l-amour-lacan-jean-allouch-extraits/translation/Prologue.md#allouch-amour-fr-prologue-0009|allouch-amour-fr-prologue-0009]]
 [[texts/l-amour-lacan-jean-allouch-extraits/translation/Prologue.md|让·阿卢什（Jean Allouch）：《拉康之爱》（L’amour Lacan），〈序言〉（Prologue）]]

@@ -34,8 +34,9 @@ verified_at: 2026-08-07
 
 ## 关联
 
-[[知识库/父之名（复数）、心理现实与第四环.md|父之名（复数）、心理现实与第四环]]
 [[知识库/Einziger Zug与一元特征.md|Einziger Zug 与一元特征]]
+[[知识库/《哀悼与忧郁》的“被遗弃对象”.md|《哀悼与忧郁》的“被遗弃对象”]]
+[[知识库/父之名（复数）、心理现实与第四环.md|父之名（复数）、心理现实与第四环]]
 
 [[texts/s9-l-identification/translation/Leçon-05.md#s9-05-0011|s9-05-0011]]
 [[texts/s9-l-identification/translation/Leçon-05.md#s9-05-0012|s9-05-0012]]

@@ -28,5 +28,7 @@ verified_at: 2026-08-20
 
 [[知识库/Agalma的希腊语义与对象a.md|Agalma 的希腊语义与对象 a]]
 [[知识库/Daimon与Theos：神性力量、中介与诸神.md|Daimon 与 Theos：神性力量、中介与诸神]]
+[[知识库/“匠人弃置的石头”与房角石.md|“匠人弃置的石头”与房角石]]
+[[知识库/通用希腊语Koine.md|通用希腊语 Koine]]
 
 [[texts/s8-le-transfert/translation/Leçon-11.md#s8-11-0091|s8-11-0091]]

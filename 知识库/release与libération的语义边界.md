@@ -23,7 +23,11 @@ verified_at: 2026-07-28
 - [Cambridge Dictionary：release](https://dictionary.cambridge.org/dictionary/english/release)（英文；释放及产品、软件发布义项）
 - [CNRTL：libération](https://www.cnrtl.fr/definition/liberation)（法文；人身释放、政治解放及解除负担等义项）
 - [CNRTL：libérer](https://www.cnrtl.fr/definition/liberer)（法文；动词的论元结构和语义范围）
+- [[texts/s19b-le-savoir-du-psychanalyste/original/Leçon-01.md#s19b-01-0041|s19b-01-0041]]（法文；第一讲原词为 *la libération du psychiatre*，英语和软件义为对照）
 
 ## 关联
 
-[[texts/s19b-le-savoir-du-psychanalyste/translation/Leçon-01.md#s19b-01-0056|s19b-01-0056]]
+[[知识库/Subversion与Git：集中式、分布式和托管平台.md|Subversion与Git：集中式、分布式和托管平台]]
+[[知识库/反精神病学运动.md|反精神病学运动]]
+
+[[texts/s19b-le-savoir-du-psychanalyste/translation/Leçon-01.md#s19b-01-0041|s19b-01-0041]]

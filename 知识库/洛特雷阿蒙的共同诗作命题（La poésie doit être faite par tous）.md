@@ -19,10 +19,12 @@ verified_at: 2026-10-10
 ## 来源
 
 - [洛特雷阿蒙《诗篇》（Lautréamont, Poésies）](https://fr.wikisource.org/wiki/Po%C3%A9sies_(Lautr%C3%A9amont))（法文；1870年原典；第二部分中的共同创作命题）
-- [[texts/le-neveu-de-lacan-jacques-alain-miller/original/Journal-04.md|〈泼妇现代性〉（Mégère Modernité），载《拉康的侄子：讽刺》（Le Neveu de Lacan : satire）]]（法文；作者：雅克-阿兰·米勒（Jacques-Alain Miller）；时间：日记署11月27日，依作者前言年代为2002年；《拉康的侄子：讽刺》（Le Neveu de Lacan : satire）2003年出版）
+- [[texts/le-neveu-de-lacan-jacques-alain-miller/original/Journal-04.md#miller-neveu-11-0066|〈泼妇现代性〉（Mégère Modernité），载《拉康的侄子：讽刺》（Le Neveu de Lacan : satire）]]（法文；作者：雅克-阿兰·米勒（Jacques-Alain Miller）；时间：日记署11月27日，依作者前言年代为2002年；《拉康的侄子：讽刺》（Le Neveu de Lacan : satire）2003年出版）
 
 ## 关联
 
 [[知识库/主人能指（signifiant-maître）：S₁与话语位置.md|主人能指（signifiant-maître）：S₁与话语位置]]
 
+[[texts/le-neveu-de-lacan-jacques-alain-miller/translation/Journal-04.md#miller-neveu-11-0066|miller-neveu-11-0066]]
+[[texts/le-neveu-de-lacan-jacques-alain-miller/translation/Journal-04.md#miller-neveu-11-0132|miller-neveu-11-0132]]
 [[texts/le-neveu-de-lacan-jacques-alain-miller/translation/Journal-04.md|雅克-阿兰·米勒（Jacques-Alain Miller）：〈泼妇现代性〉（Mégère Modernité），载《拉康的侄子：讽刺》（Le Neveu de Lacan : satire）]]

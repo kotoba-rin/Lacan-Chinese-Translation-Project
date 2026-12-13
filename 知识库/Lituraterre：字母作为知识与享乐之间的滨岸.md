@@ -36,6 +36,7 @@ verified_at: 2026-08-07
 [[知识库/L’achose：在自身位置上缺席的“物”.md|L’achose：在自身位置上缺席的“物”]]
 [[知识库/Semblant：话语中的假象位置.md|Semblant：话语中的假象位置]]
 [[知识库/专名、书写与语音化.md|专名、书写与语音化]]
+[[知识库/斯塔罗宾斯基《词下之词》与索绪尔变位词研究.md|斯塔罗宾斯基《词下之词》与索绪尔变位词研究]]
 
 [[texts/s18-d-un-discours-qui-ne-serait-pas-du-semblant/translation/Leçon-07.md#s18-07-0002|s18-07-0002]]
 [[texts/s18-d-un-discours-qui-ne-serait-pas-du-semblant/translation/Leçon-07.md#s18-07-0123|s18-07-0123]]

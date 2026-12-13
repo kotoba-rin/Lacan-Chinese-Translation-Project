@@ -37,5 +37,6 @@ verified_at: 2026-08-20
 [[知识库/但丁地狱之门的最初之爱与拉康的永恒之爱.md|但丁地狱之门的“最初之爱”与拉康的“永恒之爱”]]
 [[知识库/尼格伦的Eros与Agape.md|尼格伦的 Eros 与 Agape]]
 [[知识库/巴洛克、身体视看与《Encore》的享乐论.md|巴洛克、身体视看与《Encore》的享乐论]]
+[[知识库/通用希腊语Koine.md|通用希腊语 Koine]]
 
 [[texts/s8-le-transfert/translation/Leçon-11.md#s8-11-0092|s8-11-0092]]
