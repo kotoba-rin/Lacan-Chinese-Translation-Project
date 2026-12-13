@@ -1,5 +1,8 @@
 ---
 title: 巴特勒的性别模仿（imitation du genre）与原本问题
+aliases:
+  - "Imitation and Gender Insubordination"
+  - "模仿与性别不服从"
 type: knowledge-card
 verification: 已核实
 tags:
@@ -18,11 +21,13 @@ verified_at: 2026-10-10
 
 ## 来源
 
-- [[texts/grafias-de-eros/original/Article-04.md|朱迪思·巴特勒（Judith Butler）：〈模仿与性别不服从〉（Imitation et insubordination du genre），载《爱欲的书写》（Grafías de Eros；法语检索译名Graphies d’Éros）]]（西班牙文；作者：朱迪思·巴特勒（Judith Butler）；英语原篇名Imitation and Gender Insubordination；写作时间未单独考定，英文文章1991年发表，所据西语文集2000年出版；论点以本文为限）
+- [[texts/grafias-de-eros/original/Article-04.md#grafias-eros-08-0040|朱迪思·巴特勒（Judith Butler）：〈模仿与性别不服从〉（Imitation et insubordination du genre），载《爱欲的书写》（Grafías de Eros；法语检索译名Graphies d’Éros）]]（西班牙文；作者：朱迪思·巴特勒（Judith Butler）；英语原篇名Imitation and Gender Insubordination；写作时间未单独考定，英文文章1991年发表，所据西语文集2000年出版；论点以本文为限）
 - [加州大学尔湾分校：巴特勒1991年著作目录（Bibliographie de Judith Butler, 1991；法语检索译名）](https://www.lib.uci.edu/sites/all/docs/wellek/butler/1991.html)（英文；〈模仿与性别不服从〉收入戴安娜·福斯（Diana Fuss）主编《内／外》（Inside/Out；法语检索译名Dedans/dehors），1991年出版）
 
 ## 关联
 
 [[知识库/塞奇威克的柜子认识论（épistémologie du placard）.md|塞奇威克的柜子认识论（épistémologie du placard）]]
 
+[[texts/grafias-de-eros/translation/Article-04.md#grafias-eros-08-0040|grafias-eros-08-0040]]
+[[texts/grafias-de-eros/translation/Article-04.md#grafias-eros-08-0045|grafias-eros-08-0045]]
 [[texts/grafias-de-eros/translation/Article-04.md|朱迪思·巴特勒（Judith Butler）：〈模仿与性别不服从〉（Imitation et insubordination du genre），载《爱欲的书写》（Grafías de Eros；法语检索译名Graphies d’Éros）]]

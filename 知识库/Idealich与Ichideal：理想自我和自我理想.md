@@ -46,12 +46,13 @@ verified_at: 2026-09-26
 
 [[知识库/Que suis-je：身份能指与大他者的欲望.md|Que suis-je：身份能指与大他者的欲望]]
 [[知识库/倒置花束实验与拉康的光学图式.md|倒置花束实验与拉康的光学图式]]
+[[知识库/耶克尔斯、贝格勒与《转移与爱》.md|耶克尔斯、贝格勒与《转移与爱》]]
 
-[[texts/s2-le-moi-dans-la-theorie-et-dans-la-technique-psychanalytique/translation/Leçon-10.md#s2-10-0123|s2-10-0123]]
 [[texts/s1-les-ecrits-techniques-de-freud/translation/Leçon-12.md#s1-12-0102|s1-12-0102]]
 [[texts/s1-les-ecrits-techniques-de-freud/translation/Leçon-12.md#s1-12-0134|s1-12-0134]]
 [[texts/s1-les-ecrits-techniques-de-freud/translation/Leçon-12.md#s1-12-0232|s1-12-0232]]
 [[texts/s1-les-ecrits-techniques-de-freud/translation/Leçon-14.md#s1-14-0025|s1-14-0025]]
+[[texts/s2-le-moi-dans-la-theorie-et-dans-la-technique-psychanalytique/translation/Leçon-10.md#s2-10-0123|s2-10-0123]]
 [[texts/s5-les-formations-de-l-inconscient/translation/Leçon-16.md#s5-16-0013|s5-16-0013]]
 [[texts/s5-les-formations-de-l-inconscient/translation/Leçon-16.md#s5-16-0018|s5-16-0018]]
 [[texts/s5-les-formations-de-l-inconscient/translation/Leçon-16.md#s5-16-0019|s5-16-0019]]

@@ -1,5 +1,8 @@
 ---
 title: Pithiatisme：巴宾斯基的说服治愈构想
+aliases:
+  - "pithiatisme"
+  - "说服可治性障碍"
 type: knowledge-card
 verification: 已核实
 tags:
@@ -18,10 +21,11 @@ Pithiatisme是约瑟夫·巴宾斯基（Joseph Babinski）提出的历史性概�
 ## 来源
 
 - [法国医学科学院医学词典：说服治愈构想（Dictionnaire médical : pithiatisme）](https://www.academie-medecine.fr/le-dictionnaire/index.php?q=pithiatisme)（法文；巴宾斯基定义及其历史局限；词条署2019年）
-- [[texts/Écricts/original/Article-04.md|〈超越“现实原则”（Au-delà du « Principe de réalité »）〉，载《文集》（Écrits）]]（法文；作者：雅克·拉康（Jacques Lacan）；时间：文本末署1936年8—10月写作；《文集》1966年出版）
+- [[texts/Écricts/original/Article-04.md#ecrits-04-0025|〈超越“现实原则”（Au-delà du « Principe de réalité »）〉，载《文集》（Écrits）]]（法文；作者：雅克·拉康（Jacques Lacan）；时间：文本末署1936年8—10月写作；《文集》1966年出版）
 
 ## 关联
 
 [[知识库/布洛伊尔、安娜O与精神分析起源叙事.md|布洛伊尔、安娜 O 与精神分析起源叙事]]
 
+[[texts/Écricts/translation/Article-04.md#ecrits-04-0025|ecrits-04-0025]]
 [[texts/Écricts/translation/Article-04.md|雅克·拉康（Jacques Lacan）：〈超越“现实原则”（Au-delà du « Principe de réalité »）〉，载《文集》（Écrits）]]

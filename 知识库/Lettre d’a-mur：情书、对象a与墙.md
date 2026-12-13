@@ -25,13 +25,14 @@ verified_at: 2026-10-11
 - [[texts/s19-ou-pire/original/Leçon-05.md#s19-05-0022|《研讨班 XIX》第五课 s19-05-0022]]—[[texts/s19-ou-pire/original/Leçon-05.md#s19-05-0025|s19-05-0025]]（法文；“拒绝我所提供的，因为不是这个”）
 - [[texts/s19-ou-pire/original/Leçon-05.md#s19-05-0227|《研讨班 XIX》第五课 s19-05-0227]]（法文；请求、欲望与信的无限延伸）
 
-- [[texts/l-amour-lacan-jean-allouch-extraits/original/Prologue.md|让·阿卢什（Jean Allouch）：《拉康之爱》（L’amour Lacan），〈序言〉（Prologue）]]（法文；第112—114段，尤其allouch-amour-fr-prologue-0113；(a)mur的括号拼写、爱的界限与重新开花）
+- [[texts/l-amour-lacan-jean-allouch-extraits/original/Prologue.md#allouch-amour-fr-prologue-0113|让·阿卢什（Jean Allouch）：《拉康之爱》（L’amour Lacan），〈序言〉（Prologue）]]（法文；第112—114段，尤其allouch-amour-fr-prologue-0113；(a)mur的括号拼写、爱的界限与重新开花）
 
 ## 关联
 
+[[知识库/《但以理书》的墙上文字与伯沙撒.md|《但以理书》的墙上文字与伯沙撒]]
 [[知识库/列奥纳多·达·芬奇关于墙面斑迹的建议.md|列奥纳多·达·芬奇关于墙面斑迹的建议]]
-[[知识库/性关系不存在：关系的不可写.md|性关系不存在：关系的不可写]]
 [[知识库/安托万·蒂达尔《二千年的巴黎》与“男人与世界之间的墙”.md|安托万·蒂达尔《二千年的巴黎》与“男人与世界之间的墙”]]
+[[知识库/性关系不存在：关系的不可写.md|性关系不存在：关系的不可写]]
 [[知识库/部分对象与对象a.md|部分对象与对象 a]]
 [[知识库/阿卢什的跨爱（transmour）：转移之爱与分析经验.md|阿卢什的跨爱（transmour）：转移之爱与分析经验]]
 
@@ -41,3 +42,4 @@ verified_at: 2026-10-11
 [[texts/s19-ou-pire/translation/Leçon-05.md#s19-05-0227|s19-05-0227]]
 [[texts/s19b-le-savoir-du-psychanalyste/translation/Leçon-04.md#s19b-04-0012|s19b-04-0012]]
 [[texts/l-amour-lacan-jean-allouch-extraits/translation/Prologue.md|让·阿卢什（Jean Allouch）：《拉康之爱》（L’amour Lacan），〈序言〉（Prologue）]]
+[[texts/l-amour-lacan-jean-allouch-extraits/translation/Prologue.md#allouch-amour-fr-prologue-0113|allouch-amour-fr-prologue-0113]]

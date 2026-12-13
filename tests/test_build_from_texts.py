@@ -355,6 +355,58 @@ class ReadingNotesBuildTest(unittest.TestCase):
 
 
 class KnowledgeBaseBuildTest(unittest.TestCase):
+    def test_knowledge_card_links_to_published_glossary(self):
+        card = build_from_texts.KNOWLEDGE_DIR / "Trieb.md"
+        self.assertEqual(
+            build_from_texts.convert_obsidian_wiki_links(
+                "[[texts/s8-le-transfert/glossary.md|术语表]]", card
+            ),
+            "[术语表](../s8-le-transfert/glossary.md)",
+        )
+
+    def test_unpublished_book_citations_keep_labels_and_segment_ids(self):
+        card = build_from_texts.KNOWLEDGE_DIR / "符契.md"
+        source = (
+            "[[texts/Écricts/original/Article-12.md#ecrits-12-0097|罗马报告]]\n"
+            "[[texts/Écricts/translation/Article-12.md#ecrits-12-0097|ecrits-12-0097]]\n"
+            "[[texts/Écricts/translation/Article-12.md|《文集》]]\n"
+        )
+        self.assertEqual(
+            build_from_texts.convert_obsidian_wiki_links(source, card),
+            "罗马报告 (`ecrits-12-0097`)\necrits-12-0097\n《文集》\n",
+        )
+
+    def test_knowledge_index_links_to_rendered_seminar_homepages(self):
+        with tempfile.TemporaryDirectory() as tmp:
+            kb = Path(tmp) / "知识库"
+            kb.mkdir()
+            readme = kb / "README.md"
+            card = kb / "卡片.md"
+            unchanged = (
+                "[书籍](../texts/grafias-de-eros/translation/)\n"
+                "[课文](../texts/s8-le-transfert/translation/Leçon-01.md#s8-01-0001)\n"
+                "`[译文](../texts/s8-le-transfert/translation/)`\n"
+            )
+            source = (
+                "# 知识库\n\n"
+                "| [译文](../texts/s8-le-transfert/translation/) |\n"
+                "| [译文](../texts/s19b-le-savoir-du-psychanalyste/translation/) |\n\n"
+                + unchanged
+            )
+            readme.write_text(source, encoding="utf-8")
+            card.write_text(source, encoding="utf-8")
+            with patch.object(build_from_texts, "KNOWLEDGE_DIR", kb):
+                index = build_from_texts.render_knowledge_page(readme, "知识库")
+                self.assertEqual(
+                    index,
+                    "# 知识库\n\n"
+                    "| [译文](../s8-le-transfert/index.html) |\n"
+                    "| [译文](../s19b-le-savoir-du-psychanalyste/index.html) |\n\n"
+                    + unchanged,
+                )
+                self.assertEqual(build_from_texts.render_knowledge_page(card, "卡片"), source)
+                self.assertEqual(readme.read_text(encoding="utf-8"), source)
+
     def test_builds_knowledge_pages_and_segment_backlinks_like_reading_notes(self):
         with tempfile.TemporaryDirectory() as tmp:
             tmp_path = Path(tmp)

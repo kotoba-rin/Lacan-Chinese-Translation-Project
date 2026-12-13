@@ -18,7 +18,7 @@ verified_at: 2026-10-10
 
 ## 来源
 
-- [[texts/el-doble-crimen-hermanas-papin/original/Chapter-01.md|《帕潘姐妹的双重谋杀》（El doble crimen de las hermanas Papin）；法文原题《越入行动的“解决”：帕潘姐妹的双重谋杀》（La « solution » du passage à l’acte : le double crime des sœurs Papin）]]（西班牙文；作者：让·阿卢什（Jean Allouch）、埃里克·波尔热（Erik Porge）、玛耶特·维尔塔尔（Mayette Viltard），法文原版集体署名弗朗西斯·迪普雷（Francis Dupré）；时间：写作时间未单独考定；法文原版1984年10月出版，西语初版1995年、所据第二版1999年）
+- [[texts/el-doble-crimen-hermanas-papin/original/Chapter-01.md#papin-04-0003|《帕潘姐妹的双重谋杀》（El doble crimen de las hermanas Papin）；法文原题《越入行动的“解决”：帕潘姐妹的双重谋杀》（La « solution » du passage à l’acte : le double crime des sœurs Papin）]]（西班牙文；作者：让·阿卢什（Jean Allouch）、埃里克·波尔热（Erik Porge）、玛耶特·维尔塔尔（Mayette Viltard），法文原版集体署名弗朗西斯·迪普雷（Francis Dupré）；时间：写作时间未单独考定；法文原版1984年10月出版，西语初版1995年、所据第二版1999年）
 - [雅克·拉康：偏执狂犯罪的动机——帕潘姐妹的犯罪（Motifs du crime paranoïaque : le crime des sœurs Papin）](https://www.valas.fr/Jacques-Lacan-MOTIFS-DU-CRIME-PARANOIAQUE-LE-CRIME-DES-SOEURS-PAPIN,489)（法文；1933年原文重录；案件描述与拉康的当时解释）
 - [让·阿卢什：著作目录（Jean Allouch : Livres）](https://www.jeanallouch.com/rubrique/6/Livres)（法文；三位作者、集体署名Francis Dupré及1984年出版）
 
@@ -26,6 +26,12 @@ verified_at: 2026-10-10
 
 [[知识库/弗朗西斯·迪普雷与《越入行动的“解决”》.md|弗朗西斯·迪普雷与《越入行动的“解决”》]]
 [[知识库/行动化与付诸行动：展示、舞台与坠落.md|行动化与付诸行动：展示、舞台与坠落]]
+[[知识库/诙谐作为社会过程：第三方与大他者.md|诙谐作为社会过程：第三方与大他者]]
 
 [[texts/el-doble-crimen-hermanas-papin/translation/Chapter-01.md|让·阿卢什（Jean Allouch）、埃里克·波尔热（Erik Porge）、玛耶特·维尔塔尔（Mayette Viltard），法文原版集体署名弗朗西斯·迪普雷（Francis Dupré）：《帕潘姐妹的双重谋杀》（El doble crimen de las hermanas Papin）；法文原题《越入行动的“解决”：帕潘姐妹的双重谋杀》（La « solution » du passage à l’acte : le double crime des sœurs Papin）]]
+[[texts/el-doble-crimen-hermanas-papin/translation/Chapter-01.md#papin-04-0003|papin-04-0003]]
+[[texts/el-doble-crimen-hermanas-papin/translation/Chapter-01.md#papin-04-0007|papin-04-0007]]
 [[texts/el-doble-crimen-hermanas-papin/translation/Chapter-05.md|让·阿卢什（Jean Allouch）、埃里克·波尔热（Erik Porge）、玛耶特·维尔塔尔（Mayette Viltard），法文原版集体署名弗朗西斯·迪普雷（Francis Dupré）：《帕潘姐妹的双重谋杀》（El doble crimen de las hermanas Papin）；法文原题《越入行动的“解决”：帕潘姐妹的双重谋杀》（La « solution » du passage à l’acte : le double crime des sœurs Papin）]]
+[[texts/el-doble-crimen-hermanas-papin/translation/Chapter-05.md#papin-08-0137|papin-08-0137]]
+[[texts/el-doble-crimen-hermanas-papin/translation/Chapter-05.md#papin-08-0141|papin-08-0141]]
+[[texts/el-doble-crimen-hermanas-papin/translation/Chapter-05.md#papin-08-0166|papin-08-0166]]

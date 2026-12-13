@@ -25,4 +25,6 @@ verified_at: 2026-07-28
 
 ## 关联
 
+[[知识库/乔治·波利策与具体心理学.md|乔治·波利策与具体心理学]]
+
 [[texts/s17-l-envers-de-la-psychanalyse/translation/Leçon-04.md#s17-04-0175|s17-04-0175]]

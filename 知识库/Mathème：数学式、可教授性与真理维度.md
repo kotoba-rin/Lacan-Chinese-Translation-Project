@@ -35,14 +35,14 @@ verified_at: 2026-10-11
 - [[texts/s27-dissolution/original/Leçon-04.md#s27-04-0021|《研讨班 XXVII》第四课 s27-04-0021—s27-04-0029]]（法文；群体、宗教意义与数学式道路）
 - [[texts/s27-dissolution/original/Leçon-13.md#s27-13-0087|第十三课 s27-13-0087—s27-13-0093]]（法文；*lalangue*、书写效力与数学式）
 
-- [[texts/l-amour-lacan-jean-allouch-extraits/original/Prologue.md|让·阿卢什（Jean Allouch）：《拉康之爱》（L’amour Lacan），〈序言〉（Prologue）]]（法文；第41—48段，尤其allouch-amour-fr-prologue-0045与allouch-amour-fr-prologue-0046；算法的预期性、不稳定性、终点与pseudo-mathème）
+- [[texts/l-amour-lacan-jean-allouch-extraits/original/Prologue.md#allouch-amour-fr-prologue-0045|让·阿卢什（Jean Allouch）：《拉康之爱》（L’amour Lacan），〈序言〉（Prologue）]]（法文；第41—48段，尤其allouch-amour-fr-prologue-0045与allouch-amour-fr-prologue-0046；算法的预期性、不稳定性、终点与pseudo-mathème）
 
 ## 关联
 
 [[知识库/Yad’lun、unien与unier.md|Yad’lun、unien 与 unier]]
 [[知识库/拉康《科学与真理》.md|拉康《科学与真理》]]
-[[知识库/拉康的四种话语与四分之一转位.md|拉康的四种话语与四分之一转位]]
 [[知识库/拉康的“反哲学家”自称与哲学的有限性.md|拉康的“反哲学家”自称与哲学的有限性]]
+[[知识库/拉康的四种话语与四分之一转位.md|拉康的四种话语与四分之一转位]]
 [[知识库/被假定知道的主体与移情.md|被假定知道的主体与移情]]
 
 [[texts/s19-ou-pire/translation/Leçon-08.md#s19-08-0138|s19-08-0138]]
@@ -56,3 +56,5 @@ verified_at: 2026-10-11
 [[texts/s27-dissolution/translation/Leçon-13.md#s27-13-0087|s27-13-0087]]
 [[texts/s27-dissolution/translation/Leçon-13.md#s27-13-0093|s27-13-0093]]
 [[texts/l-amour-lacan-jean-allouch-extraits/translation/Prologue.md|让·阿卢什（Jean Allouch）：《拉康之爱》（L’amour Lacan），〈序言〉（Prologue）]]
+[[texts/l-amour-lacan-jean-allouch-extraits/translation/Prologue.md#allouch-amour-fr-prologue-0045|allouch-amour-fr-prologue-0045]]
+[[texts/l-amour-lacan-jean-allouch-extraits/translation/Prologue.md#allouch-amour-fr-prologue-0046|allouch-amour-fr-prologue-0046]]

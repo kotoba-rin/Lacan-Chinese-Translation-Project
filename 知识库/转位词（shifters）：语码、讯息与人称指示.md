@@ -22,12 +22,14 @@ verified_at: 2026-09-12
 - [[texts/s14-la-logique-du-fantasme/original/Leçon-10.md#s14-10-0081|本地法语原文 s14-10-0081—0086]]（法文；伊里格莱的提问与拉康复述；底本误拼作 schifters）
 - [[texts/s14-la-logique-du-fantasme/original/Leçon-10.md#s14-10-0116|本地法语原文 s14-10-0116—0119]]（法文；雅各布森关于儿童代词习得的说明）
 - [[texts/s14-la-logique-du-fantasme/original/Leçon-10.md#s14-10-0139|本地法语原文 s14-10-0139—0142]]（法文；代词问题继续引向陈述行为与引语）
+- [[texts/s14-la-logique-du-fantasme/original/Leçon-10.md#s14-10-0146|s14-10-0146]]（法文；雅各布森谈同一语言包含多个次级语码；语码本身并非铁板一块）
 
 ## 关联
 
 [[知识库/主体间性与相互性：拉康对发展尺度的批评.md|主体间性与相互性：拉康对发展尺度的批评]]
 [[知识库/保加利亚语的示证性：信息来源、转述与说话者立场.md|保加利亚语的示证性：信息来源、转述与说话者立场]]
 [[知识库/我（je）、自我（moi）与“我是一个他者”.md|我（je）、自我（moi）与“我是一个他者”]]
+[[知识库/拉丁语vel、hic与nunc.md|拉丁语 vel、hic 与 nunc]]
 [[知识库/言说行为与陈述：主体不能同陈述重合.md|言说行为与陈述：主体不能同陈述重合]]
 
 [[texts/s14-la-logique-du-fantasme/translation/Leçon-10.md#s14-10-0081|s14-10-0081]]
@@ -38,3 +40,4 @@ verified_at: 2026-09-12
 [[texts/s14-la-logique-du-fantasme/translation/Leçon-10.md#s14-10-0119|s14-10-0119]]
 [[texts/s14-la-logique-du-fantasme/translation/Leçon-10.md#s14-10-0139|s14-10-0139]]
 [[texts/s14-la-logique-du-fantasme/translation/Leçon-10.md#s14-10-0142|s14-10-0142]]
+[[texts/s14-la-logique-du-fantasme/translation/Leçon-10.md#s14-10-0146|s14-10-0146]]

@@ -3,6 +3,7 @@ title: 弗洛伊德的死亡驱力与 Thanatos 称谓
 type: knowledge-card
 verification: 需更正
 tags:
+  - 研讨班XIV
   - 研讨班VII
   - 研讨班VIII
   - 研讨班XVII
@@ -28,13 +29,16 @@ verified_at: 2026-07-30
 - [IPA Inter-Regional Encyclopedic Dictionary: Death Drive](https://online.flippingbook.com/view/544664/138/)（英文；国际精神分析协会概念资料）
 - [Thanatos: The Drive without a Name](https://doi.org/10.1080/01062301.1991.10592256)（英文；“Thanatos”称谓的概念史研究）
 - [[texts/s7-l-ethique-de-la-psychanalyse/original/Leçon-17.md#s7-17-0063|本地法语原文 s7-17-0063]]、[[texts/s7-l-ethique-de-la-psychanalyse/original/Leçon-17.md#s7-17-0096|s7-17-0096]]、[[texts/s7-l-ethique-de-la-psychanalyse/original/Leçon-18.md#s7-18-0041|s7-18-0041]]（法文；历史—结构成分、熵还原的边界与死亡驱力的历史维度）
+- [[texts/s14-la-logique-du-fantasme/original/Leçon-20.md#s14-20-0072|s14-20-0072]]（法文；拉康并用 Eros 和 Thanatos，不意味着两个神名都是弗洛伊德的固定对称术语）
 
 ## 关联
 
+[[知识库/“逐出本性，它会疾驰归来”法语谚语.md|“逐出本性，它会疾驰归来”法语谚语]]
 [[知识库/弗洛伊德.md|弗洛伊德]]
 [[知识库/弗洛伊德的爱欲统一原则与普遍之爱批判.md|弗洛伊德的爱欲统一原则与普遍之爱批判]]
-[[知识库/涅槃原则、熵与死亡驱力.md|涅槃原则、熵与死亡驱力]]
 [[知识库/拉康：死本能是象征秩序的面具.md|拉康：死本能是象征秩序的面具]]
+[[知识库/涅槃原则、熵与死亡驱力.md|涅槃原则、熵与死亡驱力]]
+[[知识库/耶克尔斯、贝格勒与《转移与爱》.md|耶克尔斯、贝格勒与《转移与爱》]]
 [[知识库/魏斯曼的种质连续性与种系—体细胞区分.md|魏斯曼的种质连续性与种系—体细胞区分]]
 
 [[texts/s7-l-ethique-de-la-psychanalyse/translation/Leçon-17.md#s7-17-0063|s7-17-0063]]
@@ -43,6 +47,7 @@ verified_at: 2026-07-30
 [[texts/s7-l-ethique-de-la-psychanalyse/translation/Leçon-18.md#s7-18-0041|s7-18-0041]]
 [[texts/s8-le-transfert/translation/Leçon-01.md#s8-01-0046|s8-01-0046]]
 [[texts/s8-le-transfert/translation/Leçon-06.md#s8-06-0079|s8-06-0079]]
+[[texts/s14-la-logique-du-fantasme/translation/Leçon-20.md#s14-20-0072|s14-20-0072]]
 [[texts/s17-l-envers-de-la-psychanalyse/translation/Leçon-05.md#s17-05-0139|s17-05-0139]]
 [[texts/s17-l-envers-de-la-psychanalyse/translation/Leçon-12.md#s17-12-0140|s17-12-0140]]
 [[texts/s19b-le-savoir-du-psychanalyste/translation/Leçon-01.md#s19b-01-0208|s19b-01-0208]]

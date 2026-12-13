@@ -1,5 +1,7 @@
 ---
 title: 勒福尔的权力空位置（lieu vide du pouvoir）
+aliases:
+  - "lieu vide du pouvoir"
 type: knowledge-card
 verification: 已核实
 tags:
@@ -18,10 +20,13 @@ verified_at: 2026-10-10
 ## 来源
 
 - [巴黎南泰尔大学：勒福尔、卡斯托里亚迪斯与民主问题（Claude Lefort, Cornelius Castoriadis, et la question de la démocratie）](https://sophiapol.parisnanterre.fr/archives-des-activites/2009-2010/matinee-detude-claude-lefort-cornelius-castoriadis-et-la-question-de-la-democratie)（法文；直接援引勒福尔原著，对权力、法、知识与空位置的说明）
-- [[texts/le-neveu-de-lacan-jacques-alain-miller/original/Journal-04.md|〈泼妇现代性〉（Mégère Modernité），载《拉康的侄子：讽刺》（Le Neveu de Lacan : satire）]]（法文；作者：雅克-阿兰·米勒（Jacques-Alain Miller）；时间：日记署11月27日，依作者前言年代为2002年；《拉康的侄子：讽刺》（Le Neveu de Lacan : satire）2003年出版）
+- [[texts/le-neveu-de-lacan-jacques-alain-miller/original/Journal-04.md#miller-neveu-11-0101|〈泼妇现代性〉（Mégère Modernité），载《拉康的侄子：讽刺》（Le Neveu de Lacan : satire）]]（法文；作者：雅克-阿兰·米勒（Jacques-Alain Miller）；时间：日记署11月27日，依作者前言年代为2002年；《拉康的侄子：讽刺》（Le Neveu de Lacan : satire）2003年出版）
 
 ## 关联
 
 [[知识库/卡莱尔的英雄崇拜（culte des héros）与历史人物.md|卡莱尔的英雄崇拜（culte des héros）与历史人物]]
 
+[[texts/le-neveu-de-lacan-jacques-alain-miller/translation/Journal-04.md#miller-neveu-11-0101|miller-neveu-11-0101]]
+[[texts/le-neveu-de-lacan-jacques-alain-miller/translation/Journal-04.md#miller-neveu-11-0103|miller-neveu-11-0103]]
+[[texts/le-neveu-de-lacan-jacques-alain-miller/translation/Journal-04.md#miller-neveu-11-0105|miller-neveu-11-0105]]
 [[texts/le-neveu-de-lacan-jacques-alain-miller/translation/Journal-04.md|雅克-阿兰·米勒（Jacques-Alain Miller）：〈泼妇现代性〉（Mégère Modernité），载《拉康的侄子：讽刺》（Le Neveu de Lacan : satire）]]

@@ -33,18 +33,17 @@ verified_at: 2026-10-10
 - [[texts/s12-problemes-cruciaux-pour-la-psychanalyse/original/Leçon-17.md#s12-17-0067|《研讨班 XII》第十七课 s12-17-0067—s12-17-0070]]（法文；*il s’en faut que je ne sache* 与 *ne* 的言说功能）
 - [[texts/s18-d-un-discours-qui-ne-serait-pas-du-semblant/original/Leçon-08.md#s18-08-0163|《研讨班 XVIII》第八课 s18-08-0163—s18-08-0170]]（法文；拒斥性／离调性否定及其在量词书写中的移用）
 
-- [[texts/Écricts/original/Article-30.md|〈主体的颠覆与弗洛伊德无意识中欲望的辩证法（Subversion du sujet et dialectique du désir dans l’inconscient freudien）〉，载《文集》（Écrits）]]（法文；作者：雅克·拉康（Jacques Lacan）；时间：1960年9月20—23日鲁瓦约蒙会议报告；收入1966年《文集》时的修订须另辨；《文集》1966年出版）
+- [[texts/Écricts/original/Article-30.md#ecrits-30-0054|〈主体的颠覆与弗洛伊德无意识中欲望的辩证法（Subversion du sujet et dialectique du désir dans l’inconscient freudien）〉，载《文集》（Écrits）]]（法文；作者：雅克·拉康（Jacques Lacan）；时间：1960年9月20—23日鲁瓦约蒙会议报告；收入1966年《文集》时的修订须另辨；《文集》1966年出版）
 
 ## 关联
 
+[[知识库/falloir的词源与estuet.md|falloir 的词源与 estuet]]
 [[知识库/Spaltung：自我裂分、对象裂分与主体分裂.md|Spaltung：自我裂分、对象裂分与主体分裂]]
-[[知识库/法语否定词pas的语法化.md|法语否定词 pas 的语法化]]
 [[知识库/μὴ φῦναι：宁可不要出生与悲剧界限.md|μὴ φῦναι：宁可不要出生与悲剧界限]]
+[[知识库/性化公式、非全与补充享乐.md|性化公式、非全与补充享乐]]
+[[知识库/法语否定词pas的语法化.md|法语否定词 pas 的语法化]]
 [[知识库/言说行为与陈述：主体不能同陈述重合.md|言说行为与陈述：主体不能同陈述重合]]
 
-[[texts/s19-ou-pire/translation/Leçon-01.md#s19-01-0218|s19-01-0218]]
-[[texts/s19-ou-pire/translation/Leçon-01.md#s19-01-0219|s19-01-0219]]
-[[texts/s19-ou-pire/translation/Leçon-01.md#s19-01-0223|s19-01-0223]]
 [[texts/s7-l-ethique-de-la-psychanalyse/translation/Leçon-05.md#s7-05-0065|s7-05-0065]]
 [[texts/s7-l-ethique-de-la-psychanalyse/translation/Leçon-26.md#s7-26-0027|s7-26-0027]]
 [[texts/s7-l-ethique-de-la-psychanalyse/translation/Leçon-26.md#s7-26-0031|s7-26-0031]]
@@ -55,4 +54,8 @@ verified_at: 2026-10-10
 [[texts/s18-d-un-discours-qui-ne-serait-pas-du-semblant/translation/Leçon-08.md#s18-08-0168|s18-08-0168]]
 [[texts/s18-d-un-discours-qui-ne-serait-pas-du-semblant/translation/Leçon-08.md#s18-08-0169|s18-08-0169]]
 [[texts/s18-d-un-discours-qui-ne-serait-pas-du-semblant/translation/Leçon-08.md#s18-08-0170|s18-08-0170]]
+[[texts/s19-ou-pire/translation/Leçon-01.md#s19-01-0218|s19-01-0218]]
+[[texts/s19-ou-pire/translation/Leçon-01.md#s19-01-0219|s19-01-0219]]
+[[texts/s19-ou-pire/translation/Leçon-01.md#s19-01-0223|s19-01-0223]]
 [[texts/Écricts/translation/Article-30.md|雅克·拉康（Jacques Lacan）：〈主体的颠覆与弗洛伊德无意识中欲望的辩证法（Subversion du sujet et dialectique du désir dans l’inconscient freudien）〉，载《文集》（Écrits）]]
+[[texts/Écricts/translation/Article-30.md#ecrits-30-0054|ecrits-30-0054]]

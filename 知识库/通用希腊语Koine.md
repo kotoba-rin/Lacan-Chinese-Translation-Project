@@ -30,4 +30,7 @@ verified_at: 2026-07-28
 
 ## 关联
 
+[[知识库/Agape：希腊语义与基督教神爱.md|Agape：希腊语义与基督教神爱]]
+[[知识库/Skandalon：绊脚石、陷阱与丑闻.md|Skandalon：绊脚石、陷阱与丑闻]]
+
 [[texts/s17-l-envers-de-la-psychanalyse/translation/Leçon-09.md#s17-09-0015|s17-09-0015]]

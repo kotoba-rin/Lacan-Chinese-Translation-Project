@@ -33,14 +33,14 @@ verified_at: 2026-10-11
 - [[texts/s22-r-s-i/original/Leçon-11.md#s22-11-0045|《研讨班 XXII》第十一课 s22-11-0045—s22-11-0052]]（法文；博罗米界限、他人福祉与 *hainamoration*）
 - [Philippe Julien, « Hainamoration et réalité psychique »](https://ecole-lacanienne.net/wp-content/uploads/2016/04/Littoral15-16.pdf)（法文；精神分析期刊研究，区分 *hainamoration* 与爱恨“矛盾情感”）
 
-- [[texts/l-amour-lacan-jean-allouch-extraits/original/Prologue.md|让·阿卢什（Jean Allouch）：《拉康之爱》（L’amour Lacan），〈序言〉（Prologue）]]（法文；第72、104段，allouch-amour-fr-prologue-0072与allouch-amour-fr-prologue-0104；矛盾情感、爱恨无知与作者对论述重心的判断）
+- [[texts/l-amour-lacan-jean-allouch-extraits/original/Prologue.md#allouch-amour-fr-prologue-0072|让·阿卢什（Jean Allouch）：《拉康之爱》（L’amour Lacan），〈序言〉（Prologue）]]（法文；第72、104段，allouch-amour-fr-prologue-0072与allouch-amour-fr-prologue-0104；矛盾情感、爱恨无知与作者对论述重心的判断）
 
 ## 关联
 
-[[知识库/恩培多克勒的爱与争斗.md|恩培多克勒的爱与争斗]]
-[[知识库/爱是给予自己没有的东西.md|爱是给予自己没有的东西]]
 [[知识库/书写模态：必然、不可能、偶然与可能.md|书写模态：必然、不可能、偶然与可能]]
+[[知识库/恩培多克勒的爱与争斗.md|恩培多克勒的爱与争斗]]
 [[知识库/爱、恨与无知：拉康的存在之激情.md|爱、恨与无知：拉康的存在之激情]]
+[[知识库/爱是给予自己没有的东西.md|爱是给予自己没有的东西]]
 
 [[texts/s20-encore/translation/Leçon-09.md#s20-09-0009|s20-09-0009]]
 [[texts/s20-encore/translation/Leçon-09.md#s20-09-0012|s20-09-0012]]
@@ -50,3 +50,5 @@ verified_at: 2026-10-11
 [[texts/s22-r-s-i/translation/Leçon-11.md#s22-11-0050|s22-11-0050]]
 [[texts/s22-r-s-i/translation/Leçon-11.md#s22-11-0052|s22-11-0052]]
 [[texts/l-amour-lacan-jean-allouch-extraits/translation/Prologue.md|让·阿卢什（Jean Allouch）：《拉康之爱》（L’amour Lacan），〈序言〉（Prologue）]]
+[[texts/l-amour-lacan-jean-allouch-extraits/translation/Prologue.md#allouch-amour-fr-prologue-0072|allouch-amour-fr-prologue-0072]]
+[[texts/l-amour-lacan-jean-allouch-extraits/translation/Prologue.md#allouch-amour-fr-prologue-0104|allouch-amour-fr-prologue-0104]]

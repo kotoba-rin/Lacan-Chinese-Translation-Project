@@ -3,6 +3,7 @@ title: 亚里士多德的四因（quatre causes）：四种为什么
 type: knowledge-card
 verification: 已核实
 tags:
+  - 研讨班XIII
   - 领域/哲学/古代哲学
   - 人物/亚里士多德
   - 概念/四因
@@ -18,10 +19,20 @@ verified_at: 2026-10-10
 ## 来源
 
 - [亚里士多德《物理学》第二卷（Aristote, Physique, livre II）](https://classics.mit.edu/Aristotle/physics.2.ii.html)（英文；原典译本，第三及第七章的四因与为什么）
-- [[texts/Écricts/original/Article-33.md|〈科学与真理（La science et la vérité）〉，载《文集》（Écrits）]]（法文；作者：雅克·拉康（Jacques Lacan）；时间：1965年12月1日口授，1966年1月刊出；《文集》1966年出版）
+- [[texts/Écricts/original/Article-33.md#ecrits-33-0118|〈科学与真理（La science et la vérité）〉，载《文集》（Écrits）]]（法文；作者：雅克·拉康（Jacques Lacan）；时间：1965年12月1日口授，1966年1月刊出；《文集》1966年出版）
+- [[texts/s13-l-objet-de-la-psychanalyse/original/Leçon-01.md#s13-01-0159|s13-01-0159]]、[[texts/s13-l-objet-de-la-psychanalyse/original/Leçon-01.md#s13-01-0170|s13-01-0170]]、[[texts/s13-l-objet-de-la-psychanalyse/original/Leçon-01.md#s13-01-0193|s13-01-0193]]、[[texts/s13-l-objet-de-la-psychanalyse/original/Leçon-01.md#s13-01-0194|s13-01-0194]]（法文，《研讨班 XIII》第一课，拉康分别借用四种原因的语境）
 
 ## 关联
 
+[[知识库/亚里士多德生殖理论中的质料与形式.md|亚里士多德生殖理论中的质料与形式]]
 [[知识库/拉康《科学与真理》.md|拉康《科学与真理》]]
 
+[[texts/s13-l-objet-de-la-psychanalyse/translation/Leçon-01.md#s13-01-0159|s13-01-0159]]
+[[texts/s13-l-objet-de-la-psychanalyse/translation/Leçon-01.md#s13-01-0170|s13-01-0170]]
+[[texts/s13-l-objet-de-la-psychanalyse/translation/Leçon-01.md#s13-01-0193|s13-01-0193]]
+[[texts/s13-l-objet-de-la-psychanalyse/translation/Leçon-01.md#s13-01-0194|s13-01-0194]]
+[[texts/Écricts/translation/Article-33.md#ecrits-33-0118|ecrits-33-0118]]
+[[texts/Écricts/translation/Article-33.md#ecrits-33-0127|ecrits-33-0127]]
+[[texts/Écricts/translation/Article-33.md#ecrits-33-0150|ecrits-33-0150]]
+[[texts/Écricts/translation/Article-33.md#ecrits-33-0151|ecrits-33-0151]]
 [[texts/Écricts/translation/Article-33.md|雅克·拉康（Jacques Lacan）：〈科学与真理（La science et la vérité）〉，载《文集》（Écrits）]]

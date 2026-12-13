@@ -46,3 +46,4 @@ verified_at: 2026-10-11
 [[texts/s20-encore/translation/Leçon-01.md#s20-01-0129|s20-01-0129]]
 [[texts/s20-encore/translation/Leçon-01.md#s20-01-0134|s20-01-0134]]
 [[texts/l-amour-lacan-jean-allouch-extraits/translation/Prologue.md|让·阿卢什（Jean Allouch）：《拉康之爱》（L’amour Lacan），〈序言〉（Prologue）；证据分段 allouch-amour-fr-prologue-0013]]
+[[texts/l-amour-lacan-jean-allouch-extraits/translation/Prologue.md#allouch-amour-fr-prologue-0013|allouch-amour-fr-prologue-0013]]

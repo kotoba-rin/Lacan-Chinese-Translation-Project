@@ -80,6 +80,9 @@ verified_at: 2026-10-04
 - [[texts/s14-la-logique-du-fantasme/original/Leçon-11.md#s14-11-0121|《研讨班 XIV》第十一课 s14-11-0121—0122、0137]]（法文；“我不思”、逻辑结构的 *Es* 与不归属于统一之“我”的无意识思想）
 
 - [[texts/s14-la-logique-du-fantasme/original/Leçon-09.md#s14-09-0058|《研讨班 XIV》第九课 s14-09-0058、s14-09-0119]]（法文；自我意识之欠缺、对象 (a) 的补充功能及其非透明性）
+- [[texts/s14-la-logique-du-fantasme/original/Leçon-05.md#s14-05-0109|s14-05-0109]]（法文；拉康搁置我思的形式推理争论，并在第七课把它重新放回存在与担保问题）
+- [[texts/s14-la-logique-du-fantasme/original/Leçon-07.md#s14-07-0057|s14-07-0057]]（法文；拉康搁置我思的形式推理争论，并在第七课把它重新放回存在与担保问题）
+- [[texts/s14-la-logique-du-fantasme/original/Leçon-07.md#s14-07-0087|s14-07-0087]]（法文；拉康搁置我思的形式推理争论，并在第七课把它重新放回存在与担保问题）
 
 ## 关联
 
@@ -96,12 +99,15 @@ verified_at: 2026-10-04
 [[texts/s14-la-logique-du-fantasme/translation/Leçon-05.md#s14-05-0103|s14-05-0103]]
 [[texts/s14-la-logique-du-fantasme/translation/Leçon-05.md#s14-05-0105|s14-05-0105]]
 [[texts/s14-la-logique-du-fantasme/translation/Leçon-05.md#s14-05-0107|s14-05-0107]]
+[[texts/s14-la-logique-du-fantasme/translation/Leçon-05.md#s14-05-0109|s14-05-0109]]
 [[texts/s14-la-logique-du-fantasme/translation/Leçon-05.md#s14-05-0117|s14-05-0117]]
 [[texts/s14-la-logique-du-fantasme/translation/Leçon-05.md#s14-05-0122|s14-05-0122]]
 [[texts/s14-la-logique-du-fantasme/translation/Leçon-05.md#s14-05-0123|s14-05-0123]]
 [[texts/s14-la-logique-du-fantasme/translation/Leçon-05.md#s14-05-0124|s14-05-0124]]
 [[texts/s14-la-logique-du-fantasme/translation/Leçon-05.md#s14-05-0146|s14-05-0146]]
 [[texts/s14-la-logique-du-fantasme/translation/Leçon-05.md#s14-05-0163|s14-05-0163]]
+[[texts/s14-la-logique-du-fantasme/translation/Leçon-07.md#s14-07-0057|s14-07-0057]]
+[[texts/s14-la-logique-du-fantasme/translation/Leçon-07.md#s14-07-0087|s14-07-0087]]
 [[texts/s14-la-logique-du-fantasme/translation/Leçon-08.md#s14-08-0022|s14-08-0022]]
 [[texts/s14-la-logique-du-fantasme/translation/Leçon-08.md#s14-08-0023|s14-08-0023]]
 [[texts/s14-la-logique-du-fantasme/translation/Leçon-08.md#s14-08-0025|s14-08-0025]]
