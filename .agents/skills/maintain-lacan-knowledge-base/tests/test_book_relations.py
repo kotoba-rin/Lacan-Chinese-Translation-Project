@@ -1,6 +1,8 @@
 """Book chapters are valid destinations, but only explicit IDs yield backlinks."""
 
 import argparse
+from contextlib import redirect_stdout
+from io import StringIO
 from pathlib import Path
 import sys
 import tempfile
@@ -45,16 +47,63 @@ class BookRelationTests(unittest.TestCase):
             {"s1": "研讨班I"}, {}, {}, False,
         )
 
+    def search_segments(self, *keys):
+        return search.search(argparse.Namespace(
+            repo_root=self.root, query=[], card=[], tag=[], segment=list(keys),
+            include_originals=False, exact=True, depth=0, limit=5,
+        ))
+
+    def brief(self, result):
+        output = StringIO()
+        with redirect_stdout(output):
+            search.print_text(result, brief=True)
+        return output.getvalue()
+
     def test_chapter_and_merged_book_segment(self):
         self.assertEqual(self.check(self.chapter), [])
         card = next(iter(search.load_cards(self.root).values()))
         self.assertEqual(card.translation_links, ())
         self.assertEqual(self.check(self.chapter + "\n" + self.anchor), [])
         for key in ("ecrits-12-0097", "ecrits-12-0098", self.book + "#ecrits-12-0098"):
-            args = argparse.Namespace(repo_root=self.root, query=[], card=[], tag=[],
-                                      segment=[key], include_originals=False,
-                                      exact=True, depth=0, limit=5)
-            self.assertEqual(search.search(args)["cards"][0]["title"], "符契")
+            result = self.search_segments(key)
+            self.assertEqual(result["unresolved_segments"], [])
+            self.assertEqual(result["cards"][0]["title"], "符契")
+            self.assertEqual(result["counts"]["translation_segments"]["total"], 1)
+            segment = result["translation_segments"][0]
+            self.assertEqual(segment["segment_id"], "ecrits-12-0097")
+            self.assertEqual(segment["aliases"], ["ecrits-12-0097", "ecrits-12-0098"])
+            self.assertIn(f"{self.book}#ecrits-12-0097:1（合并旧 ID ecrits-12-0098）", self.brief(result))
+
+    def test_missing_book_returns_only_explicit_references_without_inferring_merged_ids(self):
+        self.assertEqual(self.check(self.chapter + "\n" + self.anchor), [])
+        (self.root / self.book).unlink()
+        anchor = self.book + "#ecrits-12-0098"
+        for key in ("ecrits-12-0098", anchor):
+            result = self.search_segments(key)
+            self.assertEqual(result["unresolved_segments"], [key])
+            self.assertEqual(result["translation_segments"], [])
+            self.assertEqual([card["title"] for card in result["cards"]], ["符契"])
+            self.assertIn(f"仅卡片记录，译文未定位: {anchor}", self.brief(result))
+        missing = self.search_segments("ecrits-12-0097", "ecrits-12-0097", "0098")
+        self.assertEqual(missing["unresolved_segments"], ["ecrits-12-0097", "0098"])
+        self.assertEqual(missing["cards"], [])
+        self.assertEqual(missing["translation_segments"], [])
+        self.assertIn("本地译文未定位: ecrits-12-0097", self.brief(missing))
+
+    def test_missing_id_in_existing_file_respects_the_requested_path(self):
+        self.assertEqual(self.check(self.anchor), [])
+        (self.root / self.book).write_text("<!-- id: ecrits-12-0097 -->\n", encoding="utf-8")
+        other = self.book.replace("12.md", "13.md")
+        (self.root / other).write_text("<!-- id: ecrits-12-0098 -->\n", encoding="utf-8")
+        missing = self.search_segments(self.book + "#ecrits-12-0098")
+        self.assertEqual([card["title"] for card in missing["cards"]], ["符契"])
+        self.assertEqual(missing["translation_segments"], [])
+        wrong_path = self.search_segments(self.book.replace("12.md", "14.md") + "#ecrits-12-0098")
+        self.assertEqual(wrong_path["cards"], [])
+        found = self.search_segments(other + "#ecrits-12-0098")
+        self.assertEqual(found["unresolved_segments"], [])
+        self.assertEqual(found["cards"], [])
+        self.assertEqual(found["translation_segments"][0]["path"], other)
 
     def test_missing_and_duplicate_destinations_fail(self):
         for invalid in (self.chapter.replace("12.md", "13.md"),
@@ -69,10 +118,7 @@ class BookRelationTests(unittest.TestCase):
             card.replace("符契", "另一张").replace("0098", "0097"), encoding="utf-8",
         )
         for code, title in (("0097", "另一张"), ("0098", "符契")):
-            args = argparse.Namespace(repo_root=self.root, query=[], card=[], tag=[],
-                                      segment=["ecrits-12-" + code], include_originals=False,
-                                      exact=True, depth=0, limit=5)
-            results = search.search(args)["cards"]
+            results = self.search_segments("ecrits-12-" + code)["cards"]
             self.assertEqual(len(results), 2)
             self.assertEqual(results[0]["title"], title)
 
