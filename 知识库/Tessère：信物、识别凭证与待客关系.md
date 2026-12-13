@@ -1,5 +1,9 @@
 ---
 title: Tessère：信物、识别凭证与待客关系
+aliases:
+  - "tessère"
+  - "符契"
+  - "tessère d’hospitalité"
 type: knowledge-card
 verification: 已核实
 tags:
@@ -18,10 +22,12 @@ verified_at: 2026-10-10
 ## 来源
 
 - [法国国家文本与词汇资源中心：信物（CNRTL／TLFi : tessère）](https://www.cnrtl.fr/definition/tess%C3%A8re)（法文；古代用途、待客小牌及识别关系的不同形式）
-- [[texts/Écricts/original/Article-12.md|〈精神分析中言语与语言的功能及领域（Fonction et champ de la parole et du langage en psychanalyse）〉，载《文集》（Écrits）]]（法文；作者：雅克·拉康（Jacques Lacan）；时间：1953年9月罗马报告，首个印刷版1956年；《文集》1966年出版）
+- [[texts/Écricts/original/Article-12.md#ecrits-12-0097|〈精神分析中言语与语言的功能及领域（Fonction et champ de la parole et du langage en psychanalyse）〉，载《文集》（Écrits）]]（法文；作者：雅克·拉康（Jacques Lacan）；时间：1953年9月罗马报告，首个印刷版1956年；《文集》1966年出版）
 
 ## 关联
 
+[[知识库/拉康“罗马报告”：言语与语言的功能及领域.md|拉康“罗马报告”：言语与语言的功能及领域]]
 [[知识库/空洞言说与充实言说.md|空洞言说与充实言说]]
 
+[[texts/Écricts/translation/Article-12.md#ecrits-12-0097|ecrits-12-0097]]
 [[texts/Écricts/translation/Article-12.md|雅克·拉康（Jacques Lacan）：〈精神分析中言语与语言的功能及领域（Fonction et champ de la parole et du langage en psychanalyse）〉，载《文集》（Écrits）]]

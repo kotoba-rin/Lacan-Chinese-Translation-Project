@@ -1,5 +1,7 @@
 ---
 title: 阿卢什的燃耗（consumation）：分析家的爱与克制
+aliases:
+  - "consumation"
 type: knowledge-card
 verification: 解释性延伸
 tags:
@@ -20,7 +22,7 @@ verified_at: 2026-10-11
 
 ## 来源
 
-- [[texts/l-amour-lacan-jean-allouch-extraits/original/Prologue.md|让·阿卢什（Jean Allouch）：《拉康之爱》（L’amour Lacan），〈序言〉（Prologue）]]（法文；第60—73、105段，尤其allouch-amour-fr-prologue-0066、allouch-amour-fr-prologue-0069与allouch-amour-fr-prologue-0072；燃耗、巴塔耶对读、克制与反分析家；保留作者疑问的强度）
+- [[texts/l-amour-lacan-jean-allouch-extraits/original/Prologue.md#allouch-amour-fr-prologue-0066|让·阿卢什（Jean Allouch）：《拉康之爱》（L’amour Lacan），〈序言〉（Prologue）]]（法文；第60—73、105段，尤其allouch-amour-fr-prologue-0066、allouch-amour-fr-prologue-0069与allouch-amour-fr-prologue-0072；燃耗、巴塔耶对读、克制与反分析家；保留作者疑问的强度）
 - [《法兰西学院词典》consumer，1835年版](https://www.dictionnaire-academie.fr/article/A6C2480)（法文；核实毁损、耗尽及消耗生命和时间的词义）
 - [《法兰西学院词典》consommer，第9版](https://www.dictionnaire-academie.fr/article/A9C3724)（法文；核实完成与消费等义，以及consummare和consumere之间的历史交错；不采用底本中有疑点的微型词源拆分）
 
@@ -30,4 +32,7 @@ verified_at: 2026-10-11
 [[知识库/通行、去存在与分析家的产生.md|通行、去存在与分析家的产生]]
 [[知识库/阿卢什的跨爱（transmour）：转移之爱与分析经验.md|阿卢什的跨爱（transmour）：转移之爱与分析经验]]
 
+[[texts/l-amour-lacan-jean-allouch-extraits/translation/Prologue.md#allouch-amour-fr-prologue-0066|allouch-amour-fr-prologue-0066]]
+[[texts/l-amour-lacan-jean-allouch-extraits/translation/Prologue.md#allouch-amour-fr-prologue-0069|allouch-amour-fr-prologue-0069]]
+[[texts/l-amour-lacan-jean-allouch-extraits/translation/Prologue.md#allouch-amour-fr-prologue-0073|allouch-amour-fr-prologue-0073]]
 [[texts/l-amour-lacan-jean-allouch-extraits/translation/Prologue.md|让·阿卢什（Jean Allouch）：《拉康之爱》（L’amour Lacan），〈序言〉（Prologue）]]

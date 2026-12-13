@@ -26,6 +26,7 @@ verified_at: 2026-07-28
 ## 关联
 
 [[知识库/Ecce homo：约翰福音与尼采书名.md|Ecce homo：约翰福音与尼采书名]]
+[[知识库/塞维利亚的伊西多尔、notha与混成词.md|塞维利亚的伊西多尔、notha 与混成词]]
 
-[[texts/s19b-le-savoir-du-psychanalyste/translation/Leçon-04.md#s19b-04-0198|s19b-04-0198]]
-[[texts/s19b-le-savoir-du-psychanalyste/translation/Leçon-04.md#s19b-04-0209|s19b-04-0209]]
+[[texts/s19b-le-savoir-du-psychanalyste/translation/Leçon-04.md#s19b-04-0140|s19b-04-0140]]
+[[texts/s19b-le-savoir-du-psychanalyste/translation/Leçon-04.md#s19b-04-0143|s19b-04-0143]]

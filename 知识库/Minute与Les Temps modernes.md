@@ -26,4 +26,6 @@ verified_at: 2026-07-28
 
 ## 关联
 
+[[知识库/博讷瓦尔会议与《无意识：一项精神分析研究》.md|博讷瓦尔会议与《无意识：一项精神分析研究》]]
+
 [[texts/s17-l-envers-de-la-psychanalyse/translation/Leçon-13.md#s17-13-0029|s17-13-0029]]

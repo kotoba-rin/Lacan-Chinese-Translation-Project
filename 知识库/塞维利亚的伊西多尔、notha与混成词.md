@@ -21,7 +21,10 @@ verified_at: 2026-07-28
 
 - [Isidore, Etymologiae I.7.13](https://penelope.uchicago.edu/Thayer/L/Roman/Texts/Isidore/1%2A.html#7.13)（拉丁文；W. M. Lindsay 校勘本）
 - [HYBRIDE : étymologie](https://www.cnrtl.fr/etymologie/hybride)（法文；法国国家文本与词汇资源中心）
+- [[texts/s19b-le-savoir-du-psychanalyste/original/Leçon-04.md#s19b-04-0038|s19b-04-0038]]、[[texts/s19b-le-savoir-du-psychanalyste/original/Leçon-04.md#s19b-04-0039|s19b-04-0039]]（法文；《分析家的知识》第四讲，伊西多尔见底本注 8，正文举 *sociologie* 和 *quadripode*）
 
 ## 关联
 
-[[texts/s19b-le-savoir-du-psychanalyste/translation/Leçon-04.md#s19b-04-0067|s19b-04-0067]]
+[[知识库/拉丁语homo与希腊语homós不是同一词根.md|拉丁语 homo 与希腊语 homós 不是同一词根]]
+
+[[texts/s19b-le-savoir-du-psychanalyste/translation/Leçon-04.md#s19b-04-0038|s19b-04-0038]]

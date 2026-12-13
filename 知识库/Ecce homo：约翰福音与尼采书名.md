@@ -22,7 +22,7 @@ verified_at: 2026-10-10
 - [Nova Vulgata, Ioannes 19](https://www.bibbiaedu.it/NOVAVULGATA/nt/Ioa/19/)（拉丁文；《约翰福音》19:5）
 - [Ecce homo](http://www.nietzschesource.org/eKGWB/EH)（德文；Nietzsche Source 校勘文本）
 
-- [[texts/le-neveu-de-lacan-jacques-alain-miller/original/Journal-04.md|〈泼妇现代性〉（Mégère Modernité），载《拉康的侄子：讽刺》（Le Neveu de Lacan : satire）]]（法文；作者：雅克-阿兰·米勒（Jacques-Alain Miller）；时间：日记署11月27日，依作者前言年代为2002年；《拉康的侄子：讽刺》（Le Neveu de Lacan : satire）2003年出版）
+- [[texts/le-neveu-de-lacan-jacques-alain-miller/original/Journal-04.md#miller-neveu-11-0129|〈泼妇现代性〉（Mégère Modernité），载《拉康的侄子：讽刺》（Le Neveu de Lacan : satire）]]（法文；作者：雅克-阿兰·米勒（Jacques-Alain Miller）；时间：日记署11月27日，依作者前言年代为2002年；《拉康的侄子：讽刺》（Le Neveu de Lacan : satire）2003年出版）
 
 ## 关联
 
@@ -31,4 +31,5 @@ verified_at: 2026-10-10
 [[知识库/拉丁语homo与希腊语homós不是同一词根.md|拉丁语 homo 与希腊语 homós 不是同一词根]]
 
 [[texts/s19b-le-savoir-du-psychanalyste/translation/Leçon-04.md#s19b-04-0198|s19b-04-0198]]
+[[texts/le-neveu-de-lacan-jacques-alain-miller/translation/Journal-04.md#miller-neveu-11-0129|miller-neveu-11-0129]]
 [[texts/le-neveu-de-lacan-jacques-alain-miller/translation/Journal-04.md|雅克-阿兰·米勒（Jacques-Alain Miller）：〈泼妇现代性〉（Mégère Modernité），载《拉康的侄子：讽刺》（Le Neveu de Lacan : satire）]]

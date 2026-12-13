@@ -33,6 +33,7 @@ verified_at: 2026-08-05
 ## 关联
 
 [[知识库/剩余价值与剩余享乐.md|剩余价值与剩余享乐]]
+[[知识库/威廉·赖希：高潮能力、性格铠甲与历史边界.md|威廉·赖希：高潮能力、性格铠甲与历史边界]]
 
 [[texts/s8-le-transfert/translation/Leçon-07.md#s8-07-0054|s8-07-0054]]
 [[texts/s8-le-transfert/translation/Leçon-13.md#s8-13-0024|s8-13-0024]]

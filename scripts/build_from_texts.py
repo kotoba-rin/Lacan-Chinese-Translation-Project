@@ -89,6 +89,9 @@ NOTES_README_LESSON_LINK_RE = re.compile(
     r"(?P<fragment>#[^)\s]+)?(?P<suffix>\))",
     re.IGNORECASE,
 )
+KNOWLEDGE_SEMINAR_LINK_RE = re.compile(
+    r"(?<!!)(\[[^\]\n]*\]\()\.\./texts/(s\d+[a-z]?-[\w-]+)/translation/\)"
+)
 OBSIDIAN_IMAGE_SIZE_RE = re.compile(r"^(\d+)(?:x(\d+))?$", re.IGNORECASE)
 INLINE_CODE_SPAN_RE = re.compile(r"(`+)(.*?)(\1)")
 SEGMENT_ID_TOKEN_RE = re.compile(r"\bs\d+[a-z]?-\d+-\d+\b", re.IGNORECASE)
@@ -356,6 +359,9 @@ def convert_obsidian_wiki_links(text: str, source_path: Path) -> str:
 
 
 def convert_wiki_link_segment(segment: str, source_path: Path) -> str:
+    if "](../texts/" in segment and source_path == KNOWLEDGE_DIR / "README.md":
+        # mdBook publishes the seminar's README.md as index.html.
+        segment = KNOWLEDGE_SEMINAR_LINK_RE.sub(r"\1../\2/index.html)", segment)
     return OBSIDIAN_WIKI_LINK_RE.sub(lambda match: render_obsidian_wiki_link(match, source_path), segment)
 
 
@@ -366,6 +372,13 @@ def render_obsidian_wiki_link(match: re.Match[str], source_path: Path) -> str:
 
     href = resolve_obsidian_wiki_href(target, source_path)
     if not href:
+        # Non-seminar chapters stay local. Keep their citations readable in mdBook.
+        if source_path.parent == KNOWLEDGE_DIR and label:
+            path, anchor = split_link_fragment(target)
+            if re.fullmatch(r"texts/[^/]+/(original|translation)/[^/]+\.md", path):
+                if anchor and anchor not in label:
+                    return f"{label} (`{anchor}`)"
+                return label
         return match.group(0)
 
     return f"[{label or target}]({href})"
@@ -464,6 +477,8 @@ def resolve_wiki_target_output_path(target_path: str, source_path: Path) -> Path
         if relative.suffix.lower() != ".md":
             relative = relative.with_suffix(".md")
         return Path(KNOWLEDGE_DIR_NAME) / relative
+    if len(parts) == 3 and parts[0] == "texts" and parts[2] == "glossary.md":
+        return Path(parts[1]) / "glossary.md"
     if parts[0] == "texts" and len(parts) >= 4:
         seminar = parts[1]
         folder = parts[2]

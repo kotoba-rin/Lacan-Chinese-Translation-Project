@@ -1,5 +1,8 @@
 ---
 title: 塞奇威克的柜子认识论（épistémologie du placard）
+aliases:
+  - "Epistemology of the Closet"
+  - "柜子的认识论"
 type: knowledge-card
 verification: 已核实
 tags:
@@ -21,10 +24,12 @@ verified_at: 2026-10-10
 - [阿姆斯特丹出版社：《柜子的认识论》（Épistémologie du placard）](https://www.editionsamsterdam.fr/epistemologie-du-placard/)（法文；法语正式书名、1990年英语原版与2008年法译版）
 - [加州大学出版社：《柜子的认识论》（Épistémologie du placard；原题Epistemology of the Closet）](https://staging.ucpress.edu/books/epistemology-of-the-closet-updated-with-a-new-preface/paper)（英文；原著及性倾向如何成为身份划分）
 - [哥伦比亚大学出版社：《男人之间》（Between Men；法语检索译名Entre hommes）](https://cup.columbia.edu/book/between-men/9780231176293/)（英文；男性同性社会欲望、文学分析及1985年初版）
-- [[texts/grafias-de-eros/original/Article-03.md|塞奇威克〈柜子的认识论〉（Épistémologie du placard），载《爱欲的书写》（Grafías de Eros；法语检索译名Graphies d’Éros）]]（西班牙文；作者：伊芙·科索夫斯基·塞奇威克（Eve Kosofsky Sedgwick）；写作时间未单独考定，相关英语原著1990年出版，所据西语文集2000年出版）
+- [[texts/grafias-de-eros/original/Article-03.md#grafias-eros-07-0009|塞奇威克〈柜子的认识论〉（Épistémologie du placard），载《爱欲的书写》（Grafías de Eros；法语检索译名Graphies d’Éros）]]（西班牙文；作者：伊芙·科索夫斯基·塞奇威克（Eve Kosofsky Sedgwick）；写作时间未单独考定，相关英语原著1990年出版，所据西语文集2000年出版）
 
 ## 关联
 
 [[知识库/巴特勒的性别模仿（imitation du genre）与原本问题.md|巴特勒的性别模仿（imitation du genre）与原本问题]]
 
+[[texts/grafias-de-eros/translation/Article-03.md#grafias-eros-07-0009|grafias-eros-07-0009]]
+[[texts/grafias-de-eros/translation/Article-03.md#grafias-eros-07-0011|grafias-eros-07-0011]]
 [[texts/grafias-de-eros/translation/Article-03.md|伊芙·科索夫斯基·塞奇威克（Eve Kosofsky Sedgwick）：〈柜子的认识论〉（Épistémologie du placard），载《爱欲的书写》（Grafías de Eros；法语检索译名Graphies d’Éros）]]

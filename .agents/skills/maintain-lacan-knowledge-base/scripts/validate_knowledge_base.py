@@ -25,10 +25,13 @@ VERIFICATION_VALUES = {"已核实", "部分准确", "需更正", "解释性延�
 FORBIDDEN_CARD_TAGS = {"知识卡片", "核实", *VERIFICATION_VALUES}
 TAG_RE = re.compile(r"^[\w/-]+$", re.UNICODE)
 DATE_RE = re.compile(r"^\d{4}-\d{2}-\d{2}$")
-SEGMENT_ID_RE = re.compile(r"^s\d+[a-z]?-\d{2}-\d{4}$", re.IGNORECASE)
+SEMINAR_SLUG_RE = re.compile(r"^s\d+[a-z]?(?:-|$)", re.IGNORECASE)
+SEMINAR_ID = r"s\d+[a-z]?-\d{2}-\d{4}"
+BOOK_ID = r"(?!s\d+[a-z]?-)[a-z][a-z0-9]*(?:-[a-z0-9]+)*-\d{4}"
+SEGMENT_ID_RE = re.compile(rf"(?:{SEMINAR_ID}|{BOOK_ID})", re.IGNORECASE)
 TRANSLATION_RELATION_RE = re.compile(
-    r"^\[\[(?P<path>texts/[^#|\]]+/translation/[^#|\]]+\.md)"
-    r"#(?P<anchor>[^|\]]+)\|(?P<label>[^\]]+)\]\]$"
+    r"^\[\[(?P<path>texts/[^/#|\]]+/translation/[^/#|\]]+\.md)"
+    r"(?:#(?P<anchor>[^|\]]+))?\|(?P<label>[^\]]+)\]\]$"
 )
 KNOWLEDGE_RELATION_RE = re.compile(
     r"^\[\[(?P<path>知识库/[^#|\]]+\.md)\|(?P<label>[^\]]+)\]\]$"
@@ -295,9 +298,10 @@ def validate_card(
             errors.append(f"invalid relation link: {line}")
             continue
 
-        if line in seen_relations:
+        relation_key = line.split("|", 1)[0]
+        if relation_key in seen_relations:
             errors.append(f"duplicate relation: {line}")
-        seen_relations.add(line)
+        seen_relations.add(relation_key)
 
         if knowledge_match is not None:
             card_link_count += 1
@@ -344,27 +348,32 @@ def validate_card(
         anchor = match.group("anchor")
         label = match.group("label")
         relative = Path(relative_text)
-        if label != anchor:
-            errors.append(f"relation label must equal anchor: {line}")
-        if not SEGMENT_ID_RE.fullmatch(anchor):
-            errors.append(f"invalid relation segment ID: {anchor}")
+        slug = relative_text.split("/")[1]
+        is_seminar = slug in seminar_tags or SEMINAR_SLUG_RE.match(slug) is not None
+        if is_seminar:
+            if slug in seminar_tags:
+                relation_tag_set.add(seminar_tags[slug])
+            else:
+                errors.append(f"README has no seminar browse mapping for relation slug: {slug}")
+        if not anchor:
+            if is_seminar:
+                errors.append(f"seminar relation requires a segment ID: {line}")
+            elif not label.strip():
+                errors.append(f"book relation requires a chapter label: {line}")
+        else:
+            if label != anchor:
+                errors.append(f"relation label must equal anchor: {line}")
+            pattern = SEMINAR_ID if is_seminar else BOOK_ID
+            if not re.fullmatch(pattern, anchor, re.IGNORECASE):
+                errors.append(f"invalid relation segment ID: {anchor}")
 
         target = repo_root / relative
-        if not target.is_file():
+        if slug in {".", ".."} or not target.is_file():
             errors.append(f"relation path does not exist: {relative_text}")
-        elif anchor not in segment_ids(target, anchor_cache):
+        elif anchor and anchor not in segment_ids(target, anchor_cache):
             errors.append(f"relation anchor {anchor} does not exist in {relative_text}")
-
-        parts = relative.parts
-        if len(parts) >= 2:
-            slug = parts[1]
-            expected_tag = seminar_tags.get(slug)
-            if expected_tag is None:
-                errors.append(
-                    f"README has no seminar browse mapping for relation slug: {slug}"
-                )
-            else:
-                relation_tag_set.add(expected_tag)
+        elif not anchor and not segment_ids(target, anchor_cache):
+            errors.append(f"book chapter has no segment IDs: {relative_text}")
 
     if translation_count == 0:
         errors.append("## 关联 must contain at least one translation link")

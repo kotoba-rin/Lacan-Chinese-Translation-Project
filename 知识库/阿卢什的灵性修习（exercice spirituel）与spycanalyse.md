@@ -19,8 +19,8 @@ verified_at: 2026-10-10
 
 ## 来源
 
-- [[texts/el-psicoanalisis-ejercicio-espiritual-jean-allouch/original/Spycanalysis.md|〈Spycanálisis〉（法语对应造词spycanalyse），载《精神分析是一种灵性修习吗？——答米歇尔·福柯》（La psychanalyse est-elle un exercice spirituel ? Réponse à Michel Foucault）]]（西班牙文；作者：让·阿卢什（Jean Allouch）；时间：写作时间未单独考定；法文版2007年3月出版，所据西语版2007年印行）
-- [[texts/el-psicoanalisis-ejercicio-espiritual-jean-allouch/original/Spirituality-in-Lacan.md|〈拉康对灵性的赞许〉（法语检索译名：La faveur accordée à la spiritualité chez Lacan），载《精神分析是一种灵性修习吗？——答米歇尔·福柯》（La psychanalyse est-elle un exercice spirituel ? Réponse à Michel Foucault）]]（西班牙文；作者：让·阿卢什（Jean Allouch）；时间：写作时间未单独考定；法文版2007年3月出版，所据西语版2007年印行）
+- [[texts/el-psicoanalisis-ejercicio-espiritual-jean-allouch/original/Spycanalysis.md#allouch-spiritual-05-0102|〈Spycanálisis〉（法语对应造词spycanalyse），载《精神分析是一种灵性修习吗？——答米歇尔·福柯》（La psychanalyse est-elle un exercice spirituel ? Réponse à Michel Foucault）]]（西班牙文；作者：让·阿卢什（Jean Allouch）；时间：写作时间未单独考定；法文版2007年3月出版，所据西语版2007年印行）
+- [[texts/el-psicoanalisis-ejercicio-espiritual-jean-allouch/original/Spirituality-in-Lacan.md#allouch-spiritual-08-0002|〈拉康对灵性的赞许〉（法语检索译名：La faveur accordée à la spiritualité chez Lacan），载《精神分析是一种灵性修习吗？——答米歇尔·福柯》（La psychanalyse est-elle un exercice spirituel ? Réponse à Michel Foucault）]]（西班牙文；作者：让·阿卢什（Jean Allouch）；时间：写作时间未单独考定；法文版2007年3月出版，所据西语版2007年印行）
 - [EPEL：《精神分析是一种灵性修习吗？》（La psychanalyse est-elle un exercice spirituel ?）](https://epel-edition.fr/produit/la-psychanalyse-est-elle-un-exercice-spirituel-reponse-a-michel-foucault/)（法文；作者、2007年出版及回应福柯的论题）
 
 ## 关联
@@ -28,5 +28,8 @@ verified_at: 2026-10-10
 [[知识库/通行、去存在与分析家的产生.md|通行、去存在与分析家的产生]]
 [[知识库/阿卢什的跨爱（transmour）：转移之爱与分析经验.md|阿卢什的跨爱（transmour）：转移之爱与分析经验]]
 
-[[texts/el-psicoanalisis-ejercicio-espiritual-jean-allouch/translation/Spycanalysis.md|让·阿卢什（Jean Allouch）：《精神分析是一种灵性修习吗？——答米歇尔·福柯》（La psychanalyse est-elle un exercice spirituel ? Réponse à Michel Foucault）]]
+[[texts/el-psicoanalisis-ejercicio-espiritual-jean-allouch/translation/Spirituality-in-Lacan.md#allouch-spiritual-08-0002|allouch-spiritual-08-0002]]
 [[texts/el-psicoanalisis-ejercicio-espiritual-jean-allouch/translation/Spirituality-in-Lacan.md|让·阿卢什（Jean Allouch）：《精神分析是一种灵性修习吗？——答米歇尔·福柯》（La psychanalyse est-elle un exercice spirituel ? Réponse à Michel Foucault）]]
+[[texts/el-psicoanalisis-ejercicio-espiritual-jean-allouch/translation/Spycanalysis.md#allouch-spiritual-05-0102|allouch-spiritual-05-0102]]
+[[texts/el-psicoanalisis-ejercicio-espiritual-jean-allouch/translation/Spycanalysis.md#allouch-spiritual-05-0120|allouch-spiritual-05-0120]]
+[[texts/el-psicoanalisis-ejercicio-espiritual-jean-allouch/translation/Spycanalysis.md|让·阿卢什（Jean Allouch）：《精神分析是一种灵性修习吗？——答米歇尔·福柯》（La psychanalyse est-elle un exercice spirituel ? Réponse à Michel Foucault）]]

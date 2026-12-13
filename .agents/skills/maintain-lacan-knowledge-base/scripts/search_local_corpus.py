@@ -22,7 +22,7 @@ from validate_knowledge_base import (
 
 
 PRIMARY_ID_RE = re.compile(
-    r"<!--\s*id:\s*(s\d+[a-z]?-\d{2}-\d{4})\s*-->",
+    rf"<!--\s*id:\s*({SEGMENT_ID_RE.pattern})\s*-->",
     re.IGNORECASE,
 )
 IDS_RE = re.compile(r"<!--\s*ids:\s*([^>]+?)\s*-->", re.IGNORECASE)
@@ -181,7 +181,7 @@ def load_cards(repo_root: Path) -> dict[str, Card]:
                 card_links.append(card_match.group("path"))
                 continue
             translation_match = TRANSLATION_RELATION_RE.fullmatch(line)
-            if translation_match:
+            if translation_match and translation_match.group("anchor"):
                 translation_links.append(
                     f"{translation_match.group('path')}#{translation_match.group('anchor')}"
                 )
@@ -201,6 +201,8 @@ def segment_blocks(repo_root: Path, section: str) -> dict[str, Segment]:
     segments: dict[str, Segment] = {}
     pattern = f"texts/*/{section}/*.md"
     for path in sorted(repo_root.glob(pattern)):
+        if path.name == "README.md":
+            continue
         text = path.read_text(encoding="utf-8")
         markers = list(PRIMARY_ID_RE.finditer(text))
         relative = path.relative_to(repo_root).as_posix()
@@ -411,21 +413,18 @@ def search(args: argparse.Namespace) -> dict[str, object]:
     unique_translation_segments = {segment.key: segment for segment in translations.values()}
     for segment_query in args.segment:
         for key, segment in unique_translation_segments.items():
-            if key == segment_query or key.endswith(f"#{segment_query}"):
+            if segment_query in segment.aliases or translations.get(segment_query) is segment:
                 add_score(segment_scores, segment_reasons, key, 12.0, f"分段种子: {segment_query}")
                 direct_segments.add(key)
-                linked_cards: set[str] = set()
-                for alias in segment.aliases:
-                    linked_cards.update(
-                        segment_to_cards.get(f"{segment.path}#{alias}", set())
-                    )
-                for path in linked_cards:
+                # Boost the specific ID. Other aliases still get the block backlink below.
+                requested = segment_query.split("#")[-1]
+                for path in segment_to_cards.get(f"{segment.path}#{requested}", set()):
                     add_score(
                         card_scores,
                         card_reasons,
                         path,
                         10.0,
-                        f"反向关联分段: {segment.segment_id}",
+                        f"反向关联分段: {requested}",
                     )
                     direct_cards.add(path)
 

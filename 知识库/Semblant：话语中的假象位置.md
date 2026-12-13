@@ -11,7 +11,7 @@ tags:
   - 研讨班XXIII
   - 研讨班XXIV
   - 领域/精神分析/话语社会与伦理
-verified_at: 2026-08-07
+verified_at: 2026-12-13
 ---
 
 拉康的 *semblant* 在本项目中译作“假象”。它可以利用日常法语 *faire semblant*“装作、假装”的语感，却不能因此缩减为有意撒谎、伪装或与真理相反的虚假表面。《分析家的知识》把真理、假象、享乐和剩余享乐列为话语拓扑中的四个不同极点；假象因而首先是言说得以出发并产生效力的结构位置。
@@ -26,6 +26,8 @@ verified_at: 2026-08-07
 
 《研讨班 XXIV》第八课以 *s’embler / s’emblant / parest* 的改写探查假象、元语言与存在之间的距离，随后把精神分析称为一种 *semblant*，并再次强调对象 $a$ 的假象位置不同于真理位置。第十一课又把分析家的“造出真的”（*faire vrai*）同 *semblant* 并置。这里的书写变形不是 *semblant* 的新词典定义；它们显示的仍是：分析话语借假象发生效力，却不能以此宣称自己占有真理。
 
+《分析家的知识》第二讲先说二值性可以写成 0 和 1，也可以写成真和假。随后，拉康换了一组词来发问。即便某个真理呈现为假象，它也恰恰是“真理的假象”（*semblant de vérité*）。若把 *semblant* 直接填进“假”这一格，就把两组区分混在了一起。
+
 ## 来源
 
 - [[texts/s18-d-un-discours-qui-ne-serait-pas-du-semblant/original/Leçon-01.md#s18-01-0125|《研讨班 XVIII》第一课 s18-01-0125—s18-01-0127]]、[[texts/s18-d-un-discours-qui-ne-serait-pas-du-semblant/original/Leçon-01.md#s18-01-0175|s18-01-0175—s18-01-0189]]（法文；“不存在话语的假象”、宾语属格及话语对象）
@@ -37,13 +39,17 @@ verified_at: 2026-08-07
 - [[texts/s23-le-sinthome/original/Leçon-09.md#s23-09-0108|《研讨班 XXIII》第九课 s23-09-0108—s23-09-0113]]（法文；分析话语从 *faire semblant de l’objet (a)* 出发及分析家的对象残余位置）
 - [[texts/s24-l-insu-que-sait-de-l-une-bevue-s-aile-a-mourre/original/Leçon-08.md#s24-08-0011|《研讨班 XXIV》第八课 s24-08-0011—s24-08-0013]]、[[texts/s24-l-insu-que-sait-de-l-une-bevue-s-aile-a-mourre/original/Leçon-08.md#s24-08-0155|s24-08-0155—s24-08-0157]]（法文；书写变形、精神分析话语及对象 $a$ 的位置）
 - [[texts/s24-l-insu-que-sait-de-l-une-bevue-s-aile-a-mourre/original/Leçon-11.md#s24-11-0077|第十一课 s24-11-0077—s24-11-0082]]（法文；*faire vrai*、意义与分析家的假象位置）
+- [[texts/s19b-le-savoir-du-psychanalyste/original/Leçon-02.md#s19b-02-0096|s19b-02-0096]]（法文，二值性的两种记号）
+- [[texts/s19b-le-savoir-du-psychanalyste/original/Leçon-02.md#s19b-02-0099|s19b-02-0099]]（法文，与下一段连读，区分 vérité / semblant 和 vrai / faux）
 
 ## 关联
 
+[[知识库/Lituraterre：字母作为知识与享乐之间的滨岸.md|Lituraterre：字母作为知识与享乐之间的滨岸]]
+[[知识库/不矛盾律、排中律与二值律：亚里士多德的未来海战.md|不矛盾律、排中律与二值律：亚里士多德的未来海战]]
 [[知识库/性关系不存在：关系的不可写.md|性关系不存在：关系的不可写]]
 [[知识库/拉康的四种话语与四分之一转位.md|拉康的四种话语与四分之一转位]]
 [[知识库/边沁《虚构理论》：奥格登编本与拉康的虚构结构.md|边沁《虚构理论》：奥格登编本与拉康的虚构结构]]
-[[知识库/Lituraterre：字母作为知识与享乐之间的滨岸.md|Lituraterre：字母作为知识与享乐之间的滨岸]]
+[[知识库/鲍德里亚《拟像与仿真》中的掩饰与拟真.md|鲍德里亚《拟像与仿真》中的掩饰与拟真]]
 
 [[texts/s18-d-un-discours-qui-ne-serait-pas-du-semblant/translation/Leçon-01.md#s18-01-0125|s18-01-0125]]
 [[texts/s18-d-un-discours-qui-ne-serait-pas-du-semblant/translation/Leçon-01.md#s18-01-0177|s18-01-0177]]
@@ -51,6 +57,9 @@ verified_at: 2026-08-07
 [[texts/s18-d-un-discours-qui-ne-serait-pas-du-semblant/translation/Leçon-01.md#s18-01-0189|s18-01-0189]]
 [[texts/s18-d-un-discours-qui-ne-serait-pas-du-semblant/translation/Leçon-02.md#s18-02-0036|s18-02-0036]]
 [[texts/s18-d-un-discours-qui-ne-serait-pas-du-semblant/translation/Leçon-02.md#s18-02-0050|s18-02-0050]]
+[[texts/s19b-le-savoir-du-psychanalyste/translation/Leçon-02.md#s19b-02-0096|s19b-02-0096]]
+[[texts/s19b-le-savoir-du-psychanalyste/translation/Leçon-02.md#s19b-02-0099|s19b-02-0099]]
+[[texts/s19b-le-savoir-du-psychanalyste/translation/Leçon-02.md#s19b-02-0100|s19b-02-0100]]
 [[texts/s19b-le-savoir-du-psychanalyste/translation/Leçon-04.md#s19b-04-0075|s19b-04-0075]]
 [[texts/s19b-le-savoir-du-psychanalyste/translation/Leçon-04.md#s19b-04-0125|s19b-04-0125]]
 [[texts/s19b-le-savoir-du-psychanalyste/translation/Leçon-04.md#s19b-04-0126|s19b-04-0126]]
