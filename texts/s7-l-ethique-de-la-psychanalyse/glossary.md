@@ -55,7 +55,7 @@
 | κάθαρσις / catharsis | 净化 | 同时保留医学“涤除”和仪式“洁净”的历史歧义；第二十七课进一步界定为欲望的净化。 |
 | Hilflosigkeit | 无助 / 无依 | 弗洛伊德焦虑论中的原初无助；第二十六课指分析终点可能触及的绝对无所依凭。 |
 | Être pour la mort | 向死而在 | 海德格尔式表达在悲剧拓扑中的用法；不缩成普通的“走向死亡”。 |
-| μὴ φῦναι / mē phynai | 宁可不要出生 | 俄狄浦斯的最后界词；其中 *μὴ* 还联系陈述内容与言说行为的分裂，不只是一项普通否定。 |
+| μὴ φῦναι / mē phynai | 宁可不要出生 | 俄狄浦斯的最后界词；其中 *μὴ* 还联系陈述内容与言说行为的分裂，不只是一项普通否定。第二十一课第59段底本作 *μή ϕῦναι*〔mè phunai〕，译文转写 *mē phynai*。第二十六课又作 *μὴ ϕῦναι*〔mé phunai〕。 |
 | moralisches Entgegenkommen | 对道德要求的迁就 | 琼斯用语；拉康将它解释为借承担禁令来回避阉割的“道德托辞”。 |
 
 ## 语言、主体与三界
@@ -88,21 +88,22 @@
 | Fort / Da | 不在（Fort）/ 在那里（Da） | 保留德文以显示成对交替；不把它缩成普通的“走／来”。 |
 | Geviert | 四方 | 海德格尔术语；第五课用以提示能指电池至少包含四分结构。 |
 | anamorphose | 变形透视 | 通过特定视角让最初不可辨认的线条聚成可读图像；第十课用以说明艺术围绕空组织幻象。 |
-| ἀτοπία / atopia | 无处可在 | 第十课谈巴洛克形式让某物在“无处”重新涌现；保留希腊文与转写。 |
+| ἀτοπία / atopia | 无处可在 | 第十课谈巴洛克形式让某物在“无处”重新涌现。此处“无处可在”对应 *nulle part*，意为无处安置。保留希腊文与转写。 |
 | das Es / Es | 它 | 弗洛伊德第二拓扑术语；正文首次出现保留德文，强调其原初首要地位，不普通化为日常代词。 |
 | Besetzung | 投注 | 精神能量对表象或通道的占据；与 *Bahnungen*“通道开辟”相连。 |
 | extimité | 外密性 | 拉康构词；指原物既在主体最亲密的内部，又以根本外在性处于其中心。首次出现保留法文。 |
 | Zielablenkung | 目标转移 | 升华论中指驱力或趋向偏离其原有目标；首次出现保留德文。 |
 | Strebung | 趋向 | 弗洛伊德术语；第十一课同 *tendance*、*Trieb* 并列，不直接抹平为同一个词。 |
 | Ichziel / Ichziele | 自我目的 | 伯恩费尔德升华论中，自我预先立定并可吸收里比多变化的目标。 |
-| Ichtrieb / Ichtriebe | 自我驱力 | 弗洛伊德早期驱力理论中服务于自我保存的驱力；与性驱力区分。 |
-| Libidoziel / Libidoziele | 力比多目的 | 第十二课讨论伯恩费尔德时，同 *Ichziele*“自我目的”、*Lustziele*“快乐目的”区分。 |
-| Lustziel / Lustziele | 快乐目的 | 以快乐满足为取向的目的；同 *Ichziele*“自我目的”对举。 |
-| Ichgerecht / ichgerecht | 符合自我的 | 指某项目的或活动同自我及其既有目的相符。 |
+| Ichtrieb / Ichtriebe | 自我驱力 | 弗洛伊德早期驱力理论中服务于自我保存的驱力；与性驱力区分。第十二课第55段用单数 *Ichtrieb*，*Ichtriebe* 为复数。 |
+| Libidoziel / Libidoziele | 力比多目的 | 第十二课讨论伯恩费尔德时，同 *Ichziele*“自我目的”、*Lustziele*“快乐目的”区分。第92段用复数 *Libidoziele*，单数为 *Libidoziel*。 |
+| Lustziel / Lustziele | 快乐目的 | 以快乐满足为取向的目的；同 *Ichziele*“自我目的”对举。第十二课第92段用复数 *Lustziele*，单数为 *Lustziel*。 |
+| Ichgerecht / ichgerecht | 符合自我的 | 第十二课第80段用 *Ichgerechte*，随即释为 *conformes au moi*，指与自我及其既有目的相符。*ichgerecht* 为未变格形式，*Ichgerecht* 保留底本首字母大写。 |
 | Versagung | 拒绝 / 受挫 | 依语境可指外部拒绝、内部拒绝或满足落空；保留德文以免同 *Verneinung*“否定”混同。 |
 | Bearbeitung | 加工 | 指自我对感情、白日梦或幻想所作的组织工作；*sekundäre Bearbeitung* 译“次级加工”。 |
 | vacuole | 空泡 | 第十一课借组织学意象指能指系统中心被创出的空位；不是生物学实物论断。 |
-| Domnei / Domna | 贵妇 / 宫廷爱情中的贵妇 | 奥克语宫廷爱情术语；*Domna* 指处于支配位置的贵妇，*Domnei* 依上下文保留原词。 |
+| Domnei | *Domnei* | 第十一课保留奥克语原词。拉康说它指向 *Domna*，与法语 *don* 有语音上的回响，二者并无词源关系。 |
+| Domna | 宫廷爱情中的贵妇 | 第十一课释作 *la Dame*，指占据支配位置的贵妇。 |
 | domnoyer | 侍奉贵妇、调情嬉戏 | *Domnei* 的动词形式；第十一课强调它同 *donner*“给予”只有能指回响，并非词源同一。 |
 | Senhal | 隐名 | 宫廷爱情诗中不直呼贵妇姓名而使用的代称；正文首次出现保留原词。 |
 | lauzengiers | 嫉妒者 / 诽谤者 | 普罗旺斯宫廷诗歌中阻隔恋人与贵妇的敌对者。 |
@@ -110,17 +111,17 @@
 | amor interruptus | 中断之爱 | 第十一课用来概括宫廷爱情的克制与悬置技术。 |
 | don de merci / réunion de merci | 恩许之赠 / 恩许的结合 | 宫廷爱情仪式的神秘终点；其具体实践内容在原讲稿中被明确说成无法确定。 |
 | ex nihilo | 从无中 | 第九课以陶罐围绕空被塑造说明创造；不弱化为普通“从零开始”。 |
-| Erscheinung | 显现 | 第八、九课谈客体或原物取得可见形式时使用；首次出现保留德文。 |
+| Erscheinung | 显现 | 第五课第25段以 *Erscheinung* 说明可能令人失望的显现，第八课第120段与 *apparition* 并举。第九课另以 *se présente* 谈原物如何呈现。 |
 | Autre chose | 另一物 | 原物受到遮蔽时，在重新找到客体的结构中由“另一物”代表；保留同 *la Chose* 的词语呼应。 |
-| Wohl | 安适 / 福祉 | 康德语境中指主体自身或邻人的经验性“好处、福祉”；第五课以后须同 *das Gute*“善本身”区分。 |
+| Wohl | 安适 / 福祉 | 第六课第10—12段借康德的 *Wohl* 指主体的安适。主体自身或邻人的经验性福祉须同 *das Gute*“善本身”区分。 |
 | das Gute / Gute | 善 / 善本身 | 康德语境中的实践理性对象；在第六课同 *Wohl*“安适、福祉”对举，不一律并作普通“好”。 |
 | Sicherung | 保障 | 康德术语；指主体面对法则或社会秩序时所能获得的保证。首次出现保留德文。 |
 | pathologisches Objekt | 病理性客体 | 康德语境中的 *pathologisch* 指受感性、激情制约，并非现代临床意义上的“病态”。 |
-| πρῶτον ψεῦδος / proton pseudos | 第一个谎言 | 《纲要》关于艾玛病例的表述，拉康称作“癔症的第一个谎言”；正文依原稿字形保留希腊文。 |
-| ἁμαρτία / hamartia | 罪 / 缺失 / 判断错误 | 第六课援引《罗马书》时强调“缺失、未能参与原物”；第二十二、二十三课的悲剧语境则指克瑞翁的失误或判断错误，须同 *ἄτη* 区分。 |
+| πρῶτον ψεῦδος / proton pseudos | 第一个谎言 | 第六课第15、18段底本和译文均作 *προτον ψευδος*〔proton pseudos〕，词头用规范字形。拉康借弗洛伊德《纲要》中的艾玛病例谈“癔症的第一个谎言”。 |
+| ἁμαρτία / hamartia | 罪 / 缺失 / 判断错误 | 第六课援引《罗马书》时强调“缺失、未能参与原物”；第二十二、二十三课的悲剧语境则指克瑞翁的失误或判断错误，须同 *ἄτη* 区分。第六课第102段的转写为 *amartia*，第二十二课第21段作 *hamartia*。 |
 | ἄτη / Atē | ἄτη（灾毁界限） | 保留希腊词；在《安提戈涅》中指人不能长久越过、又由大他者场域承载的灾毁界限，不等同于 *hamartia*“判断错误”。 |
 | Αἰδώς / Aidōs | 羞耻 | 第二十五课中守卫性结合核心、阻止直接把握的屏障。 |
-| αὐτόνομος / autonomos | 自律者 / 依自身法则 | 《安提戈涅》中形容主人公同能指切割及家族 *ἄτη* 的独特关系；正文依句法处理。 |
+| αὐτόνομος / autonomos | 自律者 | *autonomos* 是 *αὐτόνομος* 的转写，意为“依自身法则”。第二十三课以此说明《安提戈涅》中主人公同能指切割及家族 *ἄτη* 的独特关系。正文依句法处理。 |
 | prochain | 邻人 | “爱你的邻人如同爱自己”及 *Nebenmensch* 语境；不得泛化成空间上普通的“附近的人”。 |
 | Ichlibido | 自我力比多 | 与 *Objektlibido*“客体力比多”对举。 |
 | Objektlibido | 客体力比多 | 与 *Ichlibido*“自我力比多”对举；弗洛伊德明确说升华涉及客体力比多。 |
@@ -128,12 +129,12 @@
 | Ideal-Ich / Idealich | 理想自我 | 与 *Ich-Ideal*“自我理想”区分；*Idealich* 是引文中出现的连写形式。 |
 | Real-Ich | 实在自我 | 《纲要》语境中的假设性组织；同 *Lust-Ich*“快乐自我”区分，不等同于三界中的实在界。 |
 | Lust-Ich | 快乐自我 | 精神组织最初轮廓显现之处；其现象性质同表象代表系统的投注相连。 |
-| affect-signal / Signal | 情感信号 / 信号 | 第八课强调情感不是能指，而具有约定性、可移置的信号功能；焦虑也被弗洛伊德归入信号。 |
+| affect-signal / Signal | 情感信号 / 信号 | *affect-signal* 是将情感的信号功能概括成的词组。第八课第12段说情感可归结为 *signal*，有约定性且可以移置。第24段指出弗洛伊德也把焦虑归入信号。 |
 | réaction thérapeutique négative | 负性治疗反应 | 弗洛伊德晚期问题；第八课借它说明主体可能偏爱恶意乃至死亡。 |
 | Überschätzung | 对客体的过度评价 | 爱欲客体被赋予超常价值；第八课将它推进为“客体的升华”。 |
 | idéalisation | 理想化 | 引入主体对客体的认同；与 *sublimation*“升华”区分。 |
 | perversion | 倒错 | 与升华并置时，指欲望越过快乐原则通常界限的一种关系；不作日常道德谴责语。 |
-| élever un objet à la dignité de la Chose | 把一个客体提升到原物的尊严 | 第八课给出的升华一般公式。 |
+| élever un objet à la dignité de la Chose | 把一个客体提升到原物的尊严 | 第八课第106段升华公式的动词原作 *elle élève un objet … à la dignité de la Chose*，*elle* 指升华。词头改用不定式，略去中间谈双关的插语。 |
 | amour courtois | 宫廷爱情 | 中世纪升华问题的核心历史形式；不泛译为普通“浪漫爱情”。 |
 | Minnesang | 德语恋歌 | 中世纪德语宫廷爱情诗歌传统；首次出现保留德文。 |
 | Minne | 宫廷之爱（Minne） | 日耳曼传统中的特定爱欲制度与诗学；同普通 *Liebe*“爱”区分，正文首次出现保留原词。 |
@@ -143,21 +144,21 @@
 | inconscient | 无意识 |  |
 | Wo Es war, soll Ich werden | 凡它曾在之处，我应当到那里去 | 正文首次出现保留德文；*Es* 与 *Ich* 的句法及概念地位在译注中说明，不简化为日常“它／我”。 |
 | Wirklichkeit | 现实（Wirklichkeit） | 弗洛伊德书信与《纲要》语境首次保留德文；与拉康三界之一的 *le Réel*“实在界”区分。 |
-| Stimmung / Stimmungen | 心境（Stimmung） | 兼有气氛、情绪状态的德语范围；首次出现保留原词，不直接并入一般“情感”。 |
+| Stimmung / Stimmungen | 心境 | *Stimmung* 是单数，*Stimmungen* 是复数。第二课作“心境（Stimmungen）”。德语兼有气氛、情绪状态等义，首次出现保留原词，不直接并入一般“情感”。 |
 | Wunsch | 愿望（Wunsch） | 弗洛伊德术语；首次出现保留德文。与拉康的 *désir*“欲望”相关但不机械等同。 |
 | Wunschgedanke | 愿望思想（Wunschgedanke） | 指由愿望推动、可能直接触发行动或幻觉的思想。 |
-| Bahnung / Bahnungen | 通道开辟（Bahnung） | 《纲要》术语，指兴奋流动所开辟并保留的通路；首次出现保留德文。 |
+| Bahnung / Bahnungen | 通道开辟 | 《纲要》术语，指兴奋流动所开辟并保留的通路。*Bahnung* 是单数，*Bahnungen* 是复数，首次出现依原文保留德文词形。 |
 | ὀρθός λόγος (orthos logos) | 正当言说 | 亚里士多德语境亦可理解为“正确理则”；S7 用它同无意识层面的逻辑表述相比较，不简化为普遍命题。 |
 | identité de perception | 知觉同一性 | 初级过程趋向恢复的同一性；可能通过幻觉形成。 |
 | identité de pensée | 思想同一性 | 次级过程通过试探、绕行与现实检验所趋向的同一性。 |
-| expérience de satisfaction / Befriedigungserlebnis | 满足经验 | 人的原初无助中由身旁之人的援助促成；真实发生，却在后来寻找对象时具有原型或神话功能。首次出现保留德文。 |
+| expérience de satisfaction / Befriedigungserlebnis | 满足经验 | 第三课借弗洛伊德的 *Befriedigungserlebnis* 讨论满足经验，首次出现保留德文。它在人的原初无助中由身旁之人的援助促成，真实发生，却在后来寻找对象时具有原型或神话功能。 |
 | indice de réalité | 现实指标 | 它只是知觉系统提供的指标，必须在自我抑制已经生效时才可作为区分知觉与记忆表象的“标准”；不自动等于“现实原则”。 |
 | névrose actuelle | 现实神经症 | 指符号中介未发生、张力以直接现实性显现的一组弗洛伊德临床分类；与一般“当下的神经症”区分。 |
 | représentation de mot / Wortvorstellung / Wortvorstellungen | 词表象 | 与 *représentation de chose*“物表象”区分；德文单复数首次出现时保留原词。 |
 | représentation de chose | 物表象 | 与 *représentation de mot*“词表象”区分；不改作一般“对象表象”。 |
 | Nebenmensch | 身旁之人（Nebenmensch） | 《纲要》术语；作为说话主体中介满足、求助、思想过程和主体性的形成。首次出现保留德文。 |
 | spezifische Aktion | 特定行动 | 同重新找到的对象和满足相联系；与 *spezifische Reaktion*“特定反应”区分。 |
-| spezifische Reaktion | 特定反应 | 指针对内源兴奋的给定回应；与 *spezifische Aktion*“特定行动”区分。 |
+| spezifische Reaktion | 特定反应 | 第三课第62—64段说内源兴奋要求给定的回应。第144段在 *spezifische* 之后转而区分 *Reaktion* 与 *Aktion*，译文补足 *spezifische Reaktion*，与 *spezifische Aktion*“特定行动”对读。 |
 | Not des Lebens | 生命的紧迫要求 | 单数 *Not* 兼有需要、困境、压力与紧急状态，不弱化为“生命的各种需要”。首次出现保留德文。 |
 | hors-signifié | 所指之外 | *das Ding* 相对于意指网络的位置；不改写成一个尚待补足的普通所指。 |
 | Versagen des Glaubens | 信念的失效 | 弗洛伊德对偏执狂根本态度的表述；拉康将 *Glauben* 的范围推进到人同现实的信仰关系。首次出现保留德文。 |
@@ -173,10 +174,10 @@
 | honestas | 高尚 / 高尚品格 | 西塞罗伦理语境；不是现代汉语中狭义的“诚实”。相关 *honnête homme* 译“高尚之人”。 |
 | utilitas | 功用 | 拉丁语；第十二课用以引出功利主义的基础问题。 |
 | Éthique à Nicomaque | 尼各马可伦理学 | 亚里士多德著作；沿用项目既有译名。 |
-| Bentham’s Theory of Fictions / Théorie des fictions | 边沁的虚构理论 / 虚构理论 | C. K. 奥格登1932年辑编的边沁文本；不是边沁以该书名完成的独立专著。本期第十九课及第一课补注简称《虚构理论》。 |
-| An Introduction to the Principles of Morals and Legislation | 道德与立法原理导论 | 边沁著作，1780年印行，1789年首次公开出版。 |
-| A Fragment on Government | 政府片论 | 边沁著作，1776年出版；与《虚构理论》编本区别。 |
-| paraphrasis | 释述 | 边沁的概念分析方法：将包含虚构实体名称的命题改述为能显示其与实在实体之联系的命题，不只是替换单个词语。 |
+| Bentham’s Theory of Fictions / Théorie des fictions | 边沁的虚构理论 / 虚构理论 | 第一课第80段译注列出 C. K. 奥格登1932年辑编的英文全名。第十九课第81段称《虚构理论》。这是边沁著述选编，非边沁以该题名写成的专著。 |
+| An Introduction to the Principles of Morals and Legislation | 道德与立法原理导论 | 边沁著作，1780年印行，1789年首次公开出版。第一课第80段译注列举此书，法文该段未列书名。 |
+| A Fragment on Government | 政府片论 | 边沁著作，1776年出版。作为相关书目补录，本期未见该题名。另见奥格登辑编的《边沁的虚构理论》。 |
+| paraphrasis | 释述 | 边沁的概念分析方法：将包含虚构实体名称的命题改述为能显示其与实在实体之联系的命题，不只是替换单个词语。见第一课第80段译注。 |
 | Totem et Tabou | 图腾与禁忌 | 弗洛伊德著作。 |
 | Malaise dans la civilisation | 文明及其不满 | 弗洛伊德著作。 |
 | Traumdeutung | 梦的解析 | 弗洛伊德著作；首次出现可保留德文书名。 |
@@ -191,11 +192,11 @@
 
 | 外文 | 统一中文译名 | 备注 |
 | --- | --- | --- |
-| Sigmund Freud / Freud | 西格蒙德·弗洛伊德 / 弗洛伊德 |  |
-| Aristote | 亚里士多德 |  |
-| Jeremy Bentham / Bentham | 杰里米·边沁 / 边沁 | 首次出现用全名，后文可用简称。 |
-| Georg Wilhelm Friedrich Hegel / Hegel | 格奥尔格·威廉·弗里德里希·黑格尔 / 黑格尔 |  |
-| Marquis de Sade / Sade | 萨德侯爵 / 萨德 |  |
+| Sigmund Freud / Freud | 西格蒙德·弗洛伊德 / 弗洛伊德 | 第一课第36段以弗洛伊德的《文明及其不满》为切入点，提到此前提出的第二地形学和死亡本能。 |
+| Aristote | 亚里士多德 | 第一课第26—27段追问欲望在亚里士多德伦理学中的位置，以《尼各马可伦理学》为主要参照（原注3）。 |
+| Jeremy Bentham / Bentham | 杰里米·边沁 / 边沁 | 第一课第80段法文作 *Jeremy BENTHAM*，中文先称“边沁”，第81段再用全名“杰里米·边沁”。 |
+| Georg Wilhelm Friedrich Hegel / Hegel | 格奥尔格·威廉·弗里德里希·黑格尔 / 黑格尔 | 第一课第79段论主人位置时只称姓氏 *HEGEL*，全名供检索。 |
+| Marquis de Sade / Sade | 萨德侯爵 / 萨德 | 第六课第51—52段指出《闺房哲学》出自萨德侯爵。拉康认为，萨德用来为反道德立场辩护的恰是康德的标准。 |
 
 ## 地形学、地形与拓扑学
 

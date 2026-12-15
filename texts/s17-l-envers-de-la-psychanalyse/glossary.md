@@ -10,13 +10,13 @@
 | --- | --- | --- |
 | discours | 话语 | 指无需等同于实际说话、由稳定关系构成的结构；与 *parole*“言说”区分。 |
 | discours sans parole | 无言说的话语 | 保留 *discours* 与 *parole* 的概念差异，不简化为“无言的话”。 |
-| quatre discours / quatre discours radicaux | 四种话语 / 四种根本话语 | 指由四个要素依次作四分之一转而形成的结构。 |
+| quatre discours / quatre discours radicaux | 四种话语 / 四种根本话语 | 第一课第185段用数字写作 *4 discours radicaux*，第196段作 *quatre discours*。指由四个要素依次作四分之一转而形成的结构。 |
 | discours du Maître | 主人的话语 | 四种话语之一；*Maître* 在这一结构名中统一译“主人”。 |
 | discours de l'hystérique | 癔症者的话语 | 四种话语之一；不在同一篇中改作“歇斯底里话语”。 |
 | discours universitaire | 大学话语 | 四种话语之一。 |
 | discours de l'analyste | 分析家的话语 | 四种话语之一；与普通形容词结构 *discours analytique* 区分。 |
 | discours analytique | 分析话语 | 泛指精神分析所开启或运作的话语；若明确指四公式之一，则依上下文译“分析家的话语”。 |
-| discours capitaliste / discours du Maître capitaliste | 资本主义话语 / 资本主义主人的话语 | 本研讨班尚未把它稳定写成独立的“第五种话语”，不要擅自补入后来的公式。 |
+| discours capitaliste / discours du Maître capitaliste | 资本主义话语 / 资本主义主人的话语 | 第二课第47段的 *Maître moderne qu’on appelle capitaliste* 指被称为资本家的现代主人；第七课第162段说 *discours du capitaliste*。两个词头依此归纳。本研讨班尚未把它稳定写成独立的“第五种话语”，不要擅自补入后来的公式。 |
 | discours scientifique / discours de la science | 科学话语 | 与大学话语有关但不自动等同。 |
 | dominante | 主导项 / 主导位置 | 指四话语公式左上方；谈元素时用“主导项”，谈格位时用“主导位置”。 |
 | agent | 施动者 | 四话语公式左上位置的功能名；不译“代理人”。 |
@@ -29,7 +29,7 @@
 | articulation | 衔接 / 结构性联结 | 侧重能指或位置之间的结构关系，不泛化为“表达”。 |
 | impossible | 不可能 / 不可能性 | 四话语中关系无法写成之处；与 *impuissance* 区分。 |
 | impuissance | 无能 / 无能性 | 指既定话语结构内部的不能，不能与“不可能性”互换。 |
-| pouvoir des impossibles | 诸种不可能之权能 | 第十三课回指“治理、教育、分析”等不可能职业时的反讽说法。 |
+| pouvoir des impossibles | 诸种不可能之权能 | 第十三课第145段现译“那些不可能的权能”，接着列举统治、教育等。第十三课回指“治理、教育、分析”等不可能职业时的反讽说法。 |
 
 ## 能指、主体、知识与享乐
 
@@ -53,7 +53,7 @@
 | objet(a) / objet a / objet petit(a) | 对象a／对象小a | 一般写“对象a”；强调 *petit* 时写“对象小a”。进入公式时写作 $a$，首次出现可保留法文写法说明。 |
 | relation d'objet / La relation d'objet | 客体关系 / 《客体关系》 | 作为既有理论名称与第四研讨班书名沿用“客体关系”；不影响 *objet* 与对象(a)在正文中的统一译法。 |
 | objet perdu | 丧失的对象 |  |
-| objet cause du désir | 欲望之因的对象 | 若正文顺畅，也可写“作为欲望之因的对象(a)”。 |
+| objet cause du désir | 欲望之因的对象 | 第六课第211段作 *cet objet qui fait la cause du désir*。若正文顺畅，也可写“作为欲望之因的对象(a)”。 |
 | perte | 丧失 | 指能指运作或重复所产生的结构性丧失；普通“损失”义另按语境处理。 |
 | manque | 缺失 | 与一般“缺少”按语境区分。 |
 | manque à être | 存在之缺 | 指存在本身的结构性欠缺；不改写成一般的“缺少存在感”。 |
@@ -65,7 +65,7 @@
 | plus-value | 剩余价值 | 马克思术语；不得与“剩余享乐”互换。 |
 | Mehrlust | 剩余享乐（Mehrlust） | 拉康仿 *Mehrwert* 构造的德语形式；首次出现保留原词并说明。 |
 | Mehrwert | 剩余价值（Mehrwert） | 马克思德语术语。 |
-| barrière de la jouissance | 享乐的屏障 |  |
+| barrière de la jouissance | 作为屏障的享乐 | 第七课第125—126段说主人的话语中，这道屏障就是从根本上受到禁止的享乐。 |
 | fantasme | 幻想 | 公式通常写作 $\bar S \mathbin{\lozenge} a$；不译“幻觉”。 |
 | semblant | 假象 | 指在话语位置上起作用的“似是而非之物”，不等于一般“假装”。 |
 | répétition | 重复 |  |
@@ -88,7 +88,7 @@
 | savoir absolu | 绝对知识 | 黑格尔语境。 |
 | tout-savoir | “全是知识” | 拉康明确把它同 *savoir de tout*“万事皆知”区分；正文首次出现须保留法文并说明。 |
 | savoir de tout | 万事皆知 | 与 *tout-savoir* 对举。 |
-| épistémè / ἐπιστήμη | 知识（epistēmē） | 第一课强调可传授、可理论化的主人知识时，首次保留希腊文。 |
+| épistémè / ἐπιστήμη | 知识（epistēmē） | 第一课第225段对读 *épistémè* 与希腊语词形；勿与公式里的知识位置混同。第一课强调可传授、可理论化的主人知识时，首次保留希腊文。 |
 | désir de savoir | 求知欲望 | 不简化为“好奇心”；拉康强调它与知识本身没有直接关系。 |
 | langage | 语言 | 作为结构与体系；与 *parole*、*discours* 区分。 |
 | parole | 言说 | 不译“话语”，以免与 *discours* 混同。 |
@@ -96,7 +96,7 @@
 | énonciation | 言说行为 | 指发出陈述的行为与位置。 |
 | sens | 意义 | 普通“方向”义另按上下文处理。 |
 | signification | 意指 / 含义 | 依句法选择；与 *sens* 不机械合并。 |
-| affect | 情动 | 精神分析概念语境统一译“情动”；动词 *affecter* 仍依句法译“影响/赋予/使受作用”。 |
+| affect | 情动 | 本卷以“情动”译精神分析概念 *affect*。动词 *affecter* 依句法处理，第四课作“给它附加”，第九课作“作用于”，第十一课谈一与横杠时作“造成情动”。 |
 | être parlant | 说话存在者 | 保留“存在”与“说话”的双重构造，不缩写为“人”。 |
 | mi-dire | 半说 | 真理只能“半说”；不在各课间轮换为“半言”。 |
 | énigme | 谜语 | 与“半说”相联系；必要时可译“谜面/谜语”。 |
@@ -113,7 +113,8 @@
 
 | 外文 | 统一中文译名 | 备注 |
 | --- | --- | --- |
-| psychique / psychiques | 精神的 | 作定语时依汉语搭配写作“精神事实”“精神活动”“精神现实”“精神因果性”等，不译“心理的”。*Psychologie* 仍译“心理学”。 |
+| psychique / psychiques | 精神的 | 本卷作定语时用“精神的”或“精神”，如“精神事实”“精神活动”“精神现实”“精神因果性”。*Psychologie* 仍译“心理学”。 |
+| réalité psychique | 精神现实 | 第十二课谈写入语言的存在，以不断坚持的重复说明其精神现实的特征。 |
 | psychanalyste / analyste | 精神分析家 / 分析家 | 前者在正式身份语境用“精神分析家”，后者依上下文简称“分析家”。 |
 | analysant | 分析者 | 指正在分析中言说的人；避免旧式“被分析者”抹去其主动位置。 |
 | analysé | 被分析者 | 仅在原文确为过去分词或被动身份时使用。 |
@@ -149,10 +150,10 @@
 | Maître | 主人 | 主奴关系与话语结构中使用；普通“教师/大师”义按语境处理。 |
 | esclave | 奴隶 |  |
 | dialectique du Maître et de l'esclave | 主奴辩证法 | 黑格尔语境。 |
-| travailleur | 劳动者 |  |
-| prolétaire | 无产者 |  |
+| travailleur | 劳动者 | 第十二课第51段借“无论是否受到剥削，劳动者都在劳动”追问主人的话语何以维持统治。第五课第196段谈交换价值时译“工人”。 |
+| prolétaire | 无产者 | 第二课第49段说，无产者之所以称为“被剥夺者”，首先是因为他被剥夺了共同财产。 |
 | capital / capitalisme | 资本 / 资本主义 |  |
-| accumulation du capital | 资本积累 |  |
+| accumulation du capital | 资本积累 | 第十二课第236段把资本积累的开端同剩余享乐获得报价、记入账目并汇成总额联系起来。 |
 | exploitation | 剥削 |  |
 | valeur d'échange | 交换价值 |  |
 | valeur d'usage | 使用价值 |  |
@@ -167,7 +168,7 @@
 | 外文 | 统一中文译名 | 备注 |
 | --- | --- | --- |
 | L'envers de la psychanalyse / La psychanalyse à l'envers | 精神分析的反面 / 被翻转的精神分析 | 研讨班标题统一“精神分析的反面”；句中若强调翻转动作，按语境译“被翻转的精神分析”。 |
-| astudé / astudée | *astudé* | 拉康新造词，与 *étudiant*、对象(a)及“被研究/被学化”的语音联想相连；正文保留原词，首次加译注，不定译成“诡计多端”。 |
+| astudé / astudée | *astudé*／*astudée* | 拉康新造词，与 *étudiant*、对象(a)及“被研究/被学化”的语音联想相连。第七课用 *astudé*，第九课用阴性形式 *astudée*。正文保留原词，首次加译注，不定译成“诡计多端”。 |
 | aléthosphère | 真理圈层（aléthosphère） | 由希腊语 *alētheia* 与 *atmosphère* 等语音材料构成；首次出现说明构词。 |
 | lathouse / lathouses | *lathouse* / *lathouses* | 拉康新造词，牵涉 *lanthanein*、*alētheia*、*ousia* 及与 *ventouse* 的押韵；正文保留原词，不直接定译为“被遮蔽之物”。 |
 | insubstance | 非实体 | 第十一课指科学创造物展开的空间；不改写成一般的“非物质”。 |
@@ -176,33 +177,33 @@
 | hontologie | 羞耻论（hontologie） | *honte*“羞耻”与 *ontologie*“本体论”的双关；首次出现保留法文。 |
 | worst-seller | “最滞销书”（worst-seller） | 与 *best-seller* 构成反讽双关，首次出现保留英文。 |
 | Wo es war, soll Ich werden | 凡它曾在之处，我应当到那里去 | 正文首次出现保留德文；具体句法争议放入译注，不把 *Es/Ich* 简化为日常“它/我”。 |
-| impossible Berufe / unmöglichen Berufe | 不可能的职业 | 弗洛伊德关于治理、教育、分析的表达；首次保留德文原词。 |
-| féroce ignorance | 猛烈的无知 | 指雅威及父亲位置时保留 *féroce* 的强度，不弱化为“不了解”。 |
+| unmöglichen Beruf / unmöglichen Berufe | 不可能的职业 | 第十二课第33段法文底本引作 *unmöglichen Beruf*，名词用单数。弗洛伊德《可终结的分析与不可终结的分析》原文用复数 *unmöglichen Berufe*，译文首次出现时保留这一德文形式。三种职业指教育、治理和分析。 |
+| féroce ignorance | 猛烈无知 | 第十一课第67段说 *sa féroce ignorance*，现译“他的猛烈无知”。指雅威及父亲位置时保留 *féroce* 的强度，不弱化为“不了解”。 |
 | mise au parfum | 摸清门道 / 获知内情 | 字面与习语语气须依段落处理；不译成抽象“知识传递”。 |
 
 ## 主要人物与作品
 
 | 外文 | 统一中文译名 | 备注 |
 | --- | --- | --- |
-| Sigmund Freud / Freud | 西格蒙德·弗洛伊德 / 弗洛伊德 |  |
+| Sigmund Freud / Freud | 西格蒙德·弗洛伊德 / 弗洛伊德 | 第七课第285—286段谈到弗洛伊德的《图腾与禁忌》和《摩西与一神教》。 |
 | Georg Wilhelm Friedrich Hegel / Hegel | 格奥尔格·威廉·弗里德里希·黑格尔 / 黑格尔 |  |
-| Karl Marx / Marx | 卡尔·马克思 / 马克思 |  |
-| Aristote | 亚里士多德 |  |
+| Karl Marx / Marx | 卡尔·马克思 / 马克思 | 第一课第179段讨论剩余价值时称 *Marx*，全名为人名索引。 |
+| Aristote | 亚里士多德 | 第一课第212—213段推荐阅读亚里士多德的《政治学》，借古代奴隶在家庭与城邦中的位置说明奴隶是知识的承载者。 |
 | Platon | 柏拉图 |  |
-| Claude Lévi-Strauss | 克洛德·列维-斯特劳斯 |  |
-| Ludwig Wittgenstein | 路德维希·维特根斯坦 |  |
-| Vincennes | 万森 | 巴黎第八大学所在地；全卷不混用“文森”。 |
+| Claude Lévi-Strauss | 克洛德·列维-斯特劳斯 | 第七课第167—168段推荐列维-斯特劳斯《结构人类学》第十一章《神话的结构》（原注28）。拉康借此说明真理只能由半说支撑。 |
+| Ludwig Wittgenstein | 路德维希·维特根斯坦 | 第四课第101段论命题的真时用姓氏 *Wittgenstein*，词头补全名。 |
+| Vincennes | 万森 | 本期所述的万森实验中心是巴黎第八大学的前身。校址当时在万森，1980 年迁至圣但尼。本卷地名用“万森”。 |
 | Ernst Sellin / Sellin | 恩斯特·塞林 / 塞林 | 《摩西与其对犹太—以色列宗教史的意义》作者。 |
 | André Caquot | 安德烈·卡科 | 第十课对谈者；避免同一课混用“卡科/卡科特”。 |
-| Yahvé | 雅威 |  |
-| Moïse | 摩西 |  |
+| Yahvé | 雅威 | 第七课第314段中，拉康指出雅威禁止人同其他神来往，却没有说其他神不存在。 |
+| Moïse | 摩西 | 第七课第280—282段讨论《摩西与一神教》，追问在弗洛伊德的叙述中，摩西为何非得被杀，又如何在先知身上归来。 |
 | Osée | 何西阿 | 人名与《何西阿书》按语境区分。 |
 | Moïse et le monothéisme | 摩西与一神教 | 弗洛伊德著作。 |
 | Totem et Tabou | 图腾与禁忌 |  |
 | Malaise dans la civilisation | 文明及其不满 |  |
 | Phénoménologie de l'Esprit | 精神现象学 | 黑格尔著作。 |
 | Éthique à Nicomaque | 尼各马可伦理学 |  |
-| Éthique à Eudème | 欧德谟伦理学 |  |
+| Éthique à Eudème | 欧德谟伦理学 | 第十二课第190段只说写给“另一位朋友”的《伦理学》。原注51列出亚里士多德的《欧德谟伦理学》，译文据此补出书名。 |
 | L'envers de l'histoire contemporaine | 当代史的背面 | 巴尔扎克作品；不要误作研讨班标题。 |
 | Baltasar Gracián / L'Homme détrompé / Criticón | 巴尔塔萨·格拉西安 / 《醒悟之人》 / 《批判家》 | 第十三课书目语境；题名版本差异在原注中说明。 |
 
