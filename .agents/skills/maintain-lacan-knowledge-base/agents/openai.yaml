@@ -1,4 +1,4 @@
 interface:
   display_name: "拉康项目知识库检索与维护"
-  short_description: "模糊检索关键词、TAG、双向链接、译文和法语原文，并维护知识卡"
-  default_prompt: "使用 $maintain-lacan-knowledge-base 先模糊检索关键词与 TAG，再沿知识卡双向链接、译文分段和法语原文扩展，并按需要检索互联网或维护知识卡。"
+  short_description: "从术语或段号反查知识卡，核对来源，按授权补卡、互链和校验索引"
+  default_prompt: "用 $maintain-lacan-knowledge-base 按我提供的术语、卡名或段号查找知识卡，列出证据和关联，仅在我要求更新时写入并检查索引。"
