@@ -12,7 +12,7 @@
 | jouissance de l'Autre | 大他者的享乐 | 依句法也可译“大他者之享乐”；与阳具享乐区分。 |
 | jouissance supplémentaire | 补充享乐 | *supplémentaire* 不译“互补”；它不补成一个总体，恰恰须与 *complémentaire* 区分。 |
 | hainamoration | 恨—恋 | 把 *haine*“恨”与 *énamoration*“陷入爱恋”叠合；不用一般心理学的“矛盾情感”抹平。 |
-| âme / âmour / âmer | 灵魂／魂—爱／魂爱 | 第八、九课把 *âme* 强行作动词并同 *amour* 相叠；依具体构词保留法文。 |
+| âme / âmour / âmer | 灵魂／魂—爱／魂爱 | 第八课第137段说 *j’âme, tu âmes, il âme*，第150段作 *âmoureuses*；词头据此列动词原形及谐音构词。*âme*（灵魂）被用作动词，并同 *amour*（爱）叠合。 |
 | autre satisfaction | 另一种满足 | 第六课指由语言支撑、在无意识层面得到满足的东西；不等同于需要的满足。 |
 | principe de plaisir / Lustprinzip | 快乐原则 | 与“享乐”区分；第六课质疑把减轻刺激造成的痛苦径直理解为快乐。 |
 | rapport sexuel | 性关系 | 否定命题统一译“性关系不存在”。 |
@@ -30,7 +30,7 @@
 | sujet | 主体 | 概念义固定译“主体”。 |
 | sujet barré / sujet divisé | 被划杠的主体／分裂主体 | 公式依原文保留。 |
 | Autre / grand Autre | 大他者 | 大写 *A* 的结构性他者；普通 *autre* 依语境译“他者／另一个”。 |
-| S(Ⱥ) / S(\bar A) | $S(\bar A)$／被划掉的大他者之能指 | 标示大他者中没有能够保证其完整一致的最终能指，即“不存在大他者的大他者”。 |
+| S(Ⱥ) / S(\bar A) | $S(\bar A)$／被划掉的大他者之能指 | 第八课第50段从 A 被划杠讲到它的能指，词头用公式压缩记写。标示大他者中没有能够保证其完整一致的最终能指，即“不存在大他者的大他者”。 |
 | objet petit (a) / objet (a) | 小对象 $a$ | 公式中写作 $a$。 |
 | signifiant / signifié | 能指／所指 | 不把 *signifiant* 改写成“意义”。 |
 | un signifiant représente un sujet pour un autre signifiant | 一个能指为另一个能指代表一个主体 | 固定公式；*représenter* 表示能指所承担的代表关系，不译成心理意义的“表象”。 |
@@ -48,7 +48,7 @@
 | savoir / connaissance | 知识／认识 | 保留能指所衔接的知识与认识关系之间的区别。 |
 | énoncé / énonciation | 陈述／言说行为 | 区分已经说出的陈述内容与说出它的行为或过程；具体句法中 *énonciation* 可译“言说／言说过程”。 |
 | être / étant | 存在／存在者 | 哲学论证中保持二者区别。 |
-| l’êtrernel | 存—永恒者 | 第五课把 *être*“存在”、*éternel*“永恒者”叠合，并可能唤起 *lettre*“字母”；首次出现保留法文并加注。 |
+| l’êtrenel / l’êtrernel | 存—永恒者 | 第五课第46段底本将 *l’être* 加下划线，连读为 *l’êtrenel*，紧接 *l’éternel*。现译括注作 *l’êtrernel*，多一个 r，分列备查。这里把 *être*“存在”、*éternel*“永恒者”叠合，并可能唤起 *lettre*“字母”；首次出现保留法文并加注。 |
 | par-être | 旁—存在 | 由 *para*“在旁”与 *être*“存在”构成，并与 *paraître*“显现”相对；不译成普通“表象”。 |
 | l'Un / il y a de l'Un | 一／有一 | 概念性使用时保留其公式地位。 |
 | fonction phallique | 阳具函数 | 公式写作 $\Phi(x)$。 |
@@ -62,7 +62,7 @@
 | nécessaire / impossible / contingent / possible | 必然／不可能／偶然／可能 | 分别对应“不断被写下／不断不被写下／停止不被写下／停止被写下”。 |
 | mathème | 数学元 | 拉康仿 *phonème* 等构成的术语，指能够完整传递、可供教学的形式化书写；不泛化为任意数学公式。 |
 | compacité | 紧致性 | 拓扑学术语；不按日常词义译“密实性”。 |
-| l'(a)mur | 爱／$a$—墙 | 与 *l'amour* 同音，并把小对象 $a$ 与 *mur*“墙”并置。 |
+| l'(a)mur | 爱／$a$—墙 | 与 *l’amour* 构成近音和书写双关，把小对象 $a$ 与 *mur*“墙”并置。 |
 | representamen | *representamen* | 保留皮尔士术语，不用一般“表象”覆盖其专门地位。 |
 | interprétant | 解释项 | 皮尔士符号学三项关系之一。 |
 | section de prédicat | 谓词切分 | 保留 *section* 的切割义，以衔接 *sexion*、边界和裂口的论证。 |
@@ -71,7 +71,7 @@
 | substance jouissante | 享乐实体 | 指身体作为“自行享乐之物”的实体维度，不等同于笛卡尔的思维实体或广延实体。 |
 | corporiser | 身体化 | 使某物取得身体或实体一致性；第三课强调身体只有以能指方式被身体化才会享乐。 |
 | compréhension / extension | 内涵／外延 | 波尔-罗亚尔逻辑和集合论语境中的成对术语。 |
-| intension / extension（逻辑语境） | 内涵／外延 | 第十课米尔内报告中的逻辑区分；*intension* 不按日常 *intention* 译作“意图”。 |
+| intension / extension（逻辑语境） | 内涵／外延 | 第十课第75—77段与外延对举时，转录作 *en intention*、*intentionnel*，现译作“内涵”“内涵观点”。词头采用逻辑术语 *intension*，此处不取日常的“意图”义。 |
 | dénégation / non radical | 否认／根本的“不” | 第二课的逻辑论证中，*dénégation* 指先行于述谓操作的根本否认；不与一般 *négation* 混同。 |
 | ordinal | 序数 | 与基数区分；雷卡纳蒂把它论作“名字的名字”。 |
 | identification de l’objet（逻辑语境） | 对象的身份认定 | 雷卡纳蒂讨论对象在重复中如何取得同一性时使用；不按精神分析中的主体“认同”来译。 |

@@ -6,15 +6,16 @@
 
 | 外文 | 统一中文译名 | 备注 |
 | --- | --- | --- |
-| L’insu que sait de l’une-bévue s’aile à mourre（篇名） | 无意识的失败即是爱 | 中文篇名采用标题中“无意识／失败／爱”的一种谐音读法，并非逐词直译；同时保留完整法文副标题。整个标题还以连续音链牵出 *l’insuccès*、*Unbewußt / une-bévue*、*c’est l’amour* 与 *la mourre*，正文与注释继续保留这些法文节点及其多重切分。 |
+| L’insu que sait de l’une-bévue s’aile à mourre（篇名） | 无意识的失败即是爱 | 第一课第4段从 *L’insu que sait* 展开标题的歧义。中文篇名采用标题中“无意识／失败／爱”的一种谐音读法，并非逐词直译；同时保留完整法文副标题。整个标题还以连续音链牵出 *l’insuccès*、*Unbewußt / une-bévue*、*c’est l’amour* 与 *la mourre*，正文与注释继续保留这些法文节点及其多重切分。 |
 | L’insu que sait | 知道着的不知情 | 字面把“不知情／未被知道的东西”同“知道”叠合，并在语音上牵出 *l’insuccès*“失败”。 |
 | Unbewußt / une-bévue / l’Une-bévue | 无意识／一桩—失误 | *une-bévue* 是拉康对德语 *Unbewußt* 的近音重译；连字符和“一桩”保留偶发失误的单次性，不把它重新等同于一般“无意识”。 |
-| inconscient / inconscience / conscience | 无意识／无知觉、不省人事／意识 | 第一课明确利用 *inconscient* 在理论概念与失去意识之间的歧义；依句法区分。 |
-| la mourre | 猜指游戏；标题中保留法文 | 双方同时伸指并猜总数的游戏；标题中还同 *l’amour*“爱”发生语音勾连。 |
+| inconscient / inconscience / conscience | 无意识／无知觉、不省人事／意识 | 第一课第6段从 *Unbewußt* 的译名谈起，*conscience* 列作对照。第一课明确利用 *inconscient* 在理论概念与失去意识之间的歧义；依句法区分。 |
+| la mourre | 猜指游戏 | 双方同时伸指并猜总数的游戏。研讨班标题中保留法文，以呈现它与 *l’amour*“爱”的语音勾连。 |
 | lalangue | *lalangue* | 拉康把冠词与 *langue* 连写的新造词；正文保留法文，不同一般“语言”合并。 |
 | parlêtre / parle-être | 说话之在 | 保留言说与存在的复合关系，不直接简化为“人”。 |
-| parêtre / par-est / parest | 似—在 | 把 *paraître*“显现”改写为 *par-être / par-est*，让显现同存在在书写中错接。 |
-| semblant / s’embler / s’emblant | 假象／显似 | 普通概念义用“假象”；第八课拆写 *s’embler* 时用“显似”并保留法文。 |
+| parêtre / par-est / parest | 似—在 | 第七课第53段作 *parêtre*，第八课第13—14段作 *parest*，现译用 *par-est* 标明拆读。把 *paraître*“显现”改写为 *par-être / par-est*，让显现同存在在书写中错接。 |
+| semblant | 假象 | 普通概念义译“假象”。第八课另将它拆写为 *s’embler*、*s’emblant*。 |
+| s’embler / s’emblant | *s’embler*／显似 | 第八课将 *semblant*“假象”拆写为反身动词 *s’embler* 和现在分词 *s’emblant*。前者在正文中保留法文，后者译“显似”，如“存在之显似”。 |
 | savoir y faire / savoir-faire | 懂得如何在其中周旋／会做、技艺 | 前者强调懂得如何同症状等对象打交道，不能并入一般技能意义的 *savoir-faire*。 |
 | langage / métalangage / métalangue | 语言／元语言／元语 | “元语言并不存在”；*métalangue* 则在第八、十二课指一门新语言或语言之间的翻译性操作。 |
 | linguisterie / polylinguisterie | 语言学术／多重语言学术 | 拉康用来标记自己借精神分析支撑的语言工作；正文首次出现保留法文。 |
@@ -22,13 +23,13 @@
 | sens / signification | 意义／意指 | 第九课明确对举：充实言说“充满意义”，空洞言说“只有意指”；两词不得机械合并。 |
 | sujet / sujet barré | 主体／被划杠主体 | 被划杠主体写作 $\bar S$。 |
 | clivage / division | 劈裂／分裂 | 第六课在同一句中对举二者：*clivage* 是用来避开 *division* 的操作性切开，不得机械合并为同一个“分裂”。 |
-| Autre / grand Autre / Autre barré | 大他者／被划杠大他者 | 普通小写 *autre* 依句法译“他者／另一个”；被划杠大他者写作 $\not A$。 |
+| Autre / grand Autre / Autre barré | 大他者／被划杠大他者 | 第三课第174段阿兰·迪迪埃-韦尔说 *le signifiant S de grand A barré*，其中 *grand A barré* 指被划杠的大他者。普通小写 *autre* 依句法译“他者／另一个”；被划杠大他者写作 $\not A$。 |
 | sujet supposé savoir | 被假定知道的主体 | 正性转移中的归属位置；不等于分析家实际拥有知识。 |
 | sujet supposé entendre | 被假定聆听的主体 | 第三课来宾发言中由音乐作品构成、把听者指派到回答位置的大他者。 |
 | objet petit (a) / objet (a) | 小对象 $a$ | 进入公式时写作 $a$；同主体分裂、分离及分析家占据的假象位置有关。 |
 | trait unaire | 一元特征 | “全体”唯一共有的特征；同“一”的逻辑相连。 |
-| S(A barré) | $S(\not A)$ | 大他者中欠缺的能指；不同于单独的被划杠大他者 $\not A$。 |
-| S barré poinçon D | $\bar S \lozenge D$ | 被划杠主体同要求的菱形公式；第六课亦称主体淡出的位置。 |
+| S(A barré) | $S(\not A)$ | 第三课第174段阿兰·迪迪埃-韦尔口述 *le signifiant S de grand A barré*，底本公式印作 S(A)，现译据口述在 A 上补杠。大他者中欠缺的能指；不同于单独的被划杠大他者 $\not A$。 |
+| S barré poinçon D | $\bar S \lozenge D$ | 第六课第120段阿兰·迪迪埃-韦尔口述 *S barré poinçon de la demande*，底本公式印作 S ◊ D，现译据口述在 S 上补杠。D 代 *demande*。被划杠主体同要求的菱形公式；第六课亦称主体淡出的位置。 |
 | réel / le Réel | 实在／实在界 | 指三界之一时用“实在界”；其他语境依句法译“实在”。 |
 | symbolique / le Symbolique | 象征的／象征界 | 名词化且指三界之一时译“象征界”。 |
 | imaginaire / l’Imaginaire | 想象的／想象界 | 名词化且指三界之一时译“想象界”。 |
@@ -56,9 +57,10 @@
 | L’étourdit | 晕眩言说 | 拉康文章标题；第八课保留法文。 |
 | Bozef | 博泽夫 | 第六、七课来宾发言所用的假定名称，用来承载绝对知识、异端者及渡越位置的拓扑推演。 |
 | varité / vérité / variété | *varité*／真理／多样性 | 第十课把 *vérité* 与吞掉一个 *é* 的 *variété* 压缩成新词 *varité*；正文保留法文。 |
-| élangue / s’élonger | *élangue*／拉长 | 第十课把 *é.l.a.n.g.u.e* 同语言在互译中的拉长相连；不并回一般 *langue*。 |
+| élangue / s’élonger | *élangue*／拉长 | 第十课第66段作 *s’élongent*，词头列不定式。第十课把 *é.l.a.n.g.u.e* 同语言在互译中的拉长相连；不并回一般 *langue*。 |
 | famillionnaire | *famillionnaire* | *familier* 与 *millionnaire* 的缩合造词；保留法文以显示机智语的揉皱和操作效果。 |
-| pouate / pouate assez | “噗哇特”／还不够噗哇特 | *poète*“诗人”的变音，并同 *pas poète assez*“不够诗人”叠合；第十二课借此改写亲缘关系。 |
+| pouate | “噗哇特” | *poète*“诗人”的变音。第十二课借此改写亲缘关系。 |
+| pas pouate assez | 还不够噗哇特 | 第十二课先说 *je ne suis pas « pouate assez »*，后又说 *pas pouate assez*，与 *pas poète assez*“不够诗人”叠合。否定来自 *pas*。 |
 | automatisme mental / écho de la pensée | 精神自动症／思想回声 | 第十二课克莱朗博语境；拉康把它从纯粹病理标签重新放回多语言与自言自语的滑动中。 |
 
 ## 地形学、地形与拓扑学

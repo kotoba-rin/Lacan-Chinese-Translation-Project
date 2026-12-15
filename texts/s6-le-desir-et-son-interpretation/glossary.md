@@ -44,20 +44,20 @@
 | diachronie / synchronie | 历时性 / 共时性 | 第一课图式中分别标示能指在时间中的相继，以及能指组的同时存在。 |
 | batterie signifiante | 能指组 | 指共时存在并由差异关系组织的能指配置；不按字面译作“电池”。 |
 | Code / Message | 编码 / 信息 | 第一课图式中的 C 与 M；信息通过能指序列的追溯作用取得形式。 |
-| barre entre signifiant et signifié | 能指与所指之间的横杠 | 写作 $S/s$；既标示共存，也维持二者之间的差异与不可穿透性。 |
+| barre entre signifiant et signifié | 能指与所指之间的横杠 | 写作 $S/s$；既标示共存，也维持二者之间的差异与不可穿透性。第一课中，原文作 *entre le signifiant et le signifié, la barre*。 |
 | métaphore / métonymie | 隐喻 / 转喻 | 隐喻涉及一个能指对另一个能指的替代；转喻沿能指链展开。 |
 | graphe | 图 | 指欲望图及其各阶段；依项目习惯不译作计算机语境中的“图结构”。 |
 | désir de l’Autre | 大他者的欲望 | 保留“大他者欲望什么／主体欲望大他者之欲望”的结构张力，依上下文阐明。 |
 | Che vuoi? | 你要什么？ | 主体向大他者追问其欲望的公式。 |
 | Hilflosigkeit / détresse du sujet | 无助 / 主体的无助 | 主体面对晦暗的大他者欲望而无所凭借；焦虑作为自我中的信号被召来应对它。 |
 | expérience spéculaire / Urbild du moi | 镜像经验 / 自我的原型 | 镜像经验奠定自我的原型，并使想象关系介入主体对无助的防御。 |
-| fantasme / $\bar S \mathbin{\lozenge} a$ | 幻想 / $\bar S \mathbin{\lozenge} a$ | 说话主体以想象他者为参照；人的欲望根本上同幻想而非某个预定对象接合。 |
+| fantasme / $\bar S \mathbin{\lozenge} a$ | 幻想 / $\bar S \mathbin{\lozenge} a$ | 说话主体以想象他者为参照；人的欲望根本上同幻想而非某个预定对象接合。第一课底本字面写作 *S ◊ a*，紧接着明确说 S 被划杠（*il est barré*），中译据此标出划杠。 |
 | signifiant manquant / phallus | 缺失的能指 / 阳具 | 第一课把阳具定位为从言说链抽离、承担主体同能指之关系的能指。 |
 | psychische Impotenz | 精神性阳痿 | 弗洛伊德附录术语；指器官功能可保持完整，却因精神机制而出现性行动失败或快感缺失。 |
-| zärtliche Strömung / sinnliche Strömung | 温情潮流 / 感官性潮流 | 弗洛伊德附录区分；二者未能会合构成精神性阳痿与爱情生活分裂的基础。 |
+| zärtliche Strömung / sinnliche Strömung | 温情潮流 / 感官性潮流 | 第一课所附的弗洛伊德文章先将两股潮流称作 *die zärtliche und die sinnliche*，后文有 *der zärtlichen und der sinnlichen Strömung*。两项词头都补全了名词。温情潮流与感官性潮流未能会合，构成精神性阳痿与爱情生活分裂的基础。 |
 | Erniedrigung des Sexualobjekts | 对性对象的贬低 | 同对乱伦对象及其代替者的高估相对；不得淡化为一般“评价降低”。 |
 | Besetzung | 投注 | 精神分析能量术语；指力比多对对象、表象或驱力路径的占据。 |
-| Anlehnung / Anlehnung an die Ichtriebe | 依托 / 依托于自我驱力 | 性驱力最初依托维持生命的身体功能及自我驱力的评价来寻找对象。 |
+| Anlehnung / Anlehnung an die Schätzungen der Ichtriebe | 依托 / 依托自我驱力的评价 | 第一课附录中，弗洛伊德区分两种依托。最初的性满足依托维持生命所必需的身体功能，性驱力则依托自我驱力的评价而找到最初的对象。 |
 | Versagung | 受挫 / 拒绝 | 第一课附录主要指现实中满足或对象选择受到阻碍；保留其不只是一种主观挫败感的范围。 |
 | Introversion | 内倾 | 力比多背离现实并被幻想活动接纳；不译作“内摄”。 |
 | le refoulé | 遭压抑之物 | 与 *refoulement*“压抑”这一过程区分；第二课把它同欲望、无意识分列。 |
@@ -65,11 +65,11 @@
 | sujet du besoin | 需要的主体 | 主体在索求语境中的原初、尚未成形状态；需要通过能指隘口后受到结构性改变。 |
 | trésor de la langue | 语言宝库 | 位于编码 A；指语言要素以共时系统存在的场所。 |
 | éléments taxématiques | 组合关系要素 | 指语言宝库中依彼此差异取得价值的系统要素。 |
-| toute-puissance de l’Autre | 大他者的全能 | 来自大他者支配全部能指；不得按心理学方式记在儿童或主体的能力账上。 |
+| toute-puissance de l’Autre | 大他者的全能 | 来自大他者支配全部能指；不得按心理学方式记在儿童或主体的能力账上。第二课说 *l’omnipotence dont il s’agit, c’est celle de l’autre*，中译根据它支配全部能指这一说明译为“大他者的全能”。 |
 | sein / seing | 乳房 / 签印 | 第二课以同音把母亲给予乳房同给予能指阐明之签印联系起来。 |
 | shifter | 转换词 | “我”只能依信息行动指称每一时刻承担信息的人，不由词汇编码中的其他语义要素固定。 |
 | fonction vocative | 呼格功能 | 命令、召唤与使命式言说只使受话者显现，却由被遮蔽的“我”施行。 |
-| message sous une forme inversée | 以颠倒形式返回的信息 | 主体通过赋予“你”的形式收到自己的信息。 |
+| message sous une forme inversée | 以颠倒形式返回的信息 | 主体通过赋予“你”的形式收到自己的信息。第二课中，原文以 *le sujet reçoit toujours son propre message […] sous une forme inversée* 说明这一点。 |
 | appel de l’être | 对存在的呼唤 | 图式第二层的话语功能；法语 *sois* 同时带出“成为／你要存在”的命令。 |
 | Wunsch / vœu | 愿望 | 弗洛伊德梦论中的得到表述、得到阐明的愿望；与本期试图定位的 *désir*“欲望”相关但不机械等同。 |
 | fantasme fondamental | 根本幻想 | “我欲望你”意味着把对方卷入主体的根本幻想；幻想是欲望解释的关键点。 |
@@ -94,9 +94,9 @@
 | interdit / inter-dit | 禁止 / 禁—言 | 保留拉康把“被禁止”拆作“在言说之间／由言说构成”的双关。 |
 | taxième / ne explétif | 句法关系素 / 赘词式 ne | 维持陈述过程与言说过程间距的语法标记；赘词式 ne 不表达普通否定。 |
 | Bejahung | 肯定 | 原初肯定；弗洛伊德把 Verneinung（否定）在逻辑上置于其后。 |
-| trace / effacement de la trace | 痕迹 / 痕迹的抹去 | 能指不始于自然痕迹本身，而始于把某物设定为可以抹去；划杠使被取消者作为能指存续。 |
+| trace / effacement de la trace | 痕迹 / 痕迹的抹去 | 能指不始于自然痕迹本身，而始于把某物设定为可以抹去；划杠使被取消者作为能指存续。第五课用动词 *on efface la trace*，以鲁滨孙抹去星期五的脚印为例。 |
 | forclusif / discordantiel | 排除项 / 不一致项 | 达穆雷特—皮雄对法语否定成分的区分；前者完成排除，后者标示言说同陈述间的不一致。 |
-| ex-sister dans le langage | 外—存于语言中 | 主体的存在支点在其自身之外；主体必须在能指背后消隐，并由欲望对象获得支撑。 |
+| ex-sister dans le langage | 外—存于语言中 | 第五课第84段用变位形式 *il ex-siste dans le langage*。主体的存在支点在其自身之外；主体必须在能指背后消隐，并由欲望对象获得支撑。 |
 | objet du désir | 欲望对象 | 不是需要的对应物，而是在主体被能指抹去之处支撑其存在的对象。 |
 | le souhaité | 所愿 | 愿望中作为被愿求之物得到陈述的成分；可在主体前方回溯性地规定主体。 |
 | vœu secret | 秘密愿望 | 愿望因主体的结构位置成为秘密，并借诗性表达、谎言或幻想得到传达。 |
@@ -106,25 +106,26 @@
 | identification à l’agresseur | 同攻击者认同 | 主体通过占据攻击者的位置来形成防御；第六课指出，仓促的俄狄浦斯解释可能把主体推向这种中间解决。 |
 | aphanisis | 欲望消失（琼斯）/ 消隐、使之消失（拉康） | 琼斯以主体恐惧自身欲望消失来解释阉割恐惧；拉康反转这项因果关系，并依语境把该词用于对象或阳具被“变没”，最终把欲望顶点定位为主体而非欲望的消隐。 |
 | signifiant phallus | 阳具能指 | 男人和女人同欲望的关系因相对于这一能指的不对称而根本不同。 |
-| déplacement de l’objet | 对象的移置 | 不只是欲望更换对象；移置本身维持欲望的脆弱平衡，使满足受阻而欲望对象得以保留。 |
+| déplacement de l’objet | 对象的移置 | 不只是欲望更换对象；移置本身维持欲望的脆弱平衡，使满足受阻而欲望对象得以保留。第六课原文说 *son désir se déplacer d’objet en objet*，即欲望从一个对象移到另一个对象。 |
 | rétention de l’objet | 对象的扣留 | 借肛门隐喻说明：对象被保留为欲望的抵押品，却不必成为主体实际享用的对象。 |
-| objet comme gage / otage du désir | 作为欲望抵押品／人质的对象 | 主体可以拥有而不享用，让他人享用；对象由此支撑欲望的持续。 |
+| objet comme gage du désir / otage du désir | 作为欲望抵押品的对象 / 欲望的人质 | 第六课指出，主体可以拥有一项财产而让他人享用。对象由此支撑欲望的持续。拉康借 *gage* 与 *otage* 的近音，把同一对象称作欲望的抵押品，进而说，甚至可以称它为人质。 |
 | valeur d’usage / valeur d’échange | 使用价值 / 交换价值 | 第六课把对象脱离需要场域的挥发，与其从使用价值过渡到交换价值联系起来。 |
 | enfant désiré | 被欲望的孩子 | 自我理想占据主体曾体验为母亲欲望之效果的位置。 |
-| transfert de l’affect sur l’objet | 情动向对象的转移 | 幻想把主体面对欲望时的恐惧与情动委托给自恋性对象。 |
+| transfert de l’affect sur l’objet | 情动向对象的转移 | 幻想把主体面对欲望时的恐惧与情动委托给自恋性对象。第六课原文作 *transfert de l’affect du sujet en présence de son désir, sur son objet en tant que narcissique*。 |
 | névrose de dépendance | 依赖性神经症 | 对后弗洛伊德分析把主体困难还原为索求依赖的一般趋向之命名；第七课对此提出批判。 |
 | niveau quésitif / niveau votif | 求取层次 / 愿求层次 | 前者是需要经索求提问与呼唤的层次；后者是主体无意识愿望、所愿与欲望试图获得表达的层次。 |
-| $S(\bar A)$ | 被划杠的大他者之能指 | 标示大他者同样受能指标记并在话语中有所欠缺，不存在一个能保证全部回应的完整大他者。 |
+| $S(\bar A)$ | 被划杠的大他者之能指 | 标示大他者同样受能指标记并在话语中有所欠缺，不存在一个能保证全部回应的完整大他者。第十课底本写作 *S(A)*，中译标明 A 上的横杠。第十六课明说 *le signifiant de l’Autre avec la barre*，第十八课作 *signifiant de l’Autre barré*。 |
 | objet de l’oblativité | 奉献性的对象 | 后弗洛伊德分析用来描述成熟对象关系的术语；第七课指出该观念会遮蔽主体在欲望中的省略。 |
 | masochisme primordial | 原初受虐狂 | “我被父亲打”这一无法被回忆、却由分析必然建构的阶段；主体在被取消的边缘寻找自身实现。 |
-| instrument / $\Phi$ | 工具 / $\Phi$ | 在“一个孩子挨打”的幻想里，主体既不稳定地位于施打者也不位于被打者，而同施打工具认同。 |
-| phallus médiateur du désir | 作为欲望中介者的阳具 | 对阳具的欲望不只指竞争性地想拥有阴茎，而指欲望经由阳具能指得到中介。 |
+| instrument / $\Phi$ | 工具 / $\Phi$ | 第七课在“一个孩子挨打”的幻想中讨论主体的位置。主体既不稳定地处在施打者的位置，也不稳定地处在被打者的位置，最终认同的是施打工具。原文在 *instrument*（工具）后用方括号标出 $\Phi$。 |
+| phallus médiateur du désir | 作为欲望中介者的阳具 | 对阳具的欲望不只指竞争性地想拥有阴茎，而指欲望经由阳具能指得到中介。第七课中，原文用 *désir médiatisé par le médiatisant-phallus*，中译作“由‘作为中介者的阳具’所中介的欲望”。 |
 | insignes de l’autre | 小他者的徽记 | 主体在象征性镜面中调节并与之认同的特征；由大写 $I$ 标记，并参与自我理想构成。 |
 | miroir symbolique | 象征性镜子 | 不是儿童面前的实物镜子，而是主体相对于大他者、借词语与认同徽记定位自身的象征装置。 |
-| donner ce qu’on n’a pas | 给予自己所没有的东西 | 第七课给出的爱之定义；将爱同欲望对象的占有和满足区分。 |
-| phobie / objet phobique / objet contraphobique | 恐惧症 / 恐惧症对象 / 反恐惧症对象 | 恐惧症对象作为可作多种用途的能指，介入主体欲望与大他者欲望之间；不得与一般“害怕某物”混同。 |
+| donner ce qu’on n’a pas | 给予自己所没有的东西 | 第七课给出的爱之定义；将爱同欲望对象的占有和满足区分。此处底本作 *l’autre donnera ce qu’il n’a pas*（小他者会给予他所没有的东西）。 |
+| phobie / objet phobique | 恐惧症 / 恐惧症对象 | 第二十四课以小汉斯为例，说明恐惧症对象作为可作多种用途的能指，介入主体欲望与大他者欲望之间，起保护或防御作用。恐惧症不得与一般的“害怕某物”混同。 |
+| objet contraphobique | 反恐惧症对象 | 第二十五课讨论克莱因的解释。儿童把兴趣移向较温和的对象，这些对象起初具有反恐惧症功能，恐惧症对象则被移置到别处。拉康随即指出，这一机制虽参与儿童对现实的征服，却不能单独解释这一过程。 |
 | fading / fading du sujet | 消隐 / 主体消隐 | 主体在能指中无法把自己完整命名、在要求或对象面前隐去的结构位置；同琼斯所谓“欲望消失”严格区分。 |
-| splitting du moi / splitting de l’objet | 自我分裂 / 对象分裂 | 后弗洛伊德对象关系理论的术语；本期将其与主体消隐相对照，不把两套问题合并。 |
+| splitting du moi / splitting de l’objet | 自我分裂 / 对象分裂 | 后弗洛伊德对象关系理论的术语；本期将其与主体消隐相对照，不把两套问题合并。第二十六课用 *splitting de l’ego*、*refente du moi* 说自我分裂，另有 *splitting de l’objet*。 |
 | désir insatisfait / désir impossible | 未满足的欲望 / 不可能的欲望 | 前者标示癔症者维持欲望的方式，后者标示强迫症者支撑欲望的方式。 |
 | deuil / Trauer | 哀悼 | 《哈姆雷特》讨论中的关键过程；对象须先作为对象构成，才谈得上经由哀悼重新取得。 |
 | trou dans le réel | 实在中的洞 | 真正的丧失在实在中造成的洞；哀悼通过调动全部象征系统来应答它。 |
@@ -135,9 +136,9 @@
 | manque à être | 存在之欠缺 | 主体因能指作用而无法同自身存在重合；不是具体对象匮乏，也不是普通的“缺点”。 |
 | non-demandable | 不可要求者 / 不可要求之物 | 无法在索求中提出、却构成欲望对象及欲望场域的不可还原部分。 |
 | phallophanie | 阳具显现 | 分析经验中阳具以结构性方式显现；不是对解剖阴茎的直接展示。 |
-| déclin du complexe d’Œdipe | 俄狄浦斯情结的消退 | 弗洛伊德文章标题及本期相关结构讨论的固定译名。 |
+| déclin du complexe d’Œdipe | 俄狄浦斯情结的消退 | 第十九课以 *déclin* 解释 *Untergang*，提及弗洛伊德的文章时简称 *Déclin de l’œdipe*。原注 90 所列法文篇名为 *La disparition du complexe d’Œdipe*，中译注 3 作《俄狄浦斯情结的消退》。 |
 | objet partiel / objet total | 部分对象 / 完整对象 | 对象关系理论中的对举；本期批评用发展阶段的完整化来遮蔽欲望对象的切口结构。 |
-| reality testing / épreuve de réalité | 现实检验 | 格洛弗论倒错与现实感时使用的术语；不等于一般常识意义上的“面对现实”。 |
+| reality testing / épreuve de la réalité | 现实检验 | 格洛弗论倒错与现实感时使用的术语；不等于一般常识意义上的“面对现实”。第二十课与第二十五课底本均作 *épreuve de la réalité*，后一处与 *reality testing* 并举。 |
 | bon objet / mauvais objet interne | 好对象 / 内部坏对象 | 克莱因式投射、内摄与对象分裂中的术语；拉康据此追问对象如何首先作为能指发挥作用。 |
 | fantasme pervers / perversion | 倒错幻想 / 倒错 | 两者不得混同；神经症中也可出现倒错幻想，但这不等于倒错的结构。 |
 | passage à l’acte | 付诸行动 | 本期在倒错语境中指幻想在行动中的显露；普通“实施、行动”义仍按上下文处理。 |

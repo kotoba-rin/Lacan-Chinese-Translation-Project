@@ -19,7 +19,7 @@
 | signifiant / signifié | 能指 / 所指 | 不能把 *signifiant* 依日常语义改写成“意义”。 |
 | signifiant-maître | 主人能指 | 与主人话语中的 $S_1$ 相连。 |
 | S1 / S2 | $S_1$ / $S_2$ | 分别表示主人能指与知识；保留下标。 |
-| sujet barré / grand Autre barré | 被划杠的主体 / 被划杠的大他者 | 公式依正文写作 $\not S$、$\not A$；不写成普通字母。 |
+| sujet barré / grand Autre barré | 被划杠的主体 / 被划杠的大他者 | 第五课第227段由 *signifiant de A barré* 说起，须区分被划杠的大他者与其能指。本表按公式规范记法，以 $\not S$ 表示被划杠的主体，以 $\not A$ 表示被划杠的大他者，均须保留划杠。 |
 | inconscient structuré comme un langage | 无意识像一门语言那样被结构 | 不简化为“无意识就是语言”。 |
 | lalangue | *lalangue* | 保留拉康的连写，不拆成 *la langue*，也不径译为一般“语言”。 |
 | parlêtre / être parlant | 说话之在 | 保留说话与存在的复合关系，不直接简化为“人”。 |
@@ -29,13 +29,13 @@
 | semblant | 假象 | 指话语中的结构位置或在该位置发挥作用之物，不等于一般“假装”或“拟真”。 |
 | rapport sexuel | 性关系 | 否定命题统一译“性关系不存在”。 |
 | transfert | 转移 | 沿用项目既有译名，不改作“移情”。 |
-| objet (a) / petit a | 小对象 $a$ | 保留小写及公式性质，不写成“对象(a)”或“小客体”。 |
+| objet (a) / petit a | 小对象 $a$ | 第二课第208、211段作 *objet(a)*，*petit a* 是字母 a 的读法。本卷以“小对象 $a$”译 *objet (a)*，保留小写及公式性质。*petit a* 为相关称法。 |
 | réel / le Réel | 实在 / 实在界 | 指三界之一时用“实在界”；指作为不可能者起作用的层面或性质时依句法用“实在”。 |
 | symbolique / le Symbolique | 象征的 / 象征界 | 名词化且指三界之一时译“象征界”。 |
 | imaginaire / l’Imaginaire | 想象的 / 想象界 | 名词化且指三界之一时译“想象界”。 |
 | fonction phallique | 阳具函数 | 公式写作 $\Phi(x)$；不译“菲勒斯功能”。 |
 | l’Universelle / l’Universel | 全称命题 / 普遍者 | 阴性形式通常省略了 *proposition*，指“全称命题”；阳性形式指逻辑上的“普遍者”。不译作“周延项”或“广延项”。 |
-| pas-tout / pas-toute | 非全 | 不等同于否定全称命题，也不改写成“并非一个也没有”。 |
+| pas-tout / pas-toute | 非全 | 第五课谈阳具函数时指出，女人不能被写成一个“全体”，只能以“非全”的方式被写入。这里讨论全称命题能否成立。 |
 | Yad’lun / il y a de l’Un | 有一 | 保留拉康的缩合写法及其断言结构。 |
 | trait unaire | 一元特征 | 不与单纯“一条线”或 *unien* 混同。 |
 | monade / dyade / triade / tétrade | 单子 / 二元组 / 三元组 / 四元组 | 依集合和数的上下文使用。 |
