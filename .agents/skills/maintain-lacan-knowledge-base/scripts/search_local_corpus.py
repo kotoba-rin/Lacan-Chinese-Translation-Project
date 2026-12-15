@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Search knowledge cards, translations, links, tags, and French originals."""
+"""Search knowledge cards, translations, links, tags, and local originals."""
 
 from __future__ import annotations
 
@@ -18,6 +18,7 @@ from validate_knowledge_base import (
     SEGMENT_ID_RE,
     TRANSLATION_RELATION_RE,
     parse_frontmatter,
+    relation_lines,
 )
 
 
@@ -70,7 +71,8 @@ def arguments() -> argparse.Namespace:
         "--segment",
         action="append",
         default=[],
-        help="Segment ID or texts/.../translation/file.md#segment-id.",
+        help="Segment ID or texts/.../translation/file.md#segment-id. "
+             "If unavailable locally, match exact card references only.",
     )
     parser.add_argument(
         "--include-originals",
@@ -80,11 +82,22 @@ def arguments() -> argparse.Namespace:
     parser.add_argument(
         "--exact",
         action="store_true",
-        help="Disable fuzzy query and card-name matching.",
+        help="Disable gap and spelling matches. Substring and normalized matches remain.",
     )
-    parser.add_argument("--depth", type=int, choices=(0, 1, 2), default=1)
-    parser.add_argument("--limit", type=int, default=12)
-    parser.add_argument("--json", action="store_true")
+    parser.add_argument(
+        "--depth", type=int, choices=(0, 1, 2), default=1,
+        help="Card expansion rounds (default 1). Depth 0 keeps direct segment backlinks.",
+    )
+    parser.add_argument(
+        "--limit", type=int, default=12,
+        help="Maximum per group. Only returned cards expand the translation candidates.",
+    )
+    output = parser.add_mutually_exclusive_group()
+    output.add_argument("--json", action="store_true", help="Full results and counts as JSON.")
+    output.add_argument(
+        "--brief", action="store_true",
+        help="Show counts, locations and up to two reasons per result, without snippets or link lists.",
+    )
     return parser.parse_args()
 
 
@@ -153,14 +166,6 @@ def match_quality(
     if allow_edit_distance and close_window_match(needle, haystack):
         return "fuzzy-spelling"
     return None
-
-
-def relation_lines(lines: list[str]) -> list[str]:
-    try:
-        index = lines.index("## 关联")
-    except ValueError:
-        return []
-    return [line for line in lines[index + 1 :] if line.strip()]
 
 
 def load_cards(repo_root: Path) -> dict[str, Card]:
@@ -343,10 +348,10 @@ def search(args: argparse.Namespace) -> dict[str, object]:
             if tag_quality:
                 add_score(card_scores, card_reasons, card.path, 12.0, f"TAG {tag_quality}: {query}")
                 direct_cards.add(card.path)
-            body_quality = match_quality(query, card.text, fuzzy=fuzzy)
-            if body_quality:
-                amount = 4.0 if body_quality in {"literal", "normalized"} else 2.0
-                add_score(card_scores, card_reasons, card.path, amount, f"正文 {body_quality}: {query}")
+            full_quality = match_quality(query, card.text, fuzzy=fuzzy)
+            if full_quality:
+                amount = 4.0 if full_quality in {"literal", "normalized"} else 2.0
+                add_score(card_scores, card_reasons, card.path, amount, f"卡片全文 {full_quality}: {query}")
                 direct_cards.add(card.path)
 
         seen_segments: set[str] = set()
@@ -411,9 +416,12 @@ def search(args: argparse.Namespace) -> dict[str, object]:
                 direct_cards.add(card.path)
 
     unique_translation_segments = {segment.key: segment for segment in translations.values()}
-    for segment_query in args.segment:
+    unresolved_segments: list[str] = []
+    for segment_query in dict.fromkeys(args.segment):
+        located = False
         for key, segment in unique_translation_segments.items():
             if segment_query in segment.aliases or translations.get(segment_query) is segment:
+                located = True
                 add_score(segment_scores, segment_reasons, key, 12.0, f"分段种子: {segment_query}")
                 direct_segments.add(key)
                 # Boost the specific ID. Other aliases still get the block backlink below.
@@ -425,6 +433,20 @@ def search(args: argparse.Namespace) -> dict[str, object]:
                         path,
                         10.0,
                         f"反向关联分段: {requested}",
+                    )
+                    direct_cards.add(path)
+
+        if not located:
+            # Some book translations are local-only. Card links establish a reference,
+            # but cannot establish a merged ID, a source line or a translation snippet.
+            unresolved_segments.append(segment_query)
+            for anchor, paths in segment_to_cards.items():
+                if segment_query not in (anchor, anchor.rsplit("#", 1)[-1]):
+                    continue
+                for path in paths:
+                    add_score(
+                        card_scores, card_reasons, path, 10.0,
+                        f"仅卡片记录，译文未定位: {anchor}",
                     )
                     direct_cards.add(path)
 
@@ -485,9 +507,10 @@ def search(args: argparse.Namespace) -> dict[str, object]:
     ranked_cards = sorted(
         (cards[path] for path, score in card_scores.items() if score > 0),
         key=lambda card: (-card_scores[card.path], card.title),
-    )[: args.limit]
+    )
 
-    for card in ranked_cards:
+    # Keep the existing expansion order: only returned cards contribute links.
+    for card in ranked_cards[: args.limit]:
         for segment_key in card.translation_links:
             segment = translations.get(segment_key)
             if segment is None:
@@ -507,15 +530,22 @@ def search(args: argparse.Namespace) -> dict[str, object]:
             if score > 0 and key in unique_translation_segments
         ),
         key=lambda segment: (-segment_scores[segment.key], segment.path, segment.line),
-    )[: args.limit]
-
-    french_hits = (
-        original_hits(repo_root, args.query, fuzzy)[: args.limit]
-        if args.include_originals and args.query
-        else []
     )
 
+    originals_searched = bool(args.include_originals and args.query)
+    local_hits = original_hits(repo_root, args.query, fuzzy) if originals_searched else []
+
+    def counts(total: int) -> dict[str, int | bool]:
+        return {"total": total, "returned": min(total, args.limit), "truncated": total > args.limit}
+
     return {
+        "originals_searched": originals_searched,
+        "unresolved_segments": unresolved_segments,
+        "counts": {
+            "cards": counts(len(ranked_cards)),
+            "translation_segments": counts(len(ranked_segments)),
+            "original_hits": counts(len(local_hits)),
+        },
         "query_plan": [
             {
                 "query": query,
@@ -534,18 +564,19 @@ def search(args: argparse.Namespace) -> dict[str, object]:
                 "card_links": list(card.card_links),
                 "translation_links": list(card.translation_links),
             }
-            for card in ranked_cards
+            for card in ranked_cards[: args.limit]
         ],
         "translation_segments": [
             {
                 "path": segment.path,
                 "segment_id": segment.segment_id,
+                "aliases": list(segment.aliases),
                 "line": segment.line,
                 "score": round(segment_scores[segment.key], 2),
                 "reasons": sorted(segment_reasons[segment.key]),
                 "snippet": concise(segment.text),
             }
-            for segment in ranked_segments
+            for segment in ranked_segments[: args.limit]
         ],
         "original_hits": [
             {
@@ -556,25 +587,55 @@ def search(args: argparse.Namespace) -> dict[str, object]:
                 "query": hit.query,
                 "snippet": hit.text,
             }
-            for hit in french_hits
+            for hit in local_hits[: args.limit]
         ],
     }
 
 
-def print_text(result: dict[str, object]) -> None:
+def brief_reasons(reasons: list[str]) -> str:
+    # Prefer direct matches over graph expansion when a card has many neighbors.
+    def priority(reason: str) -> int:
+        if reason.startswith(("标题 ", "卡片种子 ", "分段种子:", "仅卡片记录")):
+            return -1
+        if reason.startswith(("共享 TAG", "共享译文分段")):
+            return 2
+        if reason.startswith(("显式卡片链接", "关联自知识卡", "关联译文命中", "译文反向链接")):
+            return 1
+        return 0
+
+    return " · ".join(sorted(reasons, key=priority)[:2])
+
+
+def print_text(result: dict[str, object], *, brief: bool = False) -> None:
     query_plan = result["query_plan"]
     cards = result["cards"]
     segments = result["translation_segments"]
     originals = result["original_hits"]
 
-    if query_plan:
+    def heading(label: str, group: str) -> str:
+        counts = result["counts"][group]
+        count = str(counts["returned"])
+        if brief or counts["truncated"]:
+            count += f"/{counts['total']}"
+        if counts["truncated"]:
+            count += "，已截断"
+        if group == "translation_segments" and result["counts"]["cards"]["truncated"]:
+            count += "，仅从返回的知识卡扩展"
+        return f"{label}（{count}）"
+
+    if query_plan and not brief:
         print("查询计划")
         for item in query_plan:
             print(f"- {item['query']} ({item['mode']}): rg -n -- '{item['fuzzy_regex']}'")
         print()
 
-    print(f"知识卡候选（{len(cards)}）")
+    for query in result["unresolved_segments"]:
+        print(f"本地译文未定位: {query}")
+    print(heading("知识卡候选", "cards"))
     for index, item in enumerate(cards, start=1):
+        if brief:
+            print(f"{index}. {item['title']}  {item['path']}  {brief_reasons(item['reasons'])}")
+            continue
         print(f"{index}. {item['title']} [{item['score']}]")
         print(f"   path: {item['path']}")
         print(f"   reasons: {'; '.join(item['reasons'])}")
@@ -584,17 +645,28 @@ def print_text(result: dict[str, object]) -> None:
         if item["translation_links"]:
             print(f"   translation-links: {', '.join(item['translation_links'])}")
 
-    print(f"\n译文分段候选（{len(segments)}）")
+    print("\n" + heading("译文分段候选", "translation_segments"))
     for item in segments:
-        print(f"- {item['path']}#{item['segment_id']}:{item['line']} [{item['score']}]")
+        location = f"{item['path']}#{item['segment_id']}:{item['line']}"
+        if brief:
+            merged = [alias for alias in item["aliases"] if alias != item["segment_id"]]
+            if merged:
+                location += f"（合并旧 ID {', '.join(merged)}）"
+            print(f"- {location}  {brief_reasons(item['reasons'])}")
+            continue
+        print(f"- {location} [{item['score']}]")
         print(f"  reasons: {'; '.join(item['reasons'])}")
         print(f"  {item['snippet']}")
 
-    print(f"\n法语原文命中（{len(originals)}）")
+    if not result["originals_searched"]:
+        print("\n本地原文（未检索）")
+        return
+    print("\n" + heading("本地原文命中", "original_hits"))
     for item in originals:
         anchor = f"#{item['segment_id']}" if item["segment_id"] else ""
         print(f"- {item['path']}{anchor}:{item['line']} ({item['quality']}: {item['query']})")
-        print(f"  {item['snippet']}")
+        if not brief:
+            print(f"  {item['snippet']}")
 
 
 def main() -> int:
@@ -607,7 +679,7 @@ def main() -> int:
     if args.json:
         print(json.dumps(result, ensure_ascii=False, indent=2))
     else:
-        print_text(result)
+        print_text(result, brief=args.brief)
     return 0
 
 

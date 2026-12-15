@@ -46,7 +46,9 @@
 | ce qui est refusé dans l’ordre symbolique reparaît dans le réel | 在象征秩序中遭拒斥的一切，都会在实在中重新出现 | 第一课由狼人病例提出的结构公式；“实在”不是一般外部现实。 |
 | sentiment de réalité | 现实感 | 精神病初级现象的根本特征；指现象带着不可撤销的现实确信出现。 |
 | relation d’objet | 对象关系 | 第一课警告：在分析初期把想象关系当真、以想象承认替代象征承认，可能触发精神病。 |
-| folie raisonnante | 推理性疯病 | 塞里厄与卡普格拉的历史表述；“推理”不表示妄想因而符合正常理性，而是标出其表面可理解性。 |
+| folie raisonnable | 理性疯癫 | 保留“理性”与“疯癫”并置的悖论。第二课提醒听者：听来合乎情理，不等于已经听懂了主体的意思。 |
+| folie raisonnante | 推理性疯癫 | *raisonnante* 来自动词 *raisonner*（推理）。第十八课指妄想作为成品，在某些方面可以有严密的次级逻辑；推理连贯不等于结论成立。 |
+| Les Folies raisonnantes : le délire d’interprétation | 《推理性疯癫：解释妄想》 | 塞里厄与卡普格拉 1909 年的著作（第一课原注 1）。书名用 *raisonnantes*，是 *raisonnante* 的阴性复数形式。 |
 | délire de relations | 关系性妄想 | 韦尼克术语；主体把外部关系读作指向自身的意指，不与普通人际关系问题混同。 |
 | délire de revendication | 诉求妄想 | 激情性精神病的一种形式；主体围绕损害、补偿和诉讼性诉求形成辩证惰性的核心。 |
 | psychose passionnelle | 激情性精神病 | 克莱朗博分类；表面上更接近正常情感，但其激情性核心不再进入辩证变化。 |
