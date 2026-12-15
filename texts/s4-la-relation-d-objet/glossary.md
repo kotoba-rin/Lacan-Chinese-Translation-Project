@@ -20,7 +20,7 @@
 | principe de plaisir / principe de réalité | 快乐原则 / 现实原则 | 二者相互蕴含，却仍由一道裂隙分开；与 *jouissance*“享乐”区分。 |
 | objet perdu / retrouver l'objet | 失落对象 / 重新找到对象 | 第一课保留 *perdu / retrouver / retrouvaille* 的词语链，以显示寻找从一开始就是不可能的重复；其他研讨班“丧失的对象”只作比较。 |
 | objet génital / relation d'objet génitale | 生殖器对象 / 生殖器期客体关系 | 与前生殖器期对象和关系相对；不把它预设成自然适配的完满对象。 |
-| prégénital / génital | 前生殖器期的 / 生殖器期的 | 指人物类别时译“前生殖器期者／生殖器期者”。 |
+| prégénital / génital | 前生殖器期的 / 生殖器期的 | 第一课用这两个词指称人物类别时，*les prégénitaux* 译“前生殖器期者”，*les génitaux* 译“生殖器期者”。 |
 | objet significatif | 重要对象 | 第一课同时追问 *significatif*“重要”未经解释、缺少区分的问题，不擅自改成“能指性对象”。 |
 | moi auxiliaire | 辅助自我 | 指承接最初对象之情感价值、借移置或象征化维持客体关系的替代对象。 |
 | objectivité / objectalité | 客观性 / 客体性 | 第一课明确批判把现实建构的“客观性”同完满客体关系意义上的“客体性”混为一谈。 |
@@ -34,11 +34,11 @@
 | réciprocité imaginaire | 想象的相互性 | 主体同时占据对象关系各项的位置，并以对对象的认同为根底。 |
 | petit autre / alter ego | 小他者 / 另一个自我 | 小他者处在想象轴线上，是主体的分身；与象征位置的大他者区分。 |
 | phallus / pénis | 阳具 / 阴茎 | 阳具首先作为想象功能中的特权对象出现；阴茎则是具有实在功能坐标的器官，二者不得混同。 |
-| phallus imaginaire / phallicisme / période phallique | 想象阳具 / 阳具主义 / 阳具期 | 第二课由阳具主义争论引出想象界范畴；后文若出现象征阳具，必须另行区分。 |
+| phallus imaginaire / phallicisme / période phallique | 想象阳具 / 阳具主义 / 阳具期 | 第二课由阳具主义争论引出想象界范畴；后文若出现象征阳具，必须另行区分。第二课说 *le phallus dans sa fonction imaginaire*，第四课称阳具为想象对象，第九课明用 *phallus imaginaire*。 |
 | Wirklichkeit / Wirkung | 现实效力（Wirklichkeit）/ 作用（Wirkung） | 第二课借德语词形强调“现实”作为能够产生效果的机制；*Wirklichkeit symbolique* 译“象征的现实效力”，不还原为底层有机物质。 |
 | Stoff | 原初物质 | 第二课批判把原初物质、冲动或流动同分析现实中由冲突和结构化产生的效力混为一谈；首次出现保留德文。 |
-| organicisme / postulat organiciste | 有机主义 / 有机主义公设 | 指把分析效果最终安置在某种有机现实中的保证性假设；拉康在此把它称作分析视角中的迷信残余。 |
-| objet transitionnel / phénomène transitionnel | 过渡性对象 / 过渡现象 | 温尼科特概念；对象既不能归到幻觉一侧，也不能归到实在对象一侧，拉康在本课把它命名为想象对象。 |
+| organicisme / postulat organiciste | 有机主义 / 有机主义公设 | 第二课第53段作 *postulat dit « organiciste »*（所谓“有机主义”公设）。指把分析效果最终安置在某种有机现实中的保证性假设；拉康在此把它称作分析视角中的迷信残余。 |
+| objet transitionnel / phénomène transitionnel | 过渡性对象 / 过渡现象 | 温尼科特概念；对象既不能归到幻觉一侧，也不能归到实在对象一侧，拉康在本课把它命名为想象对象。第二课引英文 *transitional object* 并说 *phénomène transitionnel*，第七课有法文 *objet transitionnel*。 |
 | manque de l'objet | 对象欠缺 | 不是消极的空无，而是主体同世界之关系的动力；必须分别考察欠缺、对象与施事者所属的象征、想象、实在层次。 |
 | castration | 阉割 | 对象欠缺三分之一：欠缺属于象征性债务，所涉及的对象是想象阳具。 |
 | frustration | 挫折 | 对象欠缺三分之一：欠缺是想象损害，所欠缺的是实在对象；与一般不快或现实困难区分。 |
@@ -69,10 +69,10 @@
 | objet de satisfaction / objet de don | 满足对象 / 赠礼对象 | 母亲成为实在力量以后，乳房等对象不只满足需要，还象征母亲力量的有利赠予。 |
 | toute-puissance maternelle | 母亲全能 | 第四课把原初全能归于能够给予或拒绝一切的母亲，而不是归于孩子自己的思想全能。 |
 | mère-enfant-phallus | 母亲—孩子—阳具 | 孩子作为实在可象征母亲的想象阳具需要；父亲功能维持三项间距，使孩子不必以自身填补它。 |
-| mère symbolique / enfant réel / phallus imaginaire | 象征母亲 / 实在孩子 / 想象阳具 | 第四课用于说明同一关系中三个不同层次；三者不能压缩成自然互补的母子二元组。 |
+| mère symbolique / enfant réel / phallus imaginaire | 象征母亲 / 实在孩子 / 想象阳具 | 第四课分别谈及作为实在的孩子、象征母亲和母亲的想象阳具。第九课把三者明确并列，称孩子为 *l’enfant réel*，阳具“对她而言是想象的”（*imaginaire pour elle*）。三者不能压缩成自然互补的母子二元组。 |
 | aphallicisme / a-pénienne | 无阳具状态 / 无阴茎的 | 前者标示孩子发现自身不具有阳具的状态，后者是观察中对女孩缺少阴茎的说法；不把阳具与阴茎混同。 |
 | objet fétiche | 恋物对象 | 第四课结尾预告其作为前俄狄浦斯期客体关系的一种解决方式；与一般“物神”及商品拜物教区分。 |
-| anaclitique / Anlehnung | 依托型 / 倚靠、支撑 | 弗洛伊德的两种对象选择之一；第五课强调德语 *Anlehnung* 所含“倚靠、支撑”义，并批判把成人的依托型关系简单当作婴儿依赖的残存。 |
+| anaclitique / Anlehnung | 依托型 / 倚靠、支撑 | 弗洛伊德的两种对象选择之一；第五课强调德语 *Anlehnung* 所含“倚靠、支撑”义，并批判把成人的依托型关系简单当作婴儿依赖的残存。第五课底本拼作 *Anlehung*，中译按 *Anlehnung* 处理。第三课引弗洛伊德德文也作 *Anlehnung*。 |
 | narcissique | 自恋型 | 与依托型相对；对象以主体自身的自恋性意象为模型，但不能因此把两种关系压缩为单纯的主动与被动。 |
 | oblatif | 奉献型 | 第五课用另一套分析词汇反讽性地描述弗洛伊德赋予自恋者的“去爱之需要”；不等同于无私奉献的道德评价。 |
 | passage à l'acte | 诉诸行动 | 指主体从象征性编排中跃出、在行动中实现某种短暂汇聚的时刻；第五课的窥视行为必须同一般“付诸实践”区分。 |
@@ -83,7 +83,7 @@
 | après-coup | 事后 | 早期经验只有在后来的象征事件中才取得新的意义和效力；不弱化为一般的“后来”。 |
 | phallophore | 阳具携带者 / 阳具携带的 | 指在象征回路中承担或代表阳具位置的要素；第六课特指完整家庭中父亲、继父或兄长等男性项。 |
 | don | 赠礼 | 挫折辩证法中来自大他者之物；要求得到满足时，对象退居次位，重要的是赠予者的爱及其背后的象征链条。 |
-| niederkommen | 坠下 / 分娩、降生 | 第六课保留弗洛伊德病例的德语双关：少女从桥上“坠下”，同时以象征行动实现孩子的“降生”。 |
+| niederkommen | 坠下 / 分娩、降生 | 第六课保留弗洛伊德病例的德语双关：少女从桥上“坠下”，同时以象征行动实现孩子的“降生”。底本先写 *niederkommt*，后将不定式拼作 *nierderkommen*，中译按 *niederkommen* 处理。 |
 | amour courtois | 宫廷爱情 | 把欠缺制度化为侍奉、克制与象征参照的爱情形式；第五、六课借它说明理想爱情并不以对象满足为目标。 |
 | « la perversion est le négatif de la névrose » | “倒错是神经症的负片” | 保留摄影“负片”的结构比喻；第七课反对把它简化成神经症中被压抑之物在倒错里直接暴露。 |
 | pulsion partielle / pulsion génitale | 部分驱力 / 生殖器驱力 | 第七课批判把倒错理解成未经俄狄浦斯加工、原封不动残存的部分驱力。 |
@@ -92,33 +92,33 @@
 | symbolique du don | 赠礼的象征体系 | 阳具作为想象要素，把主体引入正负、在场缺席及交换的象征辩证法；不等同于生物学的生殖器成熟。 |
 | frustration de l'amour / frustration de la jouissance | 爱的挫折 / 享乐的挫折 | 前者牵涉来自大他者的爱与主体间关系，后者至多重新发动欲望，不能单独产生现实或对象世界。 |
 | Wiederholungszwang | 重复强迫 | 移情首先体现象征链条本身的坚持；即使梦在同分析家的想象关系中带有欺骗性，也仍可承载重复的无意识公式。 |
-| donner ce qu'on n'a pas | 赠出自己没有的东西 | 第八课规定爱的赠礼：对象只作为爱的标志才有价值，最大的赠礼来自主体自身的欠缺，而非财物的充盈。 |
+| donner ce qu'on n'a pas | 赠出自己没有的东西 | 第八课规定爱的赠礼：对象只作为爱的标志才有价值，最大的赠礼来自主体自身的欠缺，而非财物的充盈。此处的原文是名词短语 *le don de ce qu’on n’a pas*。 |
 | potlatch | 夸富宴 | 原初赠礼交换的竞争性形式；主体通过献祭超出其所有物的东西，使赠礼获得象征价值。 |
 | métonymie / métaphore | 转喻 / 隐喻 | 第八课以女同性恋病例说明倒错的转喻功能，以朵拉病例说明神经症和症状的隐喻功能；两者不得互换。 |
 | phallus réel / phallus imaginaire / phallus symbolique | 实在阳具 / 想象阳具 / 象征阳具 | 第九课明确区分：恋物不是实在阴茎，而是把女人所没有的象征阳具作为缺席呈现；想象阳具则属于意象与认同层面。 |
 | voile / rideau | 面纱 / 帷幕 | 缺席投射并被意象化的表面；恋物写在面纱上，既宣告对象位于彼岸，也随时面临帷幕掀起、幻觉崩溃。 |
 | Verleugnung | 拒认 | 恋物关系中一面承认女人遭阉割、一面以恋物否认其阳具丧失的机制；保留德文以同 *Verneinung*“否定”和 *Verdrängung*“压抑”区分。 |
 | splitting de l'ego | 自我分裂 | 恋物癖中阉割的承认与拒认并存；不把两项压缩成单一的错误信念。 |
-| Glanz auf der Nase / glance at the nose | 鼻上的光泽 / 看一眼鼻子 | 弗洛伊德恋物病例中的德英跨语双关；说明历史链条可把被遗忘语言中的整句固定到恋物意象上。 |
-| « le fétichisme est une défense contre l'homosexualité » | “恋物癖是抵御同性恋的一种防御” | 第九课以认同女人与认同想象阳具的两极摇摆说明二者间距极窄；不等同于现代性取向身份判断。 |
+| Glanz auf der Nase / glance at the nose | 鼻上的光泽 / 看一眼鼻子 | 弗洛伊德恋物病例中的德英跨语双关；说明历史链条可把被遗忘语言中的整句固定到恋物意象上。第九课法文说 *un petit brillant sur le nez* 和 *regardez le nez*，德语、英语词形见中译括注。 |
+| « Le fétichisme c’est une défense contre l’homosexualité » | “恋物癖是抵御同性恋的一种防御” | 第九课中，拉康以此句转述弗洛伊德的观点，接着讨论认同女人与认同想象阳具这两极之间的摇摆。这里的防御关系不能等同于对现代性取向身份的判断。 |
 | transvestisme / transvestiste | 易装 / 易装者 | 第十课把易装规定为恋物位置的对称项：主体认同于面纱后缺少阳具、同时遮蔽这项缺失的对象。涉及固定临床分类时可依语境译“易装癖”。 |
 | scoptophilie / se donner à voir | 窥视癖 / 让自己呈现给观看 | 不把窥视癖简化为“看／被看”的镜像对偶；反身或中间语态强调主体把某种不同于展示内容的东西交付给观看。 |
 | identification / choix d'objet | 认同 / 对象选择 | 弗洛伊德坚持二者有别：对象位于主体一侧、成为认同支撑，不等同于对象作为被投注和爱恋的选择对象。 |
 | introjection / incorporation / projection | 内摄 / 并入 / 投射 | 第十课反对把内摄与投射想成内外移动的简单对称；“并入”保留口腔隐喻，并可扩展到言语与早期超我的形成。 |
 | Verliebtheit | 爱恋状态 | 弗洛伊德讨论对象占据自我或自我理想位置时的术语；首次或关键处保留德文，不泛化为普通“恋爱”。 |
-| idéal du moi / moi idéal | 自我理想 / 理想自我 | 二者须严格区分；第十课先突出对象、面纱与自我理想之间的关系，后文依具体图式继续校准。 |
+| idéal du moi / moi idéal | 自我理想 / 理想自我 | 二者须严格区分。第十课在面纱、恋物与对象的关系中谈 *idéal du moi*，*moi idéal* 列作辨义参照。两者的明确对举见第二研讨班第十课。 |
 | Versagung | 废止／撤回承诺 | 第十一课强调其不等于简单需要受挫；词义可跨越“承诺”与“违背承诺”，指向象征关系中承诺的撤销。关键处保留德文。 |
 | triade frustration-agression-régression | 挫折—攻击—退行三联式 | 拉康反对把三项当作不证自明的自然因果链；退行须界定为实在对象及把握活动对受挫象征要求的替代。 |
-| anorexie mentale / se nourrir de rien | 神经性厌食 / 以无为食 | 儿童不是只在行动层面说“不”，而是在对象层面用作为象征对象的“无”倒转对母亲全能的依赖。 |
+| anorexie mentale / se nourrir de rien | 神经性厌食 / 以无为食 | 儿童不是只在行动层面说“不”，而是在对象层面用作为象征对象的“无”倒转对母亲全能的依赖。第十一课原文作 *en se nourrissant de rien*，译为“以无为食”。 |
 | phallus comme signifiant | 作为能指的阳具 | 阳具的优先地位不能由生理构造推导；它属于超越个体发展的象征秩序，并在想象辩证法中组织母亲的欲望。 |
 | aphanisis | 消隐（欲望的消失） | 琼斯用以改写阉割情结的希腊语术语；指主体恐惧自身欲望熄灭。第十二课批判其预设过度反思和高度主体化的位置。 |
 | père symbolique / père imaginaire / père réel | 象征父亲 / 想象父亲 / 实在父亲 | 三者不可混同：象征父亲是能指世界不可还原的构造性项；想象父亲承载攻击、认同与理想化；实在父亲以具体介入把法则和阉割带入游戏。 |
 | Penisneid | 阴茎嫉羡 | 作为母亲—儿童关系的恒定参照项时保留德文；不把它同阳具作为能指的功能或单纯器官欠缺混为一谈。 |
 | Verwerfung | 拒斥 | 把象征父亲能指排除在外的机制；同 *Verleugnung*“拒认”、*Verneinung*“否定”、*Verdrängung*“压抑”严格区分。 |
-| Wiwimacher / fait-pipi | 撒尿器 | 小汉斯对自己、母亲、父亲及动物是否拥有阴茎的儿童用语；关键处保留德文，避免过早替换为理论术语“阳具”。 |
+| Wiwimacher / fait-pipi | 撒尿器 | 小汉斯对自己、母亲、父亲及动物是否拥有阴茎的儿童用语；第十三课说明法语 *fait-pipi* 译自德语 *Wiwimacher*。关键处保留德文 *Wiwimacher*，避免过早替换为理论术语“阳具”。 |
 | père mort / père tué | 死去的父亲 / 遭到杀害的父亲 | 《图腾与禁忌》的神话建构把唯一父亲置于历史以前；杀父使父亲作为不可杀死的象征位置得到保存。 |
 | angoisse / phobie | 焦虑 / 恐怖症 | 小汉斯病例中二者依次发生而不可混同：恐怖症对象在焦虑背景上承担组织和替补功能。 |
-| Schutzbau / Vorbau | 防护构筑 / 前筑、门廊 | 第十六课借弗洛伊德的建筑比喻规定恐怖症：它是在危险点前方搭起的防护设施，也把主体限制在界限以内。关键处保留德文。 |
+| Schutzbau / Vorbau | 防护构筑 / 前筑、门廊 | 第十四课借弗洛伊德的建筑比喻规定恐怖症。它是在危险点前方搭起的防护设施，也把主体限制在界限以内。关键处保留德文。 |
 | Durcharbeitung / working through | 修通 | 指分析中沿能指链反复工作的过程；不弱化为一般“想通”或一次性解释。关键处可保留德文或英文。 |
 | fonction du mythe / mythe individuel du névrosé | 神话的功能 / 神经症者的个体神话 | 神话不是对既定情感内容的装饰，而是在起点与终点的双重僵局之间，通过能指置换和中介重新组织所指。 |
 | Krawall | 喧响、骚动 | 小汉斯用语；既涉及马倒下时的踩踏噪声，也可同母亲或安娜的喊叫发生能指联结。关键处保留德文，不预先固定为单一所指。 |

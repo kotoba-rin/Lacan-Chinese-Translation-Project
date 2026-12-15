@@ -54,18 +54,18 @@
 | Lituraterre | 《文字域》（*Lituraterre*） | 拉康的造词，令 *littérature*、*litura*、*litter*、*littoral*、*littéral* 与 *terre* 彼此回响；译名只作指称，正文保留法文。 |
 | littoral | 滨岸 | 指两个绝对异质而无共同尺度的领域之间所形成的边缘；不同于把同质区域分开的普通“边界”。 |
 | littéral | 字面的 / 字面之物 | 《文字域》中与 *littoral* 构成音义链；作名词时译“字面之物”，不机械并入“文学”。 |
-| litura / rature | 涂抹、删改 / 删划 | 指对先在痕迹的抹除及其留下的痕迹；正文依书法、文字或逻辑语境选词。 |
+| litura / rature | 涂抹、删改 / 删划 | 第七课第216段以 *rature*（删划）引出拉丁语 *litura*，现译保留后者原文。指对先在痕迹的抹除及其留下的痕迹；正文依书法、文字或逻辑语境选词。 |
 | ravinement | 冲沟 / 冲蚀 | 《文字域》中既指流水在土地形成的沟槽，也指书写对所指造成的实在痕迹；过程义用“冲蚀”，结果或形态用“冲沟”。 |
 | lituraterrir | *lituraterrir* | 拉康把 *litura*、*terre*、*atterrir* 等压合而成的动词；正文保留造词并由上下文说明。 |
 | on-yomi / kun-yomi | 音读 / 训读 | 第七课讨论日语汉字的两种读法：前者按字的音值读，后者按其所指在日语中的说法读。 |
 | l'achose / a-chose | 非物（*l’achose*） | 把 *la chose*“物”改写为 *l’ + a-chose*，并牵出否定性前缀与对象(a)的位置；首次出现保留法文。 |
 | Dasein / être-là | 此在 / 在此之在 | 哲学术语 *Dasein* 用“此在”；拉康拆解法语 *être-là* 的“在这里”时译“在此之在”。 |
-| épokhē / ἐποχή | 判断悬置（*epokhē*） | 第五课同时按字面说明为“置于括号之中”；首次出现保留希腊文。 |
+| épokhē / ἐποχή | 判断悬置（*epokhē*） | 第五课第13段作 *ἐποχή [épokè]*，现译括注 *epokhē*；*épokhē* 保留为检索异写。本课又按字面说明为“置于括号之中”。 |
 | parole pleine | 充分言说 | 第五课强调它“填满”非物的功能；保留 *pleine / remplit* 的构词回声。 |
 | archi-écriture | 本原书写 | 第五课批评把书写奠基于神话式先在层面的做法；首次出现保留法文。 |
 | représentation de mot / Wortvorstellung | 词表象 | 第五课明确提出“词表象就是书写”；不理解成主体脑内自行观看词语图像。 |
 | illisible | 不可读的 / 不可读之物 | 第六课并非赞成故意写得晦涩，而是追问不可写的性关系如何使书写在结构上成为“不可读”。 |
-| papludun / papludune | 至多一个 / 至多一个女人 | *Pas plus d’un* 的口语压合；第六课把它置于书写和整数序列的起点，阴性变体 *papludune* 在正文继续保留。 |
+| papludun / papludune | 至多一个 / 至多一个女人 | 第六课第168段作 *papludun*，第九课第225段作阴性 *papludune*。两者分别压合 *pas plus d’un*、*pas plus d’une*，阴性形式在本段指女人。 |
 | un en plus / Hun-en-peluce | 多一个 | *Hun-en-peluce* 是对 *un en plus* 的戏仿拼写；正文保留造词，以衔接后文的“至少一个”。 |
 | hommoinzun / hommoinzin | 至少一个男人 | 把 *homme* 与 *au moins un* 压合的造词；既指阳具功能中的“至少一个”例外，也保留“男人”的读音回声。 |
 | multi-unité | 多重一（*multi-unité*） | 第六课援引布劳威尔，把“一个”同可重复、可展开的多重性联结；首次出现保留法文。 |
@@ -74,18 +74,19 @@
 | libre association | 自由联想 | 第四课强调其并非无约束的自由，而受分析话语及分析设置的条件约束。 |
 | demansion | *demansion*（真理的居所之维） | 拉康以 *dimension*、*demeure* 与 *mansion* 的回声造词；正文保留法文，并随句法说明为居所、住处或场所。 |
 | métalangage | 元语言 | “元语言并不存在”；书写可质询语言，但不因此构成一个独立于语言的更高语言。 |
-| lettre | 字母 / 文字 / 信件 | 依语境区分；《被窃的信》中首先是书信，同时保留它与字母、文字的同形关系。 |
+| lettre | 字母 / 文字 / 信件 | 第五课提到《〈被窃的信〉研讨班》。《文集》第一篇用《失窃的信》，两种译名指向同一篇小说。*lettre* 在题中首先指信件，也保留它与“字母、文字”的同形关系。 |
 | lettre en souffrance | 滞留待领的信 | *En souffrance* 是邮政用语，也带有“处于痛苦中”的回声；首次出现保留法文并加译注。 |
 | effet féminisant | 女性化效应 | 第六课指信件的持有和流转对大臣、杜宾所处位置的结构效应；不等同于性格变得“女性化”。 |
-| lapsus calami / lapsus linguae | 笔误 / 口误 | 第五课主张即便口误也以“有待写出”的程序为条件，从而把两者重新关联。 |
-| mi-dire | 半说 | 真理只能被“半说”；不改写为“说一半”。 |
+| lapsus calami / lapsus linguae | 笔误 / 口误 | 第五课第210段说 *il n’y a de lapsus que calami*，又与 *lapsus linguae* 对举。这里主张即便口误也以“有待写出”的程序为条件，从而把两者重新关联。 |
+| mi-dire | 半说 | 本卷用“半说”表明真理只能被说出一半。 |
 | implication | 蕴涵 | 逻辑关系；与一般“牵涉／意味着”依语境区分。 |
-| quantificateur | 量词 | 第八至十课的 $\forall x$ 与 $\exists x$；否定横线落在量词还是函数上必须按原式区分。 |
+| quantificateur | 量词 | 第八课第125段说 *formules dites des quantificateurs*。本条以“量词”指 $\forall x$ 与 $\exists x$；否定横线落在量词还是函数上必须按原式区分。 |
 | universelle / particulière | 全称命题 / 特称命题 | 亚里士多德三段论及现代量化逻辑语境中的命题类型。 |
-| négation forclusive / discordantielle | 拒斥性否定 / 离调性否定 | 前者排除函数的书写，后者把否定置于量词一侧；不把两者都泛化为普通“不”。 |
-| pas-tout | 非全 | 否定的是全称量化，而不是建立一个反向的“全不”；与“女人并不存在”及女性位置相联。 |
+| négation forclusive | 拒斥性否定 | 第八课第168段用表语 *forclusif* 说明否定的一种作用。原句是 *c’est forclusif*，指把函数排除在书写之外。修饰阴性名词 *négation* 时作 *forclusive*，与 *discordantielle* 对举。 |
+| négation discordantielle | 离调性否定 | 第八课以 *discordantielle* 形容另一种否定，否定落在量词一侧。参见 *négation forclusive*。 |
+| pas-tout | 非全 | 本卷从量词一侧说明“非全”，即全称量化不能封闭女性位置。“非全”不推出反向的“全不”。参见“女人并不存在”。 |
 | touthomme | 全男人（*touthomme*） | 把 *tout homme* 压合成能指；正文首次出现保留法文，不把它当作经验上所有男人的集合。 |
-| Sinn / Bedeutung | 意义 / 指称 | 弗雷格术语；第九、十课保留德文，必要时把 *Bedeutung* 的“意谓”回声并列标出。 |
+| Sinn / Bedeutung | 意义 / 指称 | 第九课第62段引 *Die Bedeutung des Phallus*，第十课第108段才并举 *Sinn et Bedeutung*。弗雷格术语，依语境在译注中辨析 *Bedeutung* 的“意谓”义。 |
 | nom propre / name / noun | 专名 / 专名之名 / 语法名词 | *name* 与 *noun* 的区分服务于“名召唤人说话”；不把两者都译成无差别的“名字”。 |
 | modus ponens | 肯定前件式 | 首次出现保留拉丁文并加原注。 |
 | Bejahung | 肯定 | 弗洛伊德术语；第一课强调它只包含属性判断。 |
@@ -101,7 +102,7 @@
 | identité de genre | 性别认同 | 第二课用来讨论说话存在者怎样在男人与女人之间取得位置；不得缩减为染色体组合。 |
 | faire-homme | 做出男人样 | 保留 *faire* 的表演和假象维度；不把它改成静态的男性本质。 |
 | phallus | 阳具 | 作为性享乐的能指及假象结构中的位置；与解剖学的“阴茎”区分。 |
-| fonction phallique | 阳具功能 | 第八至十课以 $\Phi(x)$ 书写；量词和否定位置决定“所有／非全／例外”的逻辑结构。 |
+| fonction phallique | 阳具功能 | 第八课第183段明用 *fonction phallique*。本表以 $\Phi(x)$ 书写；量词和否定位置决定“所有／非全／例外”的逻辑结构。 |
 | instrument phallique | 阳具器具 | 第四课明确同阴茎区分，并将其设为语言的原因而非语言的起源。 |
 | loi sexuelle | 性法则 | 第四课用来标示替代性关系而起作用的法则；不同于可由数学函数写出的关系法则。 |
 | être / avoir | 存在 / 拥有 | 第四课以二者的不相容说明阳具功能与阉割；不改写为可任意选择的两种生活方式。 |
@@ -130,7 +131,8 @@
 | métaphore | 隐喻 | 第三课强调一切指称都以别的东西为中介；不缩减为修辞装饰。 |
 | métonymie | 转喻 | 第三课把它规定为剩余享乐这一滑动对象的承托者。 |
 | langage-objet | 对象语言 | 逻辑学语境中同元语言对举；首次出现保留原注。 |
-| compétence / performance | 语言能力 / 语言运用 | 语言学术语；普通形容词或非术语用法可译“能力／表现”。*Performance* 也被拉康转用来指当场话语所生产的剩余享乐。 |
+| compétence | 语言能力／能力 | 与 *performance* 对举的语言学术语。第三课从 *compétents*“能干”引出 *compétence*“能力”。 |
+| performance | 语言运用／表现 | 与 *compétence*“语言能力”对举。第三课译“表现”，拉康借自己当场谈论隐喻这场“表现”，指出话语所生产的剩余享乐。 |
 | discours du capitaliste | 资本主义话语 | 由主人话语的一处转动产生；与一般“关于资本主义的言论”区分。 |
 | plus-value | 剩余价值 | 马克思术语；同“剩余享乐”保持构词对应。 |
 | sous-développement | 欠发达 | 第三课指资本主义扩张所生产、主体相对于已发展话语所处的状态；不等于返回古老社会。 |
@@ -145,5 +147,5 @@
 | 外文 | 统一中文译名 | 备注 |
 | --- | --- | --- |
 | topique / première topique / seconde topique | 地形学／第一地形学／第二地形学 | 弗洛伊德元心理学的“精神地点”模型：第一地形学区分意识、前意识与无意识，第二地形学区分本我、自我与超我；所说地点不是脑部解剖位置。法语 *topique* 对应德语 *Topik*，英语文献通常把两套模型称作 *first / second topography*，不得同 *topologie*“拓扑学”混译。 |
-| topologie / topologique | 拓扑学／拓扑学的 | 指连续变形下保持的邻接、边界、连通与切割等结构关系；拉康借莫比乌斯带、环面、克莱因瓶、交叉帽及结来处理主体结构。它不同于弗洛伊德 *topique* 的第一／第二地形学，也不只是精神装置的区域示意图；本期第五课另强调书写对拓扑学的支撑，图式约束不由任意口头解释决定。 |
+| topologie / topologique | 拓扑学／拓扑学的 | 第五课第71段谈拓扑学与在书写之物中打洞，*topologique* 为相应形容词。指连续变形下保持的邻接、边界、连通与切割等结构关系；拉康借莫比乌斯带、环面、克莱因瓶、交叉帽及结来处理主体结构。它不同于弗洛伊德 *topique* 的第一／第二地形学，也不只是精神装置的区域示意图；本期第五课另强调书写对拓扑学的支撑，图式约束不由任意口头解释决定。 |
 | topographie | 地形／位置分布、位置描绘 | 普通法语可指具体空间、身体、政治版图或对象位置的描绘；须按上下文译，不因词形相近便自动并入 *topique*“地形学”或 *topologie*“拓扑学”。 |
