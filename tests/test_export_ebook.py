@@ -13,7 +13,7 @@ class EbookBoundaryTest(unittest.TestCase):
     def test_notes_survive_but_explicit_and_legacy_commentary_do_not(self):
         entry = TranslationEntry('s8-01-0001', ['s8-01-0001'],
             '正文[注]。\n\n> [注] 原有注释。\n> 注释的第二行。\n\n'
-            '> <!-- 建言 -->\n> 注：这是显式建言。\n\n> 这是旧式建言。\n\n'
+            '> <!-- 笔记 -->\n> 注：这是显式笔记。\n\n> 这是旧式笔记。\n\n'
             '[[notes/reading|阅读笔记]]')
         kept = ebook.kept_chunks(entry)
         self.assertEqual(kept, [('normal', '正文[注]。'),
@@ -24,7 +24,7 @@ class EbookBoundaryTest(unittest.TestCase):
         self.assertEqual(ebook.kept_chunks(entry), [('normal', entry.content)])
 
     def test_changed_quote_override_requires_review(self):
-        entry = TranslationEntry('s8-27-0007', ['s8-27-0007'], '> <!-- 建言 -->\n> 新的建言。')
+        entry = TranslationEntry('s8-27-0007', ['s8-27-0007'], '> <!-- 笔记 -->\n> 新的笔记。')
         with self.assertRaises(ValueError):
             ebook.kept_chunks(entry)
 

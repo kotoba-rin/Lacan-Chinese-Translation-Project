@@ -570,7 +570,7 @@ max_segment_id: 159
 
 ![[texts/s14-la-logique-du-fantasme/original/assets/image74.png|258]]
 
-> <!-- 建言 -->
+> <!-- 笔记 -->
 > 中间白色的 𝐴 问「主体在性行动中面对什么欠缺？」；右边绿色的 𝐴 问「主体的真理从哪里显露出来？」
 
 <!-- id: s14-14-0119 -->

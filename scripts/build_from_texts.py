@@ -50,7 +50,7 @@ BUILD_DIR = ROOT / "build"
 ID_RE = re.compile(r"<!--\s*id:\s*([^>\s]+)\s*-->")
 IDS_RE = re.compile(r"<!--\s*ids:\s*([^>]+?)\s*-->")
 HTML_COMMENT_RE = re.compile(r"<!--.*?-->", re.DOTALL)
-COMMENTARY_MARKER_RE = re.compile(r"<!--\s*建言\s*-->")
+COMMENTARY_MARKER_RE = re.compile(r"<!--\s*笔记\s*-->")
 LESSON_FILE_RE = re.compile(r"^(?:Leçon|Lecon|lesson)-(\d+)\.md$", re.IGNORECASE)
 CANONICAL_LESSON_PREFIX = "Leçon"
 NOTE_HEADING_RE = re.compile(r"^##\s+Notes\s*$", re.MULTILINE)
@@ -1573,7 +1573,7 @@ def render_controls() -> list[str]:
         '    <div class="lacan-toggle-group" aria-label="显示选项">',
         '      <label><input type="checkbox" data-lacan-toggle="original" checked> 原文</label>',
         '      <label><input type="checkbox" data-lacan-toggle="notes" checked> 注释</label>',
-        '      <label><input type="checkbox" data-lacan-toggle="commentary" checked> 建言</label>',
+        '      <label><input type="checkbox" data-lacan-toggle="commentary" checked> 笔记</label>',
         "    </div>",
         '    <form class="lacan-tool-search" role="search">',
         '      <input class="lacan-tool-search-input" type="search" placeholder="搜索标题、知识卡或段落 ID" aria-label="搜索标题、知识卡或段落 ID">',
