@@ -61,13 +61,18 @@ class DuplicateIdValidationTest(unittest.TestCase):
 
 
 class TranslationCommentaryBuildTest(unittest.TestCase):
+    def test_annotation_and_commentary_controls_have_distinct_labels(self):
+        controls = "\n".join(build_from_texts.render_controls())
+        self.assertIn('data-lacan-toggle="notes" checked> 注释</label>', controls)
+        self.assertIn('data-lacan-toggle="commentary" checked> 笔记</label>', controls)
+
     def test_source_quotation_stays_in_body_with_notes_and_legacy_commentary(self):
         entry = build_from_texts.TranslationEntry(
             anchor_id="s8-01-0001",
             paragraph_ids=["s8-01-0001"],
             content='正文。\n\n<div class="text-quotation">\n\n“引文。”\n\n</div>\n\n'
             '> [注1] 原文注释。\n\n> 我想到的个人笔记。\n\n'
-            '> <!-- 建言 -->\n> 明确标记的建言。',
+            '> <!-- 笔记 -->\n> 明确标记的笔记。',
         )
         rendered = build_from_texts.render_translation_entry(entry)
         self.assertIn('class="text-quotation"', rendered.body)
@@ -75,7 +80,7 @@ class TranslationCommentaryBuildTest(unittest.TestCase):
         self.assertNotIn('“引文。”', rendered.commentary)
         self.assertIn('[注1] 原文注释。', rendered.notes)
         self.assertIn('我想到的个人笔记。', rendered.commentary)
-        self.assertIn('明确标记的建言。', rendered.commentary)
+        self.assertIn('明确标记的笔记。', rendered.commentary)
 
     def test_variant_note_labels_and_source_anchor_remain_notes(self):
         for text in ('> [译注1] 译注。', '> 〔原文注4〕原注。', '> 〔出版说明〕说明。',
@@ -95,8 +100,8 @@ class TranslationCommentaryBuildTest(unittest.TestCase):
                         "",
                         "译文正文。",
                         "",
-                        "> <!-- 建言 -->",
-                        "> 注：这一段明确标记为建言。",
+                        "> <!-- 笔记 -->",
+                        "> 注：这一段明确标记为笔记。",
                     ]
                 )
                 + "\n",
@@ -106,8 +111,8 @@ class TranslationCommentaryBuildTest(unittest.TestCase):
             entry = build_from_texts.parse_translation(translation)[0]
             rendered = build_from_texts.render_translation_entry(entry)
 
-            self.assertIn("注：这一段明确标记为建言。", rendered.commentary)
-            self.assertNotIn("注：这一段明确标记为建言。", rendered.notes)
+            self.assertIn("注：这一段明确标记为笔记。", rendered.commentary)
+            self.assertNotIn("注：这一段明确标记为笔记。", rendered.notes)
 
 
 class SiteAssetsBuildTest(unittest.TestCase):
@@ -452,8 +457,8 @@ class KnowledgeBaseBuildTest(unittest.TestCase):
                             "",
                             "第一段译文。",
                             "",
-                            "> <!-- 建言 -->",
-                            "> 第一段建言。",
+                            "> <!-- 笔记 -->",
+                            "> 第一段笔记。",
                             "",
                             "<!-- id: s8-01-0002 -->",
                             "",

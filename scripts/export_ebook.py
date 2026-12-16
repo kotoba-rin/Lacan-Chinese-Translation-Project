@@ -238,7 +238,7 @@ def rewrite_links(chapters, seminar, audit):
                     path = seminar.name + '/' + source.lesson_filename(chapter['number'])
                 anchor.set('href', public_url(path + ('#' + parsed.fragment if parsed.fragment else '')))
         rendered = etree.tostring(root, encoding='unicode')
-        if '[[' in rendered or '<!-- 建言' in rendered or 'class="commentary' in rendered:
+        if '[[' in rendered or '<!-- 笔记' in rendered or 'class="commentary' in rendered:
             raise ValueError(f'Unconverted source markup in lesson {chapter["number"]}')
     audit['knowledge_links'] = sum(len(r['cards']) for r in audit['entries'])
     audit['unique_knowledge_cards'] = len({h for r in audit['entries'] for h in r['cards']})
@@ -254,7 +254,7 @@ def cover(title, date):
 def imprint(date):
     return f'''<section class="imprint"><h1>版本说明</h1>
 <p>本册收录第八期研讨班《移情》（Le transfert，1960—1961）共27课的现有中文译文，依据拉康中文开放翻译计划本地源文件整理。版本日期：{date}。</p>
-<p>保留译文正文、正文图示和段下注释；移除建言、独立阅读笔记及其入口。相关知识卡链接保留在对应段落下，联网后可打开在线卡片。电子书正文、图示与公式可离线阅读。</p>
+<p>保留译文正文、正文图示和段下注释。移除段后笔记、独立阅读笔记及其入口。相关知识卡链接保留在对应段落下，联网后可打开在线卡片。电子书正文、图示与公式可离线阅读。</p>
 <p>译文覆盖已完成，学术校订仍在进行。本册为版本快照；后续修订以项目在线版为准。</p>
 <p>作者：Jacques Lacan（雅克·拉康）<br/>中文译文及编辑：拉康中文开放翻译计划贡献者<br/>
 在线阅读：<a href="https://kotoba-rin.com/seminars/">KotobaRin 言林</a><br/>
