@@ -58,7 +58,7 @@ Ceci parce que *tout étalon de mesure* que vous rencontrez au départ, *y empor
 
 <!-- id: s14-16-0014 -->
 
-### C’est ce que nous avons pointé d’abord dans notre en­seignement, en dénonçant - sans le nommer encore de son terme, tel que nous l’avons épinglé comme l’*imaginaire -* les trom­peries du narcissisme, quand nous avons établi la fonction du *stade du miroir.*
+C’est ce que nous avons pointé d’abord dans notre en­seignement, en dénonçant - sans le nommer encore de son terme, tel que nous l’avons épinglé comme l’*imaginaire -* les trom­peries du narcissisme, quand nous avons établi la fonction du *stade du miroir.*
 
 <!-- id: s14-16-0015 -->
 
@@ -82,7 +82,7 @@ L’important c’est qu’il soit démontré dans *cette œuvre critique* \[*Le
 
 <!-- id: s14-16-0020 -->
 
-### La contribution du marxisme à la science - ce n’est certes pas moi qui ai fait ce travail - c’est de révéler ce « *latent *» comme nécessaire au départ - au départ-même j’entends - de l’économie politique.
+La contribution du marxisme à la science - ce n’est certes pas moi qui ai fait ce travail - c’est de révéler ce « latent » comme nécessaire au départ - au départ-même j’entends - de l’économie politique.
 
 <!-- id: s14-16-0021 -->
 
@@ -694,14 +694,7 @@ C’est sur ce point, en quel­que sorte marginal et humoristiquement épinglé,
 
 ## Notes
 
-[^66]:
-    ###  Épicure (341-270 avant JC) : [*Lettre à Ménécée*](http://pedagogie.ac-toulouse.fr/philosophie/textes/epicuremenecee.htm) : « *Pense d'abord que le dieu est un être immortel et bienheureux, comme l'indique la notion commune de divinité, et ne lui attribue*
-
-    ###  *jamais aucun caractère opposé à son immortalité et à sa béatitude. Crois au contraire à tout ce qui peut lui conserver cette béatitude et cette immortalité. Les dieux existent, nous en avons*
-
-    ###  *une connaissance évidente. Mais leur nature n'est pas ce qu'un vain peuple pense.* » Cf. aussi Voltaire : *Œdipe*, IV, 1 : « *Nos prêtres ne sont pas ce qu'un vain peuple pense : notre* 
-
-    ###  *crédulité fait toute leur science.* » 
+[^66]: Épicure (341-270 avant JC) : Lettre à Ménécée : « Pense d'abord que le dieu est un être immortel et bienheureux, comme l'indique la notion commune de divinité, et ne lui attribue jamais aucun caractère opposé à son immortalité et à sa béatitude. Crois au contraire à tout ce qui peut lui conserver cette béatitude et cette immortalité. Les dieux existent, nous en avons une connaissance évidente. Mais leur nature n'est pas ce qu'un vain peuple pense. » Cf. aussi Voltaire : Œdipe, IV, 1 : « Nos prêtres ne sont pas ce qu'un vain peuple pense : notre crédulité fait toute leur science. »
 
 
 [^67]: Silere : ne rien dire, être en silence. *Muta silet virgo. Tacere*, se taire lorsqu'on devrait parler. « *Sileteque et tacete atque animum aduortite* », <span class="smallcaps">Plaute </span>: Pœnulus, prologue.
