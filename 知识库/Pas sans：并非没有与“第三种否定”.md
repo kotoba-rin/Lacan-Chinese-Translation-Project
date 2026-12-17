@@ -28,7 +28,7 @@ $$
 
 若写成 $P\land\neg\neg Q$，就等于断言“他这次出门了，而且带着伞”。原句只给出一条规则。已知他确实出门，才可据此推出他带着伞；他拿着伞站在门厅里，却未必出门。于是 $Q$ 是 $P$ 的必要条件，可以逆否为 $\neg Q\Rightarrow\neg P$，不能倒过来断言 $Q\Rightarrow P$。
 
-**为什么是 B 包含 A？** 把考察范围内的所有情形记作 $\Omega$，每个点 $x$ 代表一种情形。令 $\mathcal A=\lbrace x\in\Omega\mid P(x)\rbrace$，$\mathcal B=\lbrace x\in\Omega\mid Q(x)\rbrace$。从一次判断过渡到“每次都如此”，须排除整个论域中的反例：
+**为什么是 B 包含 A？** 把考察范围内的所有情形记作 $\Omega$，每个点 $x$ 代表一种情形。令 $A=\lbrace x\in\Omega\mid P(x)\rbrace$，$B=\lbrace x\in\Omega\mid Q(x)\rbrace$。从一次判断过渡到“每次都如此”，须排除整个论域中的反例：
 
 $$
 \neg\exists x\in\Omega\,\bigl(P(x)\land\neg Q(x)\bigr)
@@ -36,8 +36,8 @@ $$
 $$
 
 $$
-\mathcal A\setminus\mathcal B=\mathcal A\cap\mathcal B^{c}=\varnothing
-\iff \mathcal A\subseteq\mathcal B.
+A \setminus B = A \cap B^{c} = \varnothing
+\iff A \subseteq B.
 $$
 
 从“出门”的圆里任取一点，它都落在“带伞”的圆内，所以带伞的情形包含所有出门的情形。要求为空的是 A 圆在 B 圆外的那一块。交集非空只说明至少有一次带伞出门；即使一次也没出过门，“出门必带伞”仍没有反例。
