@@ -643,7 +643,7 @@ max_segment_id: 172
 
 <!-- id: s14-16-0109 -->
 
-![[texts/s14-la-logique-du-fantasme/original/assets/image85.jpeg|189]]  
+![[texts/s14-la-logique-du-fantasme/original/assets/image85.jpeg|189]][注]
 
 
 > [注] 图板书中译：
