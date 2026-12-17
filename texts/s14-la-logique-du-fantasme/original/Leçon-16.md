@@ -706,7 +706,4 @@ C’est sur ce point, en quel­que sorte marginal et humoristiquement épinglé,
 [^69]: Jan Lukasiewicz : *Du principe de contradiction chez Aristote*, éd. Éclat, 2000.
 
 
-[^70]:
-    ##  William Kneale, Martha Kneale : « *The development of logic* », Oxford, Clarendon press, 1986 (1962). Cf. aussi Claude Imbert : « *Pour une histoire de la logique.* 
-
-    ##  *Un héritage platonicien* » Paris, Puf, 1999.
+[^70]: William Kneale, Martha Kneale : « *The development of logic* », Oxford, Clarendon press, 1986 (1962). Cf. aussi Claude Imbert : « *Pour une histoire de la logique. Un héritage platonicien* » Paris, Puf, 1999.

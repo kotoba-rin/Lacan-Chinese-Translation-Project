@@ -356,34 +356,21 @@ max_segment_id: 172
 很清楚，精神分析经验中的一切都反对这种说法：这项行动没有任何东西不在见证，它只能建立一套把第三项计算在内的话语；刚才我已经通过阳具和部分对象的在场充分预告这个第三项。现在，我们必须以一种方式表述它的功能，从而证明这项功能在这项行动中发挥怎样的作用。
 
 <!-- id: s14-16-0061 -->
+<!-- ids: s14-16-0061 s14-16-0062 s14-16-0063 s14-16-0064 s14-16-0065 s14-16-0066 s14-16-0067 s14-16-0068 -->
 
-这种功能始终滑动、始终替代，几乎等同于某种杂耍；它无论如何都不允许我们在行动——我指性行动——中把男人和女人设定为两种彼此对立的永恒本质。
-
-<!-- id: s14-16-0062 -->
+这种功能始终滑动、始终替代，几乎等同于某种杂耍；它无论如何都不允许我们在行动中——我是指性行动——把男人和女人设定为两种彼此对立的永恒本质。
 
 不过，我会抹去自己刚才所谓“大秘密”——即*不存在性行动*——的说法，理由恰恰是：
 
-<!-- id: s14-16-0063 -->
-
 - 它并不是什么大秘密！
-
-<!-- id: s14-16-0064 -->
 
 - 它显而易见！
 
-<!-- id: s14-16-0065 -->
-
 - 无意识不停地放声高喊它；
-
-<!-- id: s14-16-0066 -->
 
 - 正因为如此，*精神分析家*才会说：
 
-<!-- id: s14-16-0067 -->
-
 “*当无意识说出这件事时，我们赶快堵住它的嘴；因为如果随它一起重复，就再也不会有人来找我们了！*”［笑声］
-
-<!-- id: s14-16-0068 -->
 
 如果不存在性行动，精神分析还有什么用？
 
@@ -393,7 +380,19 @@ max_segment_id: 172
 
 <!-- id: s14-16-0070 -->
 
-你们还记得那个神父布道的故事吧？他讲的是罪。讲了什么？*他反对罪*……［笑声］
+你们还记得那个神父布道的故事吧？他讲的是罪。讲了什么？*他反对罪*……［笑声］[注]
+
+> [注] 美国总统卡尔文·柯立芝（Calvin Coolidge）有多寡言？1931 年 2 月 13 日，比利时法语周刊《Pourquoi Pas ?》以[《总统不爱说话》](https://donum.uliege.be/expo/pourquoipas/pdf/P1178C_1931-02-13.pdf#page=23)为题，刊过这个笑话的一个版本。一个星期天，柯立芝听完一位著名牧师的布道回到家，妻子问他：
+>
+> “怎么样，这位牧师口才好吗？”——“好。”
+>
+> “他讲的是什么？”——“罪。”
+>
+> “那他是怎么说的呢？”——“他反对。”（*Il était contre !*）
+>
+> 柯立芝夫人再也没问出别的来。
+>
+> “他反对”是听道的人对整篇布道的概括。拉康没有提柯立芝，他讲的版本里，布道的是堂区神父（*curé*）。下一句轮到无意识布道，评语就从“他反对”变成了“它并不赞成”（*il est pas pour*）。
 
 <!-- id: s14-16-0071 -->
 
@@ -423,7 +422,15 @@ max_segment_id: 172
 
 如果你们按照亚里士多德用 οὐσία［*ousia*，实体］指称的意义理解*实体*；人们总忘记，它的明确特性恰恰在于，绝不能把它归属于任何主体——这里的主体取 ὑποκείμενον［*hypokeimenon*，承载者］之义……这个*小对象(a)*充当模数，使我们能够质问由它支撑的东西；它无需在二项中寻找自身补集，也无需寻找自己为了构成二而*欠缺*的东西，尽管这当然很令人向往。[注]
 
-> [注] 项目底本把希腊文误排成 ὑποχείμενον，正文据通行拼写校为 ὑποκείμενον。这里的“主体”还是亚里士多德范畴论意义上的 *hypokeimenon*：置于下方、承载谓词而自身不作为谓词归属于别物的基底；它不能同拉康所谓由能指代表的主体直接等同。
+> [注] 项目底本把希腊文误排成 ὑποχείμενον，正文据通行拼写校为 ὑποκείμενον。这里的“主体”取亚里士多德《范畴篇》中 *hypokeimenon* 的意思，字面是“躺在下面的东西”。拉丁文用 *subiectum*（也写作 *subjectum*）译它，保留了“置于下方”这层意思。[《利特雷词典》](https://www.littre.org/definition/sujet.2)在法语 *sujet* 条下列举了两种旧拼法：14 世纪奥雷姆（Nicole Oresme）写作 *subjet*，16 世纪蒙田写作 *subject*。奥雷姆说一种习性有其 *subjet*，指的就是这种习性所依附的承载者。
+>
+> 一匹马也能是“主体”吗？我说“这匹马是白的”，说话的是我，白的却是马。就这个判断而言，“这匹马”是逻辑上的主词；就白色而言，这匹马是承载这一性质的基底。法语在这两种意义上都用 *sujet*。  
+> 我们今天熟悉的另一种用法，尤其见于[康德以来的哲学](https://www.dictionnaire-academie.fr/article/A9S3349)：*sujet* 是认识者，与被认识的对象（*objet*）相对。按这一层意思，认识这匹马的我才是主体。
+>
+> 拉康说“绝不能把它归属于任何主体”，这里的“它”指实体。严格说来，[亚里士多德《范畴篇》第五章](https://www.gutenberg.org/files/2412/2412-h/2412-h.htm)（2a11—19）这样规定的是**第一实体**。譬如“马”可以述说于这匹马，也可以述说于那匹马；而“这匹马”这个个体本身，却不能再像“马”那样充当别的东西的谓词。这里的“归属”说的是述谓，不是谁拥有谁。
+>
+> 那么问题来了， *如果说主体是承载者，那么，主体本身又由什么来支撑？*  
+> 之后拉康点明小对象(a)所支撑的正是主体本身，小对象(a)在某种意义上是“主体的实体”，**而不是把它当作一个现成主体所具有的属性** 。
 
 <!-- id: s14-16-0078 -->
 
@@ -434,34 +441,43 @@ max_segment_id: 172
 这是非常简单的计算，我已经在黑板上写过许多次，请你们亲自重新找到它……会写成 $a$ 的平方：$1-a=a^2$。[注]
 
 > [注] 拉康这里称作“黄金数”的小 $a$ 是黄金比例的小根 $a=(\sqrt5-1)/2\approx0.618$，不是通常记作 $\varphi=(1+\sqrt5)/2\approx1.618$ 的大根。正因为取的是前者，才同时有 $1-a=a^2$ 与 $1+a=1/a$；后文 $(1+a)(1-a)=a$ 也依赖这项约定。
+>
+> 第十四课第 142 段的图示：
+>
+> ![[texts/s14-la-logique-du-fantasme/original/assets/image78.jpeg|480]]
 
 <!-- id: s14-16-0080 -->
 
 我在这里重提它，只是为了在自己即将引入的东西之门槛处，放上我必须首先从我们这门科学的出发处向你们表述的要点；正如刚才所说，它必然却又悖论式地把我们引向这处性纽结。使我们目前加以*质问*的那项行动，恰恰在那里躲开并逃离我们。
 
 <!-- id: s14-16-0081 -->
+<!-- ids: s14-16-0081 s14-16-0082 s14-16-0083 -->
 
 这个小 $(a)$ 的联结在于：
 
-<!-- id: s14-16-0082 -->
-
 - 正如你们在这里看见的，它首先*再现*、*darstellt*［呈现］、支撑并把主体本身呈现在场；
+- 同一个小 $(a)$ 还会在交换中出现；我们马上会给出交换公式。它可以充当我们在治疗辩证法中以“部分对象”之名触及的对象……因此，这涉及小 $(a)$ 功能的两个面向，同那项处在*阉割*原则位置的指标、那种*对象形式*之间的关系。  
 
-<!-- id: s14-16-0083 -->
-
-- 同一个小 $(a)$ 还会在交换中出现；我们马上会给出交换公式。它可以充当我们在治疗辩证法中以“部分对象”之名触及的对象……因此，这涉及小 $(a)$ 功能的两个面向，同那项处在*阉割*原则位置的指标、那种*对象形式*之间的关系。
+> 对象a的功能的两个面向 
+> 1. 支撑着主体自身存在。 ——> 回应主体存在的问题
+> 2. 从主体身上分离出去、进入交换 ——> 回应主体与大他者关系的问题
 
 <!-- id: s14-16-0084 -->
 
 我今天不会结束这个循环，因此先用两条公式引入它；这两条公式回应我们*先验地*提出的一类问题：必须赋予这个*小对象(a)*怎样的值……
 
 <!-- id: s14-16-0085 -->
+<!-- ids: s14-16-0085 s14-16-0086 -->
 
-如果它确实在那里，必须在*性二项*中代表差异……才能产生我们今天问题悬置于其间的两种结果？
+如果它（小a）在这里的作用确实是标示*性二项结构*中的差异……才能得出那两种结果呢？我们今天的问题就悬在这两种结果之间。
 
-<!-- id: s14-16-0086 -->
+我们只能沿着我正带你们走的这条路来探讨这个问题，因为这是一条逻辑的道路——我是说，逻辑学的道路。只要懂得循迹回溯，就会发现，逻辑学本身从一开始就在探究的，正是*二项*及其种种悬而未决之处。  
 
-这个问题只能通过我引导你们采取的道路来处理，因为它是一条逻辑道路——我的意思是逻辑学的道路。只要知道怎样追踪源头，就会看见逻辑学本身从一开始制作的就是*二项*及其悬置。
+> 对象a 支撑着主体自身的存在。
+> 对象a 从主体那里分离出来，进入与大他者的交换。
+> 那么关于性行动的问题就有一种矛盾：当主体把自身存在所依赖的某种东西投入与另一方的交换时，它是否能够在双方的结合中被彻底消解？
+> 要使「二」得以成立，就必须引入第三项；然而，正因为这个第三项必须始终得到维持，「二」便永远无法成为一个仅仅由两个主体构成的、自足的二。
+> 这里直接参考拉康的性化公式其实就行
 
 <!-- id: s14-16-0087 -->
 
@@ -487,15 +503,11 @@ max_segment_id: 172
 - 至于*二值原理*，也就是一件事必须为真或者为假，这又是第三件事！
 
 <!-- id: s14-16-0093 -->
+<!-- ids: s14-16-0093 s14-16-0094 s14-16-0095 -->
 
 我认为：
 
-<!-- id: s14-16-0094 -->
-
 - 指出这些区别反而照亮了亚里士多德；
-
-<!-- id: s14-16-0095 -->
-
 - 至于指出亚里士多德*肯定从未想过*这些小花样，则同问题毫无关系！
 
 <!-- id: s14-16-0096 -->
@@ -503,20 +515,20 @@ max_segment_id: 172
 因为正是这些区别赋予我现在重新出发之处以意义：也就是这件粗陋的*反对项*事务。
 
 <!-- id: s14-16-0097 -->
+<!-- ids: s14-16-0097 s14-16-0098 s14-16-0099 s14-16-0100 -->
 
 首先，对我们而言……
 
-<!-- id: s14-16-0098 -->
-
 我的意思是，不是指亚里士多德那里的东西，而是指我以往教学已经标出的东西……我们会用“*并非没有*”来指称它。以后会用到。别担心！请允许我稍稍*引导*你们……
-
-<!-- id: s14-16-0099 -->
 
 *反对项*引起整个逻辑问题：特称命题是否蕴含存在？这历来让人极为震惊。在亚里士多德那里，它无可争议地蕴含存在；他的逻辑甚至正是以此维系。
 
-<!-- id: s14-16-0100 -->
-
 奇怪的是，*全称命题*并不蕴含存在！
+
+> 一种逻辑关系的成立，是否意味着处于这种关系中的东西必然存在？
+> 拉康下面说：所有半人马都有六条肢体。 
+> 这是一个全称命题。 但半人马是否存在？
+> 性化公式的推演
 
 <!-- id: s14-16-0101 -->
 
@@ -530,19 +542,95 @@ max_segment_id: 172
 
 但如果我依照亚里士多德说：“*有些半人马失去了一条肢体。*”那么，对亚里士多德来说，它便蕴含半人马存在。[注]
 
-> [注] 这组例子用的是现代量词语义下的“空真”：当论域里没有半人马时，“所有半人马都有六肢”形式上仍为真；“有些半人马……”则含存在量词，承诺至少有一个半人马。拉康把后一项存在承诺归到亚里士多德名下，是在借传统逻辑与现代谓词逻辑的接缝推进自己的论证，并非在主张神话动物真实存在。
+> [注] 当论域里没有半人马时，“所有半人马都有六肢”形式上仍为真；
+> 而“有些半人马……”则含存在量词，承诺至少存在一个半人马。  
+> 再翻译一下也就是：**存在至少一个** 半人马 失去了一条肢体。
 
 <!-- id: s14-16-0104 -->
 
 我正在尝试重建一套在半人马这边不那么跛脚的逻辑。［笑声］不过，我们目前并不关心这一点。只说“*不存在没有雌性的雄性*”；这属于*实在*秩序，至少如今同*逻辑*毫无关系。*随后还有矛盾项*，它意味着：如果某物是雄性，那么它就不是*非雄性*。
 
+> 拉康这里回到 **性** ，也就是 两项之间的关系。
+
 <!-- id: s14-16-0105 -->
 
-［拉康在黑板上写下“如果是雄性，那么是非雄性”，随后划去“非雄性”中的“非”］
+［拉康在黑板上写下“如果是雄性，那么是非雄性”，随后划去“非雄性”中的“非”(n)］
 
 <!-- id: s14-16-0106 -->
 
 ![[texts/s14-la-logique-du-fantasme/original/assets/image84.png]]
+
+> **一、把“雄性”否定两次，能得到“雌性”吗？**
+>
+> 拉康写下 *Si mâle alors non mâle*，再用斜杠划过 *non* 的第一个 *n*。对照 [[texts/s14-la-logique-du-fantasme/translation/Leçon-16.md#s14-16-0104|s14-16-104]] 的口述 *ça n’est pas non-mâle*，这道斜杠可读作外层的“不是”：如果它是雄性，它就不是“非雄性”。
+>
+> 令 $M$ 表示“它是雄性”。在经典逻辑中，$M\Rightarrow\neg\neg M$ 化为 $M\Rightarrow M$。**说的始终是同一个“它”。** 单凭这两次否定，既不能把“非雄性”等同于“雌性”，也推不出另一个主体的存在。
+>
+> [[texts/s14-la-logique-du-fantasme/translation/Leçon-16.md#s14-16-0109|s14-16-109]] 的板书把两种问法并列：右边是“一个**或**另一个”——它是雄性还是非雄性？左边是“一个**与**另一个”——能有雄性而没有雌性吗？
+>
+> **二、*pas sans*（并非没有）否定什么？**
+>
+> [[texts/s14-la-logique-du-fantasme/translation/Leçon-04.md#s14-04-0142|s14-04-142]] 中的 *ceci ne va pas sans…* 可以从里往外读。就**同一情形**而言，令 $P$ 表示“有 A”，$Q$ 表示“有 B”。*A sans B* 是“有 A，**同时**没有 B”；*pas* 否定的是整个括号：
+>
+> $$\underbrace{\neg} _ {\text{并非}}\left(\underbrace{P} _ {\text{存在 A}} \underbrace{\land} _ {\text{同时}} \underbrace{\neg Q} _ {\text{没有 B}}\right)$$
+>
+> 若写成 $P\land\neg\neg Q$，就断言 A、B 都有了。这里要用德·摩根律展开外层否定：
+>
+> $$\neg(P\land\neg Q)\equiv\neg P\lor\neg\neg Q\equiv\neg P\lor Q\equiv(P\Rightarrow Q)$$
+>
+> 例如，*Il ne sort pas sans son parapluie.*（他出门必带伞。）这句话没说他今天出过门。知道他出门了，才能推出他带了伞；他拿着伞，却未必出门。**B 是 A 的必要条件**：没有 B 就没有 A（$\neg Q\Rightarrow\neg P$）。
+>
+> **必要条件不等于原因。** 蜡烛燃烧离不开氧气，可它一直在空气里，为什么偏偏此刻点着？拉康在 [[texts/s14-la-logique-du-fantasme/translation/Leçon-04.md#s14-04-0144|s14-04-144]] 说，原因出现的位置与方式，在“并非没有”的悬置周围隐约显现。
+>
+> **三、为什么是 B 包含 A？**
+>
+> 在论域 $\Omega$ 中，每个点 $x$ 代表一种情形。$\mathscr{A}$ 是所有“他出门”的情形，$\mathscr{B}$ 是所有“他带伞”的情形。点击下图的三个标题，看看哪一块必须为空。
+>
+> <div class="s14p106" role="group" aria-label="并非没有：分三步看集合包含" style="display:flex;align-items:flex-start;justify-content:space-between;container-type:inline-size;max-width:510px;width:100%;margin:1em auto;letter-spacing:normal">
+> <details name="s14-16-0106-pas-sans" open style="margin:0;padding:0;border:none;position:relative;flex:none;min-width:0;width:45%;font-size:min(3.85cqw,16px);overflow:visible">
+> <summary style="display:block;box-sizing:border-box;line-height:2.45em;height:2.45em;font-weight:600;border-radius:.5em;white-space:nowrap;text-align:center;margin:0;padding:0;list-style:none;cursor:pointer;box-shadow:inset 0 0 0 1px color-mix(in srgb,currentColor 22%,transparent)">① 存在 A，同时没有 B</summary>
+> <span aria-hidden="true" style="display:block;box-sizing:border-box;line-height:2.45em;height:2.45em;font-weight:600;border-radius:.5em;white-space:nowrap;text-align:center;position:absolute;inset:0 0 auto;background:#855be6;color:white;pointer-events:none;user-select:none">① 存在 A，同时没有 B</span>
+> <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 360 250" role="img" aria-label="两个圆相交，红点 x 在 A 内、B 外，表示有 A 而没有 B 的情形。" style="display:block;width:100cqw;height:auto;max-width:none;margin:0.75em 0 0 0" fill="currentColor" text-anchor="middle">
+> <rect x="2" y="5" width="356" height="208" rx="7" fill="none" stroke="currentColor" stroke-opacity=".20"/><text x="22" y="31" font-size="20" font-style="italic" font-family="Georgia,serif" font-weight="600">Ω</text>
+> <path d="M180 50 A76 76 0 1 0 180 170 A76 76 0 0 1 180 50 Z" fill="#f05252" fill-opacity=".24"/>
+> <circle cx="133.35" cy="110" r="76" stroke="#f05252" stroke-width="1.7" fill="#f05252" fill-opacity="0"/><circle cx="226.65" cy="110" r="76" stroke="#2684ed" stroke-width="1.7" fill="#2684ed" fill-opacity=".08"/>
+> <text x="114" y="65" font-size="21" font-style="italic" font-family="Georgia,serif" font-weight="600">A</text><text x="246" y="65" font-size="21" font-style="italic" font-family="Georgia,serif" font-weight="600">B</text>
+> <circle cx="102" cy="100" r="4.1" fill="#f05252"/><text x="116" y="103" font-size="17" font-style="italic" font-family="Georgia,serif" font-weight="600">x</text><text x="106" y="129" font-size="13">有 A</text><text x="106" y="148" font-size="13">没有 B</text>
+> <text x="180" y="107" font-size="12">有 A</text><text x="180" y="126" font-size="12">有 B</text><text x="255" y="115" font-size="13">只有 B</text>
+> <text x="180" y="240" font-size="20" font-family="Georgia,serif">A ∩ Bᶜ</text>
+> </svg></details>
+> <details name="s14-16-0106-pas-sans" style="margin:0;padding:0;border:none;position:relative;flex:none;min-width:0;width:26%;font-size:min(3.85cqw,16px);overflow:visible">
+> <summary style="display:block;box-sizing:border-box;line-height:2.45em;height:2.45em;font-weight:600;border-radius:.5em;white-space:nowrap;text-align:center;margin:0;padding:0;list-style:none;cursor:pointer;box-shadow:inset 0 0 0 1px color-mix(in srgb,currentColor 22%,transparent)">② 并非如此</summary>
+> <span aria-hidden="true" style="display:block;box-sizing:border-box;line-height:2.45em;height:2.45em;font-weight:600;border-radius:.5em;white-space:nowrap;text-align:center;position:absolute;inset:0 0 auto;background:#855be6;color:white;pointer-events:none;user-select:none">② 并非如此</span>
+> <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 360 250" role="img" aria-label="划去 A 内、B 外的整片月牙，表示不存在这样的情形。" style="display:block;width:100cqw;height:auto;max-width:none;margin:0.75em 0 0 -46.5cqw" fill="currentColor" text-anchor="middle">
+> <rect x="2" y="5" width="356" height="208" rx="7" fill="none" stroke="currentColor" stroke-opacity=".20"/><text x="22" y="31" font-size="20" font-style="italic" font-family="Georgia,serif" font-weight="600">Ω</text>
+> <path d="M180 50 A76 76 0 1 0 180 170 A76 76 0 0 1 180 50 Z" fill="#f05252" fill-opacity=".08"/>
+> <circle cx="133.35" cy="110" r="76" stroke="#f05252" stroke-width="1.7" fill="#f05252" fill-opacity="0"/><circle cx="226.65" cy="110" r="76" stroke="#2684ed" stroke-width="1.7" fill="#2684ed" fill-opacity=".08"/>
+> <text x="114" y="65" font-size="21" font-style="italic" font-family="Georgia,serif" font-weight="600">A</text><text x="246" y="65" font-size="21" font-style="italic" font-family="Georgia,serif" font-weight="600">B</text>
+> <path d="M90 88L122 120 M122 88L90 120" stroke="#f05252" stroke-width="3.2" stroke-linecap="round"/><text x="106" y="144" font-size="12">此区为空</text>
+> <text x="180" y="107" font-size="12">有 A</text><text x="180" y="126" font-size="12">有 B</text><text x="255" y="115" font-size="13">只有 B</text>
+> <text x="180" y="240" font-size="20" font-family="Georgia,serif">A ∩ Bᶜ = ∅</text>
+> </svg></details>
+> <details name="s14-16-0106-pas-sans" style="margin:0;padding:0;border:none;position:relative;flex:none;min-width:0;width:26%;font-size:min(3.85cqw,16px);overflow:visible">
+> <summary style="display:block;box-sizing:border-box;line-height:2.45em;height:2.45em;font-weight:600;border-radius:.5em;white-space:nowrap;text-align:center;margin:0;padding:0;list-style:none;cursor:pointer;box-shadow:inset 0 0 0 1px color-mix(in srgb,currentColor 22%,transparent)">③ B 包含 A</summary>
+> <span aria-hidden="true" style="display:block;box-sizing:border-box;line-height:2.45em;height:2.45em;font-weight:600;border-radius:.5em;white-space:nowrap;text-align:center;position:absolute;inset:0 0 auto;background:#855be6;color:white;pointer-events:none;user-select:none">③ B 包含 A</span>
+> <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 360 250" role="img" aria-label="A 完全落在 B 中，A 的每个点也都在 B 内。" style="display:block;width:100cqw;height:auto;max-width:none;margin:0.75em 0 0 -74cqw" fill="currentColor" text-anchor="middle">
+> <rect x="2" y="5" width="356" height="208" rx="7" fill="none" stroke="currentColor" stroke-opacity=".20"/><text x="22" y="31" font-size="20" font-style="italic" font-family="Georgia,serif" font-weight="600">Ω</text>
+> <circle cx="180" cy="109" r="92" stroke="#2684ed" stroke-width="1.7" fill="#2684ed" fill-opacity=".08"/><circle cx="146" cy="116" r="50" stroke="#f05252" stroke-width="1.7" fill="#f05252" fill-opacity=".10"/><text x="144" y="94" font-size="21" font-style="italic" font-family="Georgia,serif" font-weight="600">A</text><text x="219" y="54" font-size="21" font-style="italic" font-family="Georgia,serif" font-weight="600">B</text>
+> <circle cx="141" cy="114" r="3.6" fill="currentColor"/><text x="154" y="117" font-size="16" font-style="italic" font-family="Georgia,serif" font-weight="600">x</text><text x="146" y="142" font-size="12">有 A 也有 B</text><text x="230" y="113" font-size="12">只有 B</text>
+> <text x="180" y="240" font-size="20" font-family="Georgia,serif">A ⊆ B</text>
+> </svg></details>
+> </div>
+>
+> 只要有一次出门没带伞，红色月牙里就有一个点。**“每次出门都带伞”要求整个月牙为空**，于是 A 圆里的每个点也都在 B 圆里：
+>
+> $$\neg\exists x\in\Omega\thinspace(x\in\mathscr{A}\land x\mathrel{\unicode[STIX Two Math,serif]{x2209}}\mathscr{B})$$
+>
+> $$\require{enclose} \enclose{circle}{\Space{0pt}{2.47em}{1.78em} \hspace{0.3em} \enclose{circle}{\Space{0pt}{1.03em}{0.33em} \hspace{0.3em} A \hspace{0.3em}} \quad B \hspace{0.3em}}\qquad \mathscr{A}\subseteq\mathscr{B}$$
+>
+> 交集非空只说明“至少有一次带伞出门”。即使他从未出门，“出门必带伞”也没有反例。
+>
+> 回到 [[texts/s14-la-logique-du-fantasme/translation/Leçon-16.md#s14-16-0104|s14-16-104]]，拉康把 *Il n’y a pas de mâle sans femelle* 归于实在的秩序。上图只说明这句话的条件结构：**不存在有雄性却没有雌性的情形。** 圆里的点代表情形，不代表个体。由此既推不出“每个雄性都是雌性”，也推不出“每个雄性都有一个与之配对的雌性”。
 
 <!-- id: s14-16-0107 -->
 
@@ -552,9 +640,15 @@ max_segment_id: 172
 
 让我们尝试——不，不必假装尝试我们已经引入的东西，作出徒劳表情——也就是反对项的逻辑地位。这里的“*一个<u>与</u>另一个*”，同那里的“*一个<u>或</u>另一个*”相对立。
 
+
 <!-- id: s14-16-0109 -->
 
-![[texts/s14-la-logique-du-fantasme/original/assets/image85.jpeg|189]]
+![[texts/s14-la-logique-du-fantasme/original/assets/image85.jpeg|189]]  
+
+
+> [注] 图板书中译：
+>
+> $$\require{cancel}\boxed{\begin{array}{c|c}\vphantom{\dfrac{1}{1}}\underline{\text{并非}}\quad\underline{\text{没有}} & \text{如果是雄性，那么是}\cancel{\text{非}}\text{雄性} \cr \vphantom{\dfrac{1}{1}}\text{一个与另一个} & \text{一个或另一个}\end{array}}$$
 
 <!-- id: s14-16-0110 -->
 
