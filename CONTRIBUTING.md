@@ -253,13 +253,45 @@ segments:
 
 ## mdBook 公式规则
 
-`book.toml` 已启用 `mathjax-support = true`。为兼容 mdBook 内置 MathJax 支持，Markdown 源码中的 LaTeX 公式按以下方式书写：
+### 按源文件选择分隔符
 
-- 行内公式使用 `\\(...\\)`。
-- 块级公式使用 `\\[...\\]`。
-- 公式中的反斜线需要按 Markdown/MathJax 规则保留；非公式文本不要误写成公式块，例如舞台提示或校订提示应保持普通文本。
-- 不使用 `$...$` 或 `$$...$$` 作为本项目的默认公式分隔符。
-- 这条规则只适用于源码中已经是文本形式的 LaTeX；原 Word 中的公式图片仍按图片处理。
+**课文原文、译文（含段后注释和笔记）、独立阅读笔记和知识卡正文**沿用 Obsidian 写法。[构建脚本](./scripts/build_from_texts.py) 中的 `convert_obsidian_latex_math()` 只转换公式分隔符，不校验 LaTeX 命令。下表按各阶段的实际反斜线数书写。
+
+| 类型 | 协作源文件 | `build/` 中的 mdBook 输入 | HTML 中交给 MathJax 的文本 |
+| --- | --- | --- | --- |
+| 行内 | `$S_1$` | `\\(S_1\\)` | `\(S_1\)` |
+| 独立成行 | `$$\frac{S_1}{S_2}$$` | `\\[\frac{S_1}{S_2}\\]` | `\[\frac{S_1}{S_2}\]` |
+
+**首页 `texts/index.md` 和分卷术语表 `texts/<seminar>/glossary.md`** 跳过公式转换，直接采用表中“mdBook 输入”一列的写法。其他文件已有的 `\\(...\\)`、`\\[...\\]` 可以保留。只改源文件，不手改 `build/` 或 `book/`。
+
+[mdBook 官方文档](https://rust-lang.github.io/mdBook/format/mathjax.html) 使用双反斜线，因为 Markdown 会去掉 `\(...\)` 和 `\[...\]` 中的单反斜线。未经转换的 `$...$` 不会触发行内公式排版。[MathJax 默认设置](https://docs.mathjax.org/en/v2.7/options/preprocessors/tex2jax.html) 能识别完整保留到 HTML 的 `$$...$$`，但 mdBook 不保证这种写法。
+
+### 多行公式与转义
+
+行内公式要在同一行内配对，内容非空。块级公式可写成一行，也可让首尾的 `$$` 各占一行，公式内不留空行。段后引用带有 `>` 前缀，脚本不会把 `> $$` 识别为多行块的边界，宜写成 `> $$\neg(P\land\neg Q)$$`。
+
+```markdown
+$$
+\begin{aligned}
+a &= b+c \\\\
+d &= e+f
+\end{aligned}
+$$
+```
+
+- `\frac`、`\neg` 等命令只写一个反斜线。`aligned`、`cases`、`pmatrix` 等环境中，TeX 换行符 `\\` 在 Markdown 里写成 `\\\\`。`array` 和 `aligned` 也可用 `\cr` 换行。
+- Markdown 会先处理标点转义。要显示花括号可写 `\lbrace x \rbrace`，要留窄空格可写 `\thinspace`。直接写 `\,` 会留下逗号。
+- 多个下标若被解析成斜体，可在 `_` 两侧加空格，如 `\underbrace{P} _ {\text{有 A}} \land \underbrace{Q} _ {\text{有 B}}`。
+- 普通文本中的美元符号写 `\$`。展示源码用行内反引号或围栏代码块，其中的公式不会排版。舞台提示和校订提示保留普通文本，原 Word 中已有的公式图片保留图片引用。
+
+### 支持范围与验证
+
+[CI](./.github/workflows/mdbook.yml) 使用 mdBook 0.5.2。[book.toml](./book.toml) 在 `[output.html]` 下启用 `mathjax-support = true`，浏览器从 CDN 加载 MathJax 2.7.1（含 AMS）。它只支持部分 TeX/LaTeX 数学语法，可用命令见 [MathJax 2.7 命令表](https://docs.mathjax.org/en/v2.7/tex.html#supported-latex-commands)，留意表中标注的扩展。不要写 LaTeX 文档导言或依赖 `\usepackage`。
+
+- 常用写法有 `$a^2$`、`$\sqrt{5}$`、`$\not S\mathbin{\lozenge}a$` 和 `$\neg P\lor Q$`。按底本保留符号区别，不把斜杠和上横线互换。
+- [主题](./theme/head.hbs) 已加载 `cancel.js`，可直接写 `$\cancel{S}$`。画圆圈可用 `$\require{enclose}\enclose{circle}{A}$`。当前版本不识别小写 `\rule`，需要撑高时可用 `\vphantom{\frac{1}{2}}`。
+
+按[本地预览步骤](#生成发布展示层)重新生成页面，再在浏览器检查对应段落。构建成功只说明 HTML 已生成。若公式仍显示源码，先核对上表的两个转换步骤，检查公式中间是否插入了 `<em>` 等标签，再确认 MathJax 和扩展加载成功。遇到红色命令名，核对命令大小写和所需扩展。
 
 ## PR 协作
 
