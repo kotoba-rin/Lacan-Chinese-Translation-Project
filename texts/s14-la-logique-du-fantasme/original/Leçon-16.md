@@ -490,15 +490,15 @@ C’est très facile, *il suffit d’égaler* ce qui est écrit ici :
 
 <!-- id: s14-16-0122 -->
 
-### *b à racine de moins un, b =* ![](assets/image87.wmf)= *i*, c’est-à-dire à une fonction numérique qu’on ap­pelle *nombre imaginaire* et qui intervient maintenant dans tous les calculs, de la façon la plus courante, pour fonder ce qu’on appelle - extension des nombres réels - les *nombres com­plexes.*
+*b à racine de moins un, b =* <img src="assets/image87.jpg" width="30" style="display:inline-block;vertical-align:middle;margin:0" alt="√−1" />= *i*, c’est-à-dire à une fonction numérique qu’on ap­pelle *nombre imaginaire* et qui intervient maintenant dans tous les calculs, de la façon la plus courante, pour fonder ce qu’on appelle - extension des nombres réels - les *nombres com­plexes.*
 
 <!-- id: s14-16-0123 -->
 
-### *a* - s’il s’agit de le spécifier de deux façons opposées, avec *plus* quelque chose, et avec *moins* quelque chose, et qu’il en résulte 2 - il suffit de l’égaler à 1.
+*a* - s’il s’agit de le spécifier de deux façons opposées, avec *plus* quelque chose, et avec *moins* quelque chose, et qu’il en résulte 2 - il suffit de l’égaler à 1.
 
 <!-- id: s14-16-0124 -->
 
-C’est ainsi que, d’habitude, on écrit, d’une façon abrégée, d’ailleurs beau­coup plus commode, cette fonction dite imaginaire du ![](assets/image87.wmf).
+C’est ainsi que, d’habitude, on écrit, d’une façon abrégée, d’ailleurs beau­coup plus commode, cette fonction dite imaginaire du <img src="assets/image87.jpg" width="30" style="display:inline-block;vertical-align:middle;margin:0" alt="√−1" />.
 
 <!-- id: s14-16-0125 -->
 

@@ -1,0 +1,28 @@
+% Compile with Tectonic, then convert the PDF with pdftocairo -svg.
+\documentclass[tikz,border=0pt]{standalone}
+\definecolor{paper}{HTML}{FAF9F5}
+\definecolor{ink}{HTML}{162F43}
+\definecolor{regionteal}{HTML}{86D2C8}
+\begin{document}
+\begin{tikzpicture}[x=1cm,y=1cm,text=ink,line width=1.05pt,draw=ink]
+  \fill[paper] (-2.02,-1.98) rectangle (11.62,1.48);
+  % Shading: 0 for A union B, 1 for A minus B.
+  \foreach \offset/\difference in {0/0,4.8/1,9.6/1}{
+    \begin{scope}[shift={(\offset,0)}]
+      \fill[fill=regionteal] (-.62,0) circle (1.12);
+      \ifnum\difference=0
+        \fill[fill=regionteal] (.62,0) circle (1.12);
+        \node[font=\Large] at (0,-1.55) {$A\cup B$};
+      \else
+        \fill[paper] (.62,0) circle (1.12);
+        \node[font=\Large] at (0,-1.55) {$A\setminus B$};
+      \fi
+      \draw (-.62,0) circle (1.12) (.62,0) circle (1.12);
+      \node[font=\LARGE] at (-1.06,0) {$A$};
+      \node[font=\LARGE] at ( 1.06,0) {$B$};
+    \end{scope}
+  }
+  \node[font=\Huge] at (2.4,0) {$\cap$};
+  \node[font=\Huge] at (7.2,0) {$=$};
+\end{tikzpicture}
+\end{document}
