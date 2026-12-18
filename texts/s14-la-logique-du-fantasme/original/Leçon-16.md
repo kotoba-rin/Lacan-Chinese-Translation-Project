@@ -606,7 +606,7 @@ Mais c’est pour accentuer simplement ceci, d’où je vou­drais partir, c’e
 
 <!-- id: s14-16-0151 -->
 
-### Supposez l’homme réduit à ce qu’il faut bien dire - on ne l’a jamais encore réduit institutionnellement - à la fonction qu’a l’étalon dans les animaux domestiques. Autre­ment dit servons-nous de *l’anglais* où comme vous le savez, on dit *a she-goat* pour dire *une chèvre*, ce qui veut dire *un elle-bouc.*
+Supposez l’homme réduit à ce qu’il faut bien dire - on ne l’a jamais encore réduit institutionnellement - à la fonction qu’a l’étalon dans les animaux domestiques. Autre­ment dit servons-nous de *l’anglais* où comme vous le savez, on dit *a she-goat* pour dire *une chèvre*, ce qui veut dire *un elle-bouc.*
 
 <!-- id: s14-16-0152 -->
 
