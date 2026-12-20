@@ -52,7 +52,7 @@
 | connaissance | 认识／认知 | 依语境处理，不并入 *savoir*。 |
 | vérité | 真理 | 同知识区分；本卷把真理、欲望、主体分裂及虚构结构相连。 |
 | sujet supposé savoir | 被假定知道的主体 | 转移与分析开端的结构支点；不表示分析家事实上掌握该知识。 |
-| l’Autre sait, seulement il n’est pas un sujet | 大他者知道，只不过它不是主体 | 第二十三课第73段在 *l’Autre* 与 *sait* 之间插入“因为它是无意识的场所”，词头略去插语。否定落在“主体”而非“知道”上。 |
+| l’Autre sait, seulement il n’est pas un sujet | 大他者知道，只不过它不是主体 | 第二十三课第73段中，*l’Autre* 与 *sait* 之间的插语 *comme c’est évident puisque c’est la place de l’inconscient* 译为“这显而易见，因为它是无意识的场所”。词头略去插语。否定落在“主体”而非“知道”上。 |
 | ça se sait | 那里知道着／它被知道着 | 保留中性、非人格结构；不擅自补出一个知道者。 |
 | inconscient | 无意识 | 一种主体所不知道的知识；本卷明确把这一点称作范式而非单一概念。 |
 | énoncé | 陈述 | 指说出的内容及其结构。 |
@@ -102,7 +102,8 @@
 | --- | --- | --- |
 | névrose / névrosé | 神经症／神经症者 | 神经症者质询知识之真理，并把被假定知道的主体放入自身结构。 |
 | hystérie / hystérique | 癔症／癔症者 | 不固定为生理女性；其模型参照“那个女人”，并以未满足欲望维持质询。 |
-| névrose obsessionnelle / obsessionnel | 强迫性神经症／强迫症者 | 第十九课第135段与癔症并举，现译“强迫性神经症”，亦简称“强迫症”。*névrose obsessionnelle* 为病名。*obsessionnel* 指处于强迫症位置的主体，其模型参照主人，试图逃避享乐。这个位置不限于生理男性。 |
+| névrose obsessionnelle | 强迫性神经症 | 病名，亦简称“强迫症”。第十九课第135段将强迫性神经症与癔症并列。 |
+| obsessionnel | 强迫症者 | 作名词时，*l’obsessionnel* 指处于强迫症位置的主体。第二十一课第78段说强迫症者“拒绝把自己当作主人”。同课第94段的 *rituel obsessionnel* 译为“强迫仪式”，其中 *obsessionnel* 作形容词。第二十三课第207段说“强迫症者想要逃避的正是享乐”。第二十四课第96段指出，强迫症者以主人为模型，并不一定是男人。 |
 | phobie | 恐惧症 | 在倒错与神经症之间发挥结构中介作用；“纸老虎”不只是经验恐惧对象。 |
 | perversion / pervers | 性倒错／性倒错者 | 结构语境优先“性倒错”；普通形容或上下文明确时可简称“倒错”。 |
 | symptôme | 症状 | 揭露同被排除享乐的关系；神经症者本人也可成为这场质询的症状。 |
@@ -135,7 +136,8 @@
 | incidence | 作用／介入／影响 | 依 *incidence de / dans / sur* 的关系处理；只有光学或几何语境才译“入射”。 |
 | méconnaître / méconnaissance | 未认识到／忽视／误认 | 依语境区分单纯未察觉、主动忽视与以错误形态认识，不机械固定为“误认”。 |
 | gratuit / champ du gratuit | 任意的、无所凭依的／无所凭依的场域 | 形式运算与赌局语境指缺少预先根据，不是经济意义的“无偿”。 |
-| positif / positivation | 实际的、实定的、正的／实定化 | 第九课第34段中 *positif* 指数值为正，现译“正值”。依语境表示实际存在或取得确定位置，不机械译成带褒义的“积极”；数学、实证主义等语境另按本义处理。 |
+| positif | 实际的、实定的、正的 | 第九课第34段中 *positif* 指数值为正，现译“正值”。依语境表示实际存在或取得确定位置，不机械译成带褒义的“积极”；数学、实证主义等语境另按本义处理。 |
+| positivation | 实定化 | 第二十课第124段中，*cette positivation de la jouissance érotique* 译为“爱欲享乐这种实定化”。同段又说，主体作为对大他者欲望的依赖，也相应地得到实定化（*la positivation du sujet*）。 |
 | Vorstellungsrepräsentanz | 表象之代表 | 保留“表象”与“代表”的双层关系；不简化为“心理表象”。 |
 | das Ding / Sache | 物／事物 | *das Ding* 译“物”，*Sache* 依语境译“事物”；二者在弗洛伊德文本中不得混同。 |
 | extime | 外密 | 由“内密”与“外部”构成的拉康式术语，首次出现保留法文。 |
