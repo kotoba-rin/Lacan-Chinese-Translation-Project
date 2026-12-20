@@ -528,7 +528,8 @@ max_segment_id: 172
 > 一种逻辑关系的成立，是否意味着处于这种关系中的东西必然存在？
 > 拉康下面说：所有半人马都有六条肢体。 
 > 这是一个全称命题。 但半人马是否存在？
-> 性化公式的推演
+> 有些半人马失去了一条肢体。
+> 这是一个特称命题。
 
 <!-- id: s14-16-0101 -->
 
@@ -560,7 +561,7 @@ max_segment_id: 172
 
 ![[texts/s14-la-logique-du-fantasme/original/assets/image84.png]]
 
-> **一、把“雄性”否定两次，能得到“雌性”吗？**
+> **一、“雄性”与“非雄性”是两个独立的项吗？**
 >
 > 拉康写下 *Si mâle alors non mâle*，再用斜杠划过 *non* 的第一个 *n*。对照 [[texts/s14-la-logique-du-fantasme/translation/Leçon-16.md#s14-16-0104|s14-16-104]] 的口述 *ça n’est pas non-mâle*，这道斜杠可读作外层的“不是”：如果它是雄性，它就不是“非雄性”。
 >
