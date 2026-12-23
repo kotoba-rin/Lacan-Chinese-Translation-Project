@@ -1,9 +1,9 @@
 {
-  "removed_blocks": 492,
+  "removed_blocks": 499,
   "scanned_files": 1756,
   "schema_version": 1,
   "source_branch": "main",
-  "source_revision": "5241d00b0b8f924abc0f02fdb4dc0ed3d994ad8a",
+  "source_revision": "0f43323feefe89a7eb04702ad9ee146b3007d5a8",
   "transform": "remove-commentary-v1",
-  "transformed_files": 41
+  "transformed_files": 42
 }
