@@ -604,6 +604,19 @@ max_segment_id: 156
 
 > [注] *pas sans* 字面是“不无／并非没有”。它把 $p\Rightarrow q$ 的逆向必要条件读成“$p$ 并非没有 $q$”，却不声称 $q$ 是 $p$ 的充分原因；因此下文正从这种悬而未决的联结中引出“原因”的位置。
 
+> <!-- 笔记 -->
+> **“并非没有”（*pas sans*）否定的是什么？**
+>
+> 就同一情形而言，令 $p$ 表示“有 A”，$q$ 表示“有 B”。先读 *A sans B*：“有 A，同时没有 B”。再加上 *pas*，否定的是**整个括号**：
+>
+> $$\underbrace{\neg} _ {\text{并非}}\left(\underbrace{p} _ {\text{有 A}} \underbrace{\land} _ {\text{同时}} \underbrace{\neg q} _ {\text{没有 B}}\right)$$
+>
+> 如果只否定“没有 B”，就成了 $p\land\neg\neg q$，断言 A、B 都有。用德·摩根律展开括号外的否定，得到的却是蕴含：
+>
+> $$\neg(p\land\neg q)\equiv\neg p\lor\neg\neg q\equiv\neg p\lor q\equiv(p\Rightarrow q)$$
+>
+> “并非没有”排除的，正是 [[texts/s14-la-logique-du-fantasme/translation/Leçon-04.md#s14-04-0092|s14-04-92]] 里唯一能使蕴含为假的情形：前件真，后件假。
+
 <!-- id: s14-04-0141 -->
 
 因为这里确实存在某种悖论：无论取什么命题 $p$ 与 $q$，只要把它们连在一起，就可以构成一项蕴含。比如说：“*如果某某夫人的头发是黄色的，那么等边三角形[注]的高就具有某种比例。*”
@@ -614,6 +627,61 @@ max_segment_id: 156
 
 这种用法无疑有些悖谬。不过，反转位置所蕴含的是：若要从第二个命题回溯第一个命题，该条件就变成必要条件；正是从“*并非没有*”这一侧发生回溯——这件事并非没有另一件事。
 
+> <!-- 笔记 -->
+> **怎样从第二个命题“回溯”到第一个？**
+>
+> 把 *ceci ne va pas sans…* 换成一句日常用语：*Il ne sort pas sans son parapluie.*（他出门必带伞。）令 $p$ 表示“他出门”，$q$ 表示“他带伞”。这句话没说他今天出过门，只说他若出门，就一定带伞（$p\Rightarrow q$）。
+>
+> 从第二个命题往回推，不能说“他带了伞，所以他出门了”。能说的是：**他若没带伞，就没出门。** 这就是 [[texts/s14-la-logique-du-fantasme/translation/Leçon-04.md#s14-04-0124|s14-04-124]] 的“若非 $q$，则非 $p$”（$\neg q\Rightarrow\neg p$）。带伞是出门的必要条件。
+>
+> **为什么是 B 包含 A？**
+>
+> 在论域 $\Omega$ 中，每个点 $x$ 代表一种情形。把所有“他出门”的情形圈成 $\mathscr{A}$，把所有“他带伞”的情形圈成 $\mathscr{B}$。依次点击三个标题，看看哪一块必须为空。
+>
+> <div class="s14l04p142" role="group" aria-label="并非没有：分三步看集合包含" style="display:flex;align-items:flex-start;justify-content:space-between;container-type:inline-size;max-width:510px;width:100%;margin:1em auto;letter-spacing:normal">
+> <details name="s14-04-0142-pas-sans" open style="margin:0;padding:0;border:none;position:relative;flex:none;min-width:0;width:45%;font-size:min(3.85cqw,16px);overflow:visible">
+> <summary style="display:block;box-sizing:border-box;line-height:2.45em;height:2.45em;font-weight:600;border-radius:.5em;white-space:nowrap;text-align:center;margin:0;padding:0;list-style:none;cursor:pointer;box-shadow:inset 0 0 0 1px color-mix(in srgb,currentColor 22%,transparent)">① 存在 A，同时没有 B</summary>
+> <span aria-hidden="true" style="display:block;box-sizing:border-box;line-height:2.45em;height:2.45em;font-weight:600;border-radius:.5em;white-space:nowrap;text-align:center;position:absolute;inset:0 0 auto;background:#855be6;color:white;pointer-events:none;user-select:none">① 存在 A，同时没有 B</span>
+> <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 360 250" role="img" aria-label="两个圆相交，红点 x 在 A 内、B 外，表示有 A 而没有 B 的情形。" style="display:block;width:100cqw;height:auto;max-width:none;margin:0.75em 0 0 0" fill="currentColor" text-anchor="middle">
+> <rect x="2" y="5" width="356" height="208" rx="7" fill="none" stroke="currentColor" stroke-opacity=".20"/><text x="22" y="31" font-size="20" font-style="italic" font-family="Georgia,serif" font-weight="600">Ω</text>
+> <path d="M180 50 A76 76 0 1 0 180 170 A76 76 0 0 1 180 50 Z" fill="#f05252" fill-opacity=".24"/>
+> <circle cx="133.35" cy="110" r="76" stroke="#f05252" stroke-width="1.7" fill="#f05252" fill-opacity="0"/><circle cx="226.65" cy="110" r="76" stroke="#2684ed" stroke-width="1.7" fill="#2684ed" fill-opacity=".08"/>
+> <text x="114" y="65" font-size="21" font-style="italic" font-family="Georgia,serif" font-weight="600">A</text><text x="246" y="65" font-size="21" font-style="italic" font-family="Georgia,serif" font-weight="600">B</text>
+> <circle cx="102" cy="100" r="4.1" fill="#f05252"/><text x="116" y="103" font-size="17" font-style="italic" font-family="Georgia,serif" font-weight="600">x</text><text x="106" y="129" font-size="13">有 A</text><text x="106" y="148" font-size="13">没有 B</text>
+> <text x="180" y="107" font-size="12">有 A</text><text x="180" y="126" font-size="12">有 B</text><text x="255" y="115" font-size="13">只有 B</text>
+> <text x="180" y="240" font-size="20" font-family="Georgia,serif">A ∩ Bᶜ</text>
+> </svg></details>
+> <details name="s14-04-0142-pas-sans" style="margin:0;padding:0;border:none;position:relative;flex:none;min-width:0;width:26%;font-size:min(3.85cqw,16px);overflow:visible">
+> <summary style="display:block;box-sizing:border-box;line-height:2.45em;height:2.45em;font-weight:600;border-radius:.5em;white-space:nowrap;text-align:center;margin:0;padding:0;list-style:none;cursor:pointer;box-shadow:inset 0 0 0 1px color-mix(in srgb,currentColor 22%,transparent)">② 并非如此</summary>
+> <span aria-hidden="true" style="display:block;box-sizing:border-box;line-height:2.45em;height:2.45em;font-weight:600;border-radius:.5em;white-space:nowrap;text-align:center;position:absolute;inset:0 0 auto;background:#855be6;color:white;pointer-events:none;user-select:none">② 并非如此</span>
+> <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 360 250" role="img" aria-label="划去 A 内、B 外的整片月牙，表示不存在这样的情形。" style="display:block;width:100cqw;height:auto;max-width:none;margin:0.75em 0 0 -46.5cqw" fill="currentColor" text-anchor="middle">
+> <rect x="2" y="5" width="356" height="208" rx="7" fill="none" stroke="currentColor" stroke-opacity=".20"/><text x="22" y="31" font-size="20" font-style="italic" font-family="Georgia,serif" font-weight="600">Ω</text>
+> <path d="M180 50 A76 76 0 1 0 180 170 A76 76 0 0 1 180 50 Z" fill="#f05252" fill-opacity=".08"/>
+> <circle cx="133.35" cy="110" r="76" stroke="#f05252" stroke-width="1.7" fill="#f05252" fill-opacity="0"/><circle cx="226.65" cy="110" r="76" stroke="#2684ed" stroke-width="1.7" fill="#2684ed" fill-opacity=".08"/>
+> <text x="114" y="65" font-size="21" font-style="italic" font-family="Georgia,serif" font-weight="600">A</text><text x="246" y="65" font-size="21" font-style="italic" font-family="Georgia,serif" font-weight="600">B</text>
+> <path d="M90 88L122 120 M122 88L90 120" stroke="#f05252" stroke-width="3.2" stroke-linecap="round"/><text x="106" y="144" font-size="12">此区为空</text>
+> <text x="180" y="107" font-size="12">有 A</text><text x="180" y="126" font-size="12">有 B</text><text x="255" y="115" font-size="13">只有 B</text>
+> <text x="180" y="240" font-size="20" font-family="Georgia,serif">A ∩ Bᶜ = ∅</text>
+> </svg></details>
+> <details name="s14-04-0142-pas-sans" style="margin:0;padding:0;border:none;position:relative;flex:none;min-width:0;width:26%;font-size:min(3.85cqw,16px);overflow:visible">
+> <summary style="display:block;box-sizing:border-box;line-height:2.45em;height:2.45em;font-weight:600;border-radius:.5em;white-space:nowrap;text-align:center;margin:0;padding:0;list-style:none;cursor:pointer;box-shadow:inset 0 0 0 1px color-mix(in srgb,currentColor 22%,transparent)">③ B 包含 A</summary>
+> <span aria-hidden="true" style="display:block;box-sizing:border-box;line-height:2.45em;height:2.45em;font-weight:600;border-radius:.5em;white-space:nowrap;text-align:center;position:absolute;inset:0 0 auto;background:#855be6;color:white;pointer-events:none;user-select:none">③ B 包含 A</span>
+> <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 360 250" role="img" aria-label="A 完全落在 B 中，A 的每个点也都在 B 内。" style="display:block;width:100cqw;height:auto;max-width:none;margin:0.75em 0 0 -74cqw" fill="currentColor" text-anchor="middle">
+> <rect x="2" y="5" width="356" height="208" rx="7" fill="none" stroke="currentColor" stroke-opacity=".20"/><text x="22" y="31" font-size="20" font-style="italic" font-family="Georgia,serif" font-weight="600">Ω</text>
+> <circle cx="180" cy="109" r="92" stroke="#2684ed" stroke-width="1.7" fill="#2684ed" fill-opacity=".08"/><circle cx="146" cy="116" r="50" stroke="#f05252" stroke-width="1.7" fill="#f05252" fill-opacity=".10"/><text x="144" y="94" font-size="21" font-style="italic" font-family="Georgia,serif" font-weight="600">A</text><text x="219" y="54" font-size="21" font-style="italic" font-family="Georgia,serif" font-weight="600">B</text>
+> <circle cx="141" cy="114" r="3.6" fill="currentColor"/><text x="154" y="117" font-size="16" font-style="italic" font-family="Georgia,serif" font-weight="600">x</text><text x="146" y="142" font-size="12">有 A 也有 B</text><text x="230" y="113" font-size="12">只有 B</text>
+> <text x="180" y="240" font-size="20" font-family="Georgia,serif">A ⊆ B</text>
+> </svg></details>
+> </div>
+>
+> 只要有一次出门没带伞，红色月牙里就有一个点。**“每次出门都带伞”要求整个月牙为空**，于是 A 圆里的每个点也都在 B 圆里：
+>
+> $$\neg\exists x\in\Omega\thinspace(x\in\mathscr{A}\land x\mathrel{\unicode[STIX Two Math,serif]{x2209}}\mathscr{B})$$
+>
+> $$\require{enclose} \enclose{circle}{\Space{0pt}{2.47em}{1.78em} \hspace{0.3em} \enclose{circle}{\Space{0pt}{1.03em}{0.33em} \hspace{0.3em} A \hspace{0.3em}} \quad B \hspace{0.3em}}\qquad \mathscr{A}\subseteq\mathscr{B}$$
+>
+> 交集非空只说明“至少有一次带伞出门”。即使他从未出门，“出门必带伞”也没有反例。
+
 <!-- id: s14-04-0143 -->
 
 某某夫人的头发可以是黄色的；对我们来说，这同等边三角形必定具有某项性质并无必要联结。然而，她的头发是黄色还是不是黄色，终究都并非没有那件无论如何都为真的事情。
@@ -621,6 +689,13 @@ max_segment_id: 156
 <!-- id: s14-04-0144 -->
 
 所谓原因的出现位置与方式，同时在这个“*并非没有*”的悬置周围隐约显现出来。
+
+> <!-- 笔记 -->
+> **必要条件不等于原因。**
+>
+> 蜡烛燃烧离不开氧气。可它一直放在空气里，为什么偏偏此刻点着了？
+>
+> [[texts/s14-la-logique-du-fantasme/translation/Leçon-04.md#s14-04-0091|s14-04-91]] 说“蕴含并不意味着原因”。这里的“悬置”可以这样读：知道缺了什么就烧不起来，仍然没有回答它为什么会在这一刻烧起来。
 
 <!-- id: s14-04-0145 -->
 

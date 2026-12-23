@@ -502,9 +502,61 @@ max_segment_id: 172
 <!-- id: s14-16-0090 -->
 <!-- ids: s14-16-0090 s14-16-0091 s14-16-0092 -->
 
-- *同一律*就是 A 是 A。你们知道，A 是否就是 A 并不清楚。幸好亚里士多德没有这样说，但有人指出这一点终究是有意义的！
+- *同一律*说的就是“A 是 A”。（Le *principe d’identité*, c’est qu’A est A.）你们知道，“A 是 A”可并不是那么显而易见的。（Vous savez que ce n’est pas clair que A soit A.）幸好亚里士多德没有这样说，但有人指出这一点终究是有意义的！
 - 第二，一件事能否同时、在同一时刻既是 A 又是非 A，又完全是另一回事！
 - 至于*二值原理*，也就是一件事必须为真或者为假，这又是第三件事！
+
+> <!-- 笔记 -->
+> **一、这里说的是哪三条？**
+>
+> 通常并列的三条是**同一律、不矛盾律、排中律**。但看[[texts/s14-la-logique-du-fantasme/translation/Leçon-16.md#s14-16-0089|上一段]]，拉康借卢卡西维茨的区分，第三条讲的是**二值原理**。排中律要到[[texts/s14-la-logique-du-fantasme/translation/Leçon-16.md#s14-16-0107|第 107 段]]才点名。先拿五个数来试一试。
+>
+> 令全集 $U=\lbrace -2,-1,0,1,2\rbrace$。把其中的正数圈起来，得到 $A=\lbrace 1,2\rbrace$。用 $P(x)$ 表示“$x$ 是正数”。注意：**圆里放的是数，能判断真假的是关于数的那句话。**
+>
+> **① 同一律（le principe d’identité）。** $A=A$。等号两边写了两次 $A$，说的是同一个集合。把同一条边界再描一遍，里面还是 1 和 2。
+>
+> 那么，拉康为什么说“A 是 A”并不显然？在[[texts/s9-l-identification/translation/Leçon-04.md#s9-04-0027|《研讨班 IX》第四课]]，他特意排除了一个简单的解释：并非因为前后两个 A 恰巧有不同的意思。问题在于，**作为能指，A 只能凭它同其他能指的差异来界定**。写下 $A=A$，已经认定两处是同一个 A；这个等式本身却没有说明，我们凭什么能认出它来。可对读[[texts/s14-la-logique-du-fantasme/translation/Leçon-03.md#s14-03-0127|米勒在本期第三课的发言]]：“没有他异性，就没有自我同一。”
+>
+> “幸好亚里士多德没有这样说”要连着[[texts/s14-la-logique-du-fantasme/translation/Leçon-16.md#s14-16-0093|下面三句]]读。用后人作出的区分来读亚里士多德，和断言亚里士多德本人已经这样表述过，是两件事。
+>
+> **② 不矛盾律（le principe de contradiction，也译“矛盾律”）。** 拉康把它作为问题提出：能否“同时”如此？按不矛盾律，对同一个对象，在同一时刻、同一意义下，“它是正数”和“它不是正数”不能同时成立。写作 $\neg(P\land\neg P)$。看图一，$A$ 和它的补集 $A^c$ **没有共同的点**：$A\cap A^c=\varnothing$。
+>
+> **换一个问题：会不会有一个数，两边都不落？** 这才是排中律（le tiers exclu）所管的事。$P\lor\neg P$，即“它是正数，或者它不是正数”。图一的两块**合起来没有遗漏**：$A\cup A^c=U$。
+>
+> <div class="s14-sets-90" role="group" aria-label="比较正数的补集与负数集合。两图中数的位置不变，只看零归到哪里。" style="display:flex;flex-wrap:wrap;justify-content:center;gap:12px;max-width:704px;margin:1em auto;line-height:1.4;letter-spacing:normal">
+> <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 320 209" role="img" aria-label="图一。正数为 1、2，非正数为负二、负一和零。两组不相交且覆盖全集。" style="flex:1 1 270px;min-width:0;width:100%;max-width:346px;height:auto;display:block" fill="currentColor" text-anchor="middle" font-size="15">
+> <text x="160" y="20" font-size="16" font-weight="600">图一　正数与非正数</text>
+> <path d="M12 34 H308 Q316 34 316 42 V159 Q316 167 308 167 H12 Q4 167 4 159 V42 Q4 34 12 34 Z M238 46 A55 55 0 1 0 238 156 A55 55 0 1 0 238 46 Z" fill="#169b79" fill-opacity=".16" fill-rule="evenodd"/>
+> <rect x="4" y="34" width="312" height="133" rx="8" fill="none" stroke="currentColor" stroke-opacity=".42"/>
+> <circle cx="238" cy="101" r="55" fill="#3685eb" fill-opacity=".16" stroke="#3685eb" stroke-width="1.7"/>
+> <text x="20" y="55" font-family="Georgia,serif" font-style="italic">U</text>
+> <text x="94" y="83">非正数 Aᶜ</text><text x="238" y="83">正数 A</text>
+> <g font-size="19"><text x="59" y="119">−2</text><text x="103" y="119">−1</text><text x="160" y="119" font-weight="700">0</text><text x="219" y="119">1</text><text x="257" y="119">2</text></g>
+> <path d="M151 126 H169" stroke="#e09431" stroke-width="3.5" stroke-linecap="round"/>
+> <text x="160" y="193">0 属于非正数，两边合起来是 U</text>
+> </svg>
+> <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 320 209" role="img" aria-label="图二。正数为 1、2，负数为负二、负一。两组不相交，但零在两圆之外。" style="flex:1 1 270px;min-width:0;width:100%;max-width:346px;height:auto;display:block" fill="currentColor" text-anchor="middle" font-size="15">
+> <text x="160" y="20" font-size="16" font-weight="600">图二　正数与负数</text>
+> <rect x="4" y="34" width="312" height="133" rx="8" fill="none" stroke="currentColor" stroke-opacity=".42"/>
+> <circle cx="82" cy="101" r="55" fill="#169b79" fill-opacity=".16" stroke="#169b79" stroke-width="1.7"/>
+> <circle cx="238" cy="101" r="55" fill="#3685eb" fill-opacity=".16" stroke="#3685eb" stroke-width="1.7"/>
+> <text x="20" y="55" font-family="Georgia,serif" font-style="italic">U</text>
+> <text x="82" y="83">负数 B</text><text x="238" y="83">正数 A</text>
+> <g font-size="19"><text x="59" y="119">−2</text><text x="103" y="119">−1</text><text x="160" y="119" font-weight="700">0</text><text x="219" y="119">1</text><text x="257" y="119">2</text></g>
+> <path d="M151 126 H169" stroke="#e09431" stroke-width="3.5" stroke-linecap="round"/>
+> <text x="160" y="193">0 在两圆之外，两边都不收它</text>
+> </svg>
+> </div>
+>
+> 图二只把“非正数”换成了“负数”。“0 是正数”和“0 是负数”可以同假，这叫**反对**；“0 是正数”和“0 不是正数”在经典逻辑中必定一真一假，这叫**矛盾**。可见，两个集合互不相交，还不足以说明它们互为补集。图二没有推翻排中律，因为“负”并不是“正”的逻辑否定。
+>
+> **③ 二值原理（le principe de bivalence，也译“二值律”）。** 现在不问 0 放在哪里，改问“0 是正数”这句话取什么真值。二值原理要求每个命题恰有一个真值：真或假。“0 是正数”为假，“0 不是正数”为真。**0 是图里的一个数，不是介于真、假之间的第三种真值。**
+>
+> **二、为什么不能把二值原理直接叫作排中律？**
+>
+> 排中律说的是**整个“或”式**成立；二值原理说的是**每个命题各自**有确定的真值。设想“多少粒沙才算一堆”有两种可接受的划法：从 100 粒算起，或从 101 粒算起。刚好 100 粒时，“这是一堆沙”在两种划法下有不同答案，但“这是一堆沙，或者这不是一堆沙”在两种划法下都成立。若要求所有划法一致才算真、一致否定才算假，就保留了排中律，却不再要求每句话都非真即假。这是[超赋值语义的例子](https://plato.stanford.edu/entries/disjunction/)，不是拉康在这里举的例子。
+>
+> 回到[[texts/s14-la-logique-du-fantasme/translation/Leçon-16.md#s14-16-0104|第 104 段]]：正如从“非正数”不能直接读出“负数”，从“非雄性”也不能单凭否定读出“雌性”。**把同一个对象分到某一边，怎么会因此就有了另一个对象？** 这就是读到[[texts/s14-la-logique-du-fantasme/translation/Leçon-16.md#s14-16-0108|“一个或另一个”与“一个与另一个”]]时要保留的问题。拉康说要在主体层面奠定性二项就需要一个“第三项”，不能就此把它当作第三种真值。
 
 <!-- id: s14-16-0093 -->
 <!-- ids: s14-16-0093 s14-16-0094 s14-16-0095 -->
@@ -547,15 +599,22 @@ max_segment_id: 172
 
 但如果我依照亚里士多德说：“*有些半人马失去了一条肢体。*”那么，对亚里士多德来说，它便蕴含半人马存在。[注]
 
-> [注] 当论域里没有半人马时，“所有半人马都有六肢”形式上仍为真；
+> 当论域里没有半人马时，“所有半人马都有六肢”形式上仍为真；
 > 而“有些半人马……”则含存在量词，承诺至少存在一个半人马。  
 > 再翻译一下也就是：**存在至少一个** 半人马 失去了一条肢体。
+> 拉康这里还是接着上面传统逻辑的三大律在进行输出
 
 <!-- id: s14-16-0104 -->
 
 我正在尝试重建一套在半人马这边不那么跛脚的逻辑。［笑声］不过，我们目前并不关心这一点。只说“*不存在没有雌性的雄性*”；这属于*实在*秩序，至少如今同*逻辑*毫无关系。*随后还有矛盾项*，它意味着：如果某物是雄性，那么它就不是*非雄性*。
 
+> 到这一段，拉康开始他的那套了。  
 > 拉康这里回到 **性** ，也就是 两项之间的关系。
+
+> <!-- 笔记 -->
+> 拉康把“没有雌性就没有雄性”（*Il n’y a pas de mâle sans femelle*）归于实在的秩序。借 [[texts/s14-la-logique-du-fantasme/translation/Leçon-04.md#s14-04-0142|s14-04-142]] 的图，只看这句话的条件结构：它排除的是**有雄性却没有雌性的情形**。
+>
+> 图里的点代表情形，不代表个体。由此既推不出“每个雄性都是雌性”，也推不出“每个雄性都有一个与之配对的雌性”。
 
 <!-- id: s14-16-0105 -->
 
@@ -565,77 +624,12 @@ max_segment_id: 172
 
 ![[texts/s14-la-logique-du-fantasme/original/assets/image84.png]]
 
-> **一、“雄性”与“非雄性”是两个独立的项吗？**
+> <!-- 笔记 -->
+> **“雄性”与“非雄性”是两个独立的项吗？**
 >
 > 拉康写下 *Si mâle alors non mâle*，再用斜杠划过 *non* 的第一个 *n*。对照 [[texts/s14-la-logique-du-fantasme/translation/Leçon-16.md#s14-16-0104|s14-16-104]] 的口述 *ça n’est pas non-mâle*，这道斜杠可读作外层的“不是”：如果它是雄性，它就不是“非雄性”。
 >
 > 令 $M$ 表示“它是雄性”。在经典逻辑中，$M\Rightarrow\neg\neg M$ 化为 $M\Rightarrow M$。**说的始终是同一个“它”。** 单凭这两次否定，既不能把“非雄性”等同于“雌性”，也推不出另一个主体的存在。
->
-> [[texts/s14-la-logique-du-fantasme/translation/Leçon-16.md#s14-16-0109|s14-16-109]] 的板书把两种问法并列：右边是“一个**或**另一个”——它是雄性还是非雄性？左边是“一个**与**另一个”——能有雄性而没有雌性吗？
->
-> **二、*pas sans*（并非没有）否定什么？**
->
-> [[texts/s14-la-logique-du-fantasme/translation/Leçon-04.md#s14-04-0142|s14-04-142]] 中的 *ceci ne va pas sans…* 可以从里往外读。就**同一情形**而言，令 $P$ 表示“有 A”，$Q$ 表示“有 B”。*A sans B* 是“有 A，**同时**没有 B”；*pas* 否定的是整个括号：
->
-> $$\underbrace{\neg} _ {\text{并非}}\left(\underbrace{P} _ {\text{存在 A}} \underbrace{\land} _ {\text{同时}} \underbrace{\neg Q} _ {\text{没有 B}}\right)$$
->
-> 若写成 $P\land\neg\neg Q$，就断言 A、B 都有了。这里要用德·摩根律展开外层否定：
->
-> $$\neg(P\land\neg Q)\equiv\neg P\lor\neg\neg Q\equiv\neg P\lor Q\equiv(P\Rightarrow Q)$$
->
-> 例如，*Il ne sort pas sans son parapluie.*（他出门必带伞。）这句话没说他今天出过门。知道他出门了，才能推出他带了伞；他拿着伞，却未必出门。**B 是 A 的必要条件**：没有 B 就没有 A（$\neg Q\Rightarrow\neg P$）。
->
-> **必要条件不等于原因。** 蜡烛燃烧离不开氧气，可它一直在空气里，为什么偏偏此刻点着？拉康在 [[texts/s14-la-logique-du-fantasme/translation/Leçon-04.md#s14-04-0144|s14-04-144]] 说，原因出现的位置与方式，在“并非没有”的悬置周围隐约显现。
->
-> **三、为什么是 B 包含 A？**
->
-> 在论域 $\Omega$ 中，每个点 $x$ 代表一种情形。$\mathscr{A}$ 是所有“他出门”的情形，$\mathscr{B}$ 是所有“他带伞”的情形。点击下图的三个标题，看看哪一块必须为空。
->
-> <div class="s14p106" role="group" aria-label="并非没有：分三步看集合包含" style="display:flex;align-items:flex-start;justify-content:space-between;container-type:inline-size;max-width:510px;width:100%;margin:1em auto;letter-spacing:normal">
-> <details name="s14-16-0106-pas-sans" open style="margin:0;padding:0;border:none;position:relative;flex:none;min-width:0;width:45%;font-size:min(3.85cqw,16px);overflow:visible">
-> <summary style="display:block;box-sizing:border-box;line-height:2.45em;height:2.45em;font-weight:600;border-radius:.5em;white-space:nowrap;text-align:center;margin:0;padding:0;list-style:none;cursor:pointer;box-shadow:inset 0 0 0 1px color-mix(in srgb,currentColor 22%,transparent)">① 存在 A，同时没有 B</summary>
-> <span aria-hidden="true" style="display:block;box-sizing:border-box;line-height:2.45em;height:2.45em;font-weight:600;border-radius:.5em;white-space:nowrap;text-align:center;position:absolute;inset:0 0 auto;background:#855be6;color:white;pointer-events:none;user-select:none">① 存在 A，同时没有 B</span>
-> <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 360 250" role="img" aria-label="两个圆相交，红点 x 在 A 内、B 外，表示有 A 而没有 B 的情形。" style="display:block;width:100cqw;height:auto;max-width:none;margin:0.75em 0 0 0" fill="currentColor" text-anchor="middle">
-> <rect x="2" y="5" width="356" height="208" rx="7" fill="none" stroke="currentColor" stroke-opacity=".20"/><text x="22" y="31" font-size="20" font-style="italic" font-family="Georgia,serif" font-weight="600">Ω</text>
-> <path d="M180 50 A76 76 0 1 0 180 170 A76 76 0 0 1 180 50 Z" fill="#f05252" fill-opacity=".24"/>
-> <circle cx="133.35" cy="110" r="76" stroke="#f05252" stroke-width="1.7" fill="#f05252" fill-opacity="0"/><circle cx="226.65" cy="110" r="76" stroke="#2684ed" stroke-width="1.7" fill="#2684ed" fill-opacity=".08"/>
-> <text x="114" y="65" font-size="21" font-style="italic" font-family="Georgia,serif" font-weight="600">A</text><text x="246" y="65" font-size="21" font-style="italic" font-family="Georgia,serif" font-weight="600">B</text>
-> <circle cx="102" cy="100" r="4.1" fill="#f05252"/><text x="116" y="103" font-size="17" font-style="italic" font-family="Georgia,serif" font-weight="600">x</text><text x="106" y="129" font-size="13">有 A</text><text x="106" y="148" font-size="13">没有 B</text>
-> <text x="180" y="107" font-size="12">有 A</text><text x="180" y="126" font-size="12">有 B</text><text x="255" y="115" font-size="13">只有 B</text>
-> <text x="180" y="240" font-size="20" font-family="Georgia,serif">A ∩ Bᶜ</text>
-> </svg></details>
-> <details name="s14-16-0106-pas-sans" style="margin:0;padding:0;border:none;position:relative;flex:none;min-width:0;width:26%;font-size:min(3.85cqw,16px);overflow:visible">
-> <summary style="display:block;box-sizing:border-box;line-height:2.45em;height:2.45em;font-weight:600;border-radius:.5em;white-space:nowrap;text-align:center;margin:0;padding:0;list-style:none;cursor:pointer;box-shadow:inset 0 0 0 1px color-mix(in srgb,currentColor 22%,transparent)">② 并非如此</summary>
-> <span aria-hidden="true" style="display:block;box-sizing:border-box;line-height:2.45em;height:2.45em;font-weight:600;border-radius:.5em;white-space:nowrap;text-align:center;position:absolute;inset:0 0 auto;background:#855be6;color:white;pointer-events:none;user-select:none">② 并非如此</span>
-> <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 360 250" role="img" aria-label="划去 A 内、B 外的整片月牙，表示不存在这样的情形。" style="display:block;width:100cqw;height:auto;max-width:none;margin:0.75em 0 0 -46.5cqw" fill="currentColor" text-anchor="middle">
-> <rect x="2" y="5" width="356" height="208" rx="7" fill="none" stroke="currentColor" stroke-opacity=".20"/><text x="22" y="31" font-size="20" font-style="italic" font-family="Georgia,serif" font-weight="600">Ω</text>
-> <path d="M180 50 A76 76 0 1 0 180 170 A76 76 0 0 1 180 50 Z" fill="#f05252" fill-opacity=".08"/>
-> <circle cx="133.35" cy="110" r="76" stroke="#f05252" stroke-width="1.7" fill="#f05252" fill-opacity="0"/><circle cx="226.65" cy="110" r="76" stroke="#2684ed" stroke-width="1.7" fill="#2684ed" fill-opacity=".08"/>
-> <text x="114" y="65" font-size="21" font-style="italic" font-family="Georgia,serif" font-weight="600">A</text><text x="246" y="65" font-size="21" font-style="italic" font-family="Georgia,serif" font-weight="600">B</text>
-> <path d="M90 88L122 120 M122 88L90 120" stroke="#f05252" stroke-width="3.2" stroke-linecap="round"/><text x="106" y="144" font-size="12">此区为空</text>
-> <text x="180" y="107" font-size="12">有 A</text><text x="180" y="126" font-size="12">有 B</text><text x="255" y="115" font-size="13">只有 B</text>
-> <text x="180" y="240" font-size="20" font-family="Georgia,serif">A ∩ Bᶜ = ∅</text>
-> </svg></details>
-> <details name="s14-16-0106-pas-sans" style="margin:0;padding:0;border:none;position:relative;flex:none;min-width:0;width:26%;font-size:min(3.85cqw,16px);overflow:visible">
-> <summary style="display:block;box-sizing:border-box;line-height:2.45em;height:2.45em;font-weight:600;border-radius:.5em;white-space:nowrap;text-align:center;margin:0;padding:0;list-style:none;cursor:pointer;box-shadow:inset 0 0 0 1px color-mix(in srgb,currentColor 22%,transparent)">③ B 包含 A</summary>
-> <span aria-hidden="true" style="display:block;box-sizing:border-box;line-height:2.45em;height:2.45em;font-weight:600;border-radius:.5em;white-space:nowrap;text-align:center;position:absolute;inset:0 0 auto;background:#855be6;color:white;pointer-events:none;user-select:none">③ B 包含 A</span>
-> <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 360 250" role="img" aria-label="A 完全落在 B 中，A 的每个点也都在 B 内。" style="display:block;width:100cqw;height:auto;max-width:none;margin:0.75em 0 0 -74cqw" fill="currentColor" text-anchor="middle">
-> <rect x="2" y="5" width="356" height="208" rx="7" fill="none" stroke="currentColor" stroke-opacity=".20"/><text x="22" y="31" font-size="20" font-style="italic" font-family="Georgia,serif" font-weight="600">Ω</text>
-> <circle cx="180" cy="109" r="92" stroke="#2684ed" stroke-width="1.7" fill="#2684ed" fill-opacity=".08"/><circle cx="146" cy="116" r="50" stroke="#f05252" stroke-width="1.7" fill="#f05252" fill-opacity=".10"/><text x="144" y="94" font-size="21" font-style="italic" font-family="Georgia,serif" font-weight="600">A</text><text x="219" y="54" font-size="21" font-style="italic" font-family="Georgia,serif" font-weight="600">B</text>
-> <circle cx="141" cy="114" r="3.6" fill="currentColor"/><text x="154" y="117" font-size="16" font-style="italic" font-family="Georgia,serif" font-weight="600">x</text><text x="146" y="142" font-size="12">有 A 也有 B</text><text x="230" y="113" font-size="12">只有 B</text>
-> <text x="180" y="240" font-size="20" font-family="Georgia,serif">A ⊆ B</text>
-> </svg></details>
-> </div>
->
-> 只要有一次出门没带伞，红色月牙里就有一个点。**“每次出门都带伞”要求整个月牙为空**，于是 A 圆里的每个点也都在 B 圆里：
->
-> $$\neg\exists x\in\Omega\thinspace(x\in\mathscr{A}\land x\mathrel{\unicode[STIX Two Math,serif]{x2209}}\mathscr{B})$$
->
-> $$\require{enclose} \enclose{circle}{\Space{0pt}{2.47em}{1.78em} \hspace{0.3em} \enclose{circle}{\Space{0pt}{1.03em}{0.33em} \hspace{0.3em} A \hspace{0.3em}} \quad B \hspace{0.3em}}\qquad \mathscr{A}\subseteq\mathscr{B}$$
->
-> 交集非空只说明“至少有一次带伞出门”。即使他从未出门，“出门必带伞”也没有反例。
->
-> 回到 [[texts/s14-la-logique-du-fantasme/translation/Leçon-16.md#s14-16-0104|s14-16-104]]，拉康把 *Il n’y a pas de mâle sans femelle* 归于实在的秩序。上图只说明这句话的条件结构：**不存在有雄性却没有雌性的情形。** 圆里的点代表情形，不代表个体。由此既推不出“每个雄性都是雌性”，也推不出“每个雄性都有一个与之配对的雌性”。
 
 <!-- id: s14-16-0107 -->
 
@@ -645,6 +639,11 @@ max_segment_id: 172
 
 让我们尝试——不，不必假装尝试我们已经引入的东西，作出徒劳表情——也就是反对项的逻辑地位。这里的“*一个<u>与</u>另一个*”，同那里的“*一个<u>或</u>另一个*”相对立。
 
+> <!-- 笔记 -->
+> 对照 [[texts/s14-la-logique-du-fantasme/translation/Leçon-16.md#s14-16-0109|s14-16-109]] 的板书，“这里”和“那里”分别指向左右两栏：
+>
+> - 左栏“一个**与**另一个”（*l’un et l’autre*）：能有雄性而没有雌性吗？
+> - 右栏“一个**或**另一个”（*l’un ou l’autre*）：同一个“它”，是雄性还是非雄性？
 
 <!-- id: s14-16-0109 -->
 
