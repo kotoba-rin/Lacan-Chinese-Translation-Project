@@ -1,0 +1,222 @@
+/* Only the mode switch belongs to the ordinary mdBook layout. */
+.lacan-ebook-pages, .lacan-ebook-fonts { display: none; }
+#mdbook-menu-bar .lacan-ebook-toggle {
+  flex-shrink: 0;
+  margin-right: 8px;
+  white-space: nowrap;
+  color: var(--fg);
+  font: 500 14px/1 var(--lacan-elegant-sans);
+}
+#mdbook-menu-bar .lacan-ebook-toggle::before {
+  content: "";
+  width: 14px;
+  height: 10px;
+  margin-right: 6px;
+  border: 1.5px solid currentColor;
+  border-radius: 2px;
+  background: linear-gradient(currentColor, currentColor) center / 1px 100% no-repeat;
+}
+@media screen and (max-width: 550px) {
+  #mdbook-menu-bar .menu-title { display: none; }
+  #mdbook-menu-bar .lacan-ebook-toggle { margin-left: auto; }
+}
+@media print {
+  #mdbook-menu-bar .lacan-ebook-toggle { display: none; }
+}
+
+@media screen {
+  /* Set the palette before paint without changing the saved mdBook theme. */
+  html.lacan-ink {
+    --lacan-color-scheme: light;
+    --lacan-elegant-bg: #fff;
+    --lacan-elegant-surface: #fff;
+    --lacan-elegant-soft: #fff;
+    --lacan-elegant-text: #000;
+    --lacan-elegant-muted: #000;
+    --lacan-elegant-border: #000;
+    --lacan-elegant-strong-border: #000;
+    --lacan-elegant-accent: #000;
+    --lacan-elegant-code: #000;
+    --lacan-sidebar: #fff;
+    --lacan-accent-soft: #fff;
+    --lacan-on-accent: #fff;
+    --lacan-headline: #000;
+    --lacan-comment: #000;
+    --lacan-editorial-surface: #fff;
+    --lacan-overlay: #fff;
+    --overlay-bg: #fff;
+    --lacan-shadow: none;
+  }
+  html.lacan-ink, .lacan-ink *, .lacan-ink *::before, .lacan-ink *::after {
+    animation: none !important;
+    transition: none !important;
+    scroll-behavior: auto !important;
+    box-shadow: none !important;
+    text-shadow: none !important;
+  }
+  .lacan-ink ::selection { background: #000; color: #fff; }
+  .lacan-ink :focus-visible { outline-offset: -3px; }
+  .lacan-ink .content main { font-size: var(--ebook-size, 20px); }
+  .lacan-ink .content main pre code * { color: inherit; }
+  .lacan-ink .lacan-nav-overlay { backdrop-filter: none; }
+  .lacan-ink .lacan-nav-dialog { border: 1px solid; }
+  .lacan-ink .chapter li a.active { text-decoration: underline; font-weight: bold; }
+  .lacan-ink .parallel-paragraph:target,
+  .lacan-ink .parallel-paragraph.lacan-share-selected { outline: 2px solid; outline-offset: -2px; }
+  .lacan-ink .lacan-share-toggle[aria-pressed="true"],
+  .lacan-ink #mdbook-menu-bar .lacan-tool-panel-toggle[aria-expanded="true"] {
+    color: #fff;
+    background: #000;
+  }
+
+  /* The two bars stay still. Only the single, full-height column turns. */
+  html.lacan-ebook {
+    --menu-bar-height: 48px;
+    --lacan-reading-offset: 0px;
+    --page-padding: 20px;
+    overflow: hidden;
+  }
+  .lacan-ebook #mdbook-menu-bar-hover-placeholder,
+  .lacan-ink #mdbook-menu-bar #mdbook-theme-toggle, .lacan-ink #mdbook-theme-list,
+  .lacan-ink .right-buttons, html.lacan-ebook #mdbook-content.content .nav-wrapper {
+    display: none;
+  }
+  .lacan-ebook .page {
+    display: flex;
+    flex-direction: column;
+    height: 100vh;
+    height: 100dvh;
+    margin-top: 0;
+  }
+  .lacan-ebook #mdbook-menu-bar {
+    flex: none;
+    top: 0 !important;
+    width: auto;
+    margin-top: 0;
+    margin-bottom: 0;
+    border-color: #000;
+  }
+  .lacan-ink #mdbook-menu-bar .icon-button {
+    box-sizing: border-box;
+    min-width: 44px;
+    height: var(--menu-bar-height);
+    padding: 0 8px;
+    font-size: 15px;
+  }
+  .lacan-ink .lacan-ebook-fonts { display: flex; }
+  .lacan-ink #mdbook-menu-bar .lacan-ebook-fonts button { font: bold 18px Georgia, serif; }
+  .lacan-ink #mdbook-menu-bar .lacan-ebook-toggle::before { display: none; }
+  .lacan-ink #mdbook-menu-bar .lacan-ebook-toggle { margin-left: 6px; margin-right: 12px; }
+  .lacan-ebook .menu-title { text-overflow: ellipsis; }
+  .lacan-ebook .lacan-tool-panel-content label,
+  .lacan-ebook .lacan-tool-button { min-height: 42px; font-size: 14px; }
+  .lacan-ebook .lacan-back-to-top { min-width: 42px; }
+  .lacan-ebook #mdbook-content {
+    flex: 1 1 auto;
+    min-height: 0;
+    padding: 16px 0;
+  }
+  .lacan-ebook .content main {
+    max-width: 700px;
+    height: 100%;
+    min-height: 0;
+    padding: 0;
+    column-count: 1;
+    column-fill: auto;
+    column-gap: 32px;
+    overflow: hidden;
+    line-height: 1.75;
+    word-wrap: break-word;
+    -webkit-font-smoothing: auto;
+    orphans: 2;
+    widows: 2;
+  }
+  .lacan-ebook .content main .parallel-text { display: block; }
+  .lacan-ebook .content main .parallel-paragraph { padding: 14px 0; }
+  .lacan-ebook .content main .parallel-paragraph:target,
+  .lacan-ebook .content main .parallel-paragraph.lacan-share-selected { padding: 14px; }
+  .lacan-ebook .content main .paragraph-id { margin-bottom: 6px; font-size: 13px; }
+  .lacan-ebook .content main .translation-block,
+  .lacan-ebook .content main p { margin: 0.65em 0; }
+  .lacan-ink .content main .original-paragraph,
+  .lacan-ink .content main blockquote,
+  .lacan-ink .content main .note-block,
+  .lacan-ink .content main .commentary-block { font-size: inherit; line-height: inherit; }
+  .lacan-ebook .content main .note-block,
+  .lacan-ebook .content main .commentary-block { margin: 0.8em 0; padding: 0 0 0 0.8em; border-left-width: 3px; }
+  .lacan-ebook .content main .commentary-block { border-left: 4px double; }
+  .lacan-ebook .content main .reading-note-links,
+  .lacan-ebook .content main .original-block summary { font-size: 0.75em; }
+  .lacan-ink .content main .footnote-definition { font-size: 0.9em; }
+  .lacan-ebook .content main .original-block summary { line-height: 2; }
+  .lacan-ebook:not(.lacan-share-mode) .paragraph-id,
+  .lacan-ebook .note-block::before,
+  .lacan-ebook .commentary-block::before { display: block; width: fit-content; }
+  .lacan-ebook .content main h1,
+  .lacan-ebook .content main h2,
+  .lacan-ebook .content main h3,
+  .lacan-ebook .content main summary,
+  .lacan-ebook .paragraph-id,
+  .lacan-ebook .note-block::before,
+  .lacan-ebook .commentary-block::before { break-after: avoid; }
+  .lacan-ebook .content main .table-wrapper { overflow: visible; }
+  .lacan-ebook .content main table { table-layout: fixed; font-size: 0.9em; }
+  .lacan-ebook .content main th, .lacan-ebook .content main td { padding: 6px; }
+  .lacan-ebook .content main img { max-height: 62vh; margin: 0.5em auto; }
+  .lacan-ebook .content main .MathJax { max-width: 100%; overflow-x: auto; }
+  .lacan-ebook .content main pre, .lacan-ebook .content main .MathJax_Display {
+    max-height: 60vh;
+    overflow: auto;
+  }
+
+  .lacan-ebook-pages {
+    flex: none;
+    align-items: center;
+    justify-content: space-between;
+    box-sizing: border-box;
+    width: 100%;
+    max-width: 700px;
+    margin: 0 auto;
+    border-top: 1px solid;
+    padding-bottom: env(safe-area-inset-bottom, 0);
+    font: 16px/1.3 var(--lacan-elegant-sans);
+    font-variant-numeric: tabular-nums;
+  }
+  .lacan-ebook .lacan-ebook-pages { display: flex; }
+  .lacan-ebook-pages button, .lacan-ebook-pages input {
+    box-sizing: border-box;
+    height: 48px;
+    margin: 0;
+    padding: 0;
+    border: 0;
+    background: #fff;
+    color: #000;
+    font: inherit;
+  }
+  .lacan-ebook-pages button { flex: 1; text-align: left; cursor: pointer; }
+  .lacan-ebook-pages button:last-child { text-align: right; }
+  .lacan-ebook-pages button:first-child::before { content: "‹"; padding-right: 6px; }
+  .lacan-ebook-pages button:last-child::after { content: "›"; padding-left: 6px; }
+  .lacan-ebook-pages form { margin: 0; white-space: nowrap; }
+  .lacan-ebook-pages input {
+    width: 4ch;
+    height: 36px;
+    appearance: textfield;
+    text-align: center;
+    border-bottom: 1px solid;
+    border-radius: 0;
+  }
+  .lacan-ebook-pages input::-webkit-inner-spin-button,
+  .lacan-ebook-pages input::-webkit-outer-spin-button { appearance: none; margin: 0; }
+  .lacan-ebook-pages span { display: inline-block; min-width: 4ch; text-align: center; }
+  .lacan-ebook-pages button:disabled { visibility: hidden; }
+  .lacan-ebook-fonts button:disabled { text-decoration: line-through; cursor: default; }
+}
+@media screen and (max-width: 550px) {
+  html.lacan-ebook { --page-padding: 14px; }
+  .lacan-ink .left-buttons { margin: 0; }
+  .lacan-ink .lacan-ebook-fonts { margin-left: auto; }
+  .lacan-ink #mdbook-menu-bar .icon-button { padding: 0 5px; }
+  .lacan-ink #mdbook-menu-bar .lacan-ebook-toggle { margin: 0 3px; font-size: 14px; }
+  .lacan-ebook #mdbook-content { padding: 12px 0; }
+}

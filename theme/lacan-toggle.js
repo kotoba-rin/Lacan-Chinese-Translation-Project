@@ -33,8 +33,12 @@
   }
 
   function isEnabled(name) {
-    var stored = window.localStorage.getItem(key(name));
-    return stored === null ? true : stored === "true";
+    try {
+      var stored = window.localStorage.getItem(key(name));
+      return stored === null || stored === "true";
+    } catch (error) {
+      return true;
+    }
   }
 
   function applyToggle(name, enabled) {
@@ -1695,8 +1699,10 @@
       var controls = document.querySelectorAll('[data-lacan-toggle="' + name + '"]');
       Array.prototype.forEach.call(controls, function (control) {
         control.addEventListener("change", function () {
-          window.localStorage.setItem(key(name), String(control.checked));
           applyToggle(name, control.checked);
+          try {
+            window.localStorage.setItem(key(name), String(control.checked));
+          } catch (error) { /* Keep the choice for this page. */ }
         });
       });
     });

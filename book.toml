@@ -16,8 +16,8 @@ no-section-label = true
 sidebar-header-nav = false
 default-theme = "light"
 preferred-dark-theme = "navy"
-additional-css = ["theme/lacan-toggle.css", "theme/lacan-nav-search.css", "theme/lacan-elegant.css"]
-additional-js = ["theme/lacan-toggle.js", "theme/lacan-nav-search-core.js", "theme/lacan-nav-search.js", "theme/lacan-reader.js", "theme/lacan-analytics.js"]
+additional-css = ["theme/lacan-toggle.css", "theme/lacan-nav-search.css", "theme/lacan-elegant.css", "theme/lacan-ebook.css"]
+additional-js = ["theme/lacan-toggle.js", "theme/lacan-nav-search-core.js", "theme/lacan-nav-search.js", "theme/lacan-reader.js", "theme/lacan-ebook.js", "theme/lacan-analytics.js"]
 
 [output.html.fold]
 enable = true

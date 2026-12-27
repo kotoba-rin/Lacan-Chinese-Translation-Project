@@ -1,6 +1,10 @@
 <script>
 // Migrate legacy choices before mdBook initializes the first-paint theme.
 try {
+  // Avoid flashing a dark page between chapters on e-ink displays.
+  if (!/\/print\.html$/.test(location.pathname) && localStorage.getItem("lacan-ebook") === "true") {
+    document.documentElement.classList.add("lacan-ink");
+  }
   var lacanSavedTheme = localStorage.getItem("mdbook-theme");
   var lacanThemeAliases = { rust: "light", coal: "navy", ayu: "navy" };
   var lacanNormalizedTheme = lacanSavedTheme && lacanSavedTheme.replace(/^"|"$/g, "");
