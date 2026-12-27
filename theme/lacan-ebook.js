@@ -107,10 +107,14 @@
       var edge = paged ? main.getBoundingClientRect().left : readingTop();
       while (low < high) {
         var mid = Math.floor((low + high) / 2);
-        var rect = blocks[mid].getBoundingClientRect();
+        // A hidden note has no coordinates. Compare the preceding visible
+        // block before discarding the left half, which may contain our page.
+        var probe = mid;
+        while (probe > low && !blocks[probe].getClientRects().length) probe--;
+        var rect = blocks[probe].getBoundingClientRect();
         var before = paged ? rect.right <= edge : rect.bottom <= edge;
         if (before || !rect.height) low = mid + 1;
-        else high = mid;
+        else high = probe;
       }
       var block = blocks[low];
       if (!block) return { page: paged ? page : 0 };
@@ -136,7 +140,20 @@
     }
 
     function landmark(mark) {
-      return (mark.id && document.getElementById(mark.id)) || blocks[mark.index];
+      var block = (mark.id && document.getElementById(mark.id)) || blocks[mark.index];
+      if (!block || block.getClientRects().length) return block;
+      // Hiding a translation or note can remove the current target. Prefer
+      // its paragraph, then the following text, then the last visible block.
+      var section = block.closest(".parallel-paragraph, .original-notes") || block;
+      var index = Array.prototype.indexOf.call(blocks, section);
+      if (index < 0) return null;
+      for (var i = index; i < blocks.length; i++) {
+        if (blocks[i].getClientRects().length) return blocks[i];
+      }
+      for (var j = index - 1; j >= 0; j--) {
+        if (blocks[j].getClientRects().length) return blocks[j];
+      }
+      return null;
     }
 
     // The overlay never changes the reading area, even when it covers a line.
