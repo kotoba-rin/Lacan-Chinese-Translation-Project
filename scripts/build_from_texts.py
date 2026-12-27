@@ -1611,7 +1611,7 @@ def render_parallel_block(
 
     out.extend([
         '<details class="original-block" open>',
-        f"<summary>原文 · {ids_label}</summary>",
+        f'<summary>原文<span class="original-ids"> · {ids_label}</span></summary>',
         "",
         render_original_blocks(original_blocks),
         "",
