@@ -24,8 +24,13 @@ async (page) => {
     await reader.goto(lesson);
     const background = () => reader.evaluate(() => getComputedStyle(document.documentElement).backgroundColor);
     const original = await background();
+    const idLabel = reader.locator(".paragraph-id").first();
+    const summary = reader.locator(".original-block summary").first();
+    const originalSummary = await summary.innerText();
     await button("电子书").tap();
     check(await background() === "rgb(255, 255, 255)", "Ink palette must override dark mode");
+    check(await idLabel.isHidden() && await summary.innerText() === "原文",
+      "Hide both the paragraph label and the IDs in the source toggle");
     const exit = await button("退出电子书").boundingBox();
     check(exit.x + exit.width <= 320, "The exit button must fit on narrow screens");
     check(await pageNumber.inputValue() === "1", "Start on page one");
@@ -73,6 +78,11 @@ async (page) => {
     await reader.emulateMedia({ media: "screen" });
     await button("退出电子书").click();
     check(await background() === original && await pageNumber.isHidden(), "Restore the ordinary reader");
+    check(await idLabel.isVisible(), "Restore the paragraph label outside e-book mode");
+    await button("展开阅读工具").click();
+    await reader.locator('[data-lacan-toggle="original"]').check();
+    await button("收起阅读工具").click();
+    check(await summary.innerText() === originalSummary, "Restore the IDs in the source toggle");
     check(await reader.locator("#mdbook-sidebar").isHidden(), "Restore the sidebar setting");
     await reader.keyboard.press("ArrowRight");
     await reader.waitForURL("**/Le*on-17.html");

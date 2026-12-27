@@ -56,7 +56,7 @@
   }
   .lacan-ink ::selection { background: #000; color: #fff; }
   .lacan-ink :focus-visible { outline-offset: -3px; }
-  .lacan-ink .content main { font-size: var(--ebook-size, 20px); }
+  .lacan-ink .content main { font-size: var(--ebook-size, 20px); line-height: 1.6; }
   .lacan-ink .content main pre code * { color: inherit; }
   .lacan-ink .lacan-nav-overlay { backdrop-filter: none; }
   .lacan-ink .lacan-nav-dialog { border: 1px solid; }
@@ -71,7 +71,7 @@
 
   /* The two bars stay still. Only the single, full-height column turns. */
   html.lacan-ebook {
-    --menu-bar-height: 48px;
+    --menu-bar-height: 44px;
     --lacan-reading-offset: 0px;
     --page-padding: 20px;
     overflow: hidden;
@@ -114,7 +114,7 @@
   .lacan-ebook #mdbook-content {
     flex: 1 1 auto;
     min-height: 0;
-    padding: 16px 0;
+    padding: 12px 0;
   }
   .lacan-ebook .content main {
     max-width: 700px;
@@ -125,38 +125,50 @@
     column-fill: auto;
     column-gap: 32px;
     overflow: hidden;
-    line-height: 1.75;
     word-wrap: break-word;
     -webkit-font-smoothing: auto;
     orphans: 2;
     widows: 2;
   }
-  .lacan-ebook .content main .parallel-text { display: block; }
-  .lacan-ebook .content main .parallel-paragraph { padding: 14px 0; }
-  .lacan-ebook .content main .parallel-paragraph:target,
-  .lacan-ebook .content main .parallel-paragraph.lacan-share-selected { padding: 14px; }
-  .lacan-ebook .content main .paragraph-id { margin-bottom: 6px; font-size: 13px; }
-  .lacan-ebook .content main .translation-block,
-  .lacan-ebook .content main p { margin: 0.65em 0; }
+
+  /* Keep the same reading measure in paged and scrolling e-book views. */
+  .lacan-ink .content main .lacan-page-kicker { margin-bottom: 4px; }
+  .lacan-ink .content main h1 { margin: 0 0 10px; padding-bottom: 8px; font-size: 1.4em; }
+  .lacan-ink .lacan-lesson-number { display: inline; font-size: inherit; }
+  .lacan-ink .lacan-lesson-date { display: inline-block; margin: 0 0 0 1em; letter-spacing: 0.03em; }
+  .lacan-ink .content main .parallel-text { display: block; }
+  .lacan-ink .content main .paragraph-id,
+  .lacan-ink .content main .original-ids { display: none; }
+  .lacan-ink .content main .parallel-paragraph { padding: 0.35em 0; }
+  .lacan-ink.hide-original .content main .parallel-paragraph { border-top: 0; padding: 0; }
+  .lacan-ink .content main .parallel-paragraph:target,
+  .lacan-ink .content main .parallel-paragraph.lacan-share-selected { padding: 0.5em; }
+  .lacan-ink .content main .translation-block { margin: 0; }
+  .lacan-ink .content main p,
+  .lacan-ink .content main ul,
+  .lacan-ink .content main ol { margin: 0.45em 0; }
+  .lacan-ink .content main ul { padding-left: 1.4em; }
+  .lacan-ink .content main li { margin: 0.15em 0; }
+  .lacan-ink .content main .original-block { padding: 0 0 0 0.65em; }
+  .lacan-ink .content main .original-block[open] summary { margin-bottom: 0; }
+  .lacan-ink .content main .original-paragraph p { margin: 0.25em 0; }
   .lacan-ink .content main .original-paragraph,
   .lacan-ink .content main blockquote,
   .lacan-ink .content main .note-block,
   .lacan-ink .content main .commentary-block { font-size: inherit; line-height: inherit; }
-  .lacan-ebook .content main .note-block,
-  .lacan-ebook .content main .commentary-block { margin: 0.8em 0; padding: 0 0 0 0.8em; border-left-width: 3px; }
-  .lacan-ebook .content main .commentary-block { border-left: 4px double; }
+  .lacan-ink .content main .note-block,
+  .lacan-ink .content main .commentary-block { margin: 0.55em 0; padding: 0 0 0 0.65em; border-left-width: 3px; }
+  .lacan-ink .content main .commentary-block { border-left: 4px double; }
   .lacan-ebook .content main .reading-note-links,
   .lacan-ebook .content main .original-block summary { font-size: 0.75em; }
   .lacan-ink .content main .footnote-definition { font-size: 0.9em; }
   .lacan-ebook .content main .original-block summary { line-height: 2; }
-  .lacan-ebook:not(.lacan-share-mode) .paragraph-id,
-  .lacan-ebook .note-block::before,
-  .lacan-ebook .commentary-block::before { display: block; width: fit-content; }
+  .lacan-ink .note-block::before,
+  .lacan-ink .commentary-block::before { display: block; width: fit-content; margin-bottom: 4px; padding: 2px 6px; }
   .lacan-ebook .content main h1,
   .lacan-ebook .content main h2,
   .lacan-ebook .content main h3,
   .lacan-ebook .content main summary,
-  .lacan-ebook .paragraph-id,
   .lacan-ebook .note-block::before,
   .lacan-ebook .commentary-block::before { break-after: avoid; }
   .lacan-ebook .content main .table-wrapper { overflow: visible; }
@@ -185,7 +197,7 @@
   .lacan-ebook .lacan-ebook-pages { display: flex; }
   .lacan-ebook-pages button, .lacan-ebook-pages input {
     box-sizing: border-box;
-    height: 48px;
+    height: 44px;
     margin: 0;
     padding: 0;
     border: 0;
@@ -218,5 +230,5 @@
   .lacan-ink .lacan-ebook-fonts { margin-left: auto; }
   .lacan-ink #mdbook-menu-bar .icon-button { padding: 0 5px; }
   .lacan-ink #mdbook-menu-bar .lacan-ebook-toggle { margin: 0 3px; font-size: 14px; }
-  .lacan-ebook #mdbook-content { padding: 12px 0; }
+  .lacan-ebook #mdbook-content { padding: 8px 0; }
 }
