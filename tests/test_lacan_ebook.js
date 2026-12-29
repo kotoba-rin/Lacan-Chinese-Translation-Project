@@ -14,6 +14,8 @@ async (page) => {
     reader.setDefaultTimeout(5000);
     const button = name => reader.getByRole("button", { name, exact: true });
     const settings = button("设置");
+    const display = reader.getByRole("group", { name: "阅读设置" }).getByRole("group", { name: "显示选项" });
+    const source = display.getByRole("checkbox", { name: "原文" });
     const paged = reader.getByRole("radio", { name: "左右换页" });
     const scrolling = reader.getByRole("radio", { name: "上下滑动" });
     const pageNumber = reader.getByLabel("跳至页码");
@@ -105,6 +107,8 @@ async (page) => {
     await toggleBars(true);
     await settings.tap();
     check(await paged.isChecked() && await button("减小字号").isVisible(), "Open paged reading settings");
+    check(await source.isChecked() && await display.getByRole("checkbox", { name: "笔记" }).isVisible() &&
+      await display.getByRole("checkbox", { name: "注释" }).isVisible(), "Show the lesson display options in settings");
     await scrolling.click();
     check(await pageNumber.isHidden() && await idLabel.isHidden() && await scrolling.isChecked(),
       "Vertical reading hides the pager and keeps the compact layout");
@@ -132,6 +136,11 @@ async (page) => {
     await toggleBars(true);
     await settings.tap();
     check(await scrolling.isChecked(), "Show the saved reading direction");
+    const notes = display.getByRole("checkbox", { name: "注释" });
+    await notes.uncheck();
+    check(await reader.evaluate(() => document.documentElement.classList.contains("hide-notes") &&
+      localStorage.getItem("lacan-ebook-flow") === "scroll"), "Hiding notes must preserve vertical reading");
+    await notes.check();
     await paged.click();
     check(await pageNumber.isVisible(), "Restore the pager");
     await reader.keyboard.press("Escape");
@@ -146,7 +155,10 @@ async (page) => {
     await atParagraph("s14-16-0109");
     await button("展开阅读工具").click();
     check(await settings.getAttribute("aria-expanded") === "false", "Clicking outside closes settings");
-    await reader.locator('[data-lacan-toggle="original"]').uncheck();
+    check(await button("分享").isVisible() && await reader.locator(".lacan-tool-panel-content [data-lacan-toggle]").count() === 0,
+      "Keep sharing in tools without duplicating display options");
+    await settings.click();
+    await source.uncheck();
     await reader.reload();
     await atParagraph("s14-16-0109");
     await checkBars(false);
@@ -164,9 +176,9 @@ async (page) => {
     await button("退出电子书模式").click();
     check(await background() === original && await pageNumber.isHidden(), "Restore the ordinary reader");
     check(await idLabel.isVisible(), "Restore the paragraph label outside e-book mode");
-    await button("展开阅读工具").click();
-    await reader.locator('[data-lacan-toggle="original"]').check();
-    await button("收起阅读工具").click();
+    await settings.click();
+    await source.check();
+    await settings.click();
     check(await summary.innerText() === originalSummary, "Restore the IDs in the source toggle");
     check(await reader.locator("#mdbook-sidebar").isHidden(), "Restore the sidebar setting");
     await reader.keyboard.press("ArrowRight");
