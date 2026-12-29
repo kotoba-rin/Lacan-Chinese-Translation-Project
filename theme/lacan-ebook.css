@@ -1,5 +1,8 @@
-/* Only the mode switch belongs to the ordinary mdBook layout. */
-.lacan-ebook-pages, .lacan-ebook-settings { display: none; }
+/* Both readers share the settings menu and per-article progress. */
+.lacan-ebook-pages,
+html:not(.lacan-ink) .lacan-ebook-fonts,
+html:not(.lacan-ink) #lacan-ebook-options fieldset { display: none; }
+#mdbook-menu-bar .lacan-settings-toggle,
 #mdbook-menu-bar .lacan-ebook-toggle {
   flex-shrink: 0;
   margin-right: 8px;
@@ -18,9 +21,18 @@
 }
 @media screen and (max-width: 550px) {
   #mdbook-menu-bar .menu-title { display: none; }
-  #mdbook-menu-bar .lacan-ebook-toggle { margin-left: auto; }
+  .lacan-ebook-settings { margin-left: auto; }
+  #mdbook-menu-bar .lacan-settings-toggle { margin-right: 0; }
+}
+@media screen and (max-width: 450px) {
+  .left-buttons { margin: 0; }
+  .right-buttons { margin: 0 6px; }
+  #mdbook-menu-bar .icon-button { padding: 0 4px; }
+  #mdbook-menu-bar .lacan-ebook-toggle { margin-right: 4px; }
+  #mdbook-menu-bar .lacan-ebook-toggle::before { display: none; }
 }
 @media print {
+  .lacan-ebook-settings,
   #mdbook-menu-bar .lacan-ebook-toggle { display: none; }
 }
 
@@ -115,7 +127,11 @@
   .lacan-ink .lacan-tool-panel-content label,
   .lacan-ink .lacan-tool-button { min-height: 42px; font-size: 14px; }
   .lacan-ink .lacan-back-to-top { min-width: 42px; }
-  .lacan-ink .lacan-ebook-settings { display: flex; flex: none; }
+  .lacan-ebook-settings { display: flex; flex: none; }
+  #mdbook-menu-bar .lacan-settings-toggle[aria-expanded="true"] {
+    background: var(--lacan-accent-soft);
+    color: var(--links);
+  }
   .lacan-settings-toggle::after {
     content: "";
     margin: 0 0 3px 7px;
@@ -137,11 +153,35 @@
     max-height: calc(100dvh - 60px);
     overflow-y: auto;
     padding: 16px;
-    border: 1px solid;
-    color: #000;
-    background: #fff;
+    border: 1px solid var(--lacan-elegant-border);
+    color: var(--fg);
+    background: var(--bg);
+    box-shadow: var(--lacan-shadow);
     font: 15px/1.4 var(--lacan-elegant-sans);
   }
+  .lacan-ink .lacan-reading-actions {
+    margin-top: 16px;
+    padding-top: 16px;
+    border-top: 1px solid;
+  }
+  .lacan-reading-actions button {
+    width: 100%;
+    min-height: 42px;
+    background: transparent;
+    border: 1px solid var(--lacan-elegant-strong-border);
+    color: inherit;
+    cursor: pointer;
+    font: inherit;
+  }
+  .lacan-reading-actions button:hover,
+  .lacan-reading-actions button:focus-visible { background: var(--lacan-accent-soft); color: var(--fg); }
+  .lacan-reading-actions .lacan-refresh {
+    color: var(--lacan-on-accent);
+    background: var(--links);
+    border-color: var(--links);
+  }
+  .lacan-reading-actions .lacan-clear-progress { margin-top: 16px; }
+  .lacan-reading-actions div { margin-top: 6px; color: var(--lacan-elegant-muted); font-size: 13px; }
   .lacan-ebook-fonts { display: flex; align-items: center; }
   .lacan-ebook-fonts button {
     width: 44px;
@@ -302,7 +342,6 @@
 @media screen and (max-width: 550px) {
   html.lacan-ink { --page-padding: 14px; }
   .lacan-ink .left-buttons { margin: 0; }
-  .lacan-ink .lacan-ebook-settings { margin-left: auto; }
   .lacan-ink #mdbook-menu-bar .icon-button { padding: 0 5px; }
   .lacan-ink #mdbook-menu-bar .lacan-ebook-toggle { margin: 0 3px; font-size: 14px; }
   .lacan-ink #mdbook-content { padding: 8px 0; }
