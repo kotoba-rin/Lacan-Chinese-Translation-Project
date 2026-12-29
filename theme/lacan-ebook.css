@@ -124,7 +124,6 @@ html:not(.lacan-ink) #lacan-ebook-options fieldset { display: none; }
   }
   .lacan-ink #mdbook-menu-bar .lacan-ebook-toggle::before { display: none; }
   .lacan-ink #mdbook-menu-bar .lacan-ebook-toggle { margin-left: 6px; margin-right: 12px; }
-  .lacan-ink .lacan-tool-panel-content label,
   .lacan-ink .lacan-tool-button { min-height: 42px; font-size: 14px; }
   .lacan-ink .lacan-back-to-top { min-width: 42px; }
   .lacan-ebook-settings { display: flex; flex: none; }
@@ -158,6 +157,29 @@ html:not(.lacan-ink) #lacan-ebook-options fieldset { display: none; }
     background: var(--bg);
     box-shadow: var(--lacan-shadow);
     font: 15px/1.4 var(--lacan-elegant-sans);
+  }
+  #lacan-ebook-options .lacan-toggle-group {
+    gap: 0 8px;
+    margin-bottom: 12px;
+    padding-bottom: 10px;
+    border-bottom: 1px solid var(--lacan-elegant-border);
+  }
+  .lacan-toggle-group label {
+    display: inline-flex;
+    flex: 1 0 auto;
+    align-items: center;
+    justify-content: center;
+    gap: 6px;
+    min-height: 42px;
+    white-space: nowrap;
+    cursor: pointer;
+  }
+  .lacan-toggle-group input {
+    width: 16px;
+    height: 16px;
+    margin: 0;
+    accent-color: var(--links);
+    cursor: pointer;
   }
   .lacan-ink .lacan-reading-actions {
     margin-top: 16px;
@@ -198,8 +220,8 @@ html:not(.lacan-ink) #lacan-ebook-options fieldset { display: none; }
   .lacan-ebook-fonts output { min-width: 70px; text-align: center; font-variant-numeric: tabular-nums; }
   #lacan-ebook-options fieldset { margin: 16px 0 0; padding: 0; border: 0; }
   #lacan-ebook-options legend { padding: 0 0 8px; }
-  #lacan-ebook-options label { position: relative; display: inline-block; width: 50%; }
-  #lacan-ebook-options input {
+  #lacan-ebook-options fieldset label { position: relative; display: inline-block; width: 50%; }
+  #lacan-ebook-options fieldset input {
     position: absolute;
     top: 0;
     left: 0;
@@ -209,10 +231,10 @@ html:not(.lacan-ink) #lacan-ebook-options fieldset { display: none; }
     cursor: pointer;
     opacity: 0;
   }
-  #lacan-ebook-options label span { display: block; text-align: center; line-height: 42px; border: 1px solid #000; }
-  #lacan-ebook-options input:checked + span { background: #000; color: #fff; }
-  #lacan-ebook-options input:focus-visible + span { outline: 2px solid; outline-offset: -5px; }
-  #lacan-ebook-options input:disabled + span { text-decoration: line-through; }
+  #lacan-ebook-options fieldset label span { display: block; text-align: center; line-height: 42px; border: 1px solid #000; }
+  #lacan-ebook-options fieldset input:checked + span { background: #000; color: #fff; }
+  #lacan-ebook-options fieldset input:focus-visible + span { outline: 2px solid; outline-offset: -5px; }
+  #lacan-ebook-options fieldset input:disabled + span { text-decoration: line-through; }
 
   .lacan-ink #mdbook-content {
     box-sizing: border-box;
