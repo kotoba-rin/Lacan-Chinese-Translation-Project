@@ -3,7 +3,9 @@
 async (page) => {
   const lesson = await page.evaluate(() =>
     new URL("s14-la-logique-du-fantasme/Leçon-16.html", location.href).href);
-  const context = await page.context().browser().newContext({ viewport: { width: 390, height: 760 } });
+  const context = await page.context().browser().newContext({
+    hasTouch: true, viewport: { width: 390, height: 760 },
+  });
   try {
     const reader = await context.newPage();
     reader.setDefaultTimeout(6000);
@@ -59,6 +61,53 @@ async (page) => {
       await reader.locator('main a[href$="#s14-16-0098"]').first().click();
       await reader.waitForURL("**#s14-16-0098");
       await visible(reader.locator("#s14-16-0097"), mode + ": follow the explicit paragraph link");
+    }
+    // S8, lesson 9 links to the same Diotima card from two places on screen.
+    // The phone's browser bars expand when opening the card.
+    const transfer = new URL("../s8-le-transfert/Leçon-09.html", lesson).href;
+    for (const [mode, paragraph] of [
+      ["ordinary", "0015"], ["scroll", "0015"], ["scroll", "0017"], ["pages", "0017"],
+    ]) {
+      const label = mode + " s8-09-" + paragraph;
+      await reader.setViewportSize({ width: 402, height: 780 });
+      await reader.evaluate(mode => {
+        localStorage.setItem("lacan-ebook", String(mode !== "ordinary"));
+        localStorage.setItem("lacan-ebook-flow", mode);
+        for (const key of ["original", "notes", "commentary"])
+          localStorage.setItem("lacan-toggle-" + key, "false");
+      }, mode);
+      await reader.goto(transfer);
+      const source = reader.locator("#s8-09-" + paragraph + " .knowledge-card-links a")
+        .filter({ hasText: "狄奥提玛的凡人不朽" });
+      await source.evaluate((el, nearBottom) => {
+        el.scrollIntoView({ block: "center", inline: "center" });
+        if (nearBottom) window.scrollBy(0, el.getBoundingClientRect().top - innerHeight + 45);
+      }, mode === "scroll" && paragraph === "0017");
+      await visible(source, label + ": reach the source link");
+      const { card, top } = await source.evaluate(el => ({
+        card: el.href, top: el.getBoundingClientRect().top,
+      }));
+      await source.tap();
+      await reader.waitForURL(card);
+      await reader.setViewportSize({ width: 402, height: 687 });
+      await reader.goBack();
+      await visible(source, label + ": return to the tapped link with the browser bars open");
+
+      // Playwright often reloads the document on Back. Also exercise WebKit's
+      // cached-page path: viewport reset, surviving history state, no new load.
+      const progress = await reader.evaluate(() => {
+        const saved = localStorage.getItem("lacan-ebook-position:" + location.pathname);
+        window.scrollTo(0, 0);
+        document.querySelector("main").scrollLeft = 0;
+        window.dispatchEvent(new PageTransitionEvent("pageshow", { persisted: true }));
+        return saved;
+      });
+      await reader.waitForTimeout(250);
+      await visible(source, label + ": cached Back should stay at the tapped link");
+      if (await reader.evaluate(() => localStorage.getItem("lacan-ebook-position:" + location.pathname)) !== progress)
+        throw new Error(label + ": restoring the cached view should not save a new bookmark");
+      if (paragraph === "0015" && Math.abs(await source.evaluate(el => el.getBoundingClientRect().top) - top) > 2)
+        throw new Error(label + ": keep the link at its original height when it still fits");
     }
     return "lacan card navigation browser checks passed";
   } finally {
