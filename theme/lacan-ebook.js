@@ -104,6 +104,7 @@
     var bookPrefix = positionPrefix + new URL(rootPath || ".", location.href).pathname;
     var positionKey = positionPrefix + location.pathname.replace(/\/$/, "/index.html");
     var position = { page: 0 };
+    var cardSelector = ".knowledge-card-links a[href]";
     var initialScroll;
     var pending = false;
     var scrollTimer;
@@ -239,10 +240,23 @@
       progress.textContent = Math.max(0, Math.min(100, percent)) + "%";
     }
 
+    function trackInitialScroll(mark) {
+      if (paged || !mark || !mark.id) return;
+      initialScroll = mark;
+      // Let our reflow handler anchor the paragraph through font and image loads.
+      main.style.overflowAnchor = "none";
+    }
+
     function stopRestoring() {
+      if (!initialScroll) return;
       initialScroll = null;
       main.style.removeProperty("overflow-anchor");
     }
+
+    // A cached document can be restored more than once.
+    ["pointerdown", "touchstart", "wheel", "keydown", "hashchange"].forEach(function (type) {
+      window.addEventListener(type, stopRestoring, { passive: true });
+    });
 
     function rememberScroll(leaving) {
       if (paged || window.scrollY === lastScrollY || window.matchMedia("print").matches) return;
@@ -262,9 +276,26 @@
       return rememberScroll() || bookmark();
     }
 
+    // A paragraph can span several screens, and the same card can appear
+    // under different paragraphs. Resolve the link only inside its source.
+    function cardLink(block, mark) {
+      if (!block || !mark.cardHref) return null;
+      return Array.prototype.find.call(block.querySelectorAll(cardSelector), function (link) {
+        return link.getAttribute("href") === mark.cardHref && link.getClientRects().length;
+      });
+    }
+
     function restoreScroll(mark) {
       var block = landmark(mark);
-      if (!block || !main.contains(block)) {
+      var link = cardLink(block, mark);
+      if (link) {
+        // Mobile browser bars may have opened since the tap.
+        var box = link.getBoundingClientRect();
+        var top = Math.min(mark.cardTop, window.innerHeight - box.height - 8);
+        // A fractional target can settle a pixel later on iOS and look
+        // like new reading progress, replacing the saved card with another paragraph.
+        window.scrollTo(0, Math.round(window.scrollY + box.top - Math.max(readingTop(), top)));
+      } else if (!block || !main.contains(block)) {
         window.scrollTo(0, Number(mark.scrollY) || 0);
       } else {
         var rect = block.getBoundingClientRect();
@@ -311,6 +342,11 @@
       step = main.getBoundingClientRect().width + gap;
       total = Math.max(1, Math.round((main.scrollWidth + gap) / step));
       var block = landmark(mark);
+      var link = cardLink(block, mark);
+      if (link) {
+        showPage(pageOf(link.getClientRects()[0]), mark);
+        return;
+      }
       if (!block || !main.contains(block)) {
         showPage(Number(mark.page) || 0, mark);
         return;
@@ -487,12 +523,28 @@
     main.addEventListener("click", function (event) {
       if (event.defaultPrevented || event.button !== 0 || event.metaKey || event.ctrlKey ||
           event.shiftKey || event.altKey) return;
-      var link = event.target.closest(".knowledge-card-links a[href]");
+      var link = event.target.closest(cardSelector);
       if (!link || (link.target && link.target !== "_self")) return;
       var section = link.closest(".parallel-paragraph");
       if (!section) return;
       rememberScroll();
-      setCardReturn(positionInBlock(section));
+      var mark = positionInBlock(section);
+      mark.cardHref = link.getAttribute("href");
+      mark.cardTop = link.getBoundingClientRect().top;
+      setCardReturn(mark);
+    });
+
+    // WebKit can resume the cached document at the top with manual scroll
+    // restoration. DOMContentLoaded and load do not run on that path.
+    window.addEventListener("pageshow", function (event) {
+      if (!event.persisted) return;
+      var mark = history.state && history.state.lacanCardReturn;
+      if (!mark) return;
+      if (paged) layout(mark);
+      else {
+        restoreScroll(mark);
+        trackInitialScroll(mark);
+      }
     });
 
     // Focus, browser find and fragment links can scroll an overflow:hidden
@@ -651,17 +703,7 @@
     if (ink) setMode(true, start || { page: 0 });
     else if (start) restoreScroll(start);
 
-    // Fonts and images can move the target after DOMContentLoaded. Stop
-    // correcting the initial position as soon as the reader takes control.
-    if (!paged && start && start.id) {
-      initialScroll = start;
-      // Let our reflow handler do the anchoring. A second adjustment by the
-      // browser would look like user movement and overwrite shared progress.
-      main.style.overflowAnchor = "none";
-      ["pointerdown", "touchstart", "wheel", "keydown", "hashchange"].forEach(function (type) {
-        window.addEventListener(type, stopRestoring, { passive: true, once: true });
-      });
-    }
+    trackInitialScroll(start);
   }
 
   document.addEventListener("DOMContentLoaded", setup);
