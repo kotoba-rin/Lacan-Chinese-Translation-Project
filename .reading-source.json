@@ -3,7 +3,7 @@
   "scanned_files": 1765,
   "schema_version": 1,
   "source_branch": "main",
-  "source_revision": "198cef55f4e51d6d17def9a5c820f9fb702805f4",
+  "source_revision": "132b348db4b25965215087bdc53a884c46615f2c",
   "transform": "remove-commentary-v1",
   "transformed_files": 424
 }

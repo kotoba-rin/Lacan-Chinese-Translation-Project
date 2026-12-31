@@ -155,17 +155,20 @@ class PublicationTest(unittest.TestCase):
         with self.assertRaisesRegex(ValueError, "empty directory"):
             reading.export_tree(self.root, self.source, destination)
 
-    def test_frontend_gitlink_survives_publication_and_archive_uses_rendered_assets(self):
+    def test_publication_keeps_gitlink_and_excludes_local_theme_outputs(self):
         path = "frontend/kotoba-rin-front"
         self.write("theme/head.hbs", "rendered")
-        self.git("add", "theme/head.hbs")
+        self.write("frontend/project.json", "{}")
+        self.git("add", "frontend/project.json")
         self.git("update-index", "--add", "--cacheinfo", f"160000,{self.source},{path}")
         self.git("commit", "-m", "Pin shared frontend")
         reading.publish_reading_branch(self.root, "main")
         self.assertEqual(self.git("ls-tree", "main", path), self.git("ls-tree", "reading", path))
         target = Path(self.temporary.name) / "archive"
         reading.export_tree(self.root, "main", target)
-        self.assertEqual((target / "theme/head.hbs").read_text(), "rendered")
+        self.assertFalse(self.git("ls-tree", "reading", "theme/head.hbs"))
+        self.assertEqual((target / "frontend/project.json").read_text(), "{}")
+        self.assertFalse((target / "theme/head.hbs").exists())
         self.assertFalse((target / path).exists())
 
     def test_checked_out_reading_branch_is_not_rewritten(self):

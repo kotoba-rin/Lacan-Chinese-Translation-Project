@@ -9,8 +9,10 @@ src = "build"
 build-dir = "book"
 create-missing = false
 
+[preprocessor.kotoba-theme]
+command = "python3 frontend/build.py --mdbook"
+
 [output.html]
-# frontend/build.py renders the shared theme from the pinned gitlink.
 git-repository-url = "https://github.com/kotoba-rin/Lacan-Chinese-Translation-Project"
 mathjax-support = true
 no-section-label = true
