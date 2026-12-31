@@ -181,13 +181,14 @@ fi
 在仓库根目录运行：
 
 ```bash
+git submodule sync -- frontend/kotoba-rin-front
 git submodule update --init --checkout -- frontend/kotoba-rin-front
 python3 -m pip install -r scripts/requirements.txt
 python3 scripts/build_from_texts.py
 mdbook build
 ```
 
-无法访问内网 GitLab 时，跳过子模块更新，在构建前运行 `export KOTOBA_FRONTEND_PREBUILT=1`。详见[维护共享阅读前端](./CONTRIBUTING.md#维护共享阅读前端)。
+未初始化子模块且无法联网时，跳过子模块更新，在构建前运行 `export KOTOBA_FRONTEND_PREBUILT=1`。详见[维护共享阅读前端](./CONTRIBUTING.md#维护共享阅读前端)。
 
 如需本地预览，在构建完成后运行：
 
