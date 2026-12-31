@@ -188,7 +188,7 @@ python3 scripts/build_from_texts.py
 mdbook build
 ```
 
-未初始化子模块且无法联网时，跳过子模块更新，在构建前运行 `export KOTOBA_FRONTEND_PREBUILT=1`。详见[维护共享阅读前端](./CONTRIBUTING.md#维护共享阅读前端)。
+构建需要锁定版本的子模块源码。初始化完成后可离线重建，Git 源码归档不包含子模块，请使用 Git 检出。详见[维护共享阅读前端](./CONTRIBUTING.md#维护共享阅读前端)。
 
 如需本地预览，在构建完成后运行：
 
