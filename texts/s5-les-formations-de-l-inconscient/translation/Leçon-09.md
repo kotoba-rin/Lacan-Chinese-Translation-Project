@@ -100,8 +100,6 @@ max_segment_id: 196
 
 > [注3] 西格蒙德·弗洛伊德：《[*性学理论三篇*](http://gutenberg.spiegel.de/buch/910/1)》（*Drei Abhandlungen zur Sexualtheorie*），1905 年。
 
-> 参读弗洛伊德　[《性学三论》· 前生殖器的性组织](obsidian://lct-segment?vault=Freud-Chinese-Translation-Project&id=freud-05-03-0202)
-
 <!-- id: s5-09-0019 -->
 
 当然，在弗洛伊德那里，它的重要性只在于*通过俄狄浦斯取得重要性*。不过，无论当时还是后来，人们始终没有突出*事后作用*、俄狄浦斯的 *Nachträglichkeit*［事后性］概念——你们知道，我在这里一直颇为坚持地*吸引你们注意*它。

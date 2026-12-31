@@ -152,13 +152,9 @@ max_segment_id: 155
 
 - 首先是理想化 *am Objekt*，即*相对于对象*的关系；
 
-> 参读弗洛伊德　[《论自恋的引入》· 升华与理想化的区别](obsidian://lct-segment?vault=Freud-Chinese-Translation-Project&id=freud-10-08-0045)
-
 <!-- id: s16-14-0030 -->
 
 - 其次，*升华从根本上同驱力的命运、变迁，即 Schicksal 相连*。弗洛伊德在题为《*驱力及其命运*》（*Trieb und Triebschicksal*）的文章中陈述了这些*命运*；升华是其中第四种，而这第四种的特征是：它发生于 *mit dem Trieb*——“*同驱力一道*”。
-
-> 参读弗洛伊德　[《论自恋的引入》· 升华与理想化的区别](obsidian://lct-segment?vault=Freud-Chinese-Translation-Project&id=freud-10-08-0045)
 
 > 参读弗洛伊德　[《驱力及其命运》· 升华作为驱力的一种命运](obsidian://lct-segment?vault=Freud-Chinese-Translation-Project&id=freud-10-11-0025)
 
@@ -546,8 +542,6 @@ max_segment_id: 155
 
 有了这些前提，我们现在可以略为推进*升华*问题。我刚才已经充分讲过弗洛伊德如何衔接它，无须重复：*zielgehemmt*［目的受抑］、对象的*理想化*，并且“*同驱力一道*”运作。弗洛伊德指出了若干条升华可能发生的路径。最简单的当然是*反应形成*（*Reaktionsbildungen*）。如果我们知道屏障位于享乐一侧，那么显然可以设想并分类——虽说分类本身无法阐明它——把升华放在接近享乐时的*反应形成*之中。但这仍不足以解释它怎样脱钩。
 
-> 参读弗洛伊德　[《论自恋的引入》· 升华与对象理想化的区分](obsidian://lct-segment?vault=Freud-Chinese-Translation-Project&id=freud-10-08-0045)
-
 <!-- id: s16-14-0118 -->
 
 弗洛伊德却在一条小注释的末句指出：除了他界定为升华可能路径的所有接近方式，还存在另外一些十分简单的路径。只是，他没有说出来。
@@ -693,8 +687,6 @@ max_segment_id: 155
 <!-- id: s16-14-0150 -->
 
 而且，*对象（a）*具有不止一种形式。弗洛伊德分析驱力时明确指出，对象可以极其多变，它会不断转换；不过，我们已经在下列对象中陈述出四种：
-
-> 参读弗洛伊德　[《驱力及其命运》· 驱力的对象最为多变](obsidian://lct-segment?vault=Freud-Chinese-Translation-Project&id=freud-10-11-0013)
 
 <!-- id: s16-14-0151 -->
 

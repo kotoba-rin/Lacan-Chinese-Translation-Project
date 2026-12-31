@@ -84,8 +84,6 @@ max_segment_id: 265
 
 ——《有限的与无限的分析》，第七部分，1937 年
 
-> 参读弗洛伊德　[《有尽与无尽的分析》· 分析关系以对真理的爱为基础](obsidian://lct-segment?vault=Freud-Chinese-Translation-Project&id=freud-16-06-0059)
-
 <!-- id: s17-12-0024 -->
 <!-- ids: s17-12-0024 s17-12-0025 -->
 
@@ -106,8 +104,6 @@ max_segment_id: 265
 <!-- ids: s17-12-0029 s17-12-0030 -->
 
 弗洛伊德那句话以 *und jeden Schein und Trug ausschließt* 结束：“并排除……”这里的主语是分析关系——“一切 *Schein*”，即一切假象；以及 *Trug*，即欺骗。
-
-> 参读弗洛伊德　[《有尽与无尽的分析》· 分析关系排除假象与欺骗](obsidian://lct-segment?vault=Freud-Chinese-Translation-Project&id=freud-16-06-0059)
 
 <!-- id: s17-12-0031 -->
 <!-- ids: s17-12-0031 s17-12-0032 s17-12-0033 -->
@@ -130,8 +126,6 @@ max_segment_id: 265
 因为精神分析还是新事物，为了把分析列入这句俗语，弗洛伊德自然以分析替换通常所说的治疗。所以，三种“不可能”的职业——如果它们真能叫职业——便是 *Regieren*、*Erziehen* 和 *Analysieren*：统治、教育和分析。
 
 > 参读弗洛伊德　[《为奥古斯特·艾希霍恩〈失教的青少年〉作序》· 教育、医治与治理三种职业](obsidian://lct-segment?vault=Freud-Chinese-Translation-Project&id=freud-14-28-0003)
-
-> 参读弗洛伊德　[《有尽与无尽的分析》· 分析作为第三种不可能的职业](obsidian://lct-segment?vault=Freud-Chinese-Translation-Project&id=freud-16-06-0060)
 
 <!-- id: s17-12-0036 -->
 <!-- ids: s17-12-0036 s17-12-0037 -->
@@ -414,8 +408,6 @@ max_segment_id: 265
 
 如果弗洛伊德这项评论又伴着 *das heißt auf die Anerkennung der Realität*——“也就是承认现实”——它完全可能让我们说：也许存在一种天真的实在——通常人们就是这样说——它冒充了真理。
 
-> 参读弗洛伊德　[《有尽与无尽的分析》· 对真理的爱与承认现实](obsidian://lct-segment?vault=Freud-Chinese-Translation-Project&id=freud-16-06-0059)
-
 <!-- id: s17-12-0145 -->
 <!-- ids: s17-12-0145 s17-12-0146 s17-12-0147 s17-12-0148 -->
 
@@ -433,8 +425,6 @@ max_segment_id: 265
 它们在那里，而且支撑得极好，不断让我们追问它们的真理：这些疯狂的事情怎样发生？当我们接近它们时，它们在实在中恰恰只能被联结为不可能。
 
 显然，充分把它们联结为不可能，正会带来一项风险、一线隐约可见的机会：它们的实在——容我这样说——或许会迸裂出来。
-
-> 参读弗洛伊德　[《有尽与无尽的分析》· 分析作为第三种不可能的职业](obsidian://lct-segment?vault=Freud-Chinese-Translation-Project&id=freud-16-06-0060)
 
 <!-- id: s17-12-0151 -->
 <!-- ids: s17-12-0151 s17-12-0152 -->

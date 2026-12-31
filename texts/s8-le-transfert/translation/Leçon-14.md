@@ -121,16 +121,12 @@ max_segment_id: 93
 
 “医生通常无法使被分析者免于治疗的这一阶段；他必须让被分析者重新体验自己被遗忘的生活中的某个部分，同时必须留意使某种程度的 *Überlegenheit*（优越性）得以保留。凭借它，那种表面的现实（*die anscheinende Realität*）才能一次又一次被认作一段被遗忘的过去的映现，如同镜中的反射。”   
 
-> 参读弗洛伊德　[《超越快感原则》· 在移情中重复被压抑物](obsidian://lct-segment?vault=Freud-Chinese-Translation-Project&id=freud-13-01-0028)
-
 <!-- id: s8-14-0021 -->
 
 德文原文:   
 In der Regel kann der Arzt dem Analysierten diese Phase der Kur nicht ersparen; er muß ihn ein gewisses Stück seines vergessenen Lebens wiedererleben lassen
 und hat dafür zu sorgen, daß ein Maß von Überlegenheit erhalten bleibt, kraft dessen die anscheinende Realität doch immer wieder als Spiegelung einer vergessenen
 Vergangenheit erkannt wird.  
-
-> 参读弗洛伊德　[《超越快感原则》· 在移情中重复被压抑物](obsidian://lct-segment?vault=Freud-Chinese-Translation-Project&id=freud-13-01-0028)
 
 <!-- id: s8-14-0022 -->
 
@@ -140,8 +136,6 @@ Vergangenheit erkannt wird.
 
 > 在这里，拉康所谓“中性”不是指这个德语名词的语法性——*Überlegenheit* 实为阴性名词——而是说其归属被悬置：它既不是分析家之自我凌驾于病人的优势，也不是病人所谓“健康自我”的优越感，而是分析情境中必须保留的一种距离或位置差。凭借这道距离，当下仿佛真实发生的重复才仍能被辨认为被遗忘过去的映现。  
 
-> 参读弗洛伊德　[《超越快感原则》· 在移情中重复被压抑物](obsidian://lct-segment?vault=Freud-Chinese-Translation-Project&id=freud-13-01-0028)
-
 <!-- id: s8-14-0023 -->
 <!-- ids: s8-14-0023 s8-14-0024 -->
 
@@ -150,8 +144,6 @@ Vergangenheit erkannt wird.
 “……只须留意使病人保持某种程度的宁静优越性——原文里根本没有这种说法——以便他尽管如此仍能确认，自己重新体验和再生产的现实不过是表面的而已[注1]。”  
 
 > [注1] 参见西格蒙德·弗洛伊德：《精神分析论集》，Hesnard 译，巴黎：“Payot 小丛书”，1970年，第22页。
-
-> 参读弗洛伊德　[《超越快感原则》· 分析中重新经历遗忘的生活](obsidian://lct-segment?vault=Freud-Chinese-Translation-Project&id=freud-13-01-0028)
 
 <!-- id: s8-14-0025 -->
 
@@ -241,8 +233,6 @@ Vergangenheit erkannt wird.
 同这个事实构成两极关系的，还有另一端[注4]：原初主体不只要以大他者善意所赐的面包为食，更确确实实要以喂养者的身体为食。   
 
 > [注4] 弗洛伊德实际上直到1915年才把食人行为本身视为具有性意义（参见《性学三论》，伽利玛出版社“观念”丛书，1962年，第95页）。不过，弗洛伊德的文本中找不到“大他者的善意”这一说法，因此编者提出一种文本校订，以消除速记稿的歧义。拉康也可能确实说了速记员所听到并记下的那句话：“它提醒我们——这正是弗洛伊德最初的表述所遮蔽的——对人而言，进食系于大他者的善意，并通过一种两极关系同这一事实相连。”
-
-> 参读弗洛伊德　[《性学三论》· 口腔组织与对象的摄入](obsidian://lct-segment?vault=Freud-Chinese-Translation-Project&id=freud-05-03-0203)
 
 <!-- id: s8-14-0047 -->
 

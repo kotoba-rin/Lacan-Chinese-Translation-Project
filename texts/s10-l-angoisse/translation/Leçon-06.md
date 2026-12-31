@@ -242,8 +242,6 @@ max_segment_id: 184
 
 *狼人*反复出现的梦之所以如此重要，正因为它是结构被揭露的纯粹幻想；弗洛伊德选择它来组织这项观察。对我们来说，这项观察仍未被穷尽、且不可穷尽，只因为它从头到尾*根本上*涉及幻想同*实在*的关系。
 
-> 参读弗洛伊德　[《一例幼儿期神经症的病史摘录》· 窗外树上的白狼](obsidian://lct-segment?vault=Freud-Chinese-Translation-Project&id=freud-12-03-0042)
-
 <!-- id: s10-06-0048 -->
 
 ![[texts/s10-l-angoisse/original/assets/image30.jpeg|164]]
@@ -283,8 +281,6 @@ max_segment_id: 184
 我先举博邦在最近一次*安特卫普大会*上所作的关于表达现象的报告为例……
 
 ……树枝末梢有什么？对一位精神分裂症患者来说，它所扮演的角色，正如狼在*狼人*这个边缘病例中所扮演的角色：这里是*<u>能指</u>*。
-
-> 参读弗洛伊德　[《一例幼儿期神经症的病史摘录》· 窗外树上的白狼](obsidian://lct-segment?vault=Freud-Chinese-Translation-Project&id=freud-12-03-0042)
 
 <!-- id: s10-06-0057 -->
 
@@ -385,8 +381,6 @@ max_segment_id: 184
 <!-- id: s10-06-0078 -->
 
 焦虑现象，正是 *heimlich* 在框架中的这一涌现；所以说“焦虑没有对象”是错误的。焦虑拥有一种不同于任何经过准备和结构化的把握的对象。由什么来结构化？
-
-> 参读弗洛伊德　[《诡异》· 词义走向自己的反面](obsidian://lct-segment?vault=Freud-Chinese-Translation-Project&id=freud-12-07-0036)
 
 <!-- id: s10-06-0079 -->
 
@@ -569,8 +563,6 @@ max_segment_id: 184
 <!-- id: s10-06-0120 -->
 
 我当然假定，我面对的是听过我讲解*小汉斯*分析的人。他们应该还记得：去年讨论所谓“*全称肯定命题*”时，我曾特意强调我想借此让你们看到的意义，即所谓全称的“肯定命题”，其意义只在于：*从不可能出发界定实在*。
-
-> 参读弗洛伊德　[《一个五岁男孩的恐怖症分析》· 以撒尿器区分有生命和无生命之物](obsidian://lct-segment?vault=Freud-Chinese-Translation-Project&id=freud-07-12-0017)
 
 <!-- id: s10-06-0121 -->
 

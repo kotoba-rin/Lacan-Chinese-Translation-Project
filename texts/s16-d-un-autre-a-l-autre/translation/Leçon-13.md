@@ -532,8 +532,6 @@ $1-a:\ \text{真理}-\text{知识}$。*在我刚才这样写出的无意识陈�
 
 这见于《论自恋：一篇导论》；至于其他文本，也有若干，我想不必逐一列举——从《性学三论》到《群体心理学》。重音始终落在这一点：同作为*压抑*（*Verdrängung*）特征的审查干预相反……
 
-> 参读弗洛伊德　[《论自恋的引入》· 升华与理想化的区别](obsidian://lct-segment?vault=Freud-Chinese-Translation-Project&id=freud-10-08-0045)
-
 > 参读弗洛伊德　[《群体心理学与自我分析》· 目标的偏离与升华的开端](obsidian://lct-segment?vault=Freud-Chinese-Translation-Project&id=freud-13-02-0235)
 
 > 参读弗洛伊德　[《性学三论》· 性冲动的升华与文化成就](obsidian://lct-segment?vault=Freud-Chinese-Translation-Project&id=freud-05-03-0157)

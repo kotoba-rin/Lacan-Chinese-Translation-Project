@@ -790,8 +790,6 @@ max_segment_id: 207
 
 但事情变糟了，因为这个 *fort-da* 的例子……
 
-> 参读弗洛伊德　[《超越快感原则》· 线轴的消失和重现](obsidian://lct-segment?vault=Freud-Chinese-Translation-Project&id=freud-13-01-0017)
-
 <!-- id: s16-15-0189 -->
 
 ……现在假设这个系统可以被视为最初细胞，整个语言将从中形成；

@@ -84,13 +84,9 @@ max_segment_id: 188
 
 上一次谈论这则梦的结尾，我把问题留在这里：分析家有三种方式重新引入“依照他的愿望”。
 
-> 参读弗洛伊德　[《关于心理活动的两条原则的表述》· 亡父之梦与省略的愿望](obsidian://lct-segment?vault=Freud-Chinese-Translation-Project&id=freud-08-12-0017)
-
 <!-- id: s6-06-0018 -->
 
 第一种方式“依照主体的言语”，依照主体所希望的东西；对此，主体有着十分完整、并未遗忘的记忆。也就是说，“依照他的愿望”……
-
-> 参读弗洛伊德　[《关于心理活动的两条原则的表述》· 亡父之梦与省略的愿望](obsidian://lct-segment?vault=Freud-Chinese-Translation-Project&id=freud-08-12-0017)
 
 <!-- id: s6-06-0019 -->
 
@@ -99,8 +95,6 @@ max_segment_id: 188
 <!-- id: s6-06-0020 -->
 
 ……在无意识记忆的隐藏陈述层次，恢复了“俄狄浦斯情结”的痕迹，即儿童期希望父亲死亡的欲望……
-
-> 参读弗洛伊德　[《关于心理活动的两条原则的表述》· 亡父之梦与省略的愿望](obsidian://lct-segment?vault=Freud-Chinese-Translation-Project&id=freud-08-12-0017)
 
 <!-- id: s6-06-0021 -->
 
@@ -116,19 +110,13 @@ max_segment_id: 188
 
 当某个当下欲望必须在梦中表达时——而这个当下欲望远非总是无意识欲望
 
-> 参读弗洛伊德　[《释梦》· 资本家与企业家的比喻](obsidian://lct-segment?vault=Freud-Chinese-Translation-Project&id=freud-02-01-1402)
-
 <!-- id: s6-06-0024 -->
 
 ……便找到了“企业家”。
 
-> 参读弗洛伊德　[《释梦》· 资本家与企业家的比喻](obsidian://lct-segment?vault=Freud-Chinese-Translation-Project&id=freud-02-01-1402)
-
 <!-- id: s6-06-0025 -->
 
 在“儿童期欲望”层次得到恢复的这个“依照他的愿望”，岂不是处在顺应“梦的欲望”的位置？
-
-> 参读弗洛伊德　[《关于心理活动的两条原则的表述》· 亡父之梦与省略的愿望](obsidian://lct-segment?vault=Freud-Chinese-Translation-Project&id=freud-08-12-0017)
 
 <!-- id: s6-06-0026 -->
 
@@ -170,8 +158,6 @@ max_segment_id: 188
 
 “依照他的愿望”被省略的位置上，难道没有某种东西向我们提出？“依照”及其意义，难道不是这则梦的完整解释？
 
-> 参读弗洛伊德　[《关于心理活动的两条原则的表述》· 亡父之梦与省略的愿望](obsidian://lct-segment?vault=Freud-Chinese-Translation-Project&id=freud-08-12-0017)
-
 <!-- id: s6-06-0036 -->
 
 毫无疑问！
@@ -183,8 +169,6 @@ max_segment_id: 188
 <!-- id: s6-06-0038 -->
 
 但我会说，从根本上看，就“术语的逻辑位置”而言，“依照他的愿望”难道没有提出一个“问题”？我们总有可能匆忙赋予它某种形式、给出仓促或过早的回答，为主体提供某种回避；而真正的问题是：
-
-> 参读弗洛伊德　[《关于心理活动的两条原则的表述》· 亡父之梦与省略的愿望](obsidian://lct-segment?vault=Freud-Chinese-Translation-Project&id=freud-08-12-0017)
 
 <!-- id: s6-06-0039 -->
 

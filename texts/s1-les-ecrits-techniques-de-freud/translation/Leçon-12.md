@@ -96,13 +96,9 @@ max_segment_id: 261
 
 拉康——您查过威廉·布施那条引文了吗？
 
-> 参读弗洛伊德　[《论自恋的引入》· 牙痛与撤回力比多](obsidian://lct-segment?vault=Freud-Chinese-Translation-Project&id=freud-10-08-0014)
-
 <!-- id: s1-12-0017 -->
 
 塞尔日·勒克莱尔——哪一条？“*在狭窄的地狱里*”那一句吗？
-
-> 参读弗洛伊德　[《论自恋的引入》· 牙痛与撤回力比多](obsidian://lct-segment?vault=Freud-Chinese-Translation-Project&id=freud-10-08-0014)
 
 <!-- id: s1-12-0018 -->
 
@@ -111,8 +107,6 @@ max_segment_id: 261
 <!-- id: s1-12-0019 -->
 
 不，不。那不是 *Hölle*［地狱］，而是 *Höhle*［洞穴］；是一个*洞*，不是*地狱*。威廉·布施是一位你们本该熟读的幽默作家。他有一部令人难忘的作品，叫作《受阻的诗人巴尔杜因·贝赫拉姆》（*Balduin Bählamm, le poète entravé*）。主人公的遭遇令人动容。这里提到的是一场牙痛；它使［……］那些理想主义、柏拉图主义式的遐想和爱的灵感全部暂停。非常有趣。他忘记了*股票行情、税收和乘法表*；一切平日里显得真实而重要的惯常*存在*形式，突然都失去吸引力，并且被*归于虚无*。此刻，灵魂栖居在臼齿的*小洞*里——不是*地狱*里；这是一种对世界之痛的投注，而股票行情和乘法表正是这个世界的象征。
-
-> 参读弗洛伊德　[《论自恋的引入》· 牙痛与撤回力比多](obsidian://lct-segment?vault=Freud-Chinese-Translation-Project&id=freud-10-08-0014)
 
 <!-- id: s1-12-0020 -->
 
@@ -152,8 +146,6 @@ max_segment_id: 261
 
 他告诉我们：器官性感性的每一种此类变化，都可能同*自我*中力比多投注的变化平行发生。这再次提出了心身问题。无论如何，经过这项关于性感性以及身体任一部位都可能发生性感化的研究，他作出如下假设：疑病症或许可被归入依赖*自我力比多*的神经症，而其他现实神经症则依赖*客体力比多*。
 
-> 参读弗洛伊德　[《论自恋的引入》· 器官的性感性与力比多](obsidian://lct-segment?vault=Freud-Chinese-Translation-Project&id=freud-10-08-0017)
-
 <!-- id: s1-12-0027 -->
 
 不过，我的印象是：这段内容在第二部分总体中只是一个段落，不如第二部分的第二段重要；后一个段落中，他为我们界定了两种对象选择类型。
@@ -175,8 +167,6 @@ max_segment_id: 261
 <!-- id: s1-12-0031 -->
 
 ……对于力比多的这种“*加工*”来说，它发生于*现实对象*还是*想象对象*上，几乎没有差别。只有后来，当*力比多*转向*非现实对象*时，差别才会显现。这一点取得了他刚刚说出的含义：它导致一道堤坝——*libido-dämmen*——即对*力比多*筑坝；这种阻滞［……］。这一点很重要，因为所涉及的是*自我*的力比多，它由此立即把我们引向*自我*恰恰具有的*想象性*特征。
-
-> 参读弗洛伊德　[《论自恋的引入》· 现实对象与想象对象的心理加工](obsidian://lct-segment?vault=Freud-Chinese-Translation-Project&id=freud-10-08-0021)
 
 <!-- id: s1-12-0032 -->
 
@@ -276,8 +266,6 @@ max_segment_id: 261
 我在创造中恢复健康。  
 ——海因里希·海涅：《创世歌》第七首］
 
-> 参读弗洛伊德　[《论自恋的引入》· 海涅诗中的疾病与创造](obsidian://lct-segment?vault=Freud-Chinese-Translation-Project&id=freud-10-08-0020)
-
 <!-- id: s1-12-0048 -->
 
 疾病是第二个理由，  
@@ -285,13 +273,9 @@ max_segment_id: 261
 创造拯救了我，  
 创造使我痊愈。
 
-> 参读弗洛伊德　[《论自恋的引入》· 海涅诗中的疾病与创造](obsidian://lct-segment?vault=Freud-Chinese-Translation-Project&id=freud-10-08-0020)
-
 <!-- id: s1-12-0049 -->
 
 “*疾病*——在这里说话的是上帝——*正是全部创造冲动的最终根基；我能够在创造中痊愈，我在创造中恢复了健康：wurde ich gesund。*”
-
-> 参读弗洛伊德　[《论自恋的引入》· 海涅诗中的疾病与创造](obsidian://lct-segment?vault=Freud-Chinese-Translation-Project&id=freud-10-08-0020)
 
 <!-- id: s1-12-0050 -->
 
@@ -301,8 +285,6 @@ max_segment_id: 261
 
 也就是说，他提到的那种内部工作——对于它，*现实对象*与*想象对象*是等价的——我补充这一点，是为了定位……
 
-> 参读弗洛伊德　[《论自恋的引入》· 现实对象与想象对象的心理加工](obsidian://lct-segment?vault=Freud-Chinese-Translation-Project&id=freud-10-08-0021)
-
 <!-- id: s1-12-0052 -->
 
 拉康
@@ -310,8 +292,6 @@ max_segment_id: 261
 <!-- id: s1-12-0053 -->
 
 他没有说二者等价。他说，起初，把它视作发生在现实对象还是想象对象上，是无差别的。他说，在我们当前讨论外部世界形成的这个位置上，把二者分别视作现实对象和想象对象，并无差别；只是到后来，*筑坝*造成的效果出现时，*差异*才显现。因为整段论述都在把他那时仍称为“*现实神经症*”的产生同另一种产生并列起来；这个说法一直保留到很晚，直至他着手以略有不同的方式阐发《抑制、症状与焦虑》前夕。
-
-> 参读弗洛伊德　[《论自恋的引入》· 现实对象与想象对象的心理加工](obsidian://lct-segment?vault=Freud-Chinese-Translation-Project&id=freud-10-08-0021)
 
 > 参读弗洛伊德　[《抑制、症状与焦虑》· 现实神经症与力比多转化为焦虑](obsidian://lct-segment?vault=Freud-Chinese-Translation-Project&id=freud-14-06-0049)
 
@@ -349,13 +329,9 @@ max_segment_id: 261
 
 不过，他更详细地阐述了这种选择的发生及其形式本身：他观察到，最初的自体性欲满足在自我保存中具有一项功能。接着，他指出，性驱力起初依托于*自我*驱力的满足，后来才变得自主。因此，儿童最初爱的是满足其*自我*驱力的对象，也就是照料他的人。最后，他界定了*自恋型对象选择*：
 
-> 参读弗洛伊德　[《论自恋的引入》· 对象选择的依托型与自恋型](obsidian://lct-segment?vault=Freud-Chinese-Translation-Project&id=freud-10-08-0023)
-
 <!-- id: s1-12-0061 -->
 
 “*它尤其清楚地见于——他说——力比多发展受到扰动的人。*”
-
-> 参读弗洛伊德　[《论自恋的引入》· 对象选择的依托型与自恋型](obsidian://lct-segment?vault=Freud-Chinese-Translation-Project&id=freud-10-08-0023)
 
 <!-- id: s1-12-0062 -->
 
@@ -375,13 +351,9 @@ max_segment_id: 261
 
 拉康——两种类型：*自恋型*与 *Anlehnung*［依托型］。
 
-> 参读弗洛伊德　[《论自恋的引入》· 对象选择的依托型与自恋型](obsidian://lct-segment?vault=Freud-Chinese-Translation-Project&id=freud-10-08-0023)
-
 <!-- id: s1-12-0066 -->
 
 塞尔日·勒克莱尔——*Anlehnung* 带有*依靠、支撑*的含义。
-
-> 参读弗洛伊德　[《论自恋的引入》· 对象选择的依托型与自恋型](obsidian://lct-segment?vault=Freud-Chinese-Translation-Project&id=freud-10-08-0023)
 
 <!-- id: s1-12-0067 -->
 
@@ -390,8 +362,6 @@ max_segment_id: 261
 <!-- id: s1-12-0068 -->
 
 它同后来得到发展的依赖概念并非毫无关系，但它是一个更广、更丰富的概念。很清楚，他此刻向我们列出了一份清单——可以说，是各种不同的*爱恋固着类型*；它排除了对所谓“*成熟关系*”的任何参照，而后者正是精神分析关于*爱恋生活心理学*的一则*神话*。他此时显然并未陷入这则*神话*，因为他列举的类型完整覆盖了*爱恋固着*、即 *Verliebtheit*［爱恋激情］的场域。自恋型由下面这些项目得到规定：人所*爱*的是：
-
-> 参读弗洛伊德　[《论自恋的引入》· 对象选择的依托型与自恋型](obsidian://lct-segment?vault=Freud-Chinese-Translation-Project&id=freud-10-08-0023)
 
 <!-- id: s1-12-0069 -->
 
@@ -431,8 +401,6 @@ max_segment_id: 261
 
 1）依照自恋型：a）自己现在所是的东西（自己本人）；b）自己过去所是的东西；c）自己想要成为的东西；d）曾经是自身一部分的那个人。
 
-> 参读弗洛伊德　[《论自恋的引入》· 自恋型选择与当下的自己](obsidian://lct-segment?vault=Freud-Chinese-Translation-Project&id=freud-10-08-0030)
-
 <!-- id: s1-12-0076 -->
 
 2）依照依托型：a）哺育自己的女人；b）保护自己的男人；以及由他们延伸而来的一系列替代人物。］
@@ -459,8 +427,6 @@ max_segment_id: 261
 
 这里所涉及的是自恋施加的诱惑；文本把它描写得非常形象。对于任何人来说，完整意义上把握一个呈现出自恋型特征的存在——一个封闭、自我闭合、自足的世界——都会令人着迷并得到满足；他指出了这种根本而完整的把握，又把它同任何美丽动物所发挥的那种至高诱惑相提并论——“诱惑”这个词蕴含在文本之中。
 
-> 参读弗洛伊德　[《论自恋的引入》· 自恋的吸引力与对象选择](obsidian://lct-segment?vault=Freud-Chinese-Translation-Project&id=freud-10-08-0025)
-
 <!-- id: s1-12-0082 -->
 
 塞尔日·勒克莱尔
@@ -475,8 +441,6 @@ max_segment_id: 261
 
 拉康——“*His Majesty, the baby*［婴儿陛下］。”
 
-> 参读弗洛伊德　[《论自恋的引入》· 孩子陛下与父母的自恋](obsidian://lct-segment?vault=Freud-Chinese-Translation-Project&id=freud-10-08-0039)
-
 <!-- id: s1-12-0085 -->
 
 塞尔日·勒克莱尔
@@ -484,8 +448,6 @@ max_segment_id: 261
 <!-- id: s1-12-0086 -->
 
 必须把它认作父母早已放弃的自恋之复苏与再现。这里还引入了若干新概念。他说，自己将把儿童原初自恋所受的扰动暂置一旁；尽管这是一个极其重要的题目，是一块值得专门处理的材料，因为阉割情结问题恰恰同它相连。他趁此机会更准确地定位阿德勒的男性抗议概念，把它放回恰当的位置……
-
-> 参读弗洛伊德　[《论自恋的引入》· 孩子陛下与父母的自恋](obsidian://lct-segment?vault=Freud-Chinese-Translation-Project&id=freud-10-08-0039)
 
 <!-- id: s1-12-0087 -->
 
@@ -517,8 +479,6 @@ max_segment_id: 261
 
 “*然而，这种压抑——他说，这也是其论证的关键——来自自我*……”
 
-> 参读弗洛伊德　[《论自恋的引入》· 理想的形成与压抑的条件](obsidian://lct-segment?vault=Freud-Chinese-Translation-Project&id=freud-10-08-0043)
-
 <!-- id: s1-12-0093 -->
 
 拉康
@@ -527,13 +487,9 @@ max_segment_id: 261
 
 “……*来自自我的伦理与文化要求*。”
 
-> 参读弗洛伊德　[《论自恋的引入》· 理想的形成与压抑的条件](obsidian://lct-segment?vault=Freud-Chinese-Translation-Project&id=freud-10-08-0043)
-
 <!-- id: s1-12-0095 -->
 
 ［*我们已经知道，力比多驱力冲动若同个体的文化表象和伦理表象发生冲突，便会遭遇致病性压抑这种命运。*］
-
-> 参读弗洛伊德　[《论自恋的引入》· 理想的形成与压抑的条件](obsidian://lct-segment?vault=Freud-Chinese-Translation-Project&id=freud-10-08-0043)
 
 <!-- id: s1-12-0096 -->
 
@@ -551,8 +507,6 @@ max_segment_id: 261
 
 “*同样的印象、同样的事件，同样发生于某个个体的冲动和兴奋——例如，一个人允许它们在自身中产生，或者至少在意识中加以加工；另一个人却对同样的冲动和兴奋满怀愤慨地予以拒绝，甚至在它们成为意识内容以前便将其扼杀。*”［*同样的印象、亲历经验、冲动与欲望冲动，一个人会允许它们在自身中存在，或者至少在意识中加以加工；另一个人却满怀愤慨地予以拒绝，或者在它们成为意识内容以前就将其扼杀。*］
 
-> 参读弗洛伊德　[《论自恋的引入》· 理想的形成与压抑的条件](obsidian://lct-segment?vault=Freud-Chinese-Translation-Project&id=freud-10-08-0043)
-
 <!-- id: s1-12-0100 -->
 
 这里存在一种因个体、因人而异的行为差别。他试着这样表述这项差别：
@@ -560,8 +514,6 @@ max_segment_id: 261
 <!-- id: s1-12-0101 -->
 
 “*我们可以说，一个人在自身内部树立了一个理想，并以它衡量自己的当前自我；另一个人却没有这样的理想。因此，从自我一方来看，理想形成就是压抑的条件。童年时真正自我所享有的自爱，如今转向这个理想自我。自恋仿佛已经转移到这个新的理想自我之上；后者同幼儿自我一样，拥有自我的一切珍贵而完美的品质。正如在力比多领域中始终发生的那样，人表明自己无法放弃曾经获得的满足。*”［德文原文依次写作：自爱如今朝向这个*理想自我（Idealich）*；童年时享有这种自爱的是*现实自我（das wirkliche Ich）*。自恋仿佛已经移置到这个*新的理想自我（dieses neue ideale Ich）*之上；后者同幼儿自我一样，拥有一切珍贵的完美品质。正如在力比多领域中始终发生的那样，人表明自己无法放弃曾经享受过的满足。他不愿失去童年时的自恋性完美；成长过程中的告诫扰乱了他，他自己的判断力又被唤醒，因而无法继续保有这种完美，于是便试图以*自我理想（Ichideal）*这种新形式重新获得它。他投射到自己面前、作为自身理想的东西，正是其童年时期已经丧失的自恋之替代物；在童年，他自己曾经就是自己的理想。］
-
-> 参读弗洛伊德　[《论自恋的引入》· 理想的形成与压抑的条件](obsidian://lct-segment?vault=Freud-Chinese-Translation-Project&id=freud-10-08-0043)
 
 <!-- id: s1-12-0102 -->
 
@@ -577,8 +529,6 @@ max_segment_id: 261
 
 不是吗！考虑到弗洛伊德行文的严谨性，这正是本文的谜团之一。勒克莱尔非常准确地指出：两个术语以一种十分显著的方式共同出现在同一段落中。
 
-> 参读弗洛伊德　[《论自恋的引入》· 从童年自爱到理想自我](obsidian://lct-segment?vault=Freud-Chinese-Translation-Project&id=freud-10-08-0044)
-
 <!-- id: s1-12-0105 -->
 
 塞尔日·勒克莱尔
@@ -590,8 +540,6 @@ max_segment_id: 261
 <!-- id: s1-12-0107 -->
 
 “*我们可以说，其中一人树立了一个理想，并以它衡量自己的当前自我；另一人则没有这样的理想。因此，从自我一方来看，理想形成就是压抑的条件。*”
-
-> 参读弗洛伊德　[《论自恋的引入》· 理想的形成与压抑的条件](obsidian://lct-segment?vault=Freud-Chinese-Translation-Project&id=freud-10-08-0043)
 
 <!-- id: s1-12-0108 -->
 
@@ -605,19 +553,13 @@ max_segment_id: 261
 
 不过，他把*理想*说成一个参照项，这一点仍然很重要，因为他写道：“……*树立了一个理想，并以它衡量自己的当前自我。*”接下来的段落是：
 
-> 参读弗洛伊德　[《论自恋的引入》· 理想的形成与压抑的条件](obsidian://lct-segment?vault=Freud-Chinese-Translation-Project&id=freud-10-08-0043)
-
 <!-- id: s1-12-0111 -->
 
 “*童年时真正自我所享有的自爱，如今转向这个理想自我。*”
 
-> 参读弗洛伊德　[《论自恋的引入》· 从童年自爱到理想自我](obsidian://lct-segment?vault=Freud-Chinese-Translation-Project&id=freud-10-08-0044)
-
 <!-- id: s1-12-0112 -->
 
 拉康——是*现实自我*，不是“*真正自我*”；原文是 *das wirkliche Ich*。
-
-> 参读弗洛伊德　[《论自恋的引入》· 从童年自爱到理想自我](obsidian://lct-segment?vault=Freud-Chinese-Translation-Project&id=freud-10-08-0044)
 
 <!-- id: s1-12-0113 -->
 
@@ -627,13 +569,9 @@ max_segment_id: 261
 
 “*自恋仿佛已经转移到这个新的理想自我之上；后者同幼儿自我一样，拥有自我的一切珍贵而完美的品质。正如在力比多领域中始终发生的那样，人表明自己无法放弃曾经获得的满足。他无法放弃童年时的自恋性完美，因而试图以自我理想这种新形式重新获得它。*”
 
-> 参读弗洛伊德　[《论自恋的引入》· 从童年自爱到理想自我](obsidian://lct-segment?vault=Freud-Chinese-Translation-Project&id=freud-10-08-0044)
-
 <!-- id: s1-12-0115 -->
 
 ［*自恋仿佛已经移置到这个新的理想自我之上；后者同幼儿自我一样，拥有一切珍贵的完美品质。正如在力比多领域中始终发生的那样，人表明自己无法放弃曾经享受过的满足。他不愿失去童年时的自恋性完美；成长过程中的告诫扰乱了他，他自己的判断力又被唤醒，因而无法继续保有这种完美，于是便试图以自我理想这种新形式重新获得它。他投射到自己面前、作为自身理想的东西，正是其童年时期已经丧失的自恋之替代物；在童年，他自己曾经就是自己的理想。*］
-
-> 参读弗洛伊德　[《论自恋的引入》· 从童年自爱到理想自我](obsidian://lct-segment?vault=Freud-Chinese-Translation-Project&id=freud-10-08-0044)
 
 <!-- id: s1-12-0116 -->
 
@@ -655,8 +593,6 @@ max_segment_id: 261
 
 而在这里，他使用的是 *Ichideal*［自我理想］，词的构成次序恰好相反。这标志着弗洛伊德此刻所指的是两种不同功能；这也正是今天向我们提出的问题：*这究竟是什么意思？*我们稍后会试着加以明确。
 
-> 参读弗洛伊德　[《论自恋的引入》· 从童年自爱到理想自我](obsidian://lct-segment?vault=Freud-Chinese-Translation-Project&id=freud-10-08-0044)
-
 <!-- id: s1-12-0121 -->
 
 塞尔日·勒克莱尔
@@ -665,8 +601,6 @@ max_segment_id: 261
 
 *我现在注意到的是：当他以“理想自我”取代“自我理想”这个术语时，他又在“自我理想”前面加上了“新形式”。*
 
-> 参读弗洛伊德　[《论自恋的引入》· 从童年自爱到理想自我](obsidian://lct-segment?vault=Freud-Chinese-Translation-Project&id=freud-10-08-0044)
-
 <!-- id: s1-12-0123 -->
 
 拉康——当然！
@@ -674,8 +608,6 @@ max_segment_id: 261
 <!-- id: s1-12-0124 -->
 
 塞尔日·勒克莱尔——他的*自我理想*的新形式，也就是他投射到自己面前、作为自身理想的东西。
-
-> 参读弗洛伊德　[《论自恋的引入》· 从童年自爱到理想自我](obsidian://lct-segment?vault=Freud-Chinese-Translation-Project&id=freud-10-08-0044)
 
 <!-- id: s1-12-0125 -->
 
@@ -695,13 +627,9 @@ max_segment_id: 261
 
 那么，他已经向我们提出了这一点：存在着这个*理想自我*；后来他又称之为*自我理想*，或*自我理想*的形式。他说，从这里进一步考察这种*理想*形成同*升华*的关系，只有一步之遥。于是，他恰恰提出了*自我理想*同升华之间的关系问题，并这样说道：
 
-> 参读弗洛伊德　[《论自恋的引入》· 从童年自爱到理想自我](obsidian://lct-segment?vault=Freud-Chinese-Translation-Project&id=freud-10-08-0044)
-
 <!-- id: s1-12-0129 -->
 
 “*升华是客体力比多的一个过程。相反，理想化涉及对象；对象由此得到放大和抬高，但其本性并未改变。理想化既可能发生在自我力比多领域，也可能发生在客体力比多领域。*”［*升华是发生于客体力比多之上的过程；它意味着驱力转向另一个远离性满足的目标，重音落在偏离性目标。理想化则是发生于对象之上的过程；对象通过这个过程得到放大和心理上的抬高，其本性却不发生改变。理想化既可能发生在自我力比多领域，也可能发生在客体力比多领域。*］
-
-> 参读弗洛伊德　[《论自恋的引入》· 升华与理想化的区别](obsidian://lct-segment?vault=Freud-Chinese-Translation-Project&id=freud-10-08-0045)
 
 <!-- id: s1-12-0130 -->
 
@@ -729,8 +657,6 @@ max_segment_id: 261
 
 塞尔日·勒克莱尔——*因此，升华提供了一条迂回道路，使这项要求能够得到满足，而不致引起压抑。*他以此作结。
 
-> 参读弗洛伊德　[《论自恋的引入》· 理想的形成与驱力升华](obsidian://lct-segment?vault=Freud-Chinese-Translation-Project&id=freud-10-08-0046)
-
 <!-- id: s1-12-0136 -->
 
 拉康——成功的*升华*。
@@ -743,8 +669,6 @@ max_segment_id: 261
 
 他以此结束这段讨论*自我理想与升华之关系*的短文。
 
-> 参读弗洛伊德　[《论自恋的引入》· 理想的形成与驱力升华](obsidian://lct-segment?vault=Freud-Chinese-Translation-Project&id=freud-10-08-0046)
-
 <!-- id: s1-12-0139 -->
 
 “*如果我们不得不找到一个特殊的心理机构，负责看守来自自我理想的自恋满足是否得到保障，并为此不间断地观察和监视当前自我，那也不足为奇——他接着说——。*归根到底，假设存在这样一个承担警戒和保障功能的特殊心理机构，*会把我们引向超我*。”［*如果我们发现一个特殊心理机构，负责看守来自自我理想的自恋满足是否得到保障，并为此不断观察当前自我、拿它同理想衡量，那也不足为奇。*］
@@ -755,19 +679,13 @@ max_segment_id: 261
 
 他以一个取自精神病的例子支持自己的论证；他说，在那里：
 
-> 参读弗洛伊德　[《论自恋的引入》· 自我观察与被监视妄想](obsidian://lct-segment?vault=Freud-Chinese-Translation-Project&id=freud-10-08-0047)
-
 <!-- id: s1-12-0141 -->
 
 “*这个机构在受影响综合征中格外清楚可见。患者抱怨*……”
 
-> 参读弗洛伊德　[《论自恋的引入》· 自我观察与被监视妄想](obsidian://lct-segment?vault=Freud-Chinese-Translation-Project&id=freud-10-08-0047)
-
 <!-- id: s1-12-0142 -->
 
 在谈到受影响综合征以前，他说，如果这样一个机构存在，我们就不可能发现它，只能把它假定为这样的机构。［*倘若存在这样一个机构，我们就不可能偶然才发现它；只能把它认作这样的机构，并且可以告诉自己：我们所谓的“良心”正符合这种特征。*］
-
-> 参读弗洛伊德　[《论自恋的引入》· 自我观察与被监视妄想](obsidian://lct-segment?vault=Freud-Chinese-Translation-Project&id=freud-10-08-0047)
 
 <!-- id: s1-12-0143 -->
 
@@ -777,13 +695,9 @@ max_segment_id: 261
 
 “*患者抱怨自己受到监视，抱怨听见声音，抱怨别人知道他们的思想、观察他们。他们是有道理的；这种抱怨有其根据。确实存在这样一种力量，它观察并批评我们的意图，而且在正常生活中存在于我们每个人身上。*”
 
-> 参读弗洛伊德　[《论自恋的引入》· 自我观察与被监视妄想](obsidian://lct-segment?vault=Freud-Chinese-Translation-Project&id=freud-10-08-0047)
-
 <!-- id: s1-12-0145 -->
 
 ［*患者抱怨说，别人知道他们的一切思想，观察并监视他们的一切行动；有些声音把这个机构的统治活动告知他们，而且很有特征地用第三人称同他们说话（“她现在又在想那件事”；“他现在走了”）。这种抱怨是有道理的，它描述了真相：确实存在这样一种力量，它观察、知悉并批评我们的全部意图，而且在正常生活中存在于我们每个人身上。*］
-
-> 参读弗洛伊德　[《论自恋的引入》· 自我观察与被监视妄想](obsidian://lct-segment?vault=Freud-Chinese-Translation-Project&id=freud-10-08-0047)
 
 <!-- id: s1-12-0146 -->
 
@@ -796,8 +710,6 @@ max_segment_id: 261
 <!-- id: s1-12-0148 -->
 
 “*如果存在这样一个机构，它就不可能是某种我们尚未发现的东西。*”
-
-> 参读弗洛伊德　[《论自恋的引入》· 自我观察与被监视妄想](obsidian://lct-segment?vault=Freud-Chinese-Translation-Project&id=freud-10-08-0047)
 
 <!-- id: s1-12-0149 -->
 
@@ -814,8 +726,6 @@ max_segment_id: 261
 <!-- id: s1-12-0151 -->
 
 此外还有这种*自我的警觉*；弗洛伊德强调，它在梦中始终在场。它是睡眠的守护者，在梦的活动边缘显现，而且这个机构本身也常常随时准备对梦作出评论。主体*自我*仍然参与其中的这份残余显现为在场；同弗洛伊德此处以审查之名谈到的所有机构一样，它就是实施审查的机构。这个机构会*说话*；它是一个*象征性*机构。
-
-> 参读弗洛伊德　[《论自恋的引入》· 梦的审查与自我理想](obsidian://lct-segment?vault=Freud-Chinese-Translation-Project&id=freud-10-08-0052)
 
 > 参读弗洛伊德　[《释梦》· 梦是睡眠的守护者](obsidian://lct-segment?vault=Freud-Chinese-Translation-Project&id=freud-02-01-0583)
 
@@ -843,19 +753,13 @@ max_segment_id: 261
 
 - 原初的*自恋满足*；
 
-> 参读弗洛伊德　[《论自恋的引入》· 自尊感的三个来源](obsidian://lct-segment?vault=Freud-Chinese-Translation-Project&id=freud-10-08-0062)
-
 <!-- id: s1-12-0157 -->
 
 - *成功*这一标准，也就是全能欲望的满足；
 
-> 参读弗洛伊德　[《论自恋的引入》· 自尊感的三个来源](obsidian://lct-segment?vault=Freud-Chinese-Translation-Project&id=freud-10-08-0062)
-
 <!-- id: s1-12-0158 -->
 
 - 以及从爱恋对象那里得到的*满足*。
-
-> 参读弗洛伊德　[《论自恋的引入》· 自尊感的三个来源](obsidian://lct-segment?vault=Freud-Chinese-Translation-Project&id=freud-10-08-0062)
 
 <!-- id: s1-12-0159 -->
 
@@ -871,13 +775,9 @@ max_segment_id: 261
 
 ［*自我的发展在于远离原初自恋，并产生一种重新获得原初自恋的强烈趋向。这种远离通过力比多向外部强加的自我理想发生移置而实现；满足则通过完成这个理想而实现。*］
 
-> 参读弗洛伊德　[《论自恋的引入》· 自我理想与原发性自恋](obsidian://lct-segment?vault=Freud-Chinese-Translation-Project&id=freud-10-08-0060)
-
 <!-- id: s1-12-0162 -->
 
 这段关于*自我发展*的简短概述表现出一个运动：它经过某种远离，以理想为中介项，随后又返回原初位置。在我看来，这正是发展本身的图像。
-
-> 参读弗洛伊德　[《论自恋的引入》· 自我理想与原发性自恋](obsidian://lct-segment?vault=Freud-Chinese-Translation-Project&id=freud-10-08-0060)
 
 <!-- id: s1-12-0163 -->
 
@@ -927,8 +827,6 @@ max_segment_id: 261
 
 “*自我的发展在于远离原初自恋，并产生一种重新获得原初自恋的强烈努力。*”［*Die Entwicklung des Ichs besteht in einer Entfernung vom primären Narzißmus und erzeugt ein intensives Streben, diesen wiederzugewinnen.*］
 
-> 参读弗洛伊德　[《论自恋的引入》· 自我理想与原发性自恋](obsidian://lct-segment?vault=Freud-Chinese-Translation-Project&id=freud-10-08-0060)
-
 <!-- id: s1-12-0175 -->
 
 让·伊波利特——这里的“远离”是 *Entfernung* 吗？
@@ -953,8 +851,6 @@ max_segment_id: 261
 
 “*这种远离通过力比多向外部强加的自我理想发生移置而实现；满足则通过完成这个理想而产生。*”［*Diese Entfernung geschieht vermittels der Libidoverschiebung auf ein von außen aufgenötigtes Ichideal, die Befriedigung durch die Erfüllung dieses Ideals.*］
 
-> 参读弗洛伊德　[《论自恋的引入》· 自我理想与原发性自恋](obsidian://lct-segment?vault=Freud-Chinese-Translation-Project&id=freud-10-08-0060)
-
 <!-- id: s1-12-0181 -->
 
 显然，只要这个理想能够得到完成……
@@ -970,8 +866,6 @@ max_segment_id: 261
 <!-- id: s1-12-0184 -->
 
 这并没有明说。不过，他第一次谈到*理想自我*，是为了说明自爱如今朝向这个*理想自我*。
-
-> 参读弗洛伊德　[《论自恋的引入》· 从童年自爱到理想自我](obsidian://lct-segment?vault=Freud-Chinese-Translation-Project&id=freud-10-08-0044)
 
 <!-- id: s1-12-0185 -->
 

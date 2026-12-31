@@ -34,8 +34,6 @@ max_segment_id: 202
 
 “*一切梦都具有性的意义*”这一断言——更准确地说，“*一切梦都要求性解释*”……
 
-> 参读弗洛伊德　[《释梦》· 梦是否都要求性的解释](obsidian://lct-segment?vault=Freud-Chinese-Translation-Project&id=freud-02-01-0992)
-
 <!-- id: s6-03-0006 -->
 
 整个文献界一直不厌其烦地同这个断言争论，
@@ -44,13 +42,9 @@ max_segment_id: 202
 
 ……“*同我的《梦的解析》完全无关。*”
 
-> 参读弗洛伊德　[《释梦》· 梦是否都要求性的解释](obsidian://lct-segment?vault=Freud-Chinese-Translation-Project&id=freud-02-01-0992)
-
 <!-- id: s6-03-0008 -->
 
 这段话当然写在第七版中。在该书的七个版本里，它同该卷其余内容形成了格外醒目的反差；原文见收录《梦的解析》的《弗洛伊德全集》第 II—III 卷，第 402 页。
-
-> 参读弗洛伊德　[《释梦》· 梦是否都要求性的解释](obsidian://lct-segment?vault=Freud-Chinese-Translation-Project&id=freud-02-01-0992)
 
 <!-- id: s6-03-0009 -->
 
@@ -266,13 +260,9 @@ max_segment_id: 202
 
 > 参读弗洛伊德　[《压抑》· 原初压抑与表象代表的固着](obsidian://lct-segment?vault=Freud-Chinese-Translation-Project&id=freud-10-13-0008)
 
-> 参读弗洛伊德　[《无意识》· 驱力只能通过表象得到代表](obsidian://lct-segment?vault=Freud-Chinese-Translation-Project&id=freud-10-14-0024)
-
 <!-- id: s6-03-0060 -->
 
 他告诉我们，严格说来，*只有它*能够*遭到压抑*。那么，它是什么东西在表象中的代表？是这里称作 *Triebregung* 的驱力冲动之代表。文本在这一刻没有留下任何歧义。弗洛伊德明确告诉我们，*Triebregung* 无论如何是一个概念；它本身瞄准的是甚至可以更准确地称作驱力运动单位的东西。这里绝不应当把这种 *Triebregung* 看作无意识的或有意识的。文本说的正是这一点。
-
-> 参读弗洛伊德　[《无意识》· 驱力只能通过表象得到代表](obsidian://lct-segment?vault=Freud-Chinese-Translation-Project&id=freud-10-14-0024)
 
 <!-- id: s6-03-0061 -->
 
@@ -286,8 +276,6 @@ max_segment_id: 202
 
 在我看来，尤其值得注意的是，恰恰只有驱力在表象中的*代表*——这就是德语词的确切价值——才能被说成属于无意识。因为无意识恰恰蕴含着我刚才用问号标出的东西，也就是一个无意识主体；相关驱力 *Trieb* 本身则不能被这样说。
 
-> 参读弗洛伊德　[《无意识》· 驱力只能通过表象得到代表](obsidian://lct-segment?vault=Freud-Chinese-Translation-Project&id=freud-10-14-0024)
-
 <!-- id: s6-03-0064 -->
 
 我无须在这里走得更远。我想说的是——你们应当已经能够感觉到——问题恰恰在于明确这个“*表象中的代表*”是什么……
@@ -300,8 +288,6 @@ max_segment_id: 202
 
 ……也就是这个 *Vorstellungsrepräsentanz*……
 
-> 参读弗洛伊德　[《压抑》· 原初压抑与表象代表的固着](obsidian://lct-segment?vault=Freud-Chinese-Translation-Project&id=freud-10-13-0008)
-
 <!-- id: s6-03-0067 -->
 
 尽管弗洛伊德在他的时代只能把事情表述在*科学话语*当时所允许的程度上，
@@ -309,8 +295,6 @@ max_segment_id: 202
 <!-- id: s6-03-0068 -->
 
 ……这个 *Vorstellungsrepräsentanz* 同*能指*这个概念与词项严格等价。
-
-> 参读弗洛伊德　[《压抑》· 原初压抑与表象代表的固着](obsidian://lct-segment?vault=Freud-Chinese-Translation-Project&id=freud-10-13-0008)
 
 <!-- id: s6-03-0069 -->
 
@@ -325,8 +309,6 @@ max_segment_id: 202
 <!-- id: s6-03-0071 -->
 
 *它并非无意识，因为它始终被感知*，弗洛伊德这样告诉我们；只不过，*它转而连接到了另一个并未遭压抑的表象*。换句话说，它必须适应*前意识*中仍然存在的语境；于是，意识会把它当作最后这个语境的表现——这并不困难。这一点就在弗洛伊德那里得到阐明。他不只说过一次，而是说过上百次，遇到相关问题便一再回来。
-
-> 参读弗洛伊德　[《无意识》· 情感与表象在压抑中的不同命运](obsidian://lct-segment?vault=Freud-Chinese-Translation-Project&id=freud-10-14-0026)
 
 <!-- id: s6-03-0072 -->
 
@@ -364,13 +346,9 @@ max_segment_id: 202
 
 </div>
 
-> 参读弗洛伊德　[《无意识》· 情感与表象在压抑中的不同命运](obsidian://lct-segment?vault=Freud-Chinese-Translation-Project&id=freud-10-14-0026)
-
 <!-- id: s6-03-0079 -->
 
 与“*脱钩*”相应的是情动的这种*并接*可能性，而这正是它的属性。情动在分析经验中由此表现为某种成问题之物。例如，在*一位癔症女性的亲历经验*中……
-
-> 参读弗洛伊德　[《无意识》· 情感与表象在压抑中的不同命运](obsidian://lct-segment?vault=Freud-Chinese-Translation-Project&id=freud-10-14-0026)
 
 <!-- id: s6-03-0080 -->
 
@@ -404,8 +382,6 @@ max_segment_id: 202
 
 ……它是另一种东西的转化，却不是某种本身处在无意识中的另一情动。弗洛伊德绝对否认后者。
 
-> 参读弗洛伊德　[《无意识》· 情感与表象在压抑中的不同命运](obsidian://lct-segment?vault=Freud-Chinese-Translation-Project&id=freud-10-14-0026)
-
 <!-- id: s6-03-0088 -->
 
 根本不存在类似的东西；这里发生的是纯粹数量因素的转化。那个数量因素的转化形式在这一刻也绝没有真实地存在于无意识中。全部问题在于，这些转化怎样可能发生在*情动*中：例如，在无意识文本深处可以被设想并重构为某一种情动的东西，为什么进入前意识语境时会以另一种形式呈现？
@@ -416,61 +392,41 @@ max_segment_id: 202
 
 弗洛伊德怎样告诉我们？第一段文本：
 
-> 参读弗洛伊德　[《无意识》· 表象投注与情感的释放过程](obsidian://lct-segment?vault=Freud-Chinese-Translation-Project&id=freud-10-14-0026)
-
 <!-- id: s6-03-0090 -->
 
 〔德文原文，《无意识》，1915 年，第 19—20 页〕“全部差别来自这一点：表象是投注——归根结底是记忆痕迹的投注——而情动与情感则对应于释放过程，其最终表现被感知为感觉。”
-
-> 参读弗洛伊德　[《无意识》· 情感与表象在压抑中的不同命运](obsidian://lct-segment?vault=Freud-Chinese-Translation-Project&id=freud-10-14-0026)
 
 <!-- id: s6-03-0091 -->
 
 〔法译〕“*全部差别来自这一点：在无意识中，诸表象归根结底是投注和记忆痕迹，而情动则对应于释放过程，其最终表现被感知为感觉。这就是情动形成的规则。*”
 
-> 参读弗洛伊德　[《无意识》· 情感与表象在压抑中的不同命运](obsidian://lct-segment?vault=Freud-Chinese-Translation-Project&id=freud-10-14-0026)
-
 <!-- id: s6-03-0092 -->
 
 也就是说，正如我已经告诉你们的，情动指向驱力的*数量*因素。因此，弗洛伊德认为，情动不只可变、可移动，而且还服从这个因素所构成的变量。他随后又明确说，情动的命运可能有三种：
-
-> 参读弗洛伊德　[《压抑》· 表象与情感量的区别](obsidian://lct-segment?vault=Freud-Chinese-Translation-Project&id=freud-10-13-0017)
 
 <!-- id: s6-03-0093 -->
 
 〔德文原文〕“*我们知道，这种命运可以有三种：*
 
-> 参读弗洛伊德　[《无意识》· 情感与表象在压抑中的不同命运](obsidian://lct-segment?vault=Freud-Chinese-Translation-Project&id=freud-10-14-0026)
-
 <!-- id: s6-03-0094 -->
 
 - *情动或者作为自身全部或部分地继续存在；*
-
-> 参读弗洛伊德　[《无意识》· 情感与表象在压抑中的不同命运](obsidian://lct-segment?vault=Freud-Chinese-Translation-Project&id=freud-10-14-0026)
 
 <!-- id: s6-03-0095 -->
 
 - *或者转化为一份性质不同的情动，尤其是焦虑；*
 
-> 参读弗洛伊德　[《无意识》· 情感与表象在压抑中的不同命运](obsidian://lct-segment?vault=Freud-Chinese-Translation-Project&id=freud-10-14-0026)
-
 <!-- id: s6-03-0096 -->
 
 - *或者受到压制，也就是其发展完全遭到阻止。*”（《无意识》，1915 年，第 19 页）
-
-> 参读弗洛伊德　[《无意识》· 情感与表象在压抑中的不同命运](obsidian://lct-segment?vault=Freud-Chinese-Translation-Project&id=freud-10-14-0026)
 
 <!-- id: s6-03-0097 -->
 
 - 〔法译〕“*情动仍然以其原样全部或部分地保留、继续存在；*
 
-> 参读弗洛伊德　[《无意识》· 情感与表象在压抑中的不同命运](obsidian://lct-segment?vault=Freud-Chinese-Translation-Project&id=freud-10-14-0026)
-
 <!-- id: s6-03-0098 -->
 
 - *或者它发生变形，成为一定数量的性质不同的情动，首先是焦虑*……”这是他在 1915 年写下的；我们已经看到一种立场在此发端，《抑制、症状与焦虑》一文会在地形学中加以阐明；
-
-> 参读弗洛伊德　[《无意识》· 情感与表象在压抑中的不同命运](obsidian://lct-segment?vault=Freud-Chinese-Translation-Project&id=freud-10-14-0026)
 
 > 参读弗洛伊德　[《抑制、症状与焦虑》· 现实神经症与力比多转化为焦虑](obsidian://lct-segment?vault=Freud-Chinese-Translation-Project&id=freud-14-06-0049)
 
@@ -478,17 +434,11 @@ max_segment_id: 202
 
 - “*或者它受到压制，也就是其发展遭到阻碍。*”
 
-> 参读弗洛伊德　[《无意识》· 情感与表象在压抑中的不同命运](obsidian://lct-segment?vault=Freud-Chinese-Translation-Project&id=freud-10-14-0026)
-
 <!-- id: s6-03-0100 -->
 
 有人告诉我们，情动与 *Vorstellungsrepräsentanz*（表象代表）的区别在于：表象在压抑以后仍作为一种真实形成物留在无意识系统中；而所谓无意识情动只对应于一种附带的可能性，弗洛伊德写道，这种可能性完全没有必然性一定要展开[注4]。
 
 > [注4] 弗洛伊德，1915 年，《弗洛伊德全集》德文版第 X 卷，第 276 页；《无意识》，载《元心理学》，巴黎：Gallimard 出版社“Idées”丛书，1968 年，第 83 页。
-
-> 参读弗洛伊德　[《压抑》· 原初压抑与表象代表的固着](obsidian://lct-segment?vault=Freud-Chinese-Translation-Project&id=freud-10-13-0008)
-
-> 参读弗洛伊德　[《无意识》· 情感与表象在压抑中的不同命运](obsidian://lct-segment?vault=Freud-Chinese-Translation-Project&id=freud-10-14-0026)
 
 <!-- id: s6-03-0101 -->
 
@@ -506,15 +456,9 @@ max_segment_id: 202
 
 我从这篇文章借用这则梦，也借用弗洛伊德谈论和处理它的方式，因为他的阐明*简单、典范、富有意义而且毫不含糊*；它能够显示，在表述无意识愿望时，弗洛伊德怎样理解对这些 *Vorstellungsrepräsentanz*（表象代表）的操持。
 
-> 参读弗洛伊德　[《关于心理活动的两条原则的表述》· 亡父之梦与省略的愿望](obsidian://lct-segment?vault=Freud-Chinese-Translation-Project&id=freud-08-12-0017)
-
-> 参读弗洛伊德　[《无意识》· 驱力只能通过表象得到代表](obsidian://lct-segment?vault=Freud-Chinese-Translation-Project&id=freud-10-14-0024)
-
 <!-- id: s6-03-0104 -->
 
 弗洛伊德全部著作就 *Vorstellungsrepräsentanz* 同*初级过程*之关系所显示的内容，不留下任何疑问。如果*初级过程*由于服从第一原则、也就是所谓*快乐原则*而具有某种能力，那么我们就只能用下面的方式理解弗洛伊德标示的*快乐原则*与*现实原则*之对立：必须看出，那种作为*幻觉性*涌现而交给我们的东西……
-
-> 参读弗洛伊德　[《无意识》· 驱力只能通过表象得到代表](obsidian://lct-segment?vault=Freud-Chinese-Translation-Project&id=freud-10-14-0024)
 
 <!-- id: s6-03-0105 -->
 
@@ -556,8 +500,6 @@ max_segment_id: 202
 
 在弗洛伊德的层面，*这一点没有任何疑问*。在这篇文章末尾，为了*说明*他所谓 *Neurotische Währung*，也就是……
 
-> 参读弗洛伊德　[《关于心理活动的两条原则的表述》· 亡父之梦与省略的愿望](obsidian://lct-segment?vault=Freud-Chinese-Translation-Project&id=freud-08-12-0017)
-
 <!-- id: s6-03-0115 -->
 
 这是一个值得记住的词。*Währung* 可以表示*持续*，这在德语中并不十分常见；
@@ -566,19 +508,13 @@ max_segment_id: 202
 
 因为尽管 *Währung* 可以同持续相联系，它最常见的用法仍是*价值*、*赋值*，
 
-> 参读弗洛伊德　[《关于心理活动的两条原则的表述》· 亡父之梦与省略的愿望](obsidian://lct-segment?vault=Freud-Chinese-Translation-Project&id=freud-08-12-0017)
-
 <!-- id: s6-03-0116 -->
 
 ……为了向我们谈论严格说来*神经症式的赋值*、也就是初级过程闯入的情形，弗洛伊德举了一则梦。梦是这样的。
 
-> 参读弗洛伊德　[《关于心理活动的两条原则的表述》· 亡父之梦与省略的愿望](obsidian://lct-segment?vault=Freud-Chinese-Translation-Project&id=freud-08-12-0017)
-
 <!-- id: s6-03-0117 -->
 
 这是一位主体在父亲去世后的哀悼期所做的梦；弗洛伊德告诉我们，他曾“*在父亲临终前漫长的痛苦中陪伴他*”。梦是这样的：父亲仍然活着，像从前一样同他说话。可与此同时，主体仍极其痛苦地感觉到父亲其实已经死了，只是“*他并不知道*”——我是说，父亲并不知道。
-
-> 参读弗洛伊德　[《关于心理活动的两条原则的表述》· 亡父之梦与省略的愿望](obsidian://lct-segment?vault=Freud-Chinese-Translation-Project&id=freud-08-12-0017)
 
 <!-- id: s6-03-0118 -->
 
@@ -615,8 +551,6 @@ max_segment_id: 202
 <!-- id: s6-03-0125 -->
 
 “*没有别的办法*，”他在这篇文章将近结尾处写道，“*没有别的办法能够使人理解这则梦听来无意义的内容，只有在‘父亲其实已经死了’之后，加上‘依照他的愿望’或‘由于他的愿望’。*”
-
-> 参读弗洛伊德　[《关于心理活动的两条原则的表述》· 亡父之梦与省略的愿望](obsidian://lct-segment?vault=Freud-Chinese-Translation-Project&id=freud-08-12-0017)
 
 <!-- id: s6-03-0126 -->
 
@@ -696,8 +630,6 @@ max_segment_id: 202
 
 ……我们毕竟必须在这里停下来：单纯恢复 *nach seinem Wunsch*（依照他的愿望）和 *dass er wünschte*（他曾希望）这两个词项——也就是儿子曾希望父亲死亡——从弗洛伊德本人所指出的*解释的最终目标*、即*恢复无意识欲望*来看，严格说来一无所获。因为此时究竟恢复了什么？
 
-> 参读弗洛伊德　[《关于心理活动的两条原则的表述》· 亡父之梦与省略的愿望](obsidian://lct-segment?vault=Freud-Chinese-Translation-Project&id=freud-08-12-0017)
-
 <!-- id: s6-03-0145 -->
 
 恢复的是主体*完全知道*的某种东西：在父亲极其痛苦的病程中，主体的确曾希望父亲死去，以此作为父亲折磨与痛苦的解决和终结。当然，他实际上没有把这一点表现给父亲，反而尽力向父亲隐藏这个欲望、这个愿望；可在主体近期亲历的语境中，它是*完全可以触及*的。
@@ -710,13 +642,9 @@ max_segment_id: 202
 
 我的意思是，问题就在这里：这里涉及压抑关系，而且毫无疑问涉及 *Vorstellungsrepräsentanz*（表象代表），甚至是十分典型的表象代表。因为如果有什么东西配得上这个名称，那恰恰就是某种自身属于空无意义形式的东西：“*依照他的愿望*”——把它孤立起来看。
 
-> 参读弗洛伊德　[《关于心理活动的两条原则的表述》· 亡父之梦与省略的愿望](obsidian://lct-segment?vault=Freud-Chinese-Translation-Project&id=freud-08-12-0017)
-
 <!-- id: s6-03-0148 -->
 
 它本身没有意义，只表示“*依照他的愿望*”——也就是先前谈到的那个人的愿望；*他曾希望什么？* 这同样取决于前一句话。我正想沿这个方向带领你们，以便向你们显示：当问题涉及*能指*，以及能指凭*自身作用*在心理、亲历经验与人类主体中建立的场域之原创性时，这里所涉及之物具有*不可还原的性质*；它无法被还原为任何想象性阐发，也无法还原为从某个场域的对象材料中进行的*抽象*。
-
-> 参读弗洛伊德　[《关于心理活动的两条原则的表述》· 亡父之梦与省略的愿望](obsidian://lct-segment?vault=Freud-Chinese-Translation-Project&id=freud-08-12-0017)
 
 <!-- id: s6-03-0149 -->
 
@@ -777,8 +705,6 @@ max_segment_id: 202
 <!-- id: s6-03-0163 -->
 
 ……而另一方面，却有某种无非是新意义之出现的东西；对我们目前推进到的位置而言，它不同于压抑这个事实。我们在这里的语境——前意识语境——中，可以把它称作*两个附加从句的省略*。
-
-> 参读弗洛伊德　[《关于心理活动的两条原则的表述》· 亡父之梦与省略的愿望](obsidian://lct-segment?vault=Freud-Chinese-Translation-Project&id=freud-08-12-0017)
 
 <!-- id: s6-03-0164 -->
 
@@ -862,8 +788,6 @@ max_segment_id: 202
 
 - 第三，“*依照他的愿望*”。
 
-> 参读弗洛伊德　[《关于心理活动的两条原则的表述》· 亡父之梦与省略的愿望](obsidian://lct-segment?vault=Freud-Chinese-Translation-Project&id=freud-08-12-0017)
-
 <!-- id: s6-03-0184 -->
 
 ……我们会尝试把它们安置到分别称作“*主体链*”与“*能指链*”的线和路径上，并使它们在那里运作；这两条链正以我们的图的形式被*摆在*、*重复*并*执拗地呈现*在我们面前。
@@ -887,8 +811,6 @@ max_segment_id: 202
 <!-- id: s6-03-0189 -->
 
 为了稍微唤醒并刺激你们的好奇心，我只想请你们注意：同一个附加从句——“*依照他的愿望*”——的同一种省略，或许同这样一个事实有关：在另一些并非梦、例如精神病的语境中，它可能导致对死亡的否认。“*他并不知道*”或者“*他什么也不想知道*”同“*他死了*”以不同方式得到阐明；在另一种语境中，或许值得我们从一开始就加以*区分*，正如 *Verwerfung*（拒斥）有别于 *Verneinung*（否定）。
-
-> 参读弗洛伊德　[《关于心理活动的两条原则的表述》· 亡父之梦与省略的愿望](obsidian://lct-segment?vault=Freud-Chinese-Translation-Project&id=freud-08-12-0017)
 
 <!-- id: s6-03-0190 -->
 

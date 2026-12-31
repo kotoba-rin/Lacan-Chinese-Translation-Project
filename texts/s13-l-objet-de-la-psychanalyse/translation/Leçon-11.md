@@ -190,15 +190,9 @@ max_segment_id: 226
 
 弗洛伊德告诉我们，可取的是患者保留某种优越余地，凭借它，他能够认出自己所再生产之物的现实不过是一种反映，是被遗忘过去在镜中的显现。
 
-> 参读弗洛伊德　[《超越快感原则》· 在移情中重复被压抑物](obsidian://lct-segment?vault=Freud-Chinese-Translation-Project&id=freud-13-01-0028)
-
 <!-- id: s13-11-0037 -->
 
 一旦这项任务成功，我们最终会取得患者的确信，以及随之而来的治疗后果。这一切界定的是转移及其操作，而不是转移神经症；按弗洛伊德自己的说法，后者是应当避免的。如果《有终结与无终结的分析》表明确如其是，他相信自己拥有分析在其欲望中瞄准的某种东西，那么他本人也没有避开它。
-
-> 参读弗洛伊德　[《超越快感原则》· 在移情中重复被压抑物](obsidian://lct-segment?vault=Freud-Chinese-Translation-Project&id=freud-13-01-0028)
-
-> 参读弗洛伊德　[《有尽与无尽的分析》· 抵抗是否采取移情的形式](obsidian://lct-segment?vault=Freud-Chinese-Translation-Project&id=freud-16-06-0069)
 
 <!-- id: s13-11-0038 -->
 
@@ -235,8 +229,6 @@ max_segment_id: 226
 <!-- id: s13-11-0046 -->
 
 一种造成异化的意象是神经症的关键。人们会构成一种新神经症：转移神经症。我们不仅必须考虑神经症的结构，也必须考虑它如何被卷入精神分析关系中发生的完整关系。《[超越快乐原则](http://classiques.uqac.ca/classiques/freud_sigmund/essais_de_psychanalyse/Essai_1_au_dela/Au_dela_principe_plaisir.pdf)》第七章中那个希望尽可能缩减转移关系的理想意象，已经过时了；它正走向结构。转移神经症的原因，在于人们分析转移的方式。必须用拉康代数学写出同镜像意象 i(a) 之关系的精确公式；正确分析转移，并不是每时每刻追问“患者想对我说什么？”
-
-> 参读弗洛伊德　[《超越快感原则》· 在移情中重复被压抑物](obsidian://lct-segment?vault=Freud-Chinese-Translation-Project&id=freud-13-01-0028)
 
 <!-- id: s13-11-0047 -->
 
@@ -835,8 +827,6 @@ max_segment_id: 226
 <!-- id: s13-11-0193 -->
 
 人们经常倾向于把阉割同弗洛伊德患者所说的话混为一谈。他在《有终结与无终结的分析》中提到，患者说：“无论如何，我们这几年做了这么多工作，确实很好，可我仍然不会有阴茎。”
-
-> 参读弗洛伊德　[《有尽与无尽的分析》· 拒绝女性气质与天然岩盘](obsidian://lct-segment?vault=Freud-Chinese-Translation-Project&id=freud-16-06-0069)
 
 <!-- id: s13-11-0194 -->
 

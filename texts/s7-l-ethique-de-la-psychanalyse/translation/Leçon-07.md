@@ -38,13 +38,9 @@ max_segment_id: 132
 
 - *Fixierbarkeit*，也就是我们所谓“固着”；我们总拿它来解释说到底无法解释的东西；
 
-> 参读弗洛伊德　[《性学三论》· 印象的可固着性与黏着性](obsidian://lct-segment?vault=Freud-Chinese-Translation-Project&id=freud-05-03-0288)
-
 <!-- id: s7-07-0007 -->
 
 - 另一个是 *Haftbarkeit*，人们勉强译成“持续、执持”。但它在德语中的回响很特别，更接近“责任”和“承担”。
-
-> 参读弗洛伊德　[《性学三论》· 印象的可固着性与黏着性](obsidian://lct-segment?vault=Freud-Chinese-Translation-Project&id=freud-05-03-0288)
 
 <!-- id: s7-07-0008 -->
 
@@ -104,8 +100,6 @@ max_segment_id: 132
 
 简言之，道德良心仿佛永不熄灭，带着悖谬的残酷。它在个人身上像一种寄生物，靠人们给予它的满足获得滋养。伦理迫害个人的程度，与其说同他的过错成正比，不如说同他的苦难成正比。这就是道德良心以所谓自发形式运作时的悖论。
 
-> 参读弗洛伊德　[《文明及其不满》· 德行与良心的严厉](obsidian://lct-segment?vault=Freud-Chinese-Translation-Project&id=freud-14-15-0131)
-
 <!-- id: s7-07-0022 -->
 
 这里必须换个说法；如果继续说“考察在自然状态下运作的道德良心”，我们会迷失方向。让我们改看“自然”一词遮蔽的另一面，把它称作分析对“野生伦理”的探索和批判：伦理没有经过培育，独自运作，尤其显现在我们的分析对象身上，因为我们正沿着 *pathos*（πάθος）和病理的层面前进。[注1]
@@ -162,19 +156,13 @@ max_segment_id: 132
 
 升华问题既然是在驱力领域提出的，我们先看《精神分析引论》中的一段文字，即德文 *Vorlesungen*，《弗洛伊德全集》第十一卷第357—358页。
 
-> 参读弗洛伊德　[《精神分析引论》· 性驱力的可塑性与相互替代](obsidian://lct-segment?vault=Freud-Chinese-Translation-Project&id=freud-11-01-0675)
-
 <!-- id: s7-07-0033 -->
 
 “因此，我们必须考虑到，确切说来，性驱力冲动（*Triebregungen*）具有非同寻常的可塑性。可以说，它们能够彼此替代；一种能够承担其他驱力的强度。某一种的满足遭现实拒绝时，另一种的满足可以提供完全补偿。它们彼此之间像一张网络，像灌满液体的连通管……”〔《精神分析引论》，Payot 1965，PBP，第325页。〕
 
-> 参读弗洛伊德　[《精神分析引论》· 性驱力的可塑性与相互替代](obsidian://lct-segment?vault=Freud-Chinese-Translation-Project&id=freud-11-01-0675)
-
 <!-- id: s7-07-0034 -->
 
 〔*Sodann müssen wir in Betracht ziehen, daß gerade die sexuellen Triebregungen außerordentlich plastisch sind, wenn ich so sagen darf. Sie können die eine für die andere eintreten, eine kann die Intensität der anderen auf sich nehmen; wenn die Befriedigung der einen durch die Realität versagt ist, kann die Befriedigung einer anderen volle Entschädigung bieten. Sie verhalten sich zueinander wie ein Netz von kommunizierenden, mit Flüssigkeit gefüllten Kanälen...*〕
-
-> 参读弗洛伊德　[《精神分析引论》· 性驱力冲动的可塑性与相互替代](obsidian://lct-segment?vault=Freud-Chinese-Translation-Project&id=freud-11-01-0675)
 
 <!-- id: s7-07-0035 -->
 
@@ -184,13 +172,9 @@ max_segment_id: 132
 
 “即使它们已经归入 *Genitalprimat*〔生殖器首位〕的支配和统辖之下，仍以这种方式彼此关联；把后者统合起来绝非易事，也不应当把它设想成容易统合为单一的 *Vorstellung*〔表象〕。”〔*...und dies trotz ihrer Unterwerfung unter den Genitalprimat, was gar nicht so bequem in einer Vorstellung zu vereinen ist.*〕
 
-> 参读弗洛伊德　[《精神分析引论》· 性驱力冲动的可塑性与相互替代](obsidian://lct-segment?vault=Freud-Chinese-Translation-Project&id=freud-11-01-0675)
-
 <!-- id: s7-07-0037 -->
 
 弗洛伊德在这段话——类似段落还有很多——中警告我们：即使驱力的整个 *Netz*〔网、网络〕已经置于生殖器首位（*Genitalprimat*）之下，就连后者本身也不应被看作一种便于设想的统一表象，仿佛它解决了全部矛盾。
-
-> 参读弗洛伊德　[《精神分析引论》· 性驱力冲动的可塑性与相互替代](obsidian://lct-segment?vault=Freud-Chinese-Translation-Project&id=freud-11-01-0675)
 
 <!-- id: s7-07-0038 -->
 
@@ -368,8 +352,6 @@ max_segment_id: 132
 
 *Ichlibido*〔自我力比多〕同 *Objektlibido*〔客体力比多〕的对立，直到这篇《导论》才开始在分析层面得到明确表述。《论自恋》不仅导入自恋，也导入第二拓扑；它提供了这样一项补充：人在满足方面那种根本冲突的处境，借此才第一次被弗洛伊德明确揭示出来。正因如此，必须从原物开始：人若要沿自己的快乐之路前进，就得从字面上“绕着它走”。
 
-> 参读弗洛伊德　[《论自恋的引入》· 自我力比多与对象力比多](obsidian://lct-segment?vault=Freud-Chinese-Translation-Project&id=freud-10-08-0005)
-
 <!-- id: s7-07-0079 -->
 
 人们花了很久才认出、重新找到这一点，才看清弗洛伊德说的正是我上次告诉你们的东西：同圣保罗说的一模一样！也就是说：
@@ -423,8 +405,6 @@ max_segment_id: 132
 <!-- id: s7-07-0091 -->
 
 ……成为《文明及其不满》的止步点，也仿佛成为弗洛伊德自身追问的必然性最终把他带到的理想终点。
-
-> 参读弗洛伊德　[《文明及其不满》· 爱邻如己的诫命](obsidian://lct-segment?vault=Freud-Chinese-Translation-Project&id=freud-14-15-0090)
 
 <!-- id: s7-07-0092 -->
 
@@ -518,13 +498,9 @@ max_segment_id: 132
 
 我刚才作了一个二十五分钟的插话，因为这一切只是要告诉你们：还没等我们转过身、认出问题所在，弗洛伊德就在1914年后不久通过《论自恋》引进某种东西，又把这个问题变没了。怎样变没？他表述了一些当然不可或缺的东西，可我们必须看清它们嵌入的是怎样的语境：确切说，是同客体的关系问题。必须以弗洛伊德的方式阅读这个问题，看它怎样实际出现：这是一种自恋关系、一种想象关系。
 
-> 参读弗洛伊德　[《论自恋的引入》· 自我力比多与对象力比多](obsidian://lct-segment?vault=Freud-Chinese-Translation-Project&id=freud-10-08-0005)
-
 <!-- id: s7-07-0113 -->
 
 在这个层面，客体被引入，是因为它始终能同主体对自身形象的爱互换。弗洛伊德在《论自恋》第一次表述中引入 *Ichlibido*（自我力比多）和 *Objektlibido*（客体力比多），同时围绕 *Ich-Ideal*（自我理想）、*Ideal-Ich*（理想自我）、自我的幻象以及某种理想的形成来组织问题。这个理想逐渐取得自己的领域，变得更可取，至少在主体内部为一种主体此后将服从的东西赋予形式。
-
-> 参读弗洛伊德　[《论自恋的引入》· 自我力比多与对象力比多](obsidian://lct-segment?vault=Freud-Chinese-Translation-Project&id=freud-10-08-0005)
 
 <!-- id: s7-07-0114 -->
 
@@ -550,13 +526,9 @@ max_segment_id: 132
 
 </div>
 
-> 参读弗洛伊德　[《性学三论》· 古人重驱力而今人重对象](obsidian://lct-segment?vault=Freud-Chinese-Translation-Project&id=freud-05-03-0318)
-
 <!-- id: s7-07-0118 -->
 
 古人以节庆围绕倾向，也愿意借倾向向一个价值较低、价值普通的客体致敬。我们则贬低倾向表现本身的价值，要求客体用自身占优势的特征为它提供支撑。
-
-> 参读弗洛伊德　[《性学三论》· 古人重驱力而今人重对象](obsidian://lct-segment?vault=Freud-Chinese-Translation-Project&id=freud-05-03-0318)
 
 <!-- id: s7-07-0119 -->
 
@@ -575,8 +547,6 @@ max_segment_id: 132
 <!-- id: s7-07-0121 -->
 
 就是这样！一切仿佛自然而然、顺流而下地说了出来。弗洛伊德凭什么知道，我们把重音放在客体上，古人却放在倾向上？你们也许会说，古代悲剧没有我们古典悲剧那种理想性的抬高。可是，弗洛伊德几乎没有说明理由；我甚至不敢说这不需要作许多讨论。要比较我们的悲剧和爱情理想同古人的差异，必须参照历史作品，必须定位一个特定时刻。下一次我们会谈，因为我们就要从这里进入。
-
-> 参读弗洛伊德　[《性学三论》· 古人重驱力而今人重对象](obsidian://lct-segment?vault=Freud-Chinese-Translation-Project&id=freud-05-03-0318)
 
 <!-- id: s7-07-0122 -->
 
@@ -597,8 +567,6 @@ max_segment_id: 132
 <!-- id: s7-07-0126 -->
 
 换句话说，认为古人比我们更接近倾向的怀旧，就像一切黄金时代和黄金国之梦，也许只意味着：我们已经不知道自己该怎样对待客体，所以不得不回到倾向层面重新提出问题。
-
-> 参读弗洛伊德　[《性学三论》· 古人重驱力而今人重对象](obsidian://lct-segment?vault=Freud-Chinese-Translation-Project&id=freud-05-03-0318)
 
 <!-- id: s7-07-0127 -->
 

@@ -126,8 +126,6 @@ max_segment_id: 162
 
 他把它称作、标定为“癔症性认同”。
 
-> 参读弗洛伊德　[《群体心理学与自我分析》· 寄宿学校女孩的癔症性认同](obsidian://lct-segment?vault=Freud-Chinese-Translation-Project&id=freud-13-02-0136)
-
 <!-- id: s24-01-0026 -->
 
 - 随后还有第三种认同，它由一道特征构成；我从前曾把这道特征……
@@ -667,8 +665,6 @@ max_segment_id: 162
 <!-- id: s24-01-0157 -->
 
 - 以及我将称作“中性”的认同，也就是既非前者、也非后者，而是同一道特别的特征认同——同一道我曾称作“任意一道特征”的特征认同；我就是这样翻译 *Einziger Zug* 的？
-
-> 参读弗洛伊德　[《群体心理学与自我分析》· 退行性认同与单一特征](obsidian://lct-segment?vault=Freud-Chinese-Translation-Project&id=freud-13-02-0135)
 
 <!-- id: s24-01-0158 -->
 

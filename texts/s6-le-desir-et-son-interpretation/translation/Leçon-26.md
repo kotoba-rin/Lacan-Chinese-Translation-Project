@@ -723,5 +723,3 @@ max_segment_id: 169
 <!-- id: s6-26-0169 -->
 
 下一次，也就是我们今年关于欲望的最后一课，将以此为主题。
-
-> 参读弗洛伊德　[《防御过程中的自我分裂》· 彼此矛盾的两种反应同时成立](obsidian://lct-segment?vault=Freud-Chinese-Translation-Project&id=freud-17-08-0002)

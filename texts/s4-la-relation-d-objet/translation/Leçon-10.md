@@ -159,8 +159,6 @@ max_segment_id: 104
 “*语言用法即使任性，也始终忠于某种现实。*”
 ［*Der Sprachgebrauch bleibt selbst in seinen Launen irgendeiner Wirklichkeit treu.*］
 
-> 参读弗洛伊德　[《群体心理学与自我分析》· 语言用法与热恋的含义](obsidian://lct-segment?vault=Freud-Chinese-Translation-Project&id=freud-13-02-0150)
-
 <!-- id: s4-10-0034 -->
 
 我想顺带指出，弗洛伊德在前一章如何谈*认同*。他以认同父亲为例开始谈论*认同*；我们正是通过这个例子以最自然的方式进入这一现象。到了第二段，我们看到弗洛伊德文本的糟糕法译之一。德文原文写道：
@@ -179,25 +177,17 @@ max_segment_id: 104
 
 “*在认同父亲的同时，也许甚至稍早一些*……”
 
-> 参读弗洛伊德　[《群体心理学与自我分析》· 父亲认同与母亲的对象投注](obsidian://lct-segment?vault=Freud-Chinese-Translation-Project&id=freud-13-02-0132)
-
 <!-- id: s4-10-0037 -->
 
 这却被译成：“*稍晚一些*”！
-
-> 参读弗洛伊德　[《群体心理学与自我分析》· 父亲认同与母亲的对象投注](obsidian://lct-segment?vault=Freud-Chinese-Translation-Project&id=freud-13-02-0132)
 
 <!-- id: s4-10-0038 -->
 
 “……*此时，男孩开始把自己的力比多欲望指向母亲。*”
 
-> 参读弗洛伊德　[《群体心理学与自我分析》· 父亲认同与母亲的对象投注](obsidian://lct-segment?vault=Freud-Chinese-Translation-Project&id=freud-13-02-0132)
-
 <!-- id: s4-10-0039 -->
 
 按照这个译法，我们就会问：认同父亲是否发生在先？
-
-> 参读弗洛伊德　[《群体心理学与自我分析》· 父亲认同与母亲的对象投注](obsidian://lct-segment?vault=Freud-Chinese-Translation-Project&id=freud-13-02-0132)
 
 <!-- id: s4-10-0040 -->
 
@@ -217,8 +207,6 @@ max_segment_id: 104
 
 ［“在第一种情况下，自我以对象的属性丰富自身；用费伦齐的说法，它把对象‘内摄’进来。在第二种情况下，自我变得贫乏，把自己交给对象，并把对象安置到自身最重要的构成要素的位置。”］
 
-> 参读弗洛伊德　[《群体心理学与自我分析》· 认同与热恋中对象的位置](obsidian://lct-segment?vault=Freud-Chinese-Translation-Project&id=freud-13-02-0158)
-
 <!-- id: s4-10-0043 -->
 
 法译写道：
@@ -227,43 +215,29 @@ max_segment_id: 104
 
 “*在第一种情况下，自我以对象的性质丰富自身，并把对象同化……*”
 
-> 参读弗洛伊德　[《群体心理学与自我分析》· 认同与热恋中对象的位置](obsidian://lct-segment?vault=Freud-Chinese-Translation-Project&id=freud-13-02-0158)
-
 <!-- id: s4-10-0045 -->
 
 事实上，只须按费伦齐的译法来读：“*内摄*”；这里的问题正是内摄同认同的关系。
-
-> 参读弗洛伊德　[《群体心理学与自我分析》· 认同与热恋中对象的位置](obsidian://lct-segment?vault=Freud-Chinese-Translation-Project&id=freud-13-02-0158)
 
 <!-- id: s4-10-0046 -->
 
 “……*在第二种情况下，自我变得贫乏，把全部自身交给对象，在对象面前抹去自身……*”
 
-> 参读弗洛伊德　[《群体心理学与自我分析》· 认同与热恋中对象的位置](obsidian://lct-segment?vault=Freud-Chinese-Translation-Project&id=freud-13-02-0158)
-
 <!-- id: s4-10-0047 -->
 
 ……法译者这样翻译。但这并不完全是弗洛伊德所说的：
-
-> 参读弗洛伊德　[《群体心理学与自我分析》· 对象取代自我组成部分](obsidian://lct-segment?vault=Freud-Chinese-Translation-Project&id=freud-13-02-0158)
 
 <!-- id: s4-10-0048 -->
 
 “……*它把这个对象安置在自身构成要素的位置。*”
 
-> 参读弗洛伊德　[《群体心理学与自我分析》· 认同与热恋中对象的位置](obsidian://lct-segment?vault=Freud-Chinese-Translation-Project&id=freud-13-02-0158)
-
 <!-- id: s4-10-0049 -->
 
 这项内容在“*在对象面前抹去自身*”这句话中完全被抹去了；人们根本看不出它翻译的是如此明确衔接的东西。
 
-> 参读弗洛伊德　[《群体心理学与自我分析》· 认同与热恋中对象的位置](obsidian://lct-segment?vault=Freud-Chinese-Translation-Project&id=freud-13-02-0158)
-
 <!-- id: s4-10-0050 -->
 
 弗洛伊德在这里停留于下列两者的对立：
-
-> 参读弗洛伊德　[《群体心理学与自我分析》· 认同与热恋中对象的位置](obsidian://lct-segment?vault=Freud-Chinese-Translation-Project&id=freud-13-02-0158)
 
 <!-- id: s4-10-0051 -->
 
@@ -273,21 +247,15 @@ max_segment_id: 104
 
 - 以及另一方面，那种夺走主体自身某种东西、使他变得贫乏的东西；因为此前，弗洛伊德曾用很长一段时间停留于*爱恋状态*中发生的事情，把它描述为这样一种状态：主体越来越为了所爱对象而*褫夺自己所拥有的一切*，以至于简直陷入卑微，*完全屈从于自己所投注的对象*。
 
-> 参读弗洛伊德　[《群体心理学与自我分析》· 认同与热恋中对象的位置](obsidian://lct-segment?vault=Freud-Chinese-Translation-Project&id=freud-13-02-0158)
-
 <!-- id: s4-10-0053 -->
 
 弗洛伊德在这里明确说，自我为之变得贫乏的那个对象，正是它安置到自身最重要构成要素之位置上的对象。这是弗洛伊德对问题的切入方式；但他继续时又往回退，因为弗洛伊德从不向我们掩饰他的推进过程：他向前走，察觉说得还不完整，于是回来补充道：这种描述显现出一些<u>*对立*</u>，而从经济观点看，这些对立实际上并不存在。
-
-> 参读弗洛伊德　[《群体心理学与自我分析》· 认同与热恋中对象的位置](obsidian://lct-segment?vault=Freud-Chinese-Translation-Project&id=freud-13-02-0158)
 
 <!-- id: s4-10-0054 -->
 
 ［*Es handelt sich ökonomisch nicht um Verarmung oder Bereicherung, man kann auch die extreme Verliebtheit so beschreiben, daß das Ich sich das Objekt introjiziert habe.*］
 
 ［“从经济观点看，问题既不在于贫乏，也不在于丰富；极端的爱恋状态同样可以描述为：自我把对象内摄了进来。”］
-
-> 参读弗洛伊德　[《群体心理学与自我分析》· 认同与热恋中对象的位置](obsidian://lct-segment?vault=Freud-Chinese-Translation-Project&id=freud-13-02-0158)
 
 <!-- id: s4-10-0055 -->
 
@@ -296,8 +264,6 @@ max_segment_id: 104
 “*从经济观点看，问题既不在于丰富，也不在于贫乏，因为即使极端的爱恋状态，也可以被设想成对象向自我的内摄。*”
 
 </div>
-
-> 参读弗洛伊德　[《群体心理学与自我分析》· 认同与热恋中对象的位置](obsidian://lct-segment?vault=Freud-Chinese-Translation-Project&id=freud-13-02-0158)
 
 <!-- id: s4-10-0056 -->
 
@@ -311,31 +277,21 @@ max_segment_id: 104
 
 “*在认同的情况下，对象挥发、消失，随后在自我中重新出现；自我则依照已经消失的对象之范型发生部分转变。在另一种情况下，已经构成的对象由自我赋予全部性质，并以自我为代价。*”
 
-> 参读弗洛伊德　[《群体心理学与自我分析》· 认同与热恋中对象的位置](obsidian://lct-segment?vault=Freud-Chinese-Translation-Project&id=freud-13-02-0158)
-
 <!-- id: s4-10-0058 -->
 
 法文文本就是这样告诉我们的。为什么对象会先“*挥发*”和“*消失*”，随后又在自我中“*重新出现*”，而自我还依照消失对象的范型发生部分转变？最好还是回到德文文本。
-
-> 参读弗洛伊德　[《群体心理学与自我分析》· 认同与热恋中对象的位置](obsidian://lct-segment?vault=Freud-Chinese-Translation-Project&id=freud-13-02-0158)
 
 <!-- id: s4-10-0059 -->
 
 ［*Vielleicht trifft eine andere Unterscheidung eher das Wesentliche. Im Falle der Identifizierung ist das Objekt verloren gegangen.*］
 
-> 参读弗洛伊德　[《群体心理学与自我分析》· 认同与热恋中对象的位置](obsidian://lct-segment?vault=Freud-Chinese-Translation-Project&id=freud-13-02-0158)
-
 <!-- id: s4-10-0060 -->
 
 “*也许另一种区分更能触及本质。在认同的情况下，对象已经失去。*”
 
-> 参读弗洛伊德　[《群体心理学与自我分析》· 认同与热恋中对象的位置](obsidian://lct-segment?vault=Freud-Chinese-Translation-Project&id=freud-13-02-0158)
-
 <!-- id: s4-10-0061 -->
 
 这里指向的是一个根本观念；从弗洛伊德向我们说明对象形成的观念之初，我们就始终遇见它，也就是把“*对失去或遭到放弃的对象的认同*”视为根本。因而，问题并非对象“*挥发*”或“*消失*”，因为它恰恰没有消失。
-
-> 参读弗洛伊德　[《群体心理学与自我分析》· 认同与热恋中对象的位置](obsidian://lct-segment?vault=Freud-Chinese-Translation-Project&id=freud-13-02-0158)
 
 <!-- id: s4-10-0062 -->
 
@@ -344,8 +300,6 @@ max_segment_id: 104
 ［“在认同的情况下，对象已经失去或遭到放弃；随后它在自我中重新建立起来，自我依照失去对象的范型发生部分改变。在另一种情况下，对象被保留下来，并作为这样的对象，由自我一方以自我为代价得到过度投注。不过，这个区分也引起一项疑问：认同确实以放弃对象投注为前提吗？难道不能在对象被保留时发生认同吗？在我们进入这个棘手问题的讨论以前，或许已经可以逐渐看出，另一个二择一包含着这一事态的本质：对象究竟被安置在自我的位置，还是自我理想的位置。”］
 
 “*于是，它重新竖立在自我中，而部分的自我依照失去对象的范型发生部分转变。在另一种情况下，对象仍然被保留下来，并作为这样的对象，由自我一方以自我为代价得到过度投注。但这一差别又引起新的思考：认同是否确实以放弃对象投注为前提？难道也不能同保留下来的对象发生认同吗？在进入这个格外棘手问题的讨论以前，我们还应当在一项考虑面前稍作停留；我们预感到，还有另一种选择可以设想这种事态的本质，也就是对象究竟被安置到自我的位置，还是自我理想的位置。*”
-
-> 参读弗洛伊德　[《群体心理学与自我分析》· 认同与热恋中对象的位置](obsidian://lct-segment?vault=Freud-Chinese-Translation-Project&id=freud-13-02-0158)
 
 <!-- id: s4-10-0063 -->
 
@@ -362,8 +316,6 @@ max_segment_id: 104
 <!-- id: s4-10-0066 -->
 
 你们已经看到它从我刚读的弗洛伊德段落开头出现。我向你们提出这一点：内摄所依据的隐喻是一种口腔隐喻。
-
-> 参读弗洛伊德　[《群体心理学与自我分析》· 认同与热恋中对象的位置](obsidian://lct-segment?vault=Freud-Chinese-Translation-Project&id=freud-13-02-0158)
 
 <!-- id: s4-10-0067 -->
 
@@ -469,8 +421,6 @@ max_segment_id: 104
 
 这个区分至关重要；今天，它将使我们得以初步勾勒出至少必须具备什么，那个时刻才会发生。我们已经有了*象征结构化*、可能的*内摄*，由此也确立了弗洛伊德式原初认同最鲜明的形式。*Verliebtheit*［爱恋状态］能够在第二个时刻发生。除了在自恋关系的界域中，也就是在你们面前讲话的这个人已经界定并衔接的镜像关系中，*Verliebtheit* 根本*无法设想*，在任何地方也没有以别的方式得到衔接。
 
-> 参读弗洛伊德　[《群体心理学与自我分析》· 认同与热恋中对象的位置](obsidian://lct-segment?vault=Freud-Chinese-Translation-Project&id=freud-13-02-0158)
-
 <!-- id: s4-10-0093 -->
 
 在一个可以标定日期、必然不会早于第六个月的时刻，主体同*他者意象*的这种关系发生了；这个意象为主体提供一副矩阵，围绕它可以组织我所谓“*他所体验的不完整*”。也就是说，相对于这个以完整形态呈现的意象，主体处于欠缺之中，他可能缺少某种东西；这个意象对他而言不仅是充盈的，还是欢欣的来源，因为人同自己的意象之间存在一种特有关系。
@@ -500,8 +450,6 @@ max_segment_id: 104
 <!-- id: s4-10-0099 -->
 
 问题在于弄清弗洛伊德在文章末尾看得十分清楚并说出的东西：在 *Verliebtheit*［爱恋状态］中，前来占据“*自我或自我理想的位置*”的那个对象究竟是什么。到目前为止，因为在我向你们说明*自恋*时，必须强调*自我*的理想形成……我是说：自我的形成作为一种理想形成，自我正是从*自我理想*出发分离出来……所以，我还没有向你们充分衔接二者之间的差异。
-
-> 参读弗洛伊德　[《群体心理学与自我分析》· 认同与热恋中对象的位置](obsidian://lct-segment?vault=Freud-Chinese-Translation-Project&id=freud-13-02-0158)
 
 <!-- id: s4-10-0100 -->
 

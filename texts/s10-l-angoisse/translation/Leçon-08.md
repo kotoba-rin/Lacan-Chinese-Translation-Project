@@ -136,15 +136,11 @@ max_segment_id: 199
 
 在我标出的那一讲里，弗洛伊德的表述使用了极其醒目的词。第一个是 *eingeschoben*［插入］：*对象滑入*其中，从某处*经过*……
 
-> 参读弗洛伊德　[《精神分析引论新编》· 驱力的对象与内外目标](obsidian://lct-segment?vault=Freud-Chinese-Translation-Project&id=freud-15-01-0144)
-
 <!-- id: s10-08-0027 -->
 
 同一个词也用在标示*移置*的 *Verschiebung* 中……
 
 ……对象的根本功能，就是某样在严格属于我们的把握层次上躲开的东西；弗洛伊德把它明确标示在那里。
-
-> 参读弗洛伊德　[《精神分析引论新编》· 驱力的对象与内外目标](obsidian://lct-segment?vault=Freud-Chinese-Translation-Project&id=freud-15-01-0144)
 
 <!-- id: s10-08-0028 -->
 
@@ -154,31 +150,21 @@ max_segment_id: 199
 
 - *äußeres*：外部、外在；
 
-> 参读弗洛伊德　[《精神分析引论新编》· 驱力的对象与内外目标](obsidian://lct-segment?vault=Freud-Chinese-Translation-Project&id=freud-15-01-0144)
-
 <!-- id: s10-08-0030 -->
 
 - *inneres*：内部、内在。
-
-> 参读弗洛伊德　[《精神分析引论新编》· 驱力的对象与内外目标](obsidian://lct-segment?vault=Freud-Chinese-Translation-Project&id=freud-15-01-0144)
 
 <!-- id: s10-08-0031 -->
 
 弗洛伊德明确说：
 
-> 参读弗洛伊德　[《精神分析引论新编》· 驱力的对象与内外目标](obsidian://lct-segment?vault=Freud-Chinese-Translation-Project&id=freud-15-01-0144)
-
 <!-- id: s10-08-0032 -->
 
 - 对象当然应当安置在 *äußeres*，即外部；
 
-> 参读弗洛伊德　[《精神分析引论新编》· 驱力的对象与内外目标](obsidian://lct-segment?vault=Freud-Chinese-Translation-Project&id=freud-15-01-0144)
-
 <!-- id: s10-08-0033 -->
 
 - 另一方面，只有当倾向抵达某种必须被看作处于身体 *Inneres*、即内部的东西时，它的满足才会实现；它在那里找到自己的 *Befriedigung*，即满足。
-
-> 参读弗洛伊德　[《精神分析引论新编》· 驱力的对象与内外目标](obsidian://lct-segment?vault=Freud-Chinese-Translation-Project&id=freud-15-01-0144)
 
 <!-- id: s10-08-0034 -->
 
@@ -240,8 +226,6 @@ max_segment_id: 199
 
 它既不是前者，也不是后者，而是*力比多的维持*。总之，我今天向你们谈的这种同*对象*的关系，已经在这里得到指示；它使我们能够综合*焦虑的信号功能*，以及焦虑同某种可以称为*力比多维持中的中断*之物的关系。
 
-> 参读弗洛伊德　[《抑制、症状与焦虑》· 自我发出信号的能量来源](obsidian://lct-segment?vault=Freud-Chinese-Translation-Project&id=freud-14-06-0105)
-
 <!-- id: s10-08-0048 -->
 
 我们还会回到这一点，因为它是我今天准备在你们面前推进的要点之一。
@@ -255,8 +239,6 @@ max_segment_id: 199
 我稍后会进一步说明，随后全部话语也会越来越深入地说明。不过，我现在就想让你们听清问题是什么、我们的研究将把我们带到哪里……
 
 ……正是在你们的心智习惯告诉你们应当寻找*主体*的地方，在某样不由自主地显现为主体的东西那里；例如，在弗洛伊德标示“倾向之源”的位置；总之，就在你们的话语把某样东西表述为“你们”、就在你们说“我”的地方——严格说来，在无意识层面，那里安置的是 *(a)*。
-
-> 参读弗洛伊德　[《精神分析引论新编》· 驱力的对象与内外目标](obsidian://lct-segment?vault=Freud-Chinese-Translation-Project&id=freud-15-01-0144)
 
 <!-- id: s10-08-0051 -->
 
@@ -662,8 +644,6 @@ Man Ray 有一天为他制作[想象肖像](#ManRay)时，没有找到比这更�
 
 她的举止像一个为贵妇承受一切的骑士，满足于最微薄、最无实质的恩惠，甚至宁愿只得到这些恩惠；而且最终：
 
-> 参读弗洛伊德　[《论一例女性同性恋的心理起源》· 对女士的爱与男性的恋爱方式](obsidian://lct-segment?vault=Freud-Chinese-Translation-Project&id=freud-12-08-0032)
-
 <!-- id: s10-08-0142 -->
 
 - 她的爱欲对象越是走向所谓回报的反面；
@@ -675,8 +655,6 @@ Man Ray 有一天为他制作[想象肖像](#ManRay)时，没有找到比这更�
 <!-- id: s10-08-0144 -->
 
 当公共舆论显然无法不让她看到爱人的举止极其可疑时，这项颂扬的维度只会再增添一个补充并强化它的目标：拯救她。
-
-> 参读弗洛伊德　[《论一例女性同性恋的心理起源》· 对女士的爱与男性的恋爱方式](obsidian://lct-segment?vault=Freud-Chinese-Translation-Project&id=freud-12-08-0032)
 
 <!-- id: s10-08-0145 -->
 
@@ -712,8 +690,6 @@ Man Ray 有一天为他制作[想象肖像](#ManRay)时，没有找到比这更�
 
 女孩随即从一个地方翻了下去……
 
-> 参读弗洛伊德　[《论一例女性同性恋的心理起源》· 自杀未遂与坠落的双重意义](obsidian://lct-segment?vault=Freud-Chinese-Translation-Project&id=freud-12-08-0033)
-
 <!-- id: s10-08-0151 -->
 
 你们记得，我曾有一段时间细查维也纳地图，以便充分说明*小汉斯*病例；今天我不会再具体告诉你们，这个地方很可能像佩雷尔大道旁仍能看到的地形……
@@ -723,8 +699,6 @@ Man Ray 有一天为他制作[想象肖像](#ManRay)时，没有找到比这更�
 <!-- id: s10-08-0152 -->
 
 围绕这个 *niederkommen* 有好几件事要说。我在这里引入它，是因为不能仅仅提醒人们：这个词同分娩意义上的 *niederkommen* 类似，就以为穷尽了这项行动的意义。
-
-> 参读弗洛伊德　[《论一例女性同性恋的心理起源》· 自杀未遂与坠落的双重意义](obsidian://lct-segment?vault=Freud-Chinese-Translation-Project&id=freud-12-08-0033)
 
 <!-- id: s10-08-0153 -->
 
@@ -908,8 +882,6 @@ Man Ray 有一天为他制作[想象肖像](#ManRay)时，没有找到比这更�
 
 ……这个［悖论］被写在病例报告中的下述事实标出。让我惊讶的是，分析家们竟没有普遍对此感到惊讶：这场分析的结尾，是*弗洛伊德任她坠落（laisse tomber）*。
 
-> 参读弗洛伊德　[《论一例女性同性恋的心理起源》· 建议由女医生接手](obsidian://lct-segment?vault=Freud-Chinese-Translation-Project&id=freud-12-08-0035)
-
 <!-- id: s10-08-0194 -->
 
 至于朵拉——我会回到这个病例——现在我们可以更清楚地阐明发生了什么：那里的一切远非笨拙；甚至可以说，即使朵拉的分析没有进行到底，弗洛伊德却一直看到了底。
@@ -920,13 +892,9 @@ Man Ray 有一天为他制作[想象肖像](#ManRay)时，没有找到比这更�
 
 可是这里，小 *(a)*、对象的功能如此占据支配地位，甚至通过一次付诸行动进入了*实在*；而弗洛伊德对这次行动的象征性关系理解得如此透彻。
 
-> 参读弗洛伊德　[《论一例女性同性恋的心理起源》· 姑娘纵身跳下路堑](obsidian://lct-segment?vault=Freud-Chinese-Translation-Project&id=freud-12-08-0033)
-
 <!-- id: s10-08-0196 -->
 
 弗洛伊德却认输：“*我不会取得任何结果*”，他对自己说；于是把她转交给一位女同事。是他主动“*任她坠落／把她放弃（la laisser tomber）*”。
-
-> 参读弗洛伊德　[《论一例女性同性恋的心理起源》· 建议由女医生接手](obsidian://lct-segment?vault=Freud-Chinese-Translation-Project&id=freud-12-08-0035)
 
 <!-- id: s10-08-0197 -->
 

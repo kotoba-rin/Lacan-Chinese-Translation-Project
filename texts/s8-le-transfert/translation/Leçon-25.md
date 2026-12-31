@@ -34,13 +34,9 @@ max_segment_id: 85
 
 我从《全集》第十四卷第120页读出下面这句话：
 
-> 参读弗洛伊德　[《抑制、症状与焦虑》· 自我撤回前意识投注与焦虑的发生](obsidian://lct-segment?vault=Freud-Chinese-Translation-Project&id=freud-14-06-0020)
-
 <!-- id: s8-25-0005 -->
 
 “*Das Ich zieht die (vorbewußte) Besetzung von der zu verdrängenden Triebrepräsentanz ab und verwendet sie für die Unlust-(Angst)-Entbindung.*”
-
-> 参读弗洛伊德　[《抑制、症状与焦虑》· 自我撤回前意识投注与焦虑的发生](obsidian://lct-segment?vault=Freud-Chinese-Translation-Project&id=freud-14-06-0020)
 
 <!-- id: s8-25-0006 -->
 <!-- ids: s8-25-0006 s8-25-0007 -->
@@ -48,8 +44,6 @@ max_segment_id: 85
 译文：
 
 “自我从应受压抑的驱力代表（*Triebrepräsentanz*），即驱力中作为代表之物那里，撤去（前意识）投注，并把它用于不快（焦虑）的释放。”
-
-> 参读弗洛伊德　[《抑制、症状与焦虑》· 自我撤回前意识投注与焦虑的发生](obsidian://lct-segment?vault=Freud-Chinese-Translation-Project&id=freud-14-06-0020)
 
 <!-- id: s8-25-0008 -->
 
@@ -116,8 +110,6 @@ max_segment_id: 85
 <!-- id: s8-25-0022 -->
 
 他已经指出，信号的产生同 *Verzicht*、即放弃秩序中的某种东西有关；它接近 *Versagung*，也同主体受到划杠有关。在对驱力代表的压抑（*Verdrängung*）中，主体的退隐与之相关，这再次证实了 $\not S$ 记法的准确。
-
-> 参读弗洛伊德　[《抑制、症状与焦虑》· 自我撤回前意识投注与焦虑的发生](obsidian://lct-segment?vault=Freud-Chinese-Translation-Project&id=freud-14-06-0020)
 
 <!-- id: s8-25-0023 -->
 
@@ -208,8 +200,6 @@ max_segment_id: 85
 在无助（*Hilflosigkeit*）中，主体全然倾覆，被一个突然闯入而自己根本无法应对的情境淹没。在无助与逃跑之间——逃跑虽然不英勇，却连拿破仑都认为，面对爱情时它是真正勇敢的解决办法——还有另一种东西。  
 
 弗洛伊德在焦虑中强调 *Erwartung*，即期待和等候的性质，向我们指出的就是它。这是核心特征。我们可以继而把它当成逃跑的理由，这是一回事；但它并非焦虑的本质。焦虑的本质是 *Erwartung*。我所说“焦虑是维持同欲望关系的根本方式”，指的就是这一点。
-
-> 参读弗洛伊德　[《抑制、症状与焦虑》· 危险、无助与焦虑信号](obsidian://lct-segment?vault=Freud-Chinese-Translation-Project&id=freud-14-06-0158)
 
 <!-- id: s8-25-0039 -->
 

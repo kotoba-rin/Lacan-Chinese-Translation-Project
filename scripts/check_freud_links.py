@@ -9,6 +9,7 @@ from pathlib import Path
 
 from build_from_texts import (
     FREUD_ID, FREUD_LINK_RE, FREUD_WORKS, ID_RE, ROOT, freud_reader_href, split_translation_chunks,
+    validate_freud_references,
 )
 
 
@@ -78,6 +79,7 @@ def check(freud: Path, freud_book: Path, sources_only: bool, write_backlinks: bo
     for path in sorted((ROOT / "texts").glob("s[0-9]*/translation/*.md")):
         total += 1
         source = path.read_text(encoding="utf-8")
+        validate_freud_references(source, path)
         expected = []
         chunks = ID_RE.split(source)
         for anchor, block in zip(chunks[1::2], chunks[2::2]):
@@ -96,8 +98,8 @@ def check(freud: Path, freud_book: Path, sources_only: bool, write_backlinks: bo
                     item["preview"] = preview
                 backlinks[paragraph].append(item)
                 expected.append((anchor, href))
-        if len(expected) != source.count("> 参读弗洛伊德　") or len(expected) != len(set(expected)):
-            raise ValueError(f"Format error or duplicate reference in {path}")
+        if len(expected) != source.count("> 参读弗洛伊德　"):
+            raise ValueError(f"Malformed Freud reference in {path}")
         lessons += bool(expected)
         links += len(expected)
         if sources_only:

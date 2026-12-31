@@ -130,13 +130,9 @@ max_segment_id: 102
 
 > 参读弗洛伊德　[《心理学草稿》· 满足体验和特定行动](obsidian://lct-segment?vault=Freud-Chinese-Translation-Project&id=freud-nb-33-0095)
 
-> 参读弗洛伊德　[《性学三论》· 发现对象也是重新发现对象](obsidian://lct-segment?vault=Freud-Chinese-Translation-Project&id=freud-05-03-0259)
-
 <!-- id: s4-01-0028 -->
 
 弗洛伊德强调：对人而言，任何找到对象的方式，都不过是一种倾向的后续；这种倾向所关涉的是*一个失落的对象*，一个有待重新找到的对象。对象并不像现代理论所设想的那样，被视为能够带来完全满足的东西：
-
-> 参读弗洛伊德　[《性学三论》· 发现对象也是重新发现对象](obsidian://lct-segment?vault=Freud-Chinese-Translation-Project&id=freud-05-03-0259)
 
 <!-- id: s4-01-0029 -->
 
@@ -158,8 +154,6 @@ max_segment_id: 102
 
 值得特别注意的是：弗洛伊德根据最初的分析经验建立本能演变理论时，向我们指出，这一演变是通过寻找*失落对象*而被把握的。这个对象对应于本能成熟的某个较晚阶段；*它就是在第一次断奶中失去、后来又被重新找到的对象*，也就是最初曾作为儿童最早满足之依附点的那个对象。它是一个被重新找到的对象。
 
-> 参读弗洛伊德　[《性学三论》· 发现对象也是重新发现对象](obsidian://lct-segment?vault=Freud-Chinese-Translation-Project&id=freud-05-03-0259)
-
 <!-- id: s4-01-0034 -->
 
 显而易见：
@@ -167,8 +161,6 @@ max_segment_id: 102
 <!-- id: s4-01-0035 -->
 
 - 仅仅由于“*重复*”这一项，就已经引入了一种不相合：某种怀旧把主体系于失落对象，全部寻找努力都通过这种怀旧而展开；而重新找到对象这件事，又带着一种*不可能的重复*的印记，因为它恰恰不是同一个对象，也不可能是同一个对象；
-
-> 参读弗洛伊德　[《性学三论》· 发现对象也是重新发现对象](obsidian://lct-segment?vault=Freud-Chinese-Translation-Project&id=freud-05-03-0259)
 
 <!-- id: s4-01-0036 -->
 
@@ -201,8 +193,6 @@ max_segment_id: 102
 <!-- id: s4-01-0042 -->
 
 反过来，如果*现实原则*在自身的动力和根本追寻中蕴含着*快乐原则*的根本张力，那么二者之间仍然存在一道*裂隙*——这正是弗洛伊德理论所带来的要点。倘若一个原则只是接续另一个原则，就没有必要把这道裂隙区分出来：
-
-> 参读弗洛伊德　[《关于心理活动的两条原则的表述》· 现实原则为快感原则提供保障](obsidian://lct-segment?vault=Freud-Chinese-Translation-Project&id=freud-08-12-0013)
 
 <!-- id: s4-01-0043 -->
 

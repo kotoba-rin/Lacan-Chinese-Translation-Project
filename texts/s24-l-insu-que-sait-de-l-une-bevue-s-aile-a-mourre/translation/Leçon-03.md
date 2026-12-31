@@ -580,8 +580,6 @@ max_segment_id: 201
 
 如何把它同转移之爱联系起来？
 
-> 参读弗洛伊德　[《关于移情之爱的几点意见》· 女病人爱上医生时的处境](obsidian://lct-segment?vault=Freud-Chinese-Translation-Project&id=freud-10-15-0003)
-
 <!-- id: s24-03-0142 -->
 
 唔，当我们聆听一段触动自己的音乐时，最初的印象总是：这段音乐始终同爱有关；仿佛音乐家在歌唱爱。
@@ -618,13 +616,9 @@ max_segment_id: 201
 
 可以注意到，这里的转移恰好对应拉康在《转移》研讨班中引入转移之爱的方式；也就是说，这里有……
 
-> 参读弗洛伊德　[《关于移情之爱的几点意见》· 女病人爱上医生时的处境](obsidian://lct-segment?vault=Freud-Chinese-Translation-Project&id=freud-10-15-0003)
-
 <!-- id: s24-03-0151 -->
 
 主体设定是大他者爱他，因而设定一个被爱者与一个爱者……所以在这种转移之爱中，发生了从被爱者向爱者的过渡。
-
-> 参读弗洛伊德　[《关于移情之爱的几点意见》· 女病人爱上医生时的处境](obsidian://lct-segment?vault=Freud-Chinese-Translation-Project&id=freud-10-15-0003)
 
 <!-- id: s24-03-0152 -->
 

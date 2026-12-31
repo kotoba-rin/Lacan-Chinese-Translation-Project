@@ -80,8 +80,6 @@ max_segment_id: 245
 
 > [注1] 西格蒙德·弗洛伊德：《精神分析技术》，法国大学出版社，1953年。
 
-> 参读弗洛伊德　[《精神分析引论》· 第十九讲论病人对治疗的抵抗](obsidian://lct-segment?vault=Freud-Chinese-Translation-Project&id=freud-11-01-0583)
-
 <!-- id: s1-03-0015 -->
 
 “主体利用每一个机会逃开分析家。这些机会揭示了主体自己没有认识到的一项意图。分析家最主要的工作，就是同这项意图斗争。”
@@ -130,8 +128,6 @@ max_segment_id: 245
 
 “他承认，阻抗值得关注，而且是珍贵信息的来源。”
 
-> 参读弗洛伊德　[《回忆、重复与修通》· 疾病是值得尊重的对手](obsidian://lct-segment?vault=Freud-Chinese-Translation-Project&id=freud-10-07-0015)
-
 <!-- id: s1-03-0026 -->
 
 要这样看待问题，他并不需要一套新理论：
@@ -173,10 +169,6 @@ max_segment_id: 245
 <!-- id: s1-03-0035 -->
 
 我刚才所说的内容，可以在《论文选集》第一卷关于“防御性神经精神病”的首篇文章，以及弗洛伊德倒数第二篇关于“自我裂分”的文章中找到。弗洛伊德始终忠于这些分隔。
-
-> 参读弗洛伊德　[《防御性神经精神病》· 对难以忍受的表象进行防御](obsidian://lct-segment?vault=Freud-Chinese-Translation-Project&id=freud-01-04-0015)
-
-> 参读弗洛伊德　[《防御过程中的自我分裂》· 相互冲突的两种反应](obsidian://lct-segment?vault=Freud-Chinese-Translation-Project&id=freud-17-08-0002)
 
 <!-- id: s1-03-0036 -->
 
@@ -224,8 +216,6 @@ max_segment_id: 245
 
 “这些并不是把自我的一部分同自我的其他部分隔开的障碍。”
 
-> 参读弗洛伊德　[《有尽与无尽的分析》· 自我中处于隔离状态的无意识抵抗](obsidian://lct-segment?vault=Freud-Chinese-Translation-Project&id=freud-16-06-0042)
-
 <!-- id: s1-03-0046 -->
 
 然而，远在我们能够说出——我自己都不敢说——“阻抗就是自我”以前，而且我也不知道我们的老师会怎样看这句话，弗洛伊德已经说过：
@@ -235,8 +225,6 @@ max_segment_id: 245
 <!-- id: s1-03-0047 -->
 
 “阻抗就是转移。”
-
-> 参读弗洛伊德　[《论移情的动力学》· 移情表现为抵抗的武器](obsidian://lct-segment?vault=Freud-Chinese-Translation-Project&id=freud-08-19-0009)
 
 <!-- id: s1-03-0048 -->
 
@@ -253,8 +241,6 @@ max_segment_id: 245
 <!-- id: s1-03-0051 -->
 
 - 或者像墨涅拉俄斯那样，遵从那位宁芙的建议，也就是：牢牢抓住！弗洛伊德（第97页）主张采用这个办法：“接受挑战、坚持到底”，不断确认这是一项阻抗，并为自己打气。
-
-> 参读弗洛伊德　[《论治疗的开端》· 开始时一个念头也没有的抵抗](obsidian://lct-segment?vault=Freud-Chinese-Translation-Project&id=freud-08-25-0034)
 
 <!-- id: s1-03-0052 -->
 
@@ -372,13 +358,9 @@ max_segment_id: 245
 
 “今天我发现自己处在一个有趣的情形中：我不知道自己要说的东西，应当被看作不言自明、早已为人熟悉，还是相反，应被视为某种全新而令人困惑的东西。”
 
-> 参读弗洛伊德　[《防御过程中的自我分裂》· 早已熟悉还是全新而令人诧异](obsidian://lct-segment?vault=Freud-Chinese-Translation-Project&id=freud-17-08-0001)
-
 <!-- id: s1-03-0079 -->
 
 〔英文原文：*I find myself for a moment in the interesting position of not knowing whether what I have to say should be regarded as something long familiar and obvious or as something entirely new and puzzling.* 《论文选集》，霍加斯出版社，1957年，第372页。〕
-
-> 参读弗洛伊德　[《防御过程中的自我分裂》· 早已熟悉还是全新而令人诧异](obsidian://lct-segment?vault=Freud-Chinese-Translation-Project&id=freud-17-08-0001)
 
 <!-- id: s1-03-0080 -->
 
@@ -446,8 +428,6 @@ max_segment_id: 245
 
 - 报告主体：《癔症研究》
 
-> 参读弗洛伊德　[《癔症研究》· 病史、理论与治疗的编排](obsidian://lct-segment?vault=Freud-Chinese-Translation-Project&id=freud-01-05-0004)
-
 <!-- id: s1-03-0096 -->
 
 引言
@@ -488,8 +468,6 @@ max_segment_id: 245
 
 “于是我想到，这两种情况可能是同一回事，并且在两种情况下，它都只能意味着一种反向意愿。凡是对催眠抱有怀疑的人都无法被催眠；至于他是否把自己的反对表达出来，并无任何区别。至于我能否坚定地认同这一看法，目前还没有完全弄清楚。”
 
-> 参读弗洛伊德　[《癔症研究》· 不能被催眠与不愿被催眠](obsidian://lct-segment?vault=Freud-Chinese-Translation-Project&id=freud-01-05-0802)
-
 <!-- id: s1-03-0105 -->
 
 这就是弗洛伊德的第一个直觉，其面貌极其鲜活：不能与不愿意完全是一回事；无论一个人知道还是不知道自己为什么不愿意，也完全是一回事。不过，为什么它们是一回事，此时仍十分含混。
@@ -504,19 +482,13 @@ max_segment_id: 245
 
 “无论使用还是不使用催眠，得到的结果完全相同。”
 
-> 参读弗洛伊德　[《癔症研究》· 不用催眠唤起记忆与发现抵抗](obsidian://lct-segment?vault=Freud-Chinese-Translation-Project&id=freud-01-05-0804)
-
 <!-- id: s1-03-0108 -->
 
 因此，促成夏尔科和布洛伊尔所揭示的疗效的，并不是催眠本身，而是催眠的使用方式。我再回到弗洛伊德的原文；他将在那里向我们阐明自己的第二个直觉：
 
-> 参读弗洛伊德　[《癔症研究》· 不用催眠唤起致病记忆](obsidian://lct-segment?vault=Freud-Chinese-Translation-Project&id=freud-01-05-0804)
-
 <!-- id: s1-03-0109 -->
 
 “通过这类经验，我形成了这样一种印象：仅仅通过坚持要求……”
-
-> 参读弗洛伊德　[《癔症研究》· 不用催眠唤起记忆与发现抵抗](obsidian://lct-segment?vault=Freud-Chinese-Translation-Project&id=freud-01-05-0804)
 
 <!-- id: s1-03-0110 -->
 
@@ -525,8 +497,6 @@ max_segment_id: 245
 <!-- id: s1-03-0111 -->
 
 “……而不使用催眠，确实可以使一系列致病观念显露出来。但由于这种坚持要求我付出很大努力，它便向我表明，我克服了某种阻抗。于是，我把整个事情表述为如下理论命题：通过我的心理工作，我克服了一种心理力量；在患者身上，正是这种力量阻止致病观念进入意识——
-
-> 参读弗洛伊德　[《癔症研究》· 不用催眠唤起记忆与发现抵抗](obsidian://lct-segment?vault=Freud-Chinese-Translation-Project&id=freud-01-05-0804)
 
 <!-- id: s1-03-0112 -->
 
@@ -552,13 +522,9 @@ max_segment_id: 245
 
 “我还没有清楚地认识到它，却想到：这必定正是同一种心理力量——它在起初曾针对癔症症状起作用，而此刻又阻止致病观念进入意识。”
 
-> 参读弗洛伊德　[《癔症研究》· 不用催眠唤起记忆与发现抵抗](obsidian://lct-segment?vault=Freud-Chinese-Translation-Project&id=freud-01-05-0804)
-
 <!-- id: s1-03-0118 -->
 
 因此，不能被催眠的人和不愿意被催眠的人是同一回事；同样，起初造成症状的力量，也正是在这一关系的此时此地阻止致病观念被回忆起来的力量。至此，直觉的部分已经讲完，下面转向解释。
-
-> 参读弗洛伊德　[《癔症研究》· 不能被催眠与不愿被催眠](obsidian://lct-segment?vault=Freud-Chinese-Translation-Project&id=freud-01-05-0802)
 
 <!-- id: s1-03-0119 -->
 
@@ -577,8 +543,6 @@ max_segment_id: 245
 <!-- id: s1-03-0122 -->
 
 弗洛伊德说：“让我们继续作出解释——针对痛苦印象进行防御，还不足以防止它再次出现。”
-
-> 参读弗洛伊德　[《癔症研究》· 防御与联想抵抗](obsidian://lct-segment?vault=Freud-Chinese-Translation-Project&id=freud-01-05-0805)
 
 <!-- id: s1-03-0123 -->
 
@@ -600,8 +564,6 @@ max_segment_id: 245
 
 - 当它反对回忆时，它就是阻抗。
 
-> 参读弗洛伊德　[《癔症研究》· 防御与联想抵抗](obsidian://lct-segment?vault=Freud-Chinese-Translation-Project&id=freud-01-05-0805)
-
 <!-- id: s1-03-0128 -->
 
 我们发现，曼诺尼刚才预先指出的三个层面，已经铭刻在贝格曼所说的这个“胚芽细胞”之中：
@@ -622,13 +584,9 @@ max_segment_id: 245
 
 这就是第一点：阻抗的发现。第二点：阻抗的处理。十分耐人寻味的是，在《癔症研究》的这段文字中，处理阻抗有两种方式：一种是得到明确承认、受到推荐的方式；另一种则是仅获半公开承认的方式。
 
-> 参读弗洛伊德　[《癔症研究》· 不用催眠唤起记忆与发现抵抗](obsidian://lct-segment?vault=Freud-Chinese-Translation-Project&id=freud-01-05-0804)
-
 <!-- id: s1-03-0133 -->
 
 明确的处理方式，是坚持要求主体克服阻抗。而坚持要求又可以有两种方式：一种是向主体作出保证。主体说：
-
-> 参读弗洛伊德　[《癔症研究》· 不用催眠唤起记忆与发现抵抗](obsidian://lct-segment?vault=Freud-Chinese-Translation-Project&id=freud-01-05-0804)
 
 <!-- id: s1-03-0134 -->
 
@@ -637,8 +595,6 @@ max_segment_id: 245
 <!-- id: s1-03-0135 -->
 
 - “不，你知道，把它说出来吧！”或者采用更为温和的说法：
-
-> 参读弗洛伊德　[《癔症研究》· 不用催眠唤起记忆与发现抵抗](obsidian://lct-segment?vault=Freud-Chinese-Translation-Project&id=freud-01-05-0804)
 
 <!-- id: s1-03-0136 -->
 
@@ -694,8 +650,6 @@ max_segment_id: 245
 
 这使他本人陷入极其尴尬的处境。他以一种天真而迷人的方式加以说明，也让实践中的种种歧义显露出来：他不得不说服主体——
 
-> 参读弗洛伊德　[《癔症研究》· 露西的治疗与催眠的困难](obsidian://lct-segment?vault=Freud-Chinese-Translation-Project&id=freud-01-05-0316)
-
 <!-- id: s1-03-0148 -->
 
 - 这不是主体在回答时所说的那种睡眠；
@@ -708,8 +662,6 @@ max_segment_id: 245
 
 在这种极端含混的边缘，弗洛伊德十分明确地说，这一切令他极为尴尬；直到他不再为此操心的那一天，他才摆脱困境。不过，他保留了用双手施压的做法：或者压在患者额头上，或者压在头部两侧。他向患者说明，要把注意力集中到那个观念上，集中到症状的原因上。当时，症状是逐一得到处理的；每个症状都被直接面对，被当作一个有待解决的问题。
 
-> 参读弗洛伊德　[《癔症研究》· 露西的治疗与催眠的困难](obsidian://lct-segment?vault=Freud-Chinese-Translation-Project&id=freud-01-05-0316)
-
 <!-- id: s1-03-0151 -->
 
 在弗洛伊德双手施压之下，患者得到保证：毫无疑问，接下来浮现的思想和对主体处境中各项因素的记忆，正是问题所在；患者只须相信它们。弗洛伊德还补充了一个技术细节：当他抬起双手时，仿佛以动作演示障碍的解除，患者便会完全清醒；只要抓住脑海里浮现的东西，就可以确信自己已经握住了正确的线头。
@@ -719,8 +671,6 @@ max_segment_id: 245
 <!-- id: s1-03-0152 -->
 
 仍然颇为引人注目的是，对于弗洛伊德向我们报告的那些病例，这种方法竟被证明完全有效。露西·R.的病例如此精彩——也许他恰好有机会，为什么不呢？用一种简略的方式把它讲给我们——这个病例得到了彻底解决，而且显得轻松自如，具有早期大师作品般的美。
-
-> 参读弗洛伊德　[《癔症研究》· 按压前额时浮现的记忆](obsidian://lct-segment?vault=Freud-Chinese-Translation-Project&id=freud-01-05-0319)
 
 <!-- id: s1-03-0153 -->
 
@@ -737,8 +687,6 @@ max_segment_id: 245
 <!-- id: s1-03-0155 -->
 
 这个女人曾出现嗅幻觉——我们可以这样称呼它——也就是癔症症状；弗洛伊德极其顺利地辨明了这些症状的意义，以及相关的地点和日期。就此，他向我们提供了自己操作方式的全部细节。
-
-> 参读弗洛伊德　[《癔症研究》· 露西闻到面点烧焦的气味](obsidian://lct-segment?vault=Freud-Chinese-Translation-Project&id=freud-01-05-0312)
 
 <!-- id: s1-03-0156 -->
 
@@ -774,13 +722,9 @@ max_segment_id: 245
 
 这是一种解释。《癔症研究》论心理治疗的那一章里说：
 
-> 参读弗洛伊德　[《癔症研究》· 按压前额与要求如实报告](obsidian://lct-segment?vault=Freud-Chinese-Translation-Project&id=freud-01-05-0807)
-
 <!-- id: s1-03-0164 -->
 
 “先作出保证；如果不起作用，就用双手施压。”
-
-> 参读弗洛伊德　[《癔症研究》· 按压前额与要求如实报告](obsidian://lct-segment?vault=Freud-Chinese-Translation-Project&id=freud-01-05-0807)
 
 <!-- id: s1-03-0165 -->
 
@@ -803,8 +747,6 @@ max_segment_id: 245
 <!-- id: s1-03-0169 -->
 
 “我们由此获得他的合作，并引导他以科学观察者的客观兴趣，亲自考察自己的病例……”
-
-> 参读弗洛伊德　[《癔症研究》· 争取病人的合作与求知兴趣](obsidian://lct-segment?vault=Freud-Chinese-Translation-Project&id=freud-01-05-0829)
 
 <!-- id: s1-03-0170 -->
 
@@ -870,8 +812,6 @@ max_segment_id: 245
 
 ……另一种必要做法，是扮演解释者、教师和告解神父，在告解之后强行给予赦免。
 
-> 参读弗洛伊德　[《癔症研究》· 争取病人的合作与求知兴趣](obsidian://lct-segment?vault=Freud-Chinese-Translation-Project&id=freud-01-05-0829)
-
 <!-- id: s1-03-0186 -->
 
 最后，第四个要素是情感方面的影响，也就是个人影响；转移和反转移由此发端。以上就是第二点。其实还有第三点，但我准备跳过去：各种阻抗形式的初步勾勒。
@@ -928,8 +868,6 @@ max_segment_id: 245
 
 - 线性排列；
 
-> 参读弗洛伊德　[《癔症研究》· 致病材料的三重分层](obsidian://lct-segment?vault=Freud-Chinese-Translation-Project&id=freud-01-05-0841)
-
 <!-- id: s1-03-0199 -->
 
 - 同心排列；
@@ -946,8 +884,6 @@ max_segment_id: 245
 
 我只谈第二种排列：相似的记忆被组合成不同层次，弗洛伊德把它们比作档案库里成捆的文件。
 
-> 参读弗洛伊德　[《癔症研究》· 同心分层及抵抗的强度](obsidian://lct-segment?vault=Freud-Chinese-Translation-Project&id=freud-01-05-0842)
-
 <!-- id: s1-03-0202 -->
 
 拉康
@@ -959,8 +895,6 @@ max_segment_id: 245
 <!-- id: s1-03-0204 -->
 
 迪迪埃·安齐厄——英文文本中写的是：“目录，整理有序的档案……”
-
-> 参读弗洛伊德　[《癔症研究》· 同心分层及抵抗的强度](obsidian://lct-segment?vault=Freud-Chinese-Translation-Project&id=freud-01-05-0842)
 
 <!-- id: s1-03-0205 -->
 
@@ -980,8 +914,6 @@ max_segment_id: 245
 
 阻抗现象在字面上由文本所说的如下情形构成：那里有两个方向，一个纵向，另一个径向。阻抗正是在径向上发挥作用。当人试图靠近处在束流中央的那些线时，阻抗便随之产生；当人试图从外围层次转向中心时，压抑核心会向外施加一股明确的排斥力。向最邻近核心的那些话语之线深入时，人就在这种努力中感受到阻抗。
 
-> 参读弗洛伊德　[《癔症研究》· 同心分层及抵抗的强度](obsidian://lct-segment?vault=Freud-Chinese-Translation-Project&id=freud-01-05-0842)
-
 <!-- id: s1-03-0209 -->
 
 他甚至还这样写道——这不在《癔症研究》中，而是在后来一篇归入《元心理学》的文本里。他说：
@@ -996,13 +928,9 @@ max_segment_id: 245
 
 </div>
 
-> 参读弗洛伊德　[《压抑》· 抵抗与原初被压抑物的距离](obsidian://lct-segment?vault=Freud-Chinese-Translation-Project&id=freud-10-13-0012)
-
 <!-- id: s1-03-0211 -->
 
 我认为这并不是原句，之后我会找出引文。它非常引人注目，完全体现了阻抗在经验中第一次被把握时的这种物质化。它同时又是某种彻底临床性的东西，正如曼诺尼刚才所说。用曼诺尼的说法，当我们要指称主体在这种临床经验层面上的话语时，这里采用了一种尽可能把问题形象化的方式，使用了一个最不能令神经生理学家满意的比喻。
-
-> 参读弗洛伊德　[《压抑》· 抵抗与原初被压抑物的距离](obsidian://lct-segment?vault=Freud-Chinese-Translation-Project&id=freud-10-13-0012)
 
 <!-- id: s1-03-0212 -->
 
@@ -1143,8 +1071,6 @@ max_segment_id: 245
 <!-- id: s1-03-0244 -->
 
 我先向你们作一个预告：我们会考察阻抗概念同防御概念之间的关系；防御概念起初表现为“防御性神经精神病”（1894），最后又同症状相关。弗洛伊德说，必须回到防御概念。
-
-> 参读弗洛伊德　[《防御性神经精神病》· 对难以忍受的表象进行防御](obsidian://lct-segment?vault=Freud-Chinese-Translation-Project&id=freud-01-04-0015)
 
 <!-- id: s1-03-0245 -->
 

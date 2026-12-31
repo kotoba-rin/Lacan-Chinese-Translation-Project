@@ -74,8 +74,6 @@ max_segment_id: 259
 
 弗洛伊德的话语同精神分析家们的话语之间，竟有如此奇怪的不协调！这些不协调也许来自某种混淆。
 
-> 参读弗洛伊德　[《群体心理学与自我分析》· 父亲认同与最早的情感联结](obsidian://lct-segment?vault=Freud-Chinese-Translation-Project&id=freud-13-02-0131)
-
 <!-- id: s17-06-0026 -->
 
 我参照某些可谓原初的话语配置，试图建立一种秩序，正是为了提醒我们：若不记住某个前提，就绝不可能在分析话语中陈述任何有序的东西。
@@ -459,8 +457,6 @@ max_segment_id: 259
 
 至于她怎样抵达那里——梦里始终不知道她借何种方式抵达——她来到一个地方，还得询问：“那位先生，也就是我父亲，真住在这里吗？”
 
-> 参读弗洛伊德　[《一例癔症分析的片断》· 第二个梦中的母亲来信与父亲去世](obsidian://lct-segment?vault=Freud-Chinese-Translation-Project&id=freud-05-05-0171)
-
 <!-- id: s17-06-0196 -->
 <!-- ids: s17-06-0196 s17-06-0197 -->
 
@@ -488,8 +484,6 @@ max_segment_id: 259
 
 > 参读弗洛伊德　[《释梦》· 有意识与无意识的愿望](obsidian://lct-segment?vault=Freud-Chinese-Translation-Project&id=freud-02-01-1390)
 
-> 参读弗洛伊德　[《一例癔症分析的片断》· 第一个梦中的火与首饰匣](obsidian://lct-segment?vault=Freud-Chinese-Translation-Project&id=freud-05-05-0088)
-
 <!-- id: s17-06-0205 -->
 <!-- ids: s17-06-0205 s17-06-0206 s17-06-0207 s17-06-0208 s17-06-0209 s17-06-0210 -->
 
@@ -516,8 +510,6 @@ max_segment_id: 259
 请读那几行文字。弗洛伊德不由自主地流露出一种不知该如何称说的骚动，坦白说，既动人又悲怆：也许，只要对她表现出更多兴趣——天知道他确实对她有兴趣，整篇病例足以作证——他就能让她把这项探索推进得更远；而依他自己的承认，他的引导并非没有错误。
 
 幸好他没有这样做！我的意思是，面对他所感受到的多拉的要求——爱的要求——弗洛伊德没有以给予关注之满足的方式，像人们惯常所做的那样占据母亲的位置。
-
-> 参读弗洛伊德　[《一例癔症分析的片断》· 朵拉告别与弗洛伊德的反思](obsidian://lct-segment?vault=Freud-Chinese-Translation-Project&id=freud-05-05-0208)
 
 <!-- id: s17-06-0218 -->
 <!-- ids: s17-06-0218 s17-06-0219 -->
@@ -600,8 +592,6 @@ max_segment_id: 259
 弗洛伊德以为这种东西会使宗教蒸发，然而它却奇异地存续下来。他用这个拼合得古怪的父亲神话保存的，正是宗教本身的实质。
 
 > [注2] 西格蒙德·弗洛伊德：《群体心理学与自我分析》（*Massenpsychologie und Ich-Analyse*），1921 年。
-
-> 参读弗洛伊德　[《群体心理学与自我分析》· 男孩最早对父亲的认同](obsidian://lct-segment?vault=Freud-Chinese-Translation-Project&id=freud-13-02-0131)
 
 <!-- id: s17-06-0256 -->
 

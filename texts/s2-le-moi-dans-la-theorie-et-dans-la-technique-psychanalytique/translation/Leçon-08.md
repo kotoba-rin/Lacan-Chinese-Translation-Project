@@ -66,13 +66,9 @@ max_segment_id: 227
 
 </div>
 
-> 参读弗洛伊德　[《驱力及其命运》· 科学的基本概念如何形成](obsidian://lct-segment?vault=Freud-Chinese-Translation-Project&id=freud-10-11-0001)
-
 <!-- id: s2-08-0011 -->
 
 〔以上引文的德文原文，内容同上。〕
-
-> 参读弗洛伊德　[《驱力及其命运》· 科学的基本概念如何形成](obsidian://lct-segment?vault=Freud-Chinese-Translation-Project&id=freud-10-11-0001)
 
 <!-- id: s2-08-0012 -->
 
@@ -87,8 +83,6 @@ max_segment_id: 227
 正如物理学的例子出色地表明……”
 
 </div>
-
-> 参读弗洛伊德　[《驱力及其命运》· 科学的基本概念如何形成](obsidian://lct-segment?vault=Freud-Chinese-Translation-Project&id=freud-10-11-0001)
 
 <!-- id: s2-08-0014 -->
 
@@ -440,13 +434,9 @@ max_segment_id: 227
 
 [迪迪埃·安齐厄<span id="ANZIEU26_01" class="anchor"></span>](#Janvier26)：《纲要》
 
-> 参读弗洛伊德　[《心理学草稿》· 以量来表述心理过程](obsidian://lct-segment?vault=Freud-Chinese-Translation-Project&id=freud-nb-33-0004)
-
 <!-- id: s2-08-0094 -->
 
 《纲要》是一份附在《致弗利斯书信》中的手稿；它也是由一次同弗利斯的会面触发的，弗洛伊德在返回维也纳的火车上开始撰写。他分三次写成。手稿显然没有标题，在《致弗利斯书信》发表以前也从未出版。
-
-> 参读弗洛伊德　[《心理学草稿》· 以量来表述心理过程](obsidian://lct-segment?vault=Freud-Chinese-Translation-Project&id=freud-nb-33-0004)
 
 <!-- id: s2-08-0095 -->
 
@@ -455,8 +445,6 @@ max_segment_id: 227
 <!-- id: s2-08-0096 -->
 
 - 我只谈第一部分，也就是总图式；
-
-> 参读弗洛伊德　[《心理学草稿》· 自然科学心理学的目标](obsidian://lct-segment?vault=Freud-Chinese-Translation-Project&id=freud-nb-33-0004)
 
 <!-- id: s2-08-0097 -->
 
@@ -474,8 +462,6 @@ max_segment_id: 227
 
 正如我刚才指出的，手稿没有任何标题。德文版称它为《神经学家的心理学计划》，英文版称《科学心理学计划》。我想还必须稍微详细地讲讲这篇文字的写作背景，才能更好地理解它。
 
-> 参读弗洛伊德　[《心理学草稿》· 自然科学心理学的目标](obsidian://lct-segment?vault=Freud-Chinese-Translation-Project&id=freud-nb-33-0004)
-
 <!-- id: s2-08-0100 -->
 
 我们知道，贝恩费尔德的研究、缪勒的德国灵魂生理学，以及弗洛伊德在维也纳的生理学老师布吕克——所有这些生理学家都同意一项公设，并毕生捍卫它：
@@ -488,8 +474,6 @@ max_segment_id: 227
 
 因此，我们可以把弗洛伊德的工作置于布吕克学派和这个总体视角中，看作一项试图用物理力解释一切、把一切还原成可测量之物的努力——他自己在开头便这样说。
 
-> 参读弗洛伊德　[《心理学草稿》· 自然科学心理学的目标](obsidian://lct-segment?vault=Freud-Chinese-Translation-Project&id=freud-nb-33-0004)
-
 <!-- id: s2-08-0103 -->
 
 第二项更特殊的背景是：在早于这份手稿的《癔症研究》中，布洛伊尔撰写了属于一般理论的总论一章；他试着用物理上可测量之物作出解释，主要借助——这一点我记得很清楚——电学和磁学隐喻，把神经系统视为电磁场，因此刺激会引起场的改变，继而引发反应。
@@ -499,8 +483,6 @@ max_segment_id: 227
 <!-- id: s2-08-0104 -->
 
 布洛伊尔提出了一套脑内兴奋理论。我认为贝恩费尔德那项假设有点离奇：他说，这篇署名布洛伊尔的文章其实由弗洛伊德撰写。这样一来，人们就无法理解为什么三个月后弗洛伊德又会重写一套完全不同的东西。我反倒认为，正是由于弗洛伊德不满意布洛伊尔这次概念化努力，而二人的合作也恰好开始动摇，他才写作《纲要》。
-
-> 参读弗洛伊德　[《心理学草稿》· 以量来表述心理过程](obsidian://lct-segment?vault=Freud-Chinese-Translation-Project&id=freud-nb-33-0004)
 
 <!-- id: s2-08-0105 -->
 
@@ -521,8 +503,6 @@ max_segment_id: 227
 <!-- id: s2-08-0109 -->
 
 我花了很久才摆脱这种说法。因此，弗洛伊德想把自己刚同布洛伊尔发现的现象重写成一套一般理论，并使之符合我刚才描述的物理主义和量化主义灵感。要正确引入这篇文本，本来还应完成另一项工作；可我既没有时间，也没有能力和兴趣去做：定位1895年的神经元理论发展到了哪里。
-
-> 参读弗洛伊德　[《心理学草稿》· 自然科学心理学的目标](obsidian://lct-segment?vault=Freud-Chinese-Translation-Project&id=freud-nb-33-0004)
 
 <!-- id: s2-08-0110 -->
 
@@ -546,8 +526,6 @@ max_segment_id: 227
 
 拉康——他就突触本身选定立场，也就是承认一个神经细胞到下一个神经细胞之间存在连续性的中断。
 
-> 参读弗洛伊德　[《心理学草稿》· 神经元彼此分立的假设](obsidian://lct-segment?vault=Freud-Chinese-Translation-Project&id=freud-nb-33-0017)
-
 <!-- id: s2-08-0115 -->
 
 迪迪埃·安齐厄
@@ -563,8 +541,6 @@ max_segment_id: 227
 <!-- id: s2-08-0118 -->
 
 - 第一部分，弗洛伊德描述神经元装置的结构。重看德文很有意思：它说的不是神经装置，而是神经元装置。描述完结构和原则以后，他解释它怎样运作。他给出某种即便算不上“历史”、至少也属于“发生”的东西：随着神经元装置运行，我们会看到通常所谓的心理功能依次出现。阅读这篇文本时，我不由得想起孔狄亚克的雕像：雕像的结构一经界定，一系列香气的呈现便使感觉、知觉表象、形象、记忆、判断和推理以令人赞叹的逻辑方式依次产生。因此，人会觉得，弗洛伊德有意从某个属于最优美原子论传统的模型出发，重新构造心理现象。
-
-> 参读弗洛伊德　[《心理学草稿》· 神经元彼此分立的假设](obsidian://lct-segment?vault=Freud-Chinese-Translation-Project&id=freud-nb-33-0017)
 
 <!-- id: s2-08-0119 -->
 
@@ -596,13 +572,9 @@ max_segment_id: 227
 
 “心理学被构想为一门自然科学。心理过程——我引用弗洛伊德——是特定物质粒子的量上得到规定的状态。”
 
-> 参读弗洛伊德　[《心理学草稿》· 自然科学心理学的目标](obsidian://lct-segment?vault=Freud-Chinese-Translation-Project&id=freud-nb-33-0004)
-
 <!-- id: s2-08-0125 -->
 
 〔以上引文的德文原文，内容同上。〕
-
-> 参读弗洛伊德　[《心理学草稿》· 自然科学心理学的目标](obsidian://lct-segment?vault=Freud-Chinese-Translation-Project&id=freud-nb-33-0004)
 
 <!-- id: s2-08-0126 -->
 
@@ -626,8 +598,6 @@ max_segment_id: 227
 
 > 参读弗洛伊德　[《超越快感原则》· 涅槃原则与死亡驱力](obsidian://lct-segment?vault=Freud-Chinese-Translation-Project&id=freud-13-01-0109)
 
-> 参读弗洛伊德　[《心理学草稿》· 神经元的惰性原则](obsidian://lct-segment?vault=Freud-Chinese-Translation-Project&id=freud-nb-33-0011)
-
 <!-- id: s2-08-0130 -->
 
 不过，次级功能出现了：神经元承受量时，与其释放它，也可以通过逃避而摆脱它。怎样逃避？神经元系统可以启动若干行动，以减少那些恰好会增加系统内部之量的外部刺激。
@@ -638,15 +608,11 @@ max_segment_id: 227
 
 因此，若说初级过程是量的释放，那么次级过程则通过减少外部或内部刺激来逃避量。在次级功能层面，惯性原则由此被修改为一项新原则——恒常原则。它不再寻求把张力水平降至零，而是试图保持恒定，也就是尽可能低。这一点后来不会被重述为涅槃原则，而会被重述为快乐原则。
 
-> 参读弗洛伊德　[《超越快感原则》· 涅槃原则与死亡驱力](obsidian://lct-segment?vault=Freud-Chinese-Translation-Project&id=freud-13-01-0109)
-
 > 参读弗洛伊德　[《心理学草稿》· 内源刺激与惰性原则的改变](obsidian://lct-segment?vault=Freud-Chinese-Translation-Project&id=freud-nb-33-0014)
 
 <!-- id: s2-08-0132 -->
 
 恒常原则预设能量可以在神经元系统内积累，因为如果它一出现便随即释放，就会什么都没有，不会有心理机制。恰恰由于不是只有一个神经元，而是有多个神经元，并且神经元彼此连接，能量才会在系统中积累。这是弗洛伊德的一项假设：两个神经元之间的接触构成一道阻碍量通过的屏障。
-
-> 参读弗洛伊德　[《心理学草稿》· 内源刺激与惰性原则的改变](obsidian://lct-segment?vault=Freud-Chinese-Translation-Project&id=freud-nb-33-0014)
 
 <!-- id: s2-08-0133 -->
 
@@ -658,13 +624,9 @@ max_segment_id: 227
 
 - 可渗透神经元：让兴奋通过，随后回到原初状态；他称之为 φ 系统；
 
-> 参读弗洛伊德　[《心理学草稿》· 通透与不通透的两种神经元](obsidian://lct-segment?vault=Freud-Chinese-Translation-Project&id=freud-nb-33-0026)
-
 <!-- id: s2-08-0135 -->
 
 - 不可渗透神经元：只让量部分通过，其接触屏障阻止完全流出。因此，这些神经元会因量的通过而改变。这里显然构成了记忆一类现象的基础，也构成全部心理现象的基础。因此，弗洛伊德把这些神经元称作 Ψ 神经元，以区别于 φ 神经元。
-
-> 参读弗洛伊德　[《心理学草稿》· 通透与不通透的两种神经元](obsidian://lct-segment?vault=Freud-Chinese-Translation-Project&id=freud-nb-33-0026)
 
 <!-- id: s2-08-0136 -->
 
@@ -676,13 +638,9 @@ max_segment_id: 227
 
 弗洛伊德认为并非如此。差异只取决于通过神经元之量的大小。当大量通过一个神经元时，接触屏障所造成的阻抗可以忽略；但如果通过的是少量，而它与突触接触屏障的阻抗属于同一量级，我们就面对第二类现象。
 
-> 参读弗洛伊德　[《心理学草稿》· 兴奋量与神经元的通透性](obsidian://lct-segment?vault=Freud-Chinese-Translation-Project&id=freud-nb-33-0040)
-
 <!-- id: s2-08-0138 -->
 
 所以，φ 神经元专门释放大量，Ψ 神经元则让少量通过，同时产生量的残余积累，并由此带来记忆的可能。φ 神经元总的来说就是与外部世界接触的神经元。
-
-> 参读弗洛伊德　[《心理学草稿》· 兴奋量与神经元的通透性](obsidian://lct-segment?vault=Freud-Chinese-Translation-Project&id=freud-nb-33-0040)
 
 <!-- id: s2-08-0139 -->
 
@@ -704,8 +662,6 @@ max_segment_id: 227
 
 回路必须经由最短路径闭合。弗洛伊德在此接上自己的系统；它一方面同内部需要发生关系，由此引入自我系统的来源和起点；另一方面又作为缓冲器、缓冲功能，也就是内部的某种东西、一套系统内部的系统。这里彼此交错的东西，后来会被他分别提出：现实原则通过对 Ψ 系统——朝向内部的系统——的参照而被引入。
 
-> 参读弗洛伊德　[《心理学草稿》· 内源刺激与惰性原则的改变](obsidian://lct-segment?vault=Freud-Chinese-Translation-Project&id=freud-nb-33-0014)
-
 <!-- id: s2-08-0143 -->
 
 迪迪埃·安齐厄
@@ -713,8 +669,6 @@ max_segment_id: 227
 <!-- id: s2-08-0144 -->
 
 这就是总体图式。那么，这个总体图式怎样运作？我们会首先遇到哪些心理功能？
-
-> 参读弗洛伊德　[《心理学草稿》· 神经元装置的三个系统](obsidian://lct-segment?vault=Freud-Chinese-Translation-Project&id=freud-nb-33-0073)
 
 <!-- id: s2-08-0145 -->
 
@@ -764,8 +718,6 @@ max_segment_id: 227
 
 他迟疑不决，没有下定论。不过他说，那里没有量，只有刚好足以承载周期的一点量。这就解释了为什么它不留下痕迹、不能被再现；质的传递从本质上是质性的。
 
-> 参读弗洛伊德　[《心理学草稿》· 周期的传递与意识](obsidian://lct-segment?vault=Freud-Chinese-Translation-Project&id=freud-nb-33-0062)
-
 <!-- id: s2-08-0154 -->
 
 拉康
@@ -774,13 +726,9 @@ max_segment_id: 227
 
 好！总而言之，我们第一次遇到此后在弗洛伊德作品中不断重现的意见：这套意识系统根本不知道该怎样安置。
 
-> 参读弗洛伊德　[《心理学草稿》· 意识与第三种神经元系统](obsidian://lct-segment?vault=Freud-Chinese-Translation-Project&id=freud-nb-33-0059)
-
 <!-- id: s2-08-0156 -->
 
 必须赋予它极其特殊的法则，把它置于支配全部定量调节的能量等价定律之外。这使它彻底处于例外状态，并使它始终成为一个问题、一件弗洛伊德不知如何处理的东西。然而，他当然又不能不让“我（je）”介入。
-
-> 参读弗洛伊德　[《心理学草稿》· 意识与神经元通透性的难题](obsidian://lct-segment?vault=Freud-Chinese-Translation-Project&id=freud-nb-33-0061)
 
 <!-- id: s2-08-0157 -->
 
@@ -802,8 +750,6 @@ max_segment_id: 227
 
 我想，他事先已经提醒过我们，其中有一点能回答您的问题：初级功能也许足以应付单细胞生物，却不足以应付拥有复杂神经元系统的有机体；这里必须诉诸次级功能。这些感性性质为什么存在？
 
-> 参读弗洛伊德　[《心理学草稿》· 内源刺激与惰性原则的改变](obsidian://lct-segment?vault=Freud-Chinese-Translation-Project&id=freud-nb-33-0014)
-
 <!-- id: s2-08-0162 -->
 
 因为它们有用。弗洛伊德明确说，这是一条略显简单、带有达尔文式色彩的论证：一种东西若为有机体的保存所必需，最终便会存在；否则有机体早已不复存在。因此，这是一种完全实用主义、功利主义的观点，它借助感觉和感性性质说明意识的出现：感觉会向我们报告外部世界，从而使我们能够防范过量的量渗入有机体，以免系统遭到毁坏。
@@ -817,8 +763,6 @@ max_segment_id: 227
 <!-- id: s2-08-0164 -->
 
 这确实是后来全部著作中会不断出现的知觉—意识系统的开端。不过，弗洛伊德把意识作为纯粹附带现象、毫无重要性的纯粹反映这一构想推得很远。像附带现象论一样，他也给意识指定了同一种量的起源；但除此之外，他还赋予意识一项功能：意识会反过来作用于系统。
-
-> 参读弗洛伊德　[《心理学草稿》· 意识作为生理过程的主观一面](obsidian://lct-segment?vault=Freud-Chinese-Translation-Project&id=freud-nb-33-0067)
 
 <!-- id: s2-08-0165 -->
 
@@ -850,8 +794,6 @@ max_segment_id: 227
 
 既然神经元系统具有意识，它必须经历两项根本经验：满足经验与疼痛经验。二者服从同一机制，只是方向相反。满足经验会引出一个我一直很难翻译的词：καθεξής（*cathéxès*），即“连接”或“投注”；不过，“投注”只有在后来的理论中才真正适用，因为那时它指相对于自由能量而言的束缚能量。
 
-> 参读弗洛伊德　[《心理学草稿》· 满足与痛留下的情感和愿望状态](obsidian://lct-segment?vault=Freud-Chinese-Translation-Project&id=freud-nb-33-0106)
-
 <!-- id: s2-08-0171 -->
 
 因此，满足经验会在中心的、弗洛伊德所谓核部神经元——大脑皮层一侧——形成两项投注、两条连接；它们分别连接：
@@ -862,13 +804,9 @@ max_segment_id: 227
 
 - 一方面是对欲望对象的知觉；
 
-> 参读弗洛伊德　[《心理学草稿》· 满足体验中的对象与运动](obsidian://lct-segment?vault=Freud-Chinese-Translation-Project&id=freud-nb-33-0095)
-
 <!-- id: s2-08-0173 -->
 
 - 另一方面是使释放成为可能、从而带来快乐感觉的反射运动之形象。
-
-> 参读弗洛伊德　[《心理学草稿》· 满足体验中的对象与运动](obsidian://lct-segment?vault=Freud-Chinese-Translation-Project&id=freud-nb-33-0095)
 
 <!-- id: s2-08-0174 -->
 
@@ -882,25 +820,17 @@ max_segment_id: 227
 
 - 一方面是使满足成为可能的对象；
 
-> 参读弗洛伊德　[《心理学草稿》· 满足体验中的对象与运动](obsidian://lct-segment?vault=Freud-Chinese-Translation-Project&id=freud-nb-33-0095)
-
 <!-- id: s2-08-0176 -->
 
 - 另一方面是实现满足的行动之形象。
-
-> 参读弗洛伊德　[《心理学草稿》· 满足体验中的对象与运动](obsidian://lct-segment?vault=Freud-Chinese-Translation-Project&id=freud-nb-33-0095)
 
 <!-- id: s2-08-0177 -->
 
 这就是一种概念模型，它把记忆的所在指定为某个发生改变的神经细胞，也就是记忆痕迹。弗洛伊德明确说，这属于联想主义视角，并援引著名的同时性联想定律，把它视为不言自明。因此，当需要状态——性需要、饥饿、呼吸需要、口渴——再次穿过神经元系统时，它会重新激活中央神经元系统。
 
-> 参读弗洛伊德　[《心理学草稿》· 运动图像与联想的形成](obsidian://lct-segment?vault=Freud-Chinese-Translation-Project&id=freud-nb-33-0096)
-
 <!-- id: s2-08-0178 -->
 
 这套系统的激活会伴随对象的激活，也就是曾经带来满足、如今将再次满足需要的对象形象，以及满足借以实现的行动。
-
-> 参读弗洛伊德　[《心理学草稿》· 满足体验留下的两个记忆图像](obsidian://lct-segment?vault=Freud-Chinese-Translation-Project&id=freud-nb-33-0098)
 
 <!-- id: s2-08-0179 -->
 
@@ -918,8 +848,6 @@ max_segment_id: 227
 
 因此，神经元系统自身运作的经验会留下某些残余，也就是情感与欲望状态的存在。情感是心理机制中量的张力突然增加；欲望状态则是同一种神经元之量缓慢增加。
 
-> 参读弗洛伊德　[《心理学草稿》· 满足与痛留下的情感和愿望状态](obsidian://lct-segment?vault=Freud-Chinese-Translation-Project&id=freud-nb-33-0106)
-
 <!-- id: s2-08-0182 -->
 
 拉康
@@ -934,8 +862,6 @@ max_segment_id: 227
 
 - 呈现的恰好就是期待的，这毫无趣味，只是正好对上；
 
-> 参读弗洛伊德　[《心理学草稿》· 愿望投注与知觉的重合](obsidian://lct-segment?vault=Freud-Chinese-Translation-Project&id=freud-nb-33-0131)
-
 <!-- id: s2-08-0185 -->
 
 - 真正有趣的是没有对上。
@@ -945,8 +871,6 @@ max_segment_id: 227
 <!-- id: s2-08-0186 -->
 
 换句话说，对象世界的任何构成都始终在努力做我写在黑板上的事情：*Wiederzufinden*，重新找到对象。可以说，这借助一种奇特而机械的游戏进行，仿佛在建造一台把握外部世界的机器。
-
-> 参读弗洛伊德　[《心理学草稿》· 循记忆寻找愿望对象](obsidian://lct-segment?vault=Freud-Chinese-Translation-Project&id=freud-nb-33-0134)
 
 <!-- id: s2-08-0187 -->
 
@@ -963,8 +887,6 @@ max_segment_id: 227
 <!-- id: s2-08-0190 -->
 
 呈现在主体面前的东西，只同曾经带给他满足之物部分重合；正因如此，主体会开始无限地重复寻找，直到重新找到那个对象。对象在重复的道路上被遇见、被结构化——重新找到对象，重复对象——可主体在这项努力中遇见的从来不是同一个对象。换句话说，他不断产生替代对象。
-
-> 参读弗洛伊德　[《心理学草稿》· 从知觉与记忆的差别到判断](obsidian://lct-segment?vault=Freud-Chinese-Translation-Project&id=freud-nb-33-0133)
 
 <!-- id: s2-08-0191 -->
 
@@ -1012,13 +934,9 @@ max_segment_id: 227
 
 最后，报告的第四点：自我的出现。自我就是 Ψ 神经元投注的总体。我们已经看到，有些 Ψ 神经元根据疼痛经验受到投注；某个给定时刻 Ψ 神经元的投注，就是自我。
 
-> 参读弗洛伊德　[《心理学草稿》· 自我与承载储备的神经元](obsidian://lct-segment?vault=Freud-Chinese-Translation-Project&id=freud-nb-33-0111)
-
 <!-- id: s2-08-0201 -->
 
 由于它们具有接触屏障和积累，一组特定神经元会保持一种 καθεξής（*cathéxès*）、一种恒定投注，并构成次级功能运作所要求的量之积累的支撑。如果有机体没有储备一定能量，就无法使用次级功能来排除危险刺激、寻找带来满足的对象。因此，这里第一次确立了如下观念：自我拥有一定能量，由恒定的能量数量构成。
-
-> 参读弗洛伊德　[《心理学草稿》· 自我与承载储备的神经元](obsidian://lct-segment?vault=Freud-Chinese-Translation-Project&id=freud-nb-33-0111)
 
 <!-- id: s2-08-0202 -->
 
@@ -1032,23 +950,15 @@ max_segment_id: 227
 
 所以，在一个由自我特别投注的神经元中，经由侧向 καθεξής（*cathéxès*）的作用，流动会偏离最易通过的路径。抑制以及自我对系统的根本介入正在这里；也正是它使认识和适应现实的次级功能成为可能。
 
-> 参读弗洛伊德　[《心理学草稿》· 侧投注与自我的抑制作用](obsidian://lct-segment?vault=Freud-Chinese-Translation-Project&id=freud-nb-33-0119)
-
 <!-- id: s2-08-0204 -->
 
 自我的第二项功能：现实检验功能。
 
 > 参读弗洛伊德　[《心理学草稿》· 自我利用现实标志的三种情形](obsidian://lct-segment?vault=Freud-Chinese-Translation-Project&id=freud-nb-33-0128)
 
-> 参读弗洛伊德　[《心理学草稿》· 自我抑制与现实标志的利用](obsidian://lct-segment?vault=Freud-Chinese-Translation-Project&id=freud-nb-33-0129)
-
 <!-- id: s2-08-0205 -->
 
 自我能够利用我们刚才描述的全部次级过程，从外部现实取得正确信息，并在释放时把它考虑在内：肌肉释放不再是纯粹的运动性释放，而会成为一种有导向而有用的释放。正是自我带来的抑制，使区分知觉与记忆的标准成为可能。因此，把幻觉当作充分满足的最初视角在这里被超越；自我的功能就是检验现实。
-
-> 参读弗洛伊德　[《心理学草稿》· 自我利用现实标志的三种情形](obsidian://lct-segment?vault=Freud-Chinese-Translation-Project&id=freud-nb-33-0128)
-
-> 参读弗洛伊德　[《心理学草稿》· 自我抑制与现实标志的利用](obsidian://lct-segment?vault=Freud-Chinese-Translation-Project&id=freud-nb-33-0129)
 
 <!-- id: s2-08-0206 -->
 
@@ -1073,8 +983,6 @@ max_segment_id: 227
 自我能够构成认知与再认过程。如果初级过程主要同满足和疼痛经验相连——那里会发生神经元投注——那么认知过程则主要同中性行动、同中性化的感性性质相连。这种中性状态例外地存在，却会由于自我的介入而成为常态；自我保护系统免受量的过剩。弗洛伊德以纯粹联想主义术语详细描述记忆和判断的构成，也就是神经元投注之间的联想，并且说明，对各种投注作神经元层面的分析怎样严格构成第一个判断。从这一刻起，把生活经验的记忆同实在知觉作比较都变得不可能[注]，而行动本身却由此成为可能。
 
 > [注] 法文底本此处写作 *toutes les comparaisons deviennent impossibles*，与上下文对“现实检验”的论述存在张力；译文保留可见否定。
-
-> 参读弗洛伊德　[《心理学草稿》· 初级过程与次级过程](obsidian://lct-segment?vault=Freud-Chinese-Translation-Project&id=freud-nb-33-0129)
 
 <!-- id: s2-08-0211 -->
 
@@ -1102,8 +1010,6 @@ max_segment_id: 227
 
 但他不会停在那里。可以看到，有某种未出现在文本中的东西把他带回初级过程，因为它涉及睡眠与梦。这份《纲要》从未发表，但弗洛伊德需要借它整理自己的思想；它从一个机械上可以构想的世界出发重建现实，结果仍然抵达了梦。
 
-> 参读弗洛伊德　[《心理学草稿》· 睡眠中的初级过程与神经症机制](obsidian://lct-segment?vault=Freud-Chinese-Translation-Project&id=freud-nb-33-0159)
-
 <!-- id: s2-08-0217 -->
 
 迪迪埃·安齐厄
@@ -1113,8 +1019,6 @@ max_segment_id: 227
 弗洛伊德从次级功能返回这些初级过程，是为了解释那些通常被人忽略的心理现象。他本人却已经开始通过观察癔症患者、分析自己的梦而体验到它们；“伊尔玛打针之梦”比这份手稿的写作早三个月。我想，他发现新现象时产生了一种警报反射，试图把它们纳入自己熟悉的理论框架，以确认一切仍能运作。
 
 > 参读弗洛伊德　[《释梦》· 伊尔玛打针的梦](obsidian://lct-segment?vault=Freud-Chinese-Translation-Project&id=freud-02-01-0312)
-
-> 参读弗洛伊德　[《心理学草稿》· 睡眠中的初级过程与神经症机制](obsidian://lct-segment?vault=Freud-Chinese-Translation-Project&id=freud-nb-33-0159)
 
 <!-- id: s2-08-0219 -->
 
@@ -1126,8 +1030,6 @@ max_segment_id: 227
 
 他说，这是一个继满足期待而发生的初级过程。最初的欲望投注具有幻觉性质。因此，我们又回到这里：满足经验会产生第一套纯粹幻觉性的联想系统，毫无现实参照点。
 
-> 参读弗洛伊德　[《心理学草稿》· 愿望的幻觉实现与失望](obsidian://lct-segment?vault=Freud-Chinese-Translation-Project&id=freud-nb-33-0099)
-
 > 参读弗洛伊德　[《心理学草稿》· 满足体验与梦的初级过程](obsidian://lct-segment?vault=Freud-Chinese-Translation-Project&id=freud-nb-33-0178)
 
 <!-- id: s2-08-0221 -->
@@ -1135,8 +1037,6 @@ max_segment_id: 227
 如果停在这里，它会把有机体引向〔……〕[注]。人在梦中被带回这套系统；这解释了梦为何几乎不留下记忆。梦的特征是量极易发生置换。梦中得到“满足”的欲望一般并未进入意识。他以自己的“伊尔玛之梦”为例，说明其中有两个元素是有意识的：有人命令注射丙基制剂，以及那条化学式。
 
 > [注] 此处法文底本在 *conduirait l'organisme à* 之后有缺文，结果项不可见。
-
-> 参读弗洛伊德　[《释梦》· 伊尔玛打针的梦](obsidian://lct-segment?vault=Freud-Chinese-Translation-Project&id=freud-02-01-0312)
 
 > 参读弗洛伊德　[《心理学草稿》· 梦难以记住的原因](obsidian://lct-segment?vault=Freud-Chinese-Translation-Project&id=freud-nb-33-0180)
 
@@ -1161,8 +1061,6 @@ max_segment_id: 227
 第二个观念是伊尔玛疾病的性性质。
 
 > 参读弗洛伊德　[《释梦》· 三甲胺与性的病因](obsidian://lct-segment?vault=Freud-Chinese-Translation-Project&id=freud-02-01-0337)
-
-> 参读弗洛伊德　[《心理学草稿》· 注射之梦里的三甲胺化学式](obsidian://lct-segment?vault=Freud-Chinese-Translation-Project&id=freud-nb-33-0187)
 
 <!-- id: s2-08-0226 -->
 

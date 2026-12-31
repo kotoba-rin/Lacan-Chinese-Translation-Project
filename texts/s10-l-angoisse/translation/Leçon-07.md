@@ -26,19 +26,13 @@ max_segment_id: 197
 
 > [注2] S. Freud：《精神分析新讲演》，Anne Berman 译，1936年，第4讲《焦虑与驱力生活》开篇：“女士们，先生们，如果我告诉你们，我们关于焦虑与精神生活根本驱力的构想已经发展并发生改变，你们不会十分惊讶。你们也不会惊讶地得知，这些新材料都不足以彻底解决问题。我有意使用‘构想’一词。没有什么任务比我们的更艰难；并不是因为观察数量不足——恰恰是最频繁、最普通的现象向我们提出待解之谜——也不是因为这里涉及抽象思辨，后者只扮演很小的角色；可是，真正涉及的只能是构想。事实上，问题在于找到恰当的抽象观念，把它们应用于观察的原始材料，就会给后者带来秩序与清晰。”
 
-> 参读弗洛伊德　[《精神分析引论新编》· 第三十二讲开篇论思辨与观察](obsidian://lct-segment?vault=Freud-Chinese-Translation-Project&id=freud-15-01-0125)
-
 <!-- id: s10-07-0003 -->
 
 弗洛伊德告诉我们：“*问题在于——sondern es handelt sich wirklich*”，不是“*真的*”，而是“*实际上涉及‘构想’*”，逗号——也就是说，我指的是 *Vorstellungen*，即正确的抽象表象；问题在于把它们 *einzuführen*：引入，让这些构想显露出来。把它们应用于 *Rohstoff*［原材料］，即观察（*Beobachtung*）的粗糙质料，就会让秩序与透明性从中产生。
 
-> 参读弗洛伊德　[《精神分析引论新编》· 用恰当的抽象表象整理观察材料](obsidian://lct-segment?vault=Freud-Chinese-Translation-Project&id=freud-15-01-0125)
-
 <!-- id: s10-07-0004 -->
 
 ［*Sondern es handelt sich wirklich um Auffassungen, d. h. darum, die richtigen abstrakten Vorstellungen einzuführen, deren Anwendung auf den Rohstoff der Beobachtung Ordnung und Durchsichtigkeit in ihm entstehen läßt.*］
-
-> 参读弗洛伊德　[《精神分析引论新编》· 用恰当的抽象表象整理观察材料](obsidian://lct-segment?vault=Freud-Chinese-Translation-Project&id=freud-15-01-0125)
 
 <!-- id: s10-07-0005 -->
 
@@ -674,8 +668,6 @@ max_segment_id: 197
 
 > 参读弗洛伊德　[《论一例女性同性恋的心理起源》· 移情、分析中断与转介建议](obsidian://lct-segment?vault=Freud-Chinese-Translation-Project&id=freud-12-08-0035)
 
-> 参读弗洛伊德　[《有尽与无尽的分析》· 分析的限度与天然岩盘](obsidian://lct-segment?vault=Freud-Chinese-Translation-Project&id=freud-16-06-0069)
-
 <!-- id: s10-07-0144 -->
 
 如果弗洛伊德告诉我们，分析让男人和女人都仍不满足：男人停在严格说来属于男性的所谓“*阉割情结*”领域；
@@ -686,8 +678,6 @@ max_segment_id: 197
 
 - 女人则停在“*Penisneid*［阴茎羡妒］”上；
 
-> 参读弗洛伊德　[《有尽与无尽的分析》· 阴茎羡妒和男性对被动的抗拒](obsidian://lct-segment?vault=Freud-Chinese-Translation-Project&id=freud-16-06-0065)
-
 <!-- id: s10-07-0146 -->
 
 - 那么，这并不是绝对界限。
@@ -697,8 +687,6 @@ max_segment_id: 197
 它是有限分析同弗洛伊德一起停下的界限；也是那条无限逼近的平行线——即渐近线——继续追随的界限。弗洛伊德[注9]所谓*不定的、无界限的分析*——而不是无限分析——之所以如此，是因为某样东西……
 
 > [注9] S. Freud：《有终结与无终结的分析》，载《结果、观念与问题》第2卷，巴黎：PUF出版社，2001年。
-
-> 参读弗洛伊德　[《有尽与无尽的分析》· 分析的限度与天然岩盘](obsidian://lct-segment?vault=Freud-Chinese-Translation-Project&id=freud-16-06-0069)
 
 <!-- id: s10-07-0148 -->
 
@@ -739,8 +727,6 @@ max_segment_id: 197
 那位作者［Bouvet］把这个幻想同他所谓“*靠近的技术*”、同距离关系紧密相连；他认为距离对强迫症结构至关重要而且根本，尤其关涉强迫症同精神病的关系……
 
 ……我认为，这样做只是允许、甚至鼓励主体在*鼠人*式幻想关系中承担那个大他者的角色。这个大他者在这里的临在方式恰恰由死亡构成；它是观看的大他者。作者甚至把主体推得稍远一点——我会说只是在幻想上稍远一点，也就是口交。
-
-> 参读弗洛伊德　[《关于一例强迫性神经症的几点意见》· 夜半开门迎接亡父](obsidian://lct-segment?vault=Freud-Chinese-Translation-Project&id=freud-07-13-0072)
 
 <!-- id: s10-07-0156 -->
 

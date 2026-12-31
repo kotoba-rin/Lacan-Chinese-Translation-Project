@@ -160,8 +160,6 @@ max_segment_id: 145
 
 - 无论是*女性气质使用一种*、*男性气质使用一种*，还是双方各自使用两三种，
 
-> 参读弗洛伊德　[《精神分析引论新编》· 力比多没有男女之分](obsidian://lct-segment?vault=Freud-Chinese-Translation-Project&id=freud-15-01-0190)
-
 <!-- id: s4-03-0037 -->
 
 - 无论它们可以相互替换，
@@ -171,8 +169,6 @@ max_segment_id: 145
 - 还是只存在唯一一种——事实上完全可能如此——
 
 这一切都毫无重要性，因为无论如何，分析经验都迫使我们认为只有一种而且仅有一种*力比多*。
-
-> 参读弗洛伊德　[《精神分析引论新编》· 力比多没有男女之分](obsidian://lct-segment?vault=Freud-Chinese-Translation-Project&id=freud-15-01-0190)
 
 <!-- id: s4-03-0039 -->
 
@@ -336,13 +332,9 @@ max_segment_id: 145
 
 > 参读弗洛伊德　[《论儿童的性理论》· 孩子从哪里来](obsidian://lct-segment?vault=Freud-Chinese-Translation-Project&id=freud-07-06-0008)
 
-> 参读弗洛伊德　[《性学三论》· 儿童性理论的内容与局限](obsidian://lct-segment?vault=Freud-Chinese-Translation-Project&id=freud-05-03-0198)
-
 <!-- id: s4-03-0077 -->
 
 和全部历史。严格说来的生殖器阶段，会在俄狄浦斯得到充分发展之前经历第一次成熟；这一时期就是所谓“*阳具期*”。此时只有一种有关生殖器状态与阶段的原始想象表象。这里不是因为思想为了方便而在某种根本能量平等中进行汇总，也不是因为只有一种力比多；这一次发生在想象层面：唯一的表象就是*阳具*本身。阳具本身并不等于男性生殖器官的总和；弗洛伊德说，若把它同男性生殖器官相比，阳具还排除了后者的补充部分，例如睾丸。根本所在是*勃起的阳具意象*。这里没有其他选择：要么是*男性意象*，要么是*阉割*。
-
-> 参读弗洛伊德　[《精神分析引论新编》· 两性只有一种力比多](obsidian://lct-segment?vault=Freud-Chinese-Translation-Project&id=freud-15-01-0190)
 
 > 参读弗洛伊德　[《幼儿的生殖器组织》· 菲勒斯的首要地位](obsidian://lct-segment?vault=Freud-Chinese-Translation-Project&id=freud-13-07-0005)
 
@@ -450,17 +442,11 @@ max_segment_id: 145
 
 也就是说，有关*力比多*前生殖器期发展的全部内容，只有在*自恋理论*出现以后才可能得到设想；而无论如何，在*儿童性理论*的内容得到修改以前，它从未被引入《*性学三论*》。弗洛伊德说，儿童性理论有一些重大误解，尤其是孩子完全不知道性交与生殖；这正是它们的根本缺陷。
 
-> 参读弗洛伊德　[《论儿童的性理论》· 孩子从哪里来](obsidian://lct-segment?vault=Freud-Chinese-Translation-Project&id=freud-07-06-0008)
-
-> 参读弗洛伊德　[《性学三论》· 儿童性理论的内容与局限](obsidian://lct-segment?vault=Freud-Chinese-Translation-Project&id=freud-05-03-0198)
-
 <!-- id: s4-03-0098 -->
 
 这部分内容同样在 1915 年以后才得到提出，从根本上联系于这一概念地位的提升；它只有在这个*最终版本*之后，才于 1920 年《*婴儿生殖器组织*》（*Die infantile Genitalorganisation*）一文中抵达终点。它是性器发展的关键要素，却留在《*性学三论*》的界限之外；《性学三论》没有完全抵达那里，但它的推进——也就是对前生殖器期关系本身的寻找——只有依据下列要素的重要性才能得到解释：
 
 > 参读弗洛伊德　[《性学三论》· 前生殖器组织的划分](obsidian://lct-segment?vault=Freud-Chinese-Translation-Project&id=freud-05-03-0202)
-
-> 参读弗洛伊德　[《幼儿的生殖器组织》· 菲勒斯的首要地位](obsidian://lct-segment?vault=Freud-Chinese-Translation-Project&id=freud-13-07-0005)
 
 <!-- id: s4-03-0099 -->
 

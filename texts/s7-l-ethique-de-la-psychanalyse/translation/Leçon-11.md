@@ -160,8 +160,6 @@ max_segment_id: 159
 
 弗洛伊德无法不把摩西的行动、把所谓“道德起源”思考到底；这一点理应使我们震动。
 
-> 参读弗洛伊德　[《摩西与一神教》· 伦理与父亲的意志](obsidian://lct-segment?vault=Freud-Chinese-Translation-Project&id=freud-16-07-0245)
-
 <!-- id: s7-11-0037 -->
 
 等你们读到《摩西与一神教》这部惊人的著作，会看到其文本怎样呈现……
@@ -178,19 +176,13 @@ max_segment_id: 159
 
 ……然而，谈到摩西和一神教时，弗洛伊德又禁不住在文本中显出这个参照的双重性。
 
-> 参读弗洛伊德　[《摩西与一神教》· 从母权到父权的推论](obsidian://lct-segment?vault=Freud-Chinese-Translation-Project&id=freud-16-07-0229)
-
 <!-- id: s7-11-0040 -->
 
 我的意思是，他在文本中正式把父权这种结构性依靠作为升华引入。同一文本把杀父的原初创伤留在地平线上，却又毫不顾忌矛盾地强调：父权在某个历史日期才出现；其背景是一个可感、可见的认识——生育孩子的是母亲。
 
-> 参读弗洛伊德　[《摩西与一神教》· 从母权到父权的推论](obsidian://lct-segment?vault=Freud-Chinese-Translation-Project&id=freud-16-07-0229)
-
 <!-- id: s7-11-0041 -->
 
 弗洛伊德告诉我们，断言父亲……
-
-> 参读弗洛伊德　[《摩西与一神教》· 从母权到父权的推论](obsidian://lct-segment?vault=Freud-Chinese-Translation-Project&id=freud-16-07-0229)
 
 <!-- id: s7-11-0042 -->
 
@@ -198,13 +190,9 @@ max_segment_id: 159
 
 承认他的作用，需要完整的精神建构和思考。
 
-> 参读弗洛伊德　[《摩西与一神教》· 从母权到父权的推论](obsidian://lct-segment?vault=Freud-Chinese-Translation-Project&id=freud-16-07-0229)
-
 <!-- id: s7-11-0043 -->
 
 ……把父亲功能作为原初功能引入，本身就是一种升华。弗洛伊德立即提出问题：这种跳跃和进步应当怎样理解？要引入父亲功能，某种从外部确立其权威、功能和现实的东西似乎必须已经显现。
-
-> 参读弗洛伊德　[《摩西与一神教》· 从母权到父权的推论](obsidian://lct-segment?vault=Freud-Chinese-Translation-Project&id=freud-16-07-0229)
 
 <!-- id: s7-11-0044 -->
 

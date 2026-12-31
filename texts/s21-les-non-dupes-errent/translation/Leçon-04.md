@@ -798,8 +798,6 @@ $$2 = (1 \lor 3) \Longleftrightarrow (2 \lor 1) = (2 \lor 3)$$
 
 “你要爱邻人如同爱自己”这个维度由此取得诫命的强制形式。
 
-> 参读弗洛伊德　[《文明及其不满》· 爱邻如己的诫命](obsidian://lct-segment?vault=Freud-Chinese-Translation-Project&id=freud-14-15-0090)
-
 <!-- id: s21-04-0194 -->
 
 你们上它的当，就不会犯错；我必须这样说。

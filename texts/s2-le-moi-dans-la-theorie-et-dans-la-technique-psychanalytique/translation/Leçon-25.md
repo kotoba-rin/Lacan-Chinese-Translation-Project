@@ -1052,13 +1052,9 @@ X 先生——不，是 *memra*。
 
 他解释*精神分析进展*经过的*各个阶段*，并以典范般的清晰性加以区分，使这篇文本无比明亮。你们每个人都应该把一份抄本装进口袋，随时参照。他首先说：
 
-> 参读弗洛伊德　[《超越快感原则》· 由解释转向揭示抵抗](obsidian://lct-segment?vault=Freud-Chinese-Translation-Project&id=freud-13-01-0027)
-
 <!-- id: s2-25-0260 -->
 
 “*我们曾经试图通过给出症状的意义来解除症状。*”
-
-> 参读弗洛伊德　[《超越快感原则》· 由解释转向揭示抵抗](obsidian://lct-segment?vault=Freud-Chinese-Translation-Project&id=freud-13-01-0027)
 
 <!-- id: s2-25-0261 -->
 
@@ -1106,8 +1102,6 @@ X 先生——不，是 *memra*。
 
 我目前正在追随《*精神分析论文集*》所收《*超越快乐原则*》第三章开头的文本。
 
-> 参读弗洛伊德　[《超越快感原则》· 由解释转向揭示抵抗](obsidian://lct-segment?vault=Freud-Chinese-Translation-Project&id=freud-13-01-0027)
-
 <!-- id: s2-25-0272 -->
 
 第三阶段，人们发现即使这也不够；已经以某种方式结构在*想象界*中的东西，恰恰具有其特有的惰性。文本此时继续写道：
@@ -1120,19 +1114,13 @@ X 先生——不，是 *memra*。
 
 </div>
 
-> 参读弗洛伊德　[《超越快感原则》· 由解释转向揭示抵抗](obsidian://lct-segment?vault=Freud-Chinese-Translation-Project&id=freud-13-01-0027)
-
 <!-- id: s2-25-0274 -->
 
 文本后续对此加以强调。必须像我一样读它，也就是读德语《[*超越快乐原则*](http://www.textlog.de/sigmund-freud-jenseits-des-lustprinzips.html)》；因为法文文本实在像一种……这同译者的技艺有关，它有一种*灰蒙蒙、粉扑扑*的样子，使人无法看见弗洛伊德在这一段带来的剧烈起伏。
 
-> 参读弗洛伊德　[《超越快感原则》· 在移情中重复被压抑物](obsidian://lct-segment?vault=Freud-Chinese-Translation-Project&id=freud-13-01-0028)
-
 <!-- id: s2-25-0275 -->
 
 弗洛伊德强调：即使阻抗已经得到还原，仍有一种残余；正如他刚才说明的，这就是人们所能取得之物的界限。而这种残余，他说，或许正是根本。
-
-> 参读弗洛伊德　[《超越快感原则》· 在移情中重复被压抑物](obsidian://lct-segment?vault=Freud-Chinese-Translation-Project&id=freud-13-01-0028)
 
 <!-- id: s2-25-0276 -->
 
@@ -1142,13 +1130,9 @@ X 先生——不，是 *memra*。
 
 </div>
 
-> 参读弗洛伊德　[《超越快感原则》· 在移情中重复被压抑物](obsidian://lct-segment?vault=Freud-Chinese-Translation-Project&id=freud-13-01-0028)
-
 <!-- id: s2-25-0277 -->
 
 他在这里引入*重复*、*wiederholen* 的概念。这种重复意味着什么？
-
-> 参读弗洛伊德　[《超越快感原则》· 在移情中重复被压抑物](obsidian://lct-segment?vault=Freud-Chinese-Translation-Project&id=freud-13-01-0028)
 
 <!-- id: s2-25-0278 -->
 
@@ -1164,8 +1148,6 @@ X 先生——不，是 *memra*。
 
 弗洛伊德说，重复的根本正在这里——他在文本中明确断言：在被压抑者、无意识这一边，只有重复的倾向；*被压抑者这一边不存在任何阻抗*。恰恰在同一篇文本中，他还会以决定性方式强调自己在新局部论中带来的新颖与原创之处：它具有双重重音。一方面，自我具有一种无意识功能；也就是说，单纯的“无意识／意识”性质标注并不是根本出发点。分界线准确地划在两者之间：一边是受到压抑并趋向重复之物；而趋向重复的被压抑者，恰恰就是我向你们谈到的这种*符号调制*。
 
-> 参读弗洛伊德　[《超越快感原则》· 抵抗来自自我而非被压抑物](obsidian://lct-segment?vault=Freud-Chinese-Translation-Project&id=freud-13-01-0029)
-
 <!-- id: s2-25-0280 -->
 
 恰恰因为分割并不经过*无意识*与*意识*之间，而是经过：
@@ -1178,13 +1160,9 @@ X 先生——不，是 *memra*。
 
 - 以及某种对它造成阻碍、可以是有意识也可以是无意识、并以另一种方式组织起来的东西——也就是*自我*。如果你们带着我想自己已经使你们习惯的那些概念追随这篇文本，自我就会严格同*想象界*的秩序重合。
 
-> 参读弗洛伊德　[《超越快感原则》· 抵抗来自自我而非被压抑物](obsidian://lct-segment?vault=Freud-Chinese-Translation-Project&id=freud-13-01-0029)
-
 <!-- id: s2-25-0283 -->
 
 弗洛伊德强调，一切作为阻抗的东西，只来自并且就其本身来自这一秩序。因此，如果你们愿意，在告别以前，我们必须加上标点；总要在某处清楚落下句点，画出一张可以供你们定向的方位表。
-
-> 参读弗洛伊德　[《超越快感原则》· 抵抗来自自我而非被压抑物](obsidian://lct-segment?vault=Freud-Chinese-Translation-Project&id=freud-13-01-0029)
 
 <!-- id: s2-25-0284 -->
 

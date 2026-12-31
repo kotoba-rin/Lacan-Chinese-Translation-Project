@@ -243,13 +243,9 @@ max_segment_id: 227
 
 - 在《*弗洛伊德之物*》中：“*它我曾在那里，我必须在那里出现。*”
 
-> 参读弗洛伊德　[《精神分析引论新编》· 本我曾在的地方，自我应当生成](obsidian://lct-segment?vault=Freud-Chinese-Translation-Project&id=freud-15-01-0122)
-
 <!-- id: s14-15-0053 -->
 
 - 随后在《*字母在无意识中的动因*》中：“*它我曾在那里，我必须在那里来临。*”
-
-> 参读弗洛伊德　[《精神分析引论新编》· 本我曾在的地方，自我应当生成](obsidian://lct-segment?vault=Freud-Chinese-Translation-Project&id=freud-15-01-0122)
 
 <!-- id: s14-15-0054 -->
 
@@ -258,8 +254,6 @@ max_segment_id: 227
 <!-- id: s14-15-0055 -->
 
 “*它曾在那里，我必须在那里作为主体来临。*”
-
-> 参读弗洛伊德　[《精神分析引论新编》· 本我曾在的地方，自我应当生成](obsidian://lct-segment?vault=Freud-Chinese-Translation-Project&id=freud-15-01-0122)
 
 <!-- id: s14-15-0056 -->
 
@@ -311,10 +305,6 @@ max_segment_id: 227
 
 恰恰是为了明确：无意识至少包含两个部分，即表象部分和情感部分；表象会支撑*词表象*或*事物表象*的组合，而情感则无法进入任何组合。不过，如果我们维持我曾在这里捍卫的立场，把情感视为能指，就会看见：就情感而言，我们在缝合问题上遇到了阻碍。
 
-> 参读弗洛伊德　[《压抑》· 表象与情感量的区别](obsidian://lct-segment?vault=Freud-Chinese-Translation-Project&id=freud-10-13-0017)
-
-> 参读弗洛伊德　[《无意识》· 词表象与物表象的区别](obsidian://lct-segment?vault=Freud-Chinese-Translation-Project&id=freud-10-14-0084)
-
 <!-- id: s14-15-0066 -->
 
 那么，相对于语言，情况究竟怎样？
@@ -345,31 +335,21 @@ max_segment_id: 227
 
 我们通过类比接近*它我*，把它称作“*充满沸腾兴奋的大锅*”；我们想象它的一端向躯体影响敞开，并在那里把驱力需要接收到自身之内。这些需要在它我中取得心理表达，但我们说不出它以何种*基质*为基础。来自驱力的能量充满它我，但它我没有组织，不产生任何共同意志，只尝试让驱力需要在遵守*快乐原则*的条件下得到满足。
 
-> 参读弗洛伊德　[《精神分析引论新编》· 本我的比喻、矛盾和时间](obsidian://lct-segment?vault=Freud-Chinese-Translation-Project&id=freud-15-01-0113)
-
 <!-- id: s14-15-0072 -->
 
 思想的逻辑规律不适用于*它我*；这首先适用于不矛盾律。弗洛伊德随后会用完全相同的措辞，重新拾起自己描述原过程和无意识时提出的那些为你们熟知的不同特征，也就是：
-
-> 参读弗洛伊德　[《精神分析引论新编》· 本我的比喻、矛盾和时间](obsidian://lct-segment?vault=Freud-Chinese-Translation-Project&id=freud-15-01-0113)
 
 <!-- id: s14-15-0073 -->
 
 - 对立项并存；
 
-> 参读弗洛伊德　[《精神分析引论新编》· 本我的比喻、矛盾和时间](obsidian://lct-segment?vault=Freud-Chinese-Translation-Project&id=freud-15-01-0113)
-
 <!-- id: s14-15-0074 -->
 
 - 否定缺席；
 
-> 参读弗洛伊德　[《精神分析引论新编》· 本我的比喻、矛盾和时间](obsidian://lct-segment?vault=Freud-Chinese-Translation-Project&id=freud-15-01-0113)
-
 <!-- id: s14-15-0075 -->
 
 - 不存在*时空参照*；而且弗洛伊德极为强调这种*无时间性*。
-
-> 参读弗洛伊德　[《精神分析引论新编》· 本我的比喻、矛盾和时间](obsidian://lct-segment?vault=Freud-Chinese-Translation-Project&id=freud-15-01-0113)
 
 <!-- id: s14-15-0076 -->
 
@@ -382,8 +362,6 @@ max_segment_id: 227
 <!-- id: s14-15-0077 -->
 
 弗洛伊德仍然坚持，这些*释放特征*完全不顾及被投注者的性质，也就是我们在自我中会称作观念的东西。好吧，我请你们去看那几页；但我还想提醒你们，谈到第三十一讲（？）时，弗洛伊德说：我们将不再以系统意义使用无意识一词，而会给迄今描述的东西一个更好的、不再引起误解的名称；依照尼采的用词，并采纳格罗代克的建议，从今以后，我们将把它称作*它我*。
-
-> 参读弗洛伊德　[《精神分析引论新编》· 本我的经济因素与驱力投注](obsidian://lct-segment?vault=Freud-Chinese-Translation-Project&id=freud-15-01-0115)
 
 > 参读弗洛伊德　[《精神分析引论新编》· 以本我取代无意识系统的称呼](obsidian://lct-segment?vault=Freud-Chinese-Translation-Project&id=freud-15-01-0111)
 
@@ -430,8 +408,6 @@ max_segment_id: 227
 1. 我从未向 B 借过锅；
 2. 我向 B 借锅时，锅上已经有洞；
 3. 我归还的锅完好无损。
-
-> 参读弗洛伊德　[《精神分析引论新编》· 本我如一口盛满沸腾兴奋的大锅](obsidian://lct-segment?vault=Freud-Chinese-Translation-Project&id=freud-15-01-0113)
 
 > 参读弗洛伊德　[《笑话及其与无意识的关系》· 借铜锅的三重答辩](obsidian://lct-segment?vault=Freud-Chinese-Translation-Project&id=freud-06-01-0230)
 
@@ -899,19 +875,13 @@ max_segment_id: 227
 
 我主要想处理所谓目标受抑制的驱力；只能很快带过，请你们参看我在《*无意识*》上发表的文章，其中有一节专门讨论它。我想说明，目标受抑制的驱力远不只是一种同其他命运无异的驱力命运；事实上，它们构成一种驱力类别，从一开始就应当同目标未受抑制的驱力相对立。
 
-> 参读弗洛伊德　[《驱力及其命运》· 满足与目标受抑制的驱力](obsidian://lct-segment?vault=Freud-Chinese-Translation-Project&id=freud-10-11-0012)
-
 <!-- id: s14-15-0182 -->
 
 我本来可以给你们作出非常精确的论证。这里只说一点：从 1912 年到 1932 年，弗洛伊德始终给它们留有位置。1932 年，所谓目标受抑制的驱力怎样得到界定？
 
-> 参读弗洛伊德　[《精神分析引论新编》· 目标受抑制的驱力](obsidian://lct-segment?vault=Freud-Chinese-Translation-Project&id=freud-15-01-0144)
-
 <!-- id: s14-15-0183 -->
 
 “*此外，我们有理由区分目标受抑制的驱力：这些驱力运动来自我们熟知的源头，具有毫不含混的目标，却在通往满足的道路上停顿；结果便产生持久的对象投注和恒定的倾向。例如温柔关系就是如此；它们无疑起源于性需要，却始终放弃这些需要的满足。*”（《新编精神分析引论》）
-
-> 参读弗洛伊德　[《精神分析引论新编》· 目标受抑制的驱力](obsidian://lct-segment?vault=Freud-Chinese-Translation-Project&id=freud-15-01-0144)
 
 <!-- id: s14-15-0184 -->
 
@@ -1048,8 +1018,6 @@ max_segment_id: 227
 <!-- id: s14-15-0215 -->
 
 只有采取冲突视角、真正从字面把握 0，把它理解为弗洛伊德所谓爱欲同死亡驱力的对抗，才同主体作为结构的构想相容。如果生命的一切喧嚣都来自爱欲，那么死亡驱力会说出最后一句话。
-
-> 参读弗洛伊德　[《超越快感原则》· 生命驱力与死亡驱力的对立](obsidian://lct-segment?vault=Freud-Chinese-Translation-Project&id=freud-13-01-0106)
 
 <!-- id: s14-15-0216 -->
 

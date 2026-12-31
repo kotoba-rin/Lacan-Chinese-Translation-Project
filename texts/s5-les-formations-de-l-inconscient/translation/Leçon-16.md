@@ -96,8 +96,6 @@ max_segment_id: 144
 
 让我们承认，无论发生在这种抑郁界域中的一切，还是相反发生在*亢奋关系*中的一切，都可以从两个代理机构之间公开敌对的角度来把握——无论是哪一方
 
-> 参读弗洛伊德　[《群体心理学与自我分析》· 躁狂时自我与自我理想的合一](obsidian://lct-segment?vault=Freud-Chinese-Translation-Project&id=freud-13-02-0209)
-
 <!-- id: s5-16-0021 -->
 
 宣战，是*自我*奋起反抗，还是*自我理想*变得过度严苛——这种过度关系中的任何失衡都会带来后果与反作用。
@@ -685,8 +683,6 @@ max_segment_id: 144
 > 参读弗洛伊德　[《哀悼与忧郁症》· 对象的阴影落在自我上](obsidian://lct-segment?vault=Freud-Chinese-Translation-Project&id=freud-10-23-0013)
 
 > 参读弗洛伊德　[《群体心理学与自我分析》· 三种认同的区别](obsidian://lct-segment?vault=Freud-Chinese-Translation-Project&id=freud-13-02-0137)
-
-> 参读弗洛伊德　[《论一例女性同性恋的心理起源》· 想从父亲那里得到一个孩子](obsidian://lct-segment?vault=Freud-Chinese-Translation-Project&id=freud-12-08-0024)
 
 <!-- id: s5-16-0144 -->
 

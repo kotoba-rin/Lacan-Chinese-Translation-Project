@@ -44,8 +44,6 @@ max_segment_id: 173
 
 我的意思是，在《*神经症与精神病中的现实丧失*》一文中，弗洛伊德坚持并表述了这些差别。他明确说明：那个幻想世界——他正是在这里这样称呼它——仿佛一个同现实分隔的“*储藏室*”，主体在那里保存着建构外部世界时可以调用的资源。
 
-> 参读弗洛伊德　[《神经症与精神病中现实的丧失》· 神经症回避现实，精神病改造现实](obsidian://lct-segment?vault=Freud-Chinese-Translation-Project&id=freud-13-11-0007)
-
 <!-- id: s3-04-0007 -->
 
 精神病会从这个*储藏室*取用材料；我们稍后会看到它用这些材料做什么。但弗洛伊德说，神经症很不一样：主体一度删略的那份现实，会借赋予它特殊意指与秘密意义而尝试使它重新出现；我们把这种意义称作“*象征的*”，却没有总在恰当之处落下重音。他在那里明确强调：我们以印象主义方式使用“*象征的*”这个词，却从未真正依照问题本身把它精确规定下来。
@@ -154,13 +152,9 @@ max_segment_id: 173
 
 </div>
 
-> 参读弗洛伊德　[《施雷伯病例》· 内部被取消的从外部重现](obsidian://lct-segment?vault=Freud-Chinese-Translation-Project&id=freud-08-13-0143)
-
 <!-- id: s3-04-0024 -->
 
 〔德文〕“偏执狂的症状形成中，最醒目的是那个堪称投射的特征。一项内部知觉受到抑制；作为它的替代，其内容经过某种变形以后，以来自外部的知觉形式进入意识。在迫害妄想中，变形由情感的转化构成：本应在内部感受到的爱，被知觉为来自外部的恨。若不是及时想起两点，人们很容易把这个奇特过程看作偏执狂最重要、绝对具有特征诊断意义的东西：第一，投射在各种偏执狂形式中并不扮演同样的角色；第二，它不只发生在偏执狂中，也发生在心理生活的其他条件下，甚至经常参与我们对外部世界的态度。当我们不在自身内部寻找某些感官感觉的原因，而像处理其他感觉一样把原因放到外部时，这个正常过程也配得上投射之名。”
-
-> 参读弗洛伊德　[《施雷伯病例》· 偏执狂的症状形成与投射](obsidian://lct-segment?vault=Freud-Chinese-Translation-Project&id=freud-08-13-0132)
 
 <!-- id: s3-04-0025 -->
 
@@ -178,25 +172,17 @@ max_segment_id: 173
 
 - 它同弗洛伊德理论所展开的*肯定〔Bejahung〕*相反；
 
-> 参读弗洛伊德　[《否定》· 肯定与否定的驱力根源](obsidian://lct-segment?vault=Freud-Chinese-Translation-Project&id=freud-14-02-0008)
-
 <!-- id: s3-04-0028 -->
 
 - 它是一项*原初否定〔Verneinung〕*；具有临床后果的*否定*是它的后续形式。
-
-> 参读弗洛伊德　[《否定》· 肯定与否定的驱力根源](obsidian://lct-segment?vault=Freud-Chinese-Translation-Project&id=freud-14-02-0008)
 
 <!-- id: s3-04-0029 -->
 
 简言之，*否定*与*肯定*两种机制之间的根本区分，使所谓“投射”从此必须加上引号；甚至最好放弃这个词，因为这里出现的东西同心理学投射具有本质不同的性质。心理学投射比如会使我们面对那些令自己怀有十分混杂情感的人时，总以困惑而怀疑的态度接纳他们的一切行为，猜疑其意图。
 
-> 参读弗洛伊德　[《否定》· 肯定与否定的驱力根源](obsidian://lct-segment?vault=Freud-Chinese-Translation-Project&id=freud-14-02-0008)
-
 <!-- id: s3-04-0030 -->
 
 精神病中的这种投射不是同一回事。它只表示这样一种机制：被纳入*拒斥〔Verwerfung〕*、*被排除于构成主体的一般象征化之外的东西，从外部返回*。
-
-> 参读弗洛伊德　[《施雷伯病例》· 内部被取消的从外部重现](obsidian://lct-segment?vault=Freud-Chinese-Translation-Project&id=freud-08-13-0143)
 
 <!-- id: s3-04-0031 -->
 
@@ -792,11 +778,7 @@ max_segment_id: 173
 
 〔首次发表于《国际精神分析杂志》1924年第10卷第4期，第374—379页；《弗洛伊德全集》第13卷，第363—368页。原文注1：参见《神经症与精神病》（1924b）。原文注2：参见《癔症研究》（1895）。〕
 
-> 参读弗洛伊德　[《神经症与精神病中现实的丧失》· 回避现实与改造现实](obsidian://lct-segment?vault=Freud-Chinese-Translation-Project&id=freud-13-11-0007)
-
 > 参读弗洛伊德　[《神经症与精神病中现实的丧失》· 妹妹在姐姐病榻旁的念头](obsidian://lct-segment?vault=Freud-Chinese-Translation-Project&id=freud-13-11-0005)
-
-> 参读弗洛伊德　[《神经症与精神病》· 妄想是覆盖裂口的补片](obsidian://lct-segment?vault=Freud-Chinese-Translation-Project&id=freud-13-13-0005)
 
 > 参读弗洛伊德　[《关于心理活动的两条原则的表述》· 幻想免于现实检验](obsidian://lct-segment?vault=Freud-Chinese-Translation-Project&id=freud-08-12-0010)
 
@@ -805,8 +787,6 @@ max_segment_id: 173
 <!-- id: s3-04-0165 -->
 
 ### 西格蒙德·弗洛伊德：《神经症与精神病》（1924〔1923〕）
-
-> 参读弗洛伊德　[《神经症与精神病》· 自我在两种冲突中的位置](obsidian://lct-segment?vault=Freud-Chinese-Translation-Project&id=freud-13-13-0002)
 
 <!-- id: s3-04-0166 -->
 
@@ -838,13 +818,7 @@ max_segment_id: 173
 
 最后，还应当考虑：自我借什么类似于压抑的机制同外部世界脱离？我认为，没有新的研究便无法回答；不过，同压抑一样，它的内容应当是撤回由自我向外发出的投注。
 
-> 参读弗洛伊德　[《神经症与精神病》· 自我的两种冲突](obsidian://lct-segment?vault=Freud-Chinese-Translation-Project&id=freud-13-13-0002)
-
-> 参读弗洛伊德　[《神经症与精神病》· 妄想如同补缀的补片](obsidian://lct-segment?vault=Freud-Chinese-Translation-Project&id=freud-13-13-0005)
-
 > 参读弗洛伊德　[《自我与本我》· 超我在自我内部的形成](obsidian://lct-segment?vault=Freud-Chinese-Translation-Project&id=freud-13-06-0059)
-
-> 参读弗洛伊德　[《施雷伯病例》· 妄想作为治愈的尝试](obsidian://lct-segment?vault=Freud-Chinese-Translation-Project&id=freud-08-13-0143)
 
 <!-- id: s3-04-0167 -->
 
@@ -894,8 +868,6 @@ max_segment_id: 173
 
 不过，判断功能之所以能够运作，只因否定符号的创造使思想取得最初程度的独立，摆脱压抑的结果，因而也摆脱快乐原则的强制。下列事实非常符合这种否定观：在分析中找不到来自无意识的“不”；自我对无意识的承认会以否定公式表达。倘若被分析者以“*这个我没有想到*”或“*这个我没有——从来没有——想到过*”作出反应，那么再没有比这更有力的证据，能够证明无意识已被成功揭露。
 
-> 参读弗洛伊德　[《否定》· 冒犯的话与梦中的母亲](obsidian://lct-segment?vault=Freud-Chinese-Translation-Project&id=freud-14-02-0001)
-
 <!-- id: s3-04-0171 -->
 
 ---
@@ -911,5 +883,3 @@ max_segment_id: 173
 〔……预告；人已经感觉到它正在逼近，却仍不愿相信。原文注2：另参《驱力及其命运》中的论述。〕
 
 > 参读弗洛伊德　[《驱力及其命运》· 摄入带来快感的对象](obsidian://lct-segment?vault=Freud-Chinese-Translation-Project&id=freud-10-11-0054)
-
-> 参读弗洛伊德　[《否定》· 偏头痛发作的先兆](obsidian://lct-segment?vault=Freud-Chinese-Translation-Project&id=freud-14-02-0010)

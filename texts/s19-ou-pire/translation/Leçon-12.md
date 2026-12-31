@@ -1062,8 +1062,6 @@ max_segment_id: 306
 
 不过有一点很清楚：这场崇高而神圣的“*伊尔玛注射之梦*”让我们看见了某种本来显而易见、早就应该……
 
-> 参读弗洛伊德　[《释梦》· 伊尔玛打针的梦](obsidian://lct-segment?vault=Freud-Chinese-Translation-Project&id=freud-02-01-0312)
-
 <!-- id: s19-12-0257 -->
 
 我宣布这件事已经这么久了……早该被任何从事分析的人加以利用的东西。

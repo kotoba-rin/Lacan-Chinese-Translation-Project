@@ -902,8 +902,6 @@ max_segment_id: 258
 
 象征界的本性本身就在于包含这个洞；我所瞄准、并在 *Urverdrängung* 本身中认出的，就是这个洞。
 
-> 参读弗洛伊德　[《压抑》· 原初压抑与表象代表的固着](obsidian://lct-segment?vault=Freud-Chinese-Translation-Project&id=freud-10-13-0008)
-
 <!-- id: s23-02-0221 -->
 
 某人

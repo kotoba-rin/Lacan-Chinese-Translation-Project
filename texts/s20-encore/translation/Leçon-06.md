@@ -404,8 +404,6 @@ max_segment_id: 284
 
 其中有某种类似*发展*观念的东西，不是吗？［［一］*快乐原则* →［二］*现实原则*。］
 
-> 参读弗洛伊德　[《超越快感原则》· 快感原则让位给现实原则](obsidian://lct-segment?vault=Freud-Chinese-Translation-Project&id=freud-13-01-0007)
-
 <!-- id: s20-06-0094 -->
 
 在现实自我［*Real-Ich*］之前，有一个快乐自我［*Lust-Ich*］。
@@ -1011,8 +1009,6 @@ max_segment_id: 284
 <!-- id: s20-06-0239 -->
 
 ［*原压抑［Urverdrängung］不可挽回地造出了“裂隙”；它同次级压抑及其以菲勒斯功能形式出现的“被压抑者回返”不属于同一秩序。后者绝望地试图重新找回一种神话性的“失落享乐”，但最终只抵达并不适配的享乐：“并不是那个”。*］
-
-> 参读弗洛伊德　[《压抑》· 原初压抑与表象代表的固着](obsidian://lct-segment?vault=Freud-Chinese-Translation-Project&id=freud-10-13-0008)
 
 <!-- id: s20-06-0240 -->
 

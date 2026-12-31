@@ -344,8 +344,6 @@ max_segment_id: 152
 
 > [注3] 西格蒙德·弗洛伊德：《令人不安的陌异》，第182—183页注。
 
-> 参读弗洛伊德　[《诡异》· 霍夫曼小说中的分身](obsidian://lct-segment?vault=Freud-Chinese-Translation-Project&id=freud-12-07-0050)
-
 <!-- id: s10-04-0073 -->
 
 不过，很清楚的是：为了通过每一个弯道，主体只有不断以自己的某个替身取代自己，才能到达自己的欲望。
@@ -625,8 +623,6 @@ max_segment_id: 152
 <!-- id: s10-04-0135 -->
 
 - 可能失去作为对象的*母亲*；
-
-> 参读弗洛伊德　[《抑制、症状与焦虑》· 母亲的缺席与焦虑信号](obsidian://lct-segment?vault=Freud-Chinese-Translation-Project&id=freud-14-06-0101)
 
 <!-- id: s10-04-0136 -->
 

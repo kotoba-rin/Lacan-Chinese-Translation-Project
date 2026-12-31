@@ -236,8 +236,6 @@ max_segment_id: 193
 
 ……弗洛伊德谈到梦时，首先把无意识引入为一个他称作 *ein anderer Schauplatz*——“另一个场景”——的场所。
 
-> 参读弗洛伊德　[《释梦》· 费希纳论梦的另一舞台](obsidian://lct-segment?vault=Freud-Chinese-Translation-Project&id=freud-02-01-1344)
-
 <!-- id: s10-03-0050 -->
 
 从一开始，从无意识功能登场之初，“场景”这个词和这项功能就作为根本之物被引入其中。
@@ -475,8 +473,6 @@ max_segment_id: 193
 <!-- id: s10-03-0099 -->
 
 - 不愿从失去之人的现实中记起任何东西，只愿记起他留下的种种*惋惜*；这项事实背后所含的责难底色。
-
-> 参读弗洛伊德　[《哀悼与忧郁症》· 丧亲后的自责与两歧性](obsidian://lct-segment?vault=Freud-Chinese-Translation-Project&id=freud-10-23-0028)
 
 <!-- id: s10-03-0100 -->
 
@@ -839,8 +835,6 @@ max_segment_id: 193
 如同我借*诙谐语*处理无意识一样，今年我会借 *Unheimlich* 处理焦虑。*Unheimlich* 就是出现在这个位置上的东西。而本应处在这个位置上的……
 
 > 参读弗洛伊德　[《笑话及其与无意识的关系》· 笑话与梦共有的技巧](obsidian://lct-segment?vault=Freud-Chinese-Translation-Project&id=freud-06-01-0525)
-
-> 参读弗洛伊德　[《诡异》· 诡异与恐惧](obsidian://lct-segment?vault=Freud-Chinese-Translation-Project&id=freud-12-07-0003)
 
 <!-- id: s10-03-0183 -->
 

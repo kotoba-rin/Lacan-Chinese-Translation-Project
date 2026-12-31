@@ -52,8 +52,6 @@ max_segment_id: 234
 
 他把一切彻底伪装起来，归在一位患者名下
 
-> 参读弗洛伊德　[《论遮蔽性记忆》· 三十八岁男子的童年回忆](obsidian://lct-segment?vault=Freud-Chinese-Translation-Project&id=freud-01-15-0014)
-
 <!-- id: s2-10-0010 -->
 
 ……但正是文本本身使贝恩费尔德能够证明：这不可能是真实患者的一场真实对话。不是靠传记比对——弗洛伊德的生平仍被遮蔽得很深——而是靠文本结构：弗洛伊德的叙述方式本身显示，这是一场移置，只可能取材于他自己的生活。
@@ -318,19 +316,13 @@ max_segment_id: 234
 
 恰恰相反，它必须与之完全分离，只能接受微弱的能量投注，才得以开始振动；于是，流通始终从 ϕ 通向 Ψ。只有从 Ψ 那里，ω 才会获得使它自身得以开始振动的最小能量。
 
-> 参读弗洛伊德　[《心理学草稿》· 意识神经元所需的微量兴奋](obsidian://lct-segment?vault=Freud-Chinese-Translation-Project&id=freud-nb-33-0068)
-
 <!-- id: s2-10-0067 -->
 
 另一方面，Ψ 系统从 ω 层面发生的事情出发，需要——正如瓦拉布雷加上次所说；我当时觉得他说得有些仓促，但本身并没有错——获得*信息*。它只能从这个*知觉系统*本身的放电过程中取得*信息*。这意味着，在弗洛伊德当时构造的理论中，为了实施现实检验，心理层面发生的过程如下。
 
-> 参读弗洛伊德　[《心理学草稿》· 排出消息作为现实标志](obsidian://lct-segment?vault=Freud-Chinese-Translation-Project&id=freud-nb-33-0125)
-
 <!-- id: s2-10-0068 -->
 
 例如，让我们以〔运动要素？〕为例。它承担一种严格说来属于知觉的运动放电，也就是眼睛仅仅由于视觉调节、由于把目光固定在某个对象上而发生的运动。从理论上说，正是在这里，我们才可以设想一种效果：面对心理中正在形成的某种东西——即欲望的幻觉——它带来某种使事情得到核实的东西，正如人们所说：
-
-> 参读弗洛伊德　[《心理学草稿》· 排出消息作为现实标志](obsidian://lct-segment?vault=Freud-Chinese-Translation-Project&id=freud-nb-33-0125)
 
 <!-- id: s2-10-0069 -->
 
@@ -377,8 +369,6 @@ max_segment_id: 234
 <!-- id: s2-10-0077 -->
 
 此后，我们将看到今天要在《梦的解析》中考察的图式，也就是一个在我看来同样……的图式。
-
-> 参读弗洛伊德　[《释梦》· 心理装置的系统与次序](obsidian://lct-segment?vault=Freud-Chinese-Translation-Project&id=freud-02-01-1346)
 
 <!-- id: s2-10-0078 -->
 
@@ -580,8 +570,6 @@ max_segment_id: 234
 
 随后，我们还会在《超越快乐原则》中找到最后一个图式。分析技术发生转折和迂回时，有一件事使弗洛伊德有必要提出某种东西，而这个图式将使我们能够赋予那件事以意义。关键在这里：当时人们可能以为，归根到底，*阻抗*与*无意识意义*就像正面与反面那样彼此对应；在其中一个所谓*初级*系统中依照*快乐原则*运作的东西，会在另一个系统中显现为*现实*；反过来，我们也只需以否定形式重新找到所寻找的东西，也就是*无意识意义*。
 
-> 参读弗洛伊德　[《超越快感原则》· 超越快感原则的重复强迫](obsidian://lct-segment?vault=Freud-Chinese-Translation-Project&id=freud-13-01-0034)
-
 <!-- id: s2-10-0125 -->
 
 这样一来，所需的就只是经典的*自我*研究，只需用它的综合能够包含的一切这个概念稍加充实。然而，弗洛伊德必须说出、维持并坚持的是：
@@ -605,8 +593,6 @@ max_segment_id: 234
 <!-- id: s2-10-0130 -->
 
 我把这最后一个图式交给你们，是为了让你们踏上通往我们将会发现之物的道路，也就是弗洛伊德通过《超越快乐原则》能够带来的东西。为构造这个图式，我要取用一种与我们近来的机器*互通*或*传输方式*大有关系的东西：所谓电子管，换句话说，就是所有摆弄过*无线电*的人都知道的三极管。
-
-> 参读弗洛伊德　[《超越快感原则》· 超越快感原则的重复强迫](obsidian://lct-segment?vault=Freud-Chinese-Translation-Project&id=freud-13-01-0034)
 
 <!-- id: s2-10-0131 -->
 
@@ -670,8 +656,6 @@ max_segment_id: 234
 
 > 参读弗洛伊德　[《释梦》· 伊尔玛打针的梦](obsidian://lct-segment?vault=Freud-Chinese-Translation-Project&id=freud-02-01-0312)
 
-> 参读弗洛伊德　[《心理学草稿》· 睡眠中的初级过程与神经症机制](obsidian://lct-segment?vault=Freud-Chinese-Translation-Project&id=freud-nb-33-0159)
-
 <!-- id: s2-10-0144 -->
 
 我们将看到，1895 年文本怎样以图式方式呈现了睡眠的*主要特征*：
@@ -702,8 +686,6 @@ max_segment_id: 234
 
 我们还记得——上周已经说过——这种*幻觉性*同样属于初级过程。因此，弗洛伊德曾指出，对某一知觉的*初级记忆*——英文文本写作 *primary recollection*——始终是一种*幻觉*。他还告诉我们，*幻觉*的鲜活度与强度，同相关观念的投注*数量*成正比。也就是说，是*数量*规定了*幻觉*。它与*知觉*恰好相反，因为在来自 ϕ *系统*的*知觉*中，注意会使*知觉*变得更清晰或更不清晰。
 
-> 参读弗洛伊德　[《心理学草稿》· 梦中表象的幻觉性质](obsidian://lct-segment?vault=Freud-Chinese-Translation-Project&id=freud-nb-33-0177)
-
 <!-- id: s2-10-0149 -->
 
 拉康——它来自 ω 系统。
@@ -711,8 +693,6 @@ max_segment_id: 234
 <!-- id: s2-10-0150 -->
 
 让-保罗·瓦拉布雷加——不，来自 ϕ 系统。
-
-> 参读弗洛伊德　[《心理学草稿》· 梦中表象的幻觉性质](obsidian://lct-segment?vault=Freud-Chinese-Translation-Project&id=freud-nb-33-0177)
 
 <!-- id: s2-10-0151 -->
 
@@ -736,8 +716,6 @@ max_segment_id: 234
 
 因为它来自*外部世界*。我在另一处段落里给你们看过：它只有通过 Ψ 的中介才来自 ϕ。
 
-> 参读弗洛伊德　[《心理学草稿》· 刺激之质的传递与感觉](obsidian://lct-segment?vault=Freud-Chinese-Translation-Project&id=freud-nb-33-0078)
-
 <!-- id: s2-10-0156 -->
 
 让-保罗·瓦拉布雷加
@@ -751,8 +729,6 @@ max_segment_id: 234
 <!-- id: s2-10-0158 -->
 
 4）梦是欲望的实现。意识并不把它们认作欲望的实现，但弗洛伊德紧接着提到了*伊尔玛之梦*。随后，弗洛伊德提出假设：欲望的初级投注同样具有幻觉性。
-
-> 参读弗洛伊德　[《释梦》· 伊尔玛打针的梦](obsidian://lct-segment?vault=Freud-Chinese-Translation-Project&id=freud-02-01-0312)
 
 > 参读弗洛伊德　[《心理学草稿》· 梦与愿望满足](obsidian://lct-segment?vault=Freud-Chinese-Translation-Project&id=freud-nb-33-0178)
 
@@ -776,21 +752,15 @@ max_segment_id: 234
 
 - *意识不可归约为自我；*
 
-> 参读弗洛伊德　[《心理学草稿》· 意识与自我、初级过程的区别](obsidian://lct-segment?vault=Freud-Chinese-Translation-Project&id=freud-nb-33-0181)
-
 <!-- id: s2-10-0163 -->
 
 - *不能把初级过程等同于无意识过程。*
-
-> 参读弗洛伊德　[《心理学草稿》· 意识与自我、初级过程的区别](obsidian://lct-segment?vault=Freud-Chinese-Translation-Project&id=freud-nb-33-0181)
 
 <!-- id: s2-10-0164 -->
 
 同样值得注意的是，弗洛伊德在论述进行到这里时，提出了一个平行关系，并在文本中两度加以强调：一边是作为欲望实现的*梦的意义*，另一边是*神经症症状*。这篇文本中已经指出了这一点。顺便可以快速提到，他的编注者在评注中提出了一项假设：这种类比其实甚至达到同一性；不过早在 1895 年——别忘了，这也是《*癔症研究*》的年代——这个观念尚未成熟，因为弗洛伊德的分析还没有推进得足够远。
 
 > 参读弗洛伊德　[《癔症研究》· 初步通报与合著缘起](obsidian://lct-segment?vault=Freud-Chinese-Translation-Project&id=freud-01-05-0002)
-
-> 参读弗洛伊德　[《心理学草稿》· 睡眠中的初级过程与神经症机制](obsidian://lct-segment?vault=Freud-Chinese-Translation-Project&id=freud-nb-33-0159)
 
 <!-- id: s2-10-0165 -->
 
@@ -808,17 +778,11 @@ max_segment_id: 234
 
 </div>
 
-> 参读弗洛伊德　[《心理学草稿》· 睡眠中的初级过程与神经症机制](obsidian://lct-segment?vault=Freud-Chinese-Translation-Project&id=freud-nb-33-0159)
-
 <!-- id: s2-10-0167 -->
 
 英文文本第 398、402 页，他作了两次这种比较。这是事实：他没有坚持详加阐述。但由于他稍后会重新谈到它，我们可以认为，他在那个时候已经赋予它极大的重要性。这个比较将在《梦的科学》中得到深化，后来又出现在 1901 年的《日常生活的精神病理学》和 1905 年的《诙谐及其与无意识的关系》中。这里将形成一种综合，并在《梦的解析》中清楚显现。
 
 > 参读弗洛伊德　[《笑话及其与无意识的关系》· 笑话与梦共有的技巧](obsidian://lct-segment?vault=Freud-Chinese-Translation-Project&id=freud-06-01-0525)
-
-> 参读弗洛伊德　[《心理学草稿》· 睡眠中的初级过程与神经症机制](obsidian://lct-segment?vault=Freud-Chinese-Translation-Project&id=freud-nb-33-0159)
-
-> 参读弗洛伊德　[《释梦》· 梦与神经症症状中的愿望满足](obsidian://lct-segment?vault=Freud-Chinese-Translation-Project&id=freud-02-01-1422)
 
 > 参读弗洛伊德　[《日常生活的精神病理学》· 失误动作与梦的形成机制](obsidian://lct-segment?vault=Freud-Chinese-Translation-Project&id=freud-04-01-0238)
 
@@ -837,8 +801,6 @@ max_segment_id: 234
 <!-- id: s2-10-0171 -->
 
 *梦的意识*，必须在这个层面、在《科学心理学纲要》最后这些考察中重新讨论。我们面对的是伊尔玛之梦；以下就是首次分析保留下来的四个要素构成的图式。
-
-> 参读弗洛伊德　[《释梦》· 伊尔玛打针的梦](obsidian://lct-segment?vault=Freud-Chinese-Translation-Project&id=freud-02-01-0312)
 
 > 参读弗洛伊德　[《心理学草稿》· 注射之梦里的三甲胺化学式](obsidian://lct-segment?vault=Freud-Chinese-Translation-Project&id=freud-nb-33-0187)
 
@@ -888,8 +850,6 @@ max_segment_id: 234
 
 问题当然不在梦的意义；他已经知道它，也已经分析过梦。问题在于*梦*与*神经症需要*〔症状〕的*同一性理论*。他对此已有预感。他在《梦的解析》中说：
 
-> 参读弗洛伊德　[《释梦》· 梦与神经症症状中的愿望满足](obsidian://lct-segment?vault=Freud-Chinese-Translation-Project&id=freud-02-01-1422)
-
 <!-- id: s2-10-0181 -->
 
 “*我从神经症心理学出发；现在我想反过来，从梦出发解释心理学。*”
@@ -919,8 +879,6 @@ max_segment_id: 234
 <!-- id: s2-10-0187 -->
 
 而且，他将在《梦的解析》中坚持梦与神经症症状之间的亲缘关系。但他也会——为了切实强调差异所在——指出梦的过程对于理解神经症症状是一个示范性过程，恰恰因为它为神经症症状提供了某种……
-
-> 参读弗洛伊德　[《释梦》· 梦与症状的愿望满足](obsidian://lct-segment?vault=Freud-Chinese-Translation-Project&id=freud-02-01-1422)
 
 <!-- id: s2-10-0188 -->
 
@@ -962,8 +920,6 @@ max_segment_id: 234
 
 你将看到，他在《梦的解析》的好几处都强制维持了两者之间极为严格的区分。
 
-> 参读弗洛伊德　[《释梦》· 梦与神经症症状中的愿望满足](obsidian://lct-segment?vault=Freud-Chinese-Translation-Project&id=freud-02-01-1422)
-
 <!-- id: s2-10-0198 -->
 
 让-保罗·瓦拉布雷加——从过程的观点来看，我觉得这一点可疑。
@@ -984,15 +940,11 @@ max_segment_id: 234
 
 我们回到伊尔玛之梦。他给出 A、B、C、D 四个要素。
 
-> 参读弗洛伊德　[《释梦》· 伊尔玛打针的梦](obsidian://lct-segment?vault=Freud-Chinese-Translation-Project&id=freud-02-01-0312)
-
 > 参读弗洛伊德　[《心理学草稿》· 梦中表象的无意识中间环节](obsidian://lct-segment?vault=Freud-Chinese-Translation-Project&id=freud-nb-33-0184)
 
 <!-- id: s2-10-0203 -->
 
 A 是已经成为意识的梦观念。黑点是有意识或已经成为意识的点，白点则是无意识的点。它们之间将会出现连接。这个已经成为意识的梦观念通向 B，但出现在意识中的不是 B，而是 C。在通往 B 的途中，另有一项投注同时发生，于是出现了移置，由 C 取代其位置。
-
-> 参读弗洛伊德　[《心理学草稿》· 梦中表象的无意识中间环节](obsidian://lct-segment?vault=Freud-Chinese-Translation-Project&id=freud-nb-33-0184)
 
 <!-- id: s2-10-0204 -->
 
@@ -1002,15 +954,11 @@ A 是已经成为意识的梦观念。黑点是有意识或已经成为意识的
 
 - A，梦观念；
 
-> 参读弗洛伊德　[《心理学草稿》· 梦中表象的无意识中间环节](obsidian://lct-segment?vault=Freud-Chinese-Translation-Project&id=freud-nb-33-0184)
-
 <!-- id: s2-10-0206 -->
 
 - C 给伊尔玛注射*丙烯*；
 
 > 参读弗洛伊德　[《释梦》· 丙烯、丙酸与酒的气味](obsidian://lct-segment?vault=Freud-Chinese-Translation-Project&id=freud-02-01-0335)
-
-> 参读弗洛伊德　[《心理学草稿》· 注射之梦里的三甲胺化学式](obsidian://lct-segment?vault=Freud-Chinese-Translation-Project&id=freud-nb-33-0187)
 
 <!-- id: s2-10-0207 -->
 
@@ -1018,29 +966,19 @@ A 是已经成为意识的梦观念。黑点是有意识或已经成为意识的
 
 > 参读弗洛伊德　[《释梦》· 三甲胺的化学式](obsidian://lct-segment?vault=Freud-Chinese-Translation-Project&id=freud-02-01-0336)
 
-> 参读弗洛伊德　[《心理学草稿》· 注射之梦里的三甲胺化学式](obsidian://lct-segment?vault=Freud-Chinese-Translation-Project&id=freud-nb-33-0187)
-
 <!-- id: s2-10-0208 -->
 
 - D，伊尔玛那具有性性质的疾病；
 
 > 参读弗洛伊德　[《释梦》· 三甲胺与性的病因](obsidian://lct-segment?vault=Freud-Chinese-Translation-Project&id=freud-02-01-0337)
 
-> 参读弗洛伊德　[《心理学草稿》· 注射之梦里的三甲胺化学式](obsidian://lct-segment?vault=Freud-Chinese-Translation-Project&id=freud-nb-33-0187)
-
 <!-- id: s2-10-0209 -->
 
 - B，同时在场的思想。B 是处于背景中的东西，即*与弗利斯的谈话*；弗利斯在谈论性腺时，向弗洛伊德提到了*三甲胺*。
 
-> 参读弗洛伊德　[《释梦》· 三甲胺的化学式](obsidian://lct-segment?vault=Freud-Chinese-Translation-Project&id=freud-02-01-0336)
-
-> 参读弗洛伊德　[《心理学草稿》· 注射之梦里的三甲胺化学式](obsidian://lct-segment?vault=Freud-Chinese-Translation-Project&id=freud-nb-33-0187)
-
 <!-- id: s2-10-0210 -->
 
 因此，C 在来自 B 与 D 的*双重投注*推动下进入了*意识*。至于 B 与 D，则是仍然无意识的链节。*三甲胺*的分子式在这里作为 D 与 A 的派生物出现，而 D 与 A 具有同等强度。这是一种幻觉。
-
-> 参读弗洛伊德　[《释梦》· 三甲胺的化学式](obsidian://lct-segment?vault=Freud-Chinese-Translation-Project&id=freud-02-01-0336)
 
 > 参读弗洛伊德　[《心理学草稿》· 性化学与疾病的性本质](obsidian://lct-segment?vault=Freud-Chinese-Translation-Project&id=freud-nb-33-0188)
 
@@ -1052,8 +990,6 @@ A 是已经成为意识的梦观念。黑点是有意识或已经成为意识的
 
 你从文本中抽取出来的内容，与那个保留下来的小图式，也就是*图式 4*，两者之间存在平行关系。*无意识的东西*，也就是当时正在弗洛伊德思想中持续进行的东西——对他而言，组织并极化其整个生存的话语——正是*与弗利斯的谈话*。
 
-> 参读弗洛伊德　[《心理学草稿》· 梦中表象的无意识中间环节](obsidian://lct-segment?vault=Freud-Chinese-Translation-Project&id=freud-nb-33-0184)
-
 <!-- id: s2-10-0213 -->
 
 ![[texts/s2-le-moi-dans-la-theorie-et-dans-la-technique-psychanalytique/original/assets/image15.jpeg|116]]
@@ -1061,8 +997,6 @@ A 是已经成为意识的梦观念。黑点是有意识或已经成为意识的
 <!-- id: s2-10-0214 -->
 
 这场*谈话*作为*根本谈话*，在他的整个生存中以水印般的方式持续进行，因为归根到底，自我分析正是在这里实现的：在这场对话中，弗洛伊德集中了他最大的兴趣。弗洛伊德正是通过它才成为弗洛伊德，而我们今天才仍在这里谈论这一切。其余一切则是*沿途被照亮的东西*：整个*学术话语*、*日常话语*、*三甲胺的分子式*、*人们知道的东西*、*人们不知道的东西*，所有真正印在那里的杂物，随时准备被撤回投注；它们本身并没有多大意义。
-
-> 参读弗洛伊德　[《释梦》· 三甲胺的化学式](obsidian://lct-segment?vault=Freud-Chinese-Translation-Project&id=freud-02-01-0336)
 
 <!-- id: s2-10-0215 -->
 
@@ -1078,8 +1012,6 @@ A 是已经成为意识的梦观念。黑点是有意识或已经成为意识的
 
 ……这番*在自我层面被照亮的东西*——这里说的是*自我*与无意识的关系，而且还在《梦的解析》以远为清晰的方式解释这一切以前——我们已经能在这个最初的小*图式*里看到它。*无意识*的，是那个最根本的东西：*与弗利斯持续进行的谈话*。
 
-> 参读弗洛伊德　[《心理学草稿》· 梦中表象的无意识中间环节](obsidian://lct-segment?vault=Freud-Chinese-Translation-Project&id=freud-nb-33-0184)
-
 <!-- id: s2-10-0218 -->
 
 这一点完全独立于我们通常以图式方式作出的表象。由于误认了弗洛伊德的运动，人们总把它表象成无意识中的某种冲动，这种冲动被概括为某种定向事件，而你们可以通过退行重新到达那里。当你们看到*退行*如何构成时，就会明白它远为微妙，也远为难以操作。在《梦的解析》中，当退行被引入时，它不是人们所以为的东西，也不是今天人们使用它的方式。
@@ -1089,10 +1021,6 @@ A 是已经成为意识的梦观念。黑点是有意识或已经成为意识的
 <!-- id: s2-10-0219 -->
 
 无论如何，当时持续进行的*与弗利斯的谈话、根本话语*具有*无意识*性质。这并非梦中全部内容的真正动力，而恰恰是某些东西——特别是那些被强调的、偶然的要素——得以显现的真正动力；所指正是由此发生改变，使粗体印出的*三甲胺*成为梦的一个要素。
-
-> 参读弗洛伊德　[《释梦》· 三甲胺的化学式](obsidian://lct-segment?vault=Freud-Chinese-Translation-Project&id=freud-02-01-0336)
-
-> 参读弗洛伊德　[《心理学草稿》· 注射之梦里的三甲胺化学式](obsidian://lct-segment?vault=Freud-Chinese-Translation-Project&id=freud-nb-33-0187)
 
 <!-- id: s2-10-0220 -->
 
@@ -1106,8 +1034,6 @@ A 是已经成为意识的梦观念。黑点是有意识或已经成为意识的
 
 在《梦的解析》第 80 页及其后对伊尔玛之梦的第二次分析中，他说：
 
-> 参读弗洛伊德　[《释梦》· 三甲胺的化学式](obsidian://lct-segment?vault=Freud-Chinese-Translation-Project&id=freud-02-01-0336)
-
 <!-- id: s2-10-0223 -->
 
 <div class="text-quotation">
@@ -1119,8 +1045,6 @@ A 是已经成为意识的梦观念。黑点是有意识或已经成为意识的
 *这位在我的生活中扮演如此重要角色的朋友，我会在梦的联想序列中遇见他吗？*”
 
 </div>
-
-> 参读弗洛伊德　[《释梦》· 三甲胺与性的病因](obsidian://lct-segment?vault=Freud-Chinese-Translation-Project&id=freud-02-01-0337)
 
 <!-- id: s2-10-0224 -->
 

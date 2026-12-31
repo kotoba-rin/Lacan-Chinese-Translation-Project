@@ -596,8 +596,6 @@ max_segment_id: 147
 
 ……而是在一出小闹剧中。所谓分析教学让你操纵*木偶*：*超我*是*警长*，前来敲打作为*自我*的木偶戏主角。伯格勒从临床角度如此敏锐地感觉到超我同修通、同 *Durcharbeitung* 的这种*靠近*；单是看见它，怎么没有使他想到：也许无须在人格中增殖这些“机构”，就能找到超我？
 
-> 参读弗洛伊德　[《回忆、重复与修通》· 给病人修通抵抗的时间](obsidian://lct-segment?vault=Freud-Chinese-Translation-Project&id=freud-10-07-0020)
-
 > 参读弗洛伊德　[《释梦》· 费希纳论梦的另一舞台](obsidian://lct-segment?vault=Freud-Chinese-Translation-Project&id=freud-02-01-1344)
 
 <!-- id: s16-10-0132 -->
@@ -625,8 +623,6 @@ max_segment_id: 147
 <!-- id: s16-10-0137 -->
 
 - 通过某种有规律的来回摆动，人得以填满某种在特定情形中可以表现为 1 的*东西*。由此总可以看见：以真正精确的方式衔接某种东西颇有意义；它让我们能够构想，即使仅以这种微小直觉为名，把治疗中的*修通*、*Durcharbeitung* 同*超我*放在一起，也确实绝不是滥用术语。
-
-> 参读弗洛伊德　[《回忆、重复与修通》· 给病人修通抵抗的时间](obsidian://lct-segment?vault=Freud-Chinese-Translation-Project&id=freud-10-07-0020)
 
 <!-- id: s16-10-0138 -->
 

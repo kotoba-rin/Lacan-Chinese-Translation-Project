@@ -368,8 +368,6 @@ max_segment_id: 157
 
 > [注] 各听课稿都把拉康的记音传作 *yi, sua*；石涛《画语录》的实际术语是“一画”（*yī huà*），吕克芒译作 *l’Unique Trait de Pinceau*［唯一的一笔／独一笔画］。因此 *sua* 不是另一个中文词，而应是对 *huà* 的误听或转录变形。拉康借“一画”对读弗洛伊德的 *einziger Zug*，译文保留他的现场记音，同时在此校明汉字与读音。
 
-> 参读弗洛伊德　[《群体心理学与自我分析》· 退行性认同与单一特征](obsidian://lct-segment?vault=Freud-Chinese-Translation-Project&id=freud-13-02-0135)
-
 <!-- id: s14-18-0081 -->
 
 因此，另一项重要事情是在这项根本功能中辨认出某种东西：它要求*大他者场域*仿佛镜像般同*神秘之 1 的场域*相对立；严格说来，这就是很久以前已在我的图表中由“*划杠大他者的能指*”这一标记表现的东西：$S(\not A)$。
@@ -542,25 +540,17 @@ max_segment_id: 157
 
 - *第一*，他从未借过大锅；
 
-> 参读弗洛伊德　[《笑话及其与无意识的关系》· 借铜锅的三重答辩](obsidian://lct-segment?vault=Freud-Chinese-Translation-Project&id=freud-06-01-0230)
-
 <!-- id: s14-18-0116 -->
 
 - *第二*，借来时大锅就已经有洞；
-
-> 参读弗洛伊德　[《笑话及其与无意识的关系》· 借铜锅的三重答辩](obsidian://lct-segment?vault=Freud-Chinese-Translation-Project&id=freud-06-01-0230)
 
 <!-- id: s14-18-0117 -->
 
 - *第三*，他归还的大锅完好无损。
 
-> 参读弗洛伊德　[《笑话及其与无意识的关系》· 借铜锅的三重答辩](obsidian://lct-segment?vault=Freud-Chinese-Translation-Project&id=freud-06-01-0230)
-
 <!-- id: s14-18-0118 -->
 
 这套公式当然具有全部讽刺和 *Witz* 价值；不过，一旦涉及分析家的功能，它在这里尤其具有典范意义。因为分析家确实会使用这个位置；我很愿意承认，应当用大锅之类的东西代表它，但条件恰恰是：知道这是一口破洞的大锅。因此，借它来熬果酱完全徒劳；而且我们本来就没有借它。
-
-> 参读弗洛伊德　[《笑话及其与无意识的关系》· 借铜锅的三重答辩](obsidian://lct-segment?vault=Freud-Chinese-Translation-Project&id=freud-06-01-0230)
 
 <!-- id: s14-18-0119 -->
 

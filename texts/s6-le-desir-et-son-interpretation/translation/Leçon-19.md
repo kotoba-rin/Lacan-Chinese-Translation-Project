@@ -208,8 +208,6 @@ max_segment_id: 203
 
 无论弗洛伊德把*对父亲的原初谋杀*置于原始群落之初，还是犹太传统之初，它都显然带有一种神话要求的性质。
 
-> 参读弗洛伊德　[《图腾与禁忌》· 兄弟联合弑父并将他吞食](obsidian://lct-segment?vault=Freud-Chinese-Translation-Project&id=freud-09-01-0420)
-
 > 参读弗洛伊德　[《摩西与一神教》· 弑父在摩西和基督身上的重演](obsidian://lct-segment?vault=Freud-Chinese-Translation-Project&id=freud-16-07-0201)
 
 <!-- id: s6-19-0048 -->
@@ -418,31 +416,21 @@ max_segment_id: 203
 
 让我们先从他的话出发，再来看它如何能够*为我们的磨坊引水*。弗洛伊德说，*俄狄浦斯情结*进入自己的 *Untergang*，进入沉降与消退；而这场消退之所以构成主体后来全部发展的决定性转折，源于下面几项：
 
-> 参读弗洛伊德　[《俄狄浦斯情结的消亡》· 取代父亲或母亲的两种可能](obsidian://lct-segment?vault=Freud-Chinese-Translation-Project&id=freud-13-14-0008)
-
 <!-- id: s6-19-0097 -->
 
 - 因为，他说，*俄狄浦斯情结*已经从三角位置的两个面向得到经历和体验；
-
-> 参读弗洛伊德　[《俄狄浦斯情结的消亡》· 取代父亲或母亲的两种可能](obsidian://lct-segment?vault=Freud-Chinese-Translation-Project&id=freud-13-14-0008)
 
 <!-- id: s6-19-0098 -->
 
 - 因为作为父亲的对手，主体在这个具体点面对一种威胁，而它正是阉割；换句话说，只要他想取代父亲，便会遭到阉割；
 
-> 参读弗洛伊德　[《俄狄浦斯情结的消亡》· 取代父亲或母亲的两种可能](obsidian://lct-segment?vault=Freud-Chinese-Translation-Project&id=freud-13-14-0008)
-
 <!-- id: s6-19-0099 -->
 
 - 因为倘若他占据母亲的位置——弗洛伊德逐字这样说——他同样会失去*阳具*；俄狄浦斯抵达完成与成熟之点，也就是充分发现女人已经被阉割这一事实的时刻。
 
-> 参读弗洛伊德　[《俄狄浦斯情结的消亡》· 取代母亲与丧失阴茎](obsidian://lct-segment?vault=Freud-Chinese-Translation-Project&id=freud-13-14-0008)
-
 <!-- id: s6-19-0100 -->
 
 主体恰恰被困在这个没有留下任何出口的封闭二选一中。它发生在一种关系的层面；我们稍后将试着更深入地探究那个名为*阳具*、并构成情势关键的东西。此时，整个情势形成俄狄浦斯的根本戏剧。我会说，俄狄浦斯在主体身上恰恰标示了接合点与转折点，使主体从索求层面过渡到欲望层面。
-
-> 参读弗洛伊德　[《俄狄浦斯情结的消亡》· 取代父亲或母亲的两种可能](obsidian://lct-segment?vault=Freud-Chinese-Translation-Project&id=freud-13-14-0008)
 
 <!-- id: s6-19-0101 -->
 
@@ -460,8 +448,6 @@ max_segment_id: 203
 
 弗洛伊德把*阳具*呈现为俄狄浦斯 *Untergang*、即俄狄浦斯沉降与*消退*的关键。而且我们看到，*弗洛伊德的阐明*把某些东西聚集在一起，并未把女孩置于一个——我不是说不对称，而是——并没有那么不对称的位置。
 
-> 参读弗洛伊德　[《俄狄浦斯情结的消亡》· 阴茎的自恋性价值与对象投注](obsidian://lct-segment?vault=Freud-Chinese-Translation-Project&id=freud-13-14-0008)
-
 <!-- id: s6-19-0105 -->
 
 - 正是因为主体在同这个*东西*的关系中，对获得满足感到厌倦和心灰意冷——这是弗洛伊德文本中的说法；
@@ -472,13 +458,9 @@ max_segment_id: 203
 
 - 正是因为男孩放弃了*达到相应高度*——在女孩那里，这一点得到更明确的阐明——因为在这一层面上*不可能期待任何满足*；
 
-> 参读弗洛伊德　[《俄狄浦斯情结的消亡》· 未获满足与俄狄浦斯情结的消亡](obsidian://lct-segment?vault=Freud-Chinese-Translation-Project&id=freud-13-14-0001)
-
 <!-- id: s6-19-0107 -->
 
 - 总而言之，正是由于某种人们知道此刻并不会得到明确涌现的东西，由于主体必须为*阳具*进行哀悼，俄狄浦斯才进入消退。
-
-> 参读弗洛伊德　[《俄狄浦斯情结的消亡》· 未获满足与俄狄浦斯情结的消亡](obsidian://lct-segment?vault=Freud-Chinese-Translation-Project&id=freud-13-14-0001)
 
 <!-- id: s6-19-0108 -->
 
@@ -491,8 +473,6 @@ max_segment_id: 203
 <!-- id: s6-19-0110 -->
 
 俄狄浦斯中那些受到程度不一且不完全压抑的碎片与残屑，会在青春期以*神经症症状*的形式重新出现；它还在于——
-
-> 参读弗洛伊德　[《俄狄浦斯情结的消亡》· 情结的消亡与压抑有别](obsidian://lct-segment?vault=Freud-Chinese-Translation-Project&id=freud-13-14-0010)
 
 <!-- id: s6-19-0111 -->
 
@@ -745,8 +725,6 @@ max_segment_id: 203
 <!-- id: s6-19-0169 -->
 
 面对必须击中的对象，他如此漂浮不定；究竟该击中什么，也带有一层不确定性。*这正是*使哈姆雷特的手臂每时每刻发生偏转的动力，也就是弗洛伊德在《俄狄浦斯情结的消退》中谈到的*那项自恋联结*。*人不可能击中阳具，因为即使阳具真真切切地在那里，它仍是一道影子。*
-
-> 参读弗洛伊德　[《俄狄浦斯情结的消亡》· 阴茎的自恋性价值与对象投注](obsidian://lct-segment?vault=Freud-Chinese-Translation-Project&id=freud-13-14-0008)
 
 <!-- id: s6-19-0170 -->
 

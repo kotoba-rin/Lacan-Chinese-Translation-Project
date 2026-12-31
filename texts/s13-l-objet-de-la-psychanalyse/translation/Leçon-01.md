@@ -390,8 +390,6 @@ max_segment_id: 218
 
 </div>
 
-> 参读弗洛伊德　[《精神分析引论新编》· 本我曾在的地方，自我应当生成](obsidian://lct-segment?vault=Freud-Chinese-Translation-Project&id=freud-15-01-0122)
-
 <!-- id: s13-01-0087 -->
 
 <div class="text-quotation">
@@ -399,8 +397,6 @@ max_segment_id: 218
 “*它曾在之处，我应在那里作为主体到来。*”
 
 </div>
-
-> 参读弗洛伊德　[《精神分析引论新编》· 本我曾在的地方，自我应当生成](obsidian://lct-segment?vault=Freud-Chinese-Translation-Project&id=freud-15-01-0122)
 
 <!-- id: s13-01-0088 -->
 

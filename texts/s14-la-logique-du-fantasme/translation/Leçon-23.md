@@ -94,8 +94,6 @@ max_segment_id: 126
 
 > [注] 项目底本与 J.L. 速记稿在本讲都作 *Ein Kind ist geschlagen*，但弗洛伊德 1919 年论文的题名及其中反复出现的幻想公式是 *Ein Kind wird geschlagen*。*Wird geschlagen* 是过程性的被动态“正被打”，*ist geschlagen* 更接近结果状态“已经被打了”。罗德里格斯·庞特校勘本第七讲也据弗洛伊德原文改作 *wird*；译文同全书前文统一，从之。
 
-> 参读弗洛伊德　[《一个孩子挨打》· 病人所能说出的那一句话](obsidian://lct-segment?vault=Freud-Chinese-Translation-Project&id=freud-12-06-0010)
-
 <!-- id: s14-23-0018 -->
 
 这个幻想……
@@ -103,8 +101,6 @@ max_segment_id: 126
 <!-- id: s14-23-0019 -->
 
 譬如，不能译成“有人打一个孩子”；严格说来，应当像德语原文所写的那样译成“一个孩子正挨打”……这个幻想……
-
-> 参读弗洛伊德　[《一个孩子挨打》· 病人所能说出的那一句话](obsidian://lct-segment?vault=Freud-Chinese-Translation-Project&id=freud-12-06-0010)
 
 <!-- id: s14-23-0020 -->
 
@@ -149,8 +145,6 @@ max_segment_id: 126
 <!-- id: s14-23-0028 -->
 
 这里说的是幻想以封闭状态交付给我们的样子；正因为如此，我刚才才重新提起弗洛伊德文本中的《*一个孩子正挨打*》……这种幻想的功能，只能严格采取“*Ein Kind wird geschlagen*”这个公式，不可能是别的东西。
-
-> 参读弗洛伊德　[《一个孩子挨打》· 病人所能说出的那一句话](obsidian://lct-segment?vault=Freud-Chinese-Translation-Project&id=freud-12-06-0010)
 
 <!-- id: s14-23-0029 -->
 

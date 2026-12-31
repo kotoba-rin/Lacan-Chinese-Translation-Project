@@ -554,13 +554,9 @@ max_segment_id: 149
 
 - 时而被说成 *Ich*［自我］，也就是*自恋*；
 
-> 参读弗洛伊德　[《超越快感原则》· 自我是力比多原初的储存库](obsidian://lct-segment?vault=Freud-Chinese-Translation-Project&id=freud-13-01-0104)
-
 <!-- id: s16-16-0125 -->
 
 - 时而相反被说成*本我*。自我显然同自恋不可分离，并且处在一个成问题的位置：
-
-> 参读弗洛伊德　[《自我与本我》· 本我是力比多的大储存库](obsidian://lct-segment?vault=Freud-Chinese-Translation-Project&id=freud-13-06-0159)
 
 <!-- id: s16-16-0126 -->
 

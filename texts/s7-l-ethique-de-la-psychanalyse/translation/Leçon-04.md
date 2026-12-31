@@ -50,8 +50,6 @@ max_segment_id: 114
 
 今天我不打算详细回应这段引文。我的课程促使你们当中一些人阅读弗洛伊德；这段话至少在他们心中构成一个问号，似乎反对我对能指结构的强调——我认为能指的结构赋予无意识以真正结构。它看上去确实指向相反方向：事物表象（*Sachvorstellung*）属于无意识，词表象（*Wortvorstellung*）则属于前意识。
 
-> 参读弗洛伊德　[《无意识》· 词表象与物表象的区别](obsidian://lct-segment?vault=Freud-Chinese-Translation-Project&id=freud-10-14-0084)
-
 <!-- id: s7-04-0009 -->
 
 不过，在你们当中，未必多数人都会直接查阅弗洛伊德原文，核对我在评论中提出的内容。那些停在这段话上的人，我请他们先一口气连续读完紧接《无意识》以前的《压抑》（*Die Verdrängung*），再读《无意识》本身，直到这段话为止。也请其他人注意，这段话明确回应弗洛伊德面对精神分裂症态度时产生的问题，也就是词语之间的亲缘关系在所谓“精神分裂症者的世界”中取得极其明显的优先地位。
@@ -68,8 +66,6 @@ max_segment_id: 114
 
 随后，弗洛伊德看到，精神分裂症者的特殊位置使我们比在其他任何神经症形式中都更尖锐地面对表象问题。以后沿着原文前进时，我们也许还会回来讨论。弗洛伊德本人强调，他表面上以词表象（*Wortvorstellung*）与事物表象（*Sachvorstellung*）的对立给出解答时，仍留下一项困难和死路，并亲自把它表述出来。在我看来，答案很简单：由于当时的语言学状况，他无法把一个区分说出来——不是说他不理解；相反，他理解得极好——这个区分就是：
 
-> 参读弗洛伊德　[《无意识》· 词表象与物表象的区别](obsidian://lct-segment?vault=Freud-Chinese-Translation-Project&id=freud-10-14-0084)
-
 <!-- id: s7-04-0012 -->
 
 - 语言运作作为功能；当它在前意识中得到表述并发挥根本作用时，正是这一层面；
@@ -82,8 +78,6 @@ max_segment_id: 114
 
 协调、通道开辟（*Bahnungen*）和支配其经济的成链，便在这些要素之间建立起来。不过，这个绕道已经太长。今天我只想强调一点：弗洛伊德说的是事物表象（*Sachvorstellung*），不是原物表象（*Dingvorstellung*）。
 
-> 参读弗洛伊德　[《无意识》· 词表象与物表象的区别](obsidian://lct-segment?vault=Freud-Chinese-Translation-Project&id=freud-10-14-0084)
-
 > 参读弗洛伊德　[《心理学草稿》· 作为整体留下的“物”](obsidian://lct-segment?vault=Freud-Chinese-Translation-Project&id=freud-nb-33-0145)
 
 <!-- id: s7-04-0015 -->
@@ -91,8 +85,6 @@ max_segment_id: 114
 这些事物表象（*Sachvorstellungen*）同词表象（*Wortvorstellung*）相连，并不是无关紧要的。这向我们表明一个确定的关系：只有把“事物的谷粒”从“词语的麦秸”[注1]中分离以后，我们才会把词语看成麦秸；而最初承载谷粒的，恰恰就是这层麦秸。我的意思其实再明显不过——这里不准备展开一套认识论——那就是：
 
 > [注1] 参见托马斯·阿奎那的说法 *sicut palea*（“如同麦秸”），以及《文字域》中讨论乔伊斯《芬尼根守灵夜》时所引 “*a letter, a litter*”（一封信／一堆废纸）的双关。
-
-> 参读弗洛伊德　[《无意识》· 词表象与物表象的区别](obsidian://lct-segment?vault=Freud-Chinese-Translation-Project&id=freud-10-14-0084)
 
 <!-- id: s7-04-0016 -->
 
@@ -134,8 +126,6 @@ max_segment_id: 114
 
 > 参读弗洛伊德　[《否定》· 现实检验与重新找到对象](obsidian://lct-segment?vault=Freud-Chinese-Translation-Project&id=freud-14-02-0006)
 
-> 参读弗洛伊德　[《心理学草稿》· 作为整体留下的“物”](obsidian://lct-segment?vault=Freud-Chinese-Translation-Project&id=freud-nb-33-0145)
-
 <!-- id: s7-04-0025 -->
 
 原物位于另一处，不在那种可以反思并说明的关系之中；在后一关系中，人追问自己的词语如何指向其实由词语创造的事情。原物中还有别的东西，那里藏着真正的秘密。弗洛伊德的现实原则有一个秘密；勒费弗-蓬塔利斯上次已经向你们展示了它的悖论。
@@ -168,13 +158,9 @@ max_segment_id: 114
 
 ……也就是神经元整体中直接朝向外部的部分。大体说来，是皮肤、肌腱乃至肌肉和骨骼层面的神经末梢，以及深部感觉；这里说的就是这些……
 
-> 参读弗洛伊德　[《心理学草稿》· 外部兴奋量的削减与阈限](obsidian://lct-segment?vault=Freud-Chinese-Translation-Project&id=freud-nb-33-0074)
-
 <!-- id: s7-04-0032 -->
 
 ……一切设置都使这个量 $Q$ 相对于 $Qή$ 被清楚阻断和截停。$Qή$ 是另一种量，它所确定的水平把 ϕ 装置同神经元整体区分开来。因为《纲要》是一套神经元装置理论；单从理论位置看，有机体同外部世界一样，都留在这套装置之外。
-
-> 参读弗洛伊德　[《心理学草稿》· 外部兴奋量的削减与阈限](obsidian://lct-segment?vault=Freud-Chinese-Translation-Project&id=freud-nb-33-0074)
 
 <!-- id: s7-04-0033 -->
 
@@ -197,8 +183,6 @@ max_segment_id: 114
 <!-- id: s7-04-0036 -->
 
 符号的功能，是通知并警告我们：有某种东西确实同外部世界有关，向意识发出信号，表明它正在面对外部世界。它怎样、在哪一方面面对这个外部世界？意识必须自己设法处理这个问题。自从有人开始思考并尝试提出认识论，它便一直在处理。弗洛伊德没有再深入，只说问题无疑极其复杂；我们甚至远远无法勾勒，有机因素怎样决定了知觉的精确性、各种规定及其特殊发生。
-
-> 参读弗洛伊德　[《心理学草稿》· 排出消息作为现实标志](obsidian://lct-segment?vault=Freud-Chinese-Translation-Project&id=freud-nb-33-0125)
 
 <!-- id: s7-04-0037 -->
 
@@ -234,33 +218,21 @@ max_segment_id: 114
 
 所以，通往现实的道路固然在思想过程中行进，“生命的紧迫要求”（*Not des Lebens*）又把装置的投注维持在某个水平，但思想过程本身仍位于无意识领域。我们只能借一种人为手段接近它。弗洛伊德甚至指出，只有当这些关系被说出来……
 
-> 参读弗洛伊德　[《心理学草稿》· 生命的紧迫要求与兴奋量的储备](obsidian://lct-segment?vault=Freud-Chinese-Translation-Project&id=freud-nb-33-0031)
-
 <!-- id: s7-04-0045 -->
 
 ……只有出现 *Bewegung*，即言语的运动，换句话说，只有我们听见自己说话时，思想才变得可接近。他说，一切运动中都有某种东西。这里使用的德语词，我认为并不寻常；他并非无缘无故这样写，而是要突出自己坚持的这个概念有多么奇异……
-
-> 参读弗洛伊德　[《心理学草稿》· 言语联想与思维](obsidian://lct-segment?vault=Freud-Chinese-Translation-Project&id=freud-nb-33-0277)
 
 <!-- id: s7-04-0046 -->
 
 ……只有当 *Bewegung* 向这里由 ω 代表的系统发出信号——稍后你们会明白为何如此——某些东西才能从运动中被认识，因为运动看上去是可感觉的。ϕ 装置层面的回路首先力图把张力维持在最低水平，通过运动、*Abfuhr*（释放）排出兴奋；一旦这个释放过程牵涉到某种东西，它便严格进入快乐原则的符号之下。主体作为有意识的主体，只在运动具有某种向心成分时才能把握它；姑且说，是在出现运动感和努力感时。
 
-> 参读弗洛伊德　[《心理学草稿》· 言语联想与思维](obsidian://lct-segment?vault=Freud-Chinese-Translation-Project&id=freud-nb-33-0277)
-
 <!-- id: s7-04-0047 -->
 
 如果运动中没有另一类具有不同结构性质的运动，也就是得到表述的言语运动，那么这种把握至多只是含混的知觉，只能在世界中区分弗洛伊德所谓两种单调性质：静止与运动、能够移动与无法移动。围绕得到表述的言语运动，还有某种东西仍带着运动的单调、苍白和无色；但正是借它，一切思想过程——那些从一个 *Vorstellung*（表象）到另一个表象的细小试探，人的世界正围绕它们组织起来——才得以进入意识。
 
-> 参读弗洛伊德　[《心理学草稿》· 言语联想与思维](obsidian://lct-segment?vault=Freud-Chinese-Translation-Project&id=freud-nb-33-0277)
-
 <!-- id: s7-04-0048 -->
 
 感觉—运动回路中的某种东西，以特定方式在 Ψ 系统的某个层面牵动它，使其中发生之事能够在事后以 *Wortvorstellung*、即词表象的形式被知觉和感到。于是，意识系统、ω 系统能够记录内在精神现实中发生的一点东西。我们也由此隐约看到弗洛伊德多次谨慎、有时含混地提到的“内在精神知觉”。现在再强调一下 ϕ 系统中发生的事情。
-
-> 参读弗洛伊德　[《无意识》· 词表象与物表象的区别](obsidian://lct-segment?vault=Freud-Chinese-Translation-Project&id=freud-10-14-0084)
-
-> 参读弗洛伊德　[《心理学草稿》· 言语联想与思维](obsidian://lct-segment?vault=Freud-Chinese-Translation-Project&id=freud-nb-33-0277)
 
 <!-- id: s7-04-0049 -->
 
@@ -272,21 +244,15 @@ max_segment_id: 114
 
 这里的 *Ich* 得到严格界定。弗洛伊德谈 *die Einführung des Ichs*（自我的引入）时，指的是一个受到均匀投注的系统，具有某种 *Gleichbesetzung*。他没有写出 *Gleichbesetzung* 这个词，但我用“均等、均匀的投注”来概括，完全顺着他的表述。
 
-> 参读弗洛伊德　[《心理学草稿》· 自我与承载储备的神经元](obsidian://lct-segment?vault=Freud-Chinese-Translation-Project&id=freud-nb-33-0111)
-
 <!-- id: s7-04-0051 -->
 
 在 ϕ 系统中——原文此处如此标记[注]——有某种东西构成为 *Ich*。这套 *Ich* 是“一组受到恒定投注的神经元，因此对应次级功能所需的储备载体”（*eine Gruppe von Neuronen, die konstant besetzt ist, also dem durch die sekundäre Funktion erforderten Vorratsträger entspricht*）。其中 *Vorrat*（储备）一词受到特别重复。*Ich* 维持这项投注，并由此发挥调节功能。
 
 > [注] 本段原文作“*dans le système φ*”，但所引“恒定投注的神经元群”和随后 *Ich* 的调节功能在《纲要》中属于 Ψ 系统。译文保留原文符号，并明确标出这一上下文冲突，不擅自无声改写。
 
-> 参读弗洛伊德　[《心理学草稿》· 自我与承载储备的神经元](obsidian://lct-segment?vault=Freud-Chinese-Translation-Project&id=freud-nb-33-0111)
-
 <!-- id: s7-04-0052 -->
 
 我这里说的是功能。如果存在无意识，那么这里作为功能的 *Ich* 便是无意识的；我们面对它时，它受 *Besetzung*（投注）、即这种 *Gleichbesetzung* 调节。这使我们能够确定我一直强调的交叉具有什么价值；在弗洛伊德思想的后续发展中，我们还会看到这种交叉始终保持二重性。
-
-> 参读弗洛伊德　[《心理学草稿》· 自我与承载储备的神经元](obsidian://lct-segment?vault=Freud-Chinese-Translation-Project&id=freud-nb-33-0111)
 
 <!-- id: s7-04-0053 -->
 
@@ -372,8 +338,6 @@ max_segment_id: 114
 
 他也用同一个词称呼我刚才谈的 *Ich*：*Vorratsträger*，即兴奋量和能量的储备载体；它构成精神装置的核心和中心。在此基础上，主体对现实本身的最初把握开始运作。
 
-> 参读弗洛伊德　[《心理学草稿》· 自我与承载储备的神经元](obsidian://lct-segment?vault=Freud-Chinese-Translation-Project&id=freud-nb-33-0111)
-
 <!-- id: s7-04-0071 -->
 
 这里毫无歧义地介入了一种现实。上次我曾强调它的重要性；勒费弗-蓬塔利斯或许稍稍遮蔽、甚至忘记了它。它以 *Nebenmensch*（身旁之人）的形式同主体发生最切身的关系。这个表述格外有力，同时说出了毗邻与相似、分离与同一。主体正是在这里走向那项根本经验。经过什么过程？这里本该读完整段落，不过我只选最重要的顶点：
@@ -386,21 +350,13 @@ max_segment_id: 114
 
 > [注] Staferla 逐字稿此处误多一个否定词，作 *ce n’est pas le complexe du Nebenmensch qui se sépare en deux parties*。米勒编定本的 Porter 英译（第 51 页）明确作肯定式 *the complex of the Nebenmensch is separated into two parts*；弗洛伊德《科学心理学纲要》的德文原句同样是 *Und so sondert sich der Komplex des Nebenmenschen in zwei Bestandteile...*。正文据后两项校勘证据保留肯定式。
 
-> 参读弗洛伊德　[《心理学草稿》· 身旁之人的知觉复合体](obsidian://lct-segment?vault=Freud-Chinese-Translation-Project&id=freud-nb-33-0144)
-
-> 参读弗洛伊德　[《心理学草稿》· 作为整体的“物”与可理解的部分](obsidian://lct-segment?vault=Freud-Chinese-Translation-Project&id=freud-nb-33-0145)
-
 <!-- id: s7-04-0073 -->
 
 你们手中那份很糟糕的法译本把这一点完全丢掉了，译成：“某种东西作为一个连贯整体而保留下来。”这里根本不是在暗示一个“连贯整体”，不是把动词转成名词。恰恰相反，在身旁之人（*Nebenmensch*）经验的两个部分、两个项中，原物（*Ding*）正是主体最初隔离出来的那个要素；就其本性而言，它是陌异的，*fremde*。
 
-> 参读弗洛伊德　[《心理学草稿》· 身旁之人复合体的两部分](obsidian://lct-segment?vault=Freud-Chinese-Translation-Project&id=freud-nb-33-0145)
-
 <!-- id: s7-04-0074 -->
 
 它由此同对象复合体的第二部分区分开来。弗洛伊德告诉我们，在判断的入口处，这一层面存在一道划分、一项差异：对象的一切性质都可以被表述为属性和谓词；这一部分进入 Ψ 系统的投注，构成原始的 *Vorstellungen*（表象）。主体最初的入口便围绕它们展开；此后的全部命运，都依 *Lust* 与 *Unlust*、快乐与不快的法则得到调节。
-
-> 参读弗洛伊德　[《心理学草稿》· 身旁之人复合体的两部分](obsidian://lct-segment?vault=Freud-Chinese-Translation-Project&id=freud-nb-33-0145)
 
 <!-- id: s7-04-0075 -->
 
@@ -416,13 +372,9 @@ max_segment_id: 114
 
 “现实检验最初、最近的目的，并不是在现实知觉中找到一个同主体此刻表象相应的对象，而是重新找到它，证明它仍然存在于现实中。”
 
-> 参读弗洛伊德　[《否定》· 现实检验与重新找到对象](obsidian://lct-segment?vault=Freud-Chinese-Translation-Project&id=freud-14-02-0006)
-
 <!-- id: s7-04-0078 -->
 
 这个原物（*Ding*）是 *fremde*、陌异的，有时甚至具有敌意；无论如何，它是第一个外部。主体全部行程都围绕它定向。这个行程每时每刻无疑都在检验和参照，可它参照什么？参照主体的欲望世界。主体检验某种东西毕竟确实在那里，多少能够派上用场。可用来做什么？只用来给愿望和期待的世界提供参照；这个世界朝向那些有时可以帮助主体抵达原物的东西。
-
-> 参读弗洛伊德　[《心理学草稿》· 身旁之人的知觉复合体](obsidian://lct-segment?vault=Freud-Chinese-Translation-Project&id=freud-nb-33-0144)
 
 <!-- id: s7-04-0079 -->
 
@@ -441,8 +393,6 @@ max_segment_id: 114
 <!-- id: s7-04-0082 -->
 
 弗洛伊德世界、也就是我们经验世界的体系是：要重新找到的对象，是作为主体绝对大他者的原物（*das Ding*）。至多只能以遗憾的形式重新找到这种状态。人找回的不是原物本身，而是它的快乐坐标：愿求并期待它的状态。主体会依照快乐原则，在这里寻找一项最适张力；低于这个水平，当然不再有知觉，也不再有努力。若没有某种东西把原物幻觉出来并充当参照系统，任何知觉世界都无法以人的方式、以有效的方式得到组织和建立。知觉世界同这项根本幻觉彼此相关、依赖并以它为参照；没有这项幻觉，便不会有可供调动的注意。
-
-> 参读弗洛伊德　[《否定》· 现实检验与重新找到对象](obsidian://lct-segment?vault=Freud-Chinese-Translation-Project&id=freud-14-02-0006)
 
 <!-- id: s7-04-0083 -->
 
@@ -469,8 +419,6 @@ max_segment_id: 114
 <!-- id: s7-04-0088 -->
 
 如果指向满足经验的特定行动，目的在于复制一种状态，重新找到作为原物（*das Ding*）的对象，那么许多神经症行为、许多癔症者的举止都能得到理解。癔症者的行为试图重建一种以对象为中心的状态；而这个作为原物的对象，正如弗洛伊德在某处所写，是厌恶的中心和支撑。
-
-> 参读弗洛伊德　[《心理学草稿》· 特定行动与满足体验](obsidian://lct-segment?vault=Freud-Chinese-Translation-Project&id=freud-nb-33-0095)
 
 <!-- id: s7-04-0089 -->
 

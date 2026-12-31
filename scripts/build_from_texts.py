@@ -919,12 +919,25 @@ def freud_reader_href(paragraph: str, works: dict[str, str] | None = None) -> st
     return f"/freud-gw/{quote(path[:-3])}.html#{paragraph}"
 
 
+def validate_freud_references(source: str, path: Path) -> None:
+    """A lesson may cite many passages of one work, each at its first occurrence."""
+    first = {}
+    for match in FREUD_LINK_RE.finditer(source):
+        target = match[2]
+        if target in first:
+            earlier = source.count("\n", 0, first[target]) + 1
+            line = source.count("\n", 0, match.start()) + 1
+            raise ValueError(f"Duplicate Freud reference {target} in {path}:{line}. Keep the first at line {earlier}.")
+        first[target] = match.start()
+
+
 def parse_translation(path: Path) -> list[TranslationEntry]:
     if not path.exists():
         return []
 
     raw_text = read_text(path)
     validate_unique_id_markers(raw_text, path)
+    validate_freud_references(raw_text, path)
     text = normalize_source_markdown(raw_text, path)
     matches = list(ID_RE.finditer(text))
     entries: list[TranslationEntry] = []

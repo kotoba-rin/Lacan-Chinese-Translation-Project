@@ -374,8 +374,6 @@ max_segment_id: 102
 
 我们必须把大他者的目光设想成经由一个符号得到内在化——这就足够——即 *ein einziger Zug*。无须整个组织场，也无须大规模内摄。单一特征的这个 I 点，是大他者赞同的符号，也是主体随后能在镜子游戏中据以操作和调节的爱之选择。它就在某处；主体只消在同大他者的关系中前去与它重合，这个小符号、这个 *einziger Zug* 便可由他支配。
 
-> 参读弗洛伊德　[《群体心理学与自我分析》· 退行性认同与单一特征](obsidian://lct-segment?vault=Freud-Chinese-Translation-Project&id=freud-13-02-0135)
-
 <!-- id: s8-24-0079 -->
 
 ![[texts/s8-le-transfert/original/assets/image33.jpeg|180]]
@@ -397,8 +395,6 @@ max_segment_id: 102
 <!-- id: s8-24-0083 -->
 
 发生在其中一边的事——自恋满足在同理想自我的关系中展开——取决于能否参照这个原初象征项。它可以是单一形式、单一意义的：*ein einziger Zug*。这一点对我们随后要说的一切都很关键。如果你们还肯再给我一点时间，我就先简要提醒一项可以称作、也必须视作我们已经接受的爱之理论。
-
-> 参读弗洛伊德　[《群体心理学与自我分析》· 退行性认同与单一特征](obsidian://lct-segment?vault=Freud-Chinese-Translation-Project&id=freud-13-02-0135)
 
 <!-- id: s8-24-0084 -->
 

@@ -592,8 +592,6 @@ max_segment_id: 148
 
 - 但它也可以不是去势，而只是去男性化或转变成女人；
 
-> 参读弗洛伊德　[《施雷伯病例》· 去势妄想与变成女人](obsidian://lct-segment?vault=Freud-Chinese-Translation-Project&id=freud-08-13-0020)
-
 <!-- id: s3-24-0135 -->
 
 - 不过，正如施雷伯本人在某处指出，做一个精神上的女人，难道不比做一个完全受压迫、悲惨、甚至被阉割的可怜男人更好吗？
@@ -603,8 +601,6 @@ max_segment_id: 148
 <!-- id: s3-24-0136 -->
 
 总之，正是在扩展到施雷伯式上帝宇宙本身的尺度中，潜在同性恋引发的冲突得到解决。
-
-> 参读弗洛伊德　[《施雷伯病例》· 上帝取代医生与冲突的化解](obsidian://lct-segment?vault=Freud-Chinese-Translation-Project&id=freud-08-13-0088)
 
 <!-- id: s3-24-0137 -->
 
@@ -627,8 +623,6 @@ max_segment_id: 148
 <!-- id: s3-24-0141 -->
 
 - 施雷伯极度不安地来到弗莱希希的诊室；
-
-> 参读弗洛伊德　[《施雷伯病例》· 失眠与弗莱希希的诊所](obsidian://lct-segment?vault=Freud-Chinese-Translation-Project&id=freud-08-13-0010)
 
 <!-- id: s3-24-0142 -->
 
@@ -655,8 +649,6 @@ max_segment_id: 148
 <!-- id: s3-24-0146 -->
 
 也许这恰恰是绝不该说的话，因为从这一刻起，我们的施雷伯完全不再入睡，而且当晚宁愿尝试上吊。总之，我们在这里进入生育关系与主体同死亡的根本关系相牵连的层次。我希望把它留到下次。
-
-> 参读弗洛伊德　[《施雷伯病例》· 第二次发病与再度求治](obsidian://lct-segment?vault=Freud-Chinese-Translation-Project&id=freud-08-13-0010)
 
 <!-- id: s3-24-0147 -->
 

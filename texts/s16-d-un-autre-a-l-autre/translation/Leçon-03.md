@@ -310,8 +310,6 @@ max_segment_id: 165
 
 ……当希尔施·亚辛特谈到所罗门·罗斯柴尔德，说后者以“*完全亲切的*”方式接待他时……
 
-> 参读弗洛伊德　[《笑话及其与无意识的关系》· 海涅笔下的希尔施与罗斯柴尔德](obsidian://lct-segment?vault=Freud-Chinese-Translation-Project&id=freud-06-01-0025)
-
 <!-- id: s16-03-0068 -->
 
 *话语回路上出现的是“亲切地”（familièrement）*；
@@ -319,8 +317,6 @@ max_segment_id: 165
 ……他却说，对方以一种“*famillionnaire*”的方式接待了他。[注]
 
 > [注] *Famillionnaire* 把 *familier*（亲切、随和）与 *millionnaire*（百万富翁）压合起来。依本项目第五研讨班译法保留法文，以保存音素重叠与凝缩。
-
-> 参读弗洛伊德　[《笑话及其与无意识的关系》· 海涅笔下的希尔施与罗斯柴尔德](obsidian://lct-segment?vault=Freud-Chinese-Translation-Project&id=freud-06-01-0025)
 
 <!-- id: s16-03-0069 -->
 
@@ -380,13 +376,9 @@ max_segment_id: 165
 
 这声温和的“*famillionnaire*”笑话在每个对话者之间传递；恰恰因为每个人都在不知不觉中感到自己作为雇员受到牵涉——或者随你们怎么说，作为第三产业的参与者受到牵涉——它才让人发笑。
 
-> 参读弗洛伊德　[《笑话及其与无意识的关系》· 凝缩与替代形成](obsidian://lct-segment?vault=Freud-Chinese-Translation-Project&id=freud-06-01-0039)
-
 <!-- id: s16-03-0081 -->
 
 我的意思是，告诉我们自己从希尔施·亚辛特口中听到这则笑话的人是亨利·海涅，这一点并非无关紧要。但别忘了，说到底，即使希尔施·亚辛特确实存在过，他同样也是亨利·海涅的创造物。我已经充分展示过亨利·海涅同贝蒂男爵夫人之间可能存在的关系。任何人若从这一角度进入某样看起来只是一记尖峰、一次凸起、一则俏皮话的东西，他之所以发笑，是因为受到一种特定财富形式所实施的捕获牵涉——不是任意一种财富形式；它以某些方式作用于一种关系。这不仅是社会压迫关系，而且是主体在支配其整个位置的知识中受到利益牵涉的关系。
-
-> 参读弗洛伊德　[《笑话及其与无意识的关系》· 海涅的家庭经历与笑话](obsidian://lct-segment?vault=Freud-Chinese-Translation-Project&id=freud-06-01-0485)
 
 <!-- id: s16-03-0082 -->
 
@@ -479,8 +471,6 @@ max_segment_id: 165
 这种所谓的*压抑*被明说、被明确表述为并不是一次压抑，而是一个主体已经无法够到、同时却又是知识的核心；
 
 ……这就是 *Urverdrängung* 概念的含义：它使整条能指链能够前来同它会合，并包含着那个谜、那个真正的 *contradictio in adjecto*［形容矛盾］，也就是作为无意识的主体。
-
-> 参读弗洛伊德　[《压抑》· 原初压抑与表象代表的固着](obsidian://lct-segment?vault=Freud-Chinese-Translation-Project&id=freud-10-13-0008)
 
 <!-- id: s16-03-0102 -->
 
@@ -639,8 +629,6 @@ max_segment_id: 165
 <!-- id: s16-03-0136 -->
 
 这种*不可捉摸*当然不会令我们惊讶，因为我们已经把这个大写 A 设为 *Urverdrängung*［原初压抑］的场所。它使我们能够确切看见我刚才追问的东西，即这里的*圆形*标志是怎么回事：只要大写 A 使它这样增殖……
-
-> 参读弗洛伊德　[《压抑》· 原初压抑与表象代表的固着](obsidian://lct-segment?vault=Freud-Chinese-Translation-Project&id=freud-10-13-0008)
 
 <!-- id: s16-03-0137 -->
 

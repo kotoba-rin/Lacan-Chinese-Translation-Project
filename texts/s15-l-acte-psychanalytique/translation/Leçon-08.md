@@ -570,8 +570,6 @@ max_segment_id: 248
 
 夏尔·梅尔曼——刚才说到“眼前的帷幕”时，我指的是狼人。
 
-> 参读弗洛伊德　[《一例幼儿期神经症的病史摘录》· 肠道症状与眼前的面纱](obsidian://lct-segment?vault=Freud-Chinese-Translation-Project&id=freud-12-03-0152)
-
 <!-- id: s15-08-0139 -->
 
 克洛德·孔泰

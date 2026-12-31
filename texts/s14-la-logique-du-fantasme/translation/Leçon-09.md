@@ -367,8 +367,6 @@ max_segment_id: 154
 > [注] “远为开放”对应 *infiniment plus ouverte*，即“开放得多／无限更为开放”。*Ouverte*（开放的）承接上段 *ce qu’elle trace d’ouverture à l’amour*（它为爱勾勒出的开口），指这个公式为爱的结构解释打开了更大的范围。  
 > 比较项是上段弗洛伊德把爱恋归结为 *Lust-Ich*（快乐—我）之自恋效果的命题；拉康则将论证继续推向“爱邻人如己”及主体最隐秘之处，下文又以 *rien*（无物）和对象(a)展开这一点。
 
-> 参读弗洛伊德　[《驱力及其命运》· 从现实自我到纯化的快感自我](obsidian://lct-segment?vault=Freud-Chinese-Translation-Project&id=freud-10-11-0055)
-
 > 参读弗洛伊德　[《文明及其不满》· 爱邻如己的诫命](obsidian://lct-segment?vault=Freud-Chinese-Translation-Project&id=freud-14-15-0090)
 
 <!-- id: s14-09-0074 -->

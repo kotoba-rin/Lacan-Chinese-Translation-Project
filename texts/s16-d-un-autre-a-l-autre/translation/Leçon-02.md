@@ -616,8 +616,6 @@ max_segment_id: 169
 
 那是一份从*放弃享乐*中取得的*剩余享乐*，而知识价值的原则恰恰仍受尊重。
 
-> 参读弗洛伊德　[《文明及其不满》· 文化发展中的驱力目标与满足](obsidian://lct-segment?vault=Freud-Chinese-Translation-Project&id=freud-14-15-0067)
-
 <!-- id: s16-02-0139 -->
 
 知识是一种财物吗？这就是被提出的问题，因为它的相关项是：“*Non licet omnibus*——正如我已经说过的——*adire Corynthum*。”[注3]

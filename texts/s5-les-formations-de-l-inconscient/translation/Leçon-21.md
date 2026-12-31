@@ -168,8 +168,6 @@ max_segment_id: 147
 
 几乎无须说，*要求*也无处不在；因为这个梦之所以产生，是因为*一位女友要求她*邀请自己来家中吃晚宴。况且，在梦本身中，*要求*以最清楚的形式存在。病人知道当天一切都关门，自己无法弥补材料与存粮的不足，无法应付必须提供的晚宴。随后，*她提出要求*；它以能够呈现*要求*的最清晰、最孤立方式提出——*她在电话中要求*。在当时——这是《梦的解析》第一版的一部分——电话尚未得到普遍使用；电话确实在那里带着自己的全部*象征*力量。
 
-> 参读弗洛伊德　[《释梦》· 屠夫太太请客未遂的梦](obsidian://lct-segment?vault=Freud-Chinese-Translation-Project&id=freud-02-01-0390)
-
 <!-- id: s5-21-0037 -->
 
 让我们再向前一点：接下来会遇见哪些最初的梦？
@@ -191,8 +189,6 @@ max_segment_id: 147
 <!-- id: s5-21-0041 -->
 
 并不简单纯粹地是*癔症患者*：如果他同*癔症*之间具有一切欲望关系都包含的关系，那也是以一种更加精心加工的方式。因此，我们跳过*植物学专著之梦*，来到一位弗洛伊德告诉我们属于*癔症患者*的病人那里，重新把握*癔症患者的欲望*：
-
-> 参读弗洛伊德　[《释梦》· 植物学专著的梦境](obsidian://lct-segment?vault=Freud-Chinese-Translation-Project&id=freud-02-01-0448)
 
 <!-- id: s5-21-0042 -->
 
@@ -230,8 +226,6 @@ max_segment_id: 147
 
 “*这难道不完全像一种非常粗俗的说法，涉及一个男人在衣着上的某种疏忽吗？*”
 
-> 参读弗洛伊德　[《释梦》· 肉铺与市场的双关](obsidian://lct-segment?vault=Freud-Chinese-Translation-Project&id=freud-02-01-0482)
-
 <!-- id: s5-21-0048 -->
 
 换句话说，在维也纳俚语中，人们似乎会这样谈论一个忘记扣裤扣的人；至少在熟人之间，通常会用下面这句话提醒他：
@@ -240,13 +234,9 @@ max_segment_id: 147
 
 “*你的肉铺没有关门。*”
 
-> 参读弗洛伊德　[《释梦》· 肉铺与市场的双关](obsidian://lct-segment?vault=Freud-Chinese-Translation-Project&id=freud-02-01-0482)
-
 <!-- id: s5-21-0050 -->
 
 “*不过，做梦者没有使用这些词，*”弗洛伊德告诉我们，并补充道，“*她也许避开了它们……话虽如此，让我们继续寻找。*”
-
-> 参读弗洛伊德　[《释梦》· 肉铺与市场的双关](obsidian://lct-segment?vault=Freud-Chinese-Translation-Project&id=freud-02-01-0482)
 
 <!-- id: s5-21-0051 -->
 
@@ -274,13 +264,9 @@ max_segment_id: 147
 
 </div>
 
-> 参读弗洛伊德　[《释梦》· 梦中所说的话与白天的原话](obsidian://lct-segment?vault=Freud-Chinese-Translation-Project&id=freud-02-01-0483)
-
 <!-- id: s5-21-0056 -->
 
 “*Das ist nicht mehr zu haben*（已经买不到了）。”弗洛伊德后来写作《狼人》时，把这句话作为一项证据交给读者：长期以来，他一直关注重构主体生命中遗忘以前之物、幼儿遗忘以前之物的困难。他正是就此告诉病人：
-
-> 参读弗洛伊德　[《释梦》· 梦中所说的话与白天的原话](obsidian://lct-segment?vault=Freud-Chinese-Translation-Project&id=freud-02-01-0483)
 
 <!-- id: s5-21-0057 -->
 
@@ -292,25 +278,17 @@ max_segment_id: 147
 
 </div>
 
-> 参读弗洛伊德　[《释梦》· 梦中所说的话与白天的原话](obsidian://lct-segment?vault=Freud-Chinese-Translation-Project&id=freud-02-01-0483)
-
 <!-- id: s5-21-0058 -->
 
 她对厨娘说了什么并不重要，因为这段话是作为句子要素受到采用。正如弗洛伊德所说，“*Das kenne ich nicht,*
-
-> 参读弗洛伊德　[《释梦》· 买菜之梦中的话语片段与移置](obsidian://lct-segment?vault=Freud-Chinese-Translation-Project&id=freud-02-01-0483)
 
 <!-- id: s5-21-0059 -->
 
 *das nehme ich nicht*（我不知道这是什么，我不要）”这句话在梦中保留的，恰恰是不具有那项*意指*的部分；审查恰恰倾向于排除的是对女佣说出的另一部分。弗洛伊德注意到，因为这部分在梦中得到保留，*意义*才对应“*Das kenne ich nicht, das nehme ich nicht*”。如果更严谨，还可以补充：
 
-> 参读弗洛伊德　[《释梦》· 梦中所说的话与白天的原话](obsidian://lct-segment?vault=Freud-Chinese-Translation-Project&id=freud-02-01-0483)
-
 <!-- id: s5-21-0060 -->
 
 “*Das kenne ich nicht, Benehmen Sie sich anständig!*（我不知道这是什么，请你规矩一点！）”
-
-> 参读弗洛伊德　[《释梦》· 梦中所说的话与白天的原话](obsidian://lct-segment?vault=Freud-Chinese-Translation-Project&id=freud-02-01-0483)
 
 <!-- id: s5-21-0061 -->
 
@@ -320,25 +298,17 @@ max_segment_id: 147
 
 </div>
 
-> 参读弗洛伊德　[《释梦》· 梦中所说的话与白天的原话](obsidian://lct-segment?vault=Freud-Chinese-Translation-Project&id=freud-02-01-0483)
-
 <!-- id: s5-21-0062 -->
 
 ［这里可以把移置切实抓住：她对厨娘使用的两句话中，梦采用了没有意义的那句；受到压抑的“请你规矩一点！”却独自同梦的其余内容相符。人们会对一个胆敢提出不体面要求、又忘记“关上肉铺”的人这样喊。］
-
-> 参读弗洛伊德　[《释梦》· 梦中所说的话与白天的原话](obsidian://lct-segment?vault=Freud-Chinese-Translation-Project&id=freud-02-01-0483)
 
 <!-- id: s5-21-0063 -->
 
 这同样不是十分准确的翻译，因为德文原文是：
 
-> 参读弗洛伊德　[《释梦》· 买菜之梦中的话语片段与移置](obsidian://lct-segment?vault=Freud-Chinese-Translation-Project&id=freud-02-01-0483)
-
 <!-- id: s5-21-0064 -->
 
 “*人们会对一个胆敢提出不体面要求、又忘记‘关上肉铺’的人说：‘请你规矩一点！’*”
-
-> 参读弗洛伊德　[《释梦》· 买菜之梦中的话语片段与移置](obsidian://lct-segment?vault=Freud-Chinese-Translation-Project&id=freud-02-01-0483)
 
 <!-- id: s5-21-0065 -->
 
@@ -352,33 +322,23 @@ max_segment_id: 147
 
 </div>
 
-> 参读弗洛伊德　[《释梦》· 梦中所说的话与白天的原话](obsidian://lct-segment?vault=Freud-Chinese-Translation-Project&id=freud-02-01-0483)
-
 <!-- id: s5-21-0067 -->
 
 “*暗示*”一词并不在德文原文的这个位置；德文原文说，另一种蔬菜指向一个*性主题*：
-
-> 参读弗洛伊德　[《释梦》· 买菜之梦中的话语片段与移置](obsidian://lct-segment?vault=Freud-Chinese-Translation-Project&id=freud-02-01-0483)
 
 <!-- id: s5-21-0068 -->
 
 “*我们从一开始就猜到了这个同一的性主题；当时，我们想用下面这句话来象征整段梦叙：*
 
-> 参读弗洛伊德　[《释梦》· 梦中所说的话与白天的原话](obsidian://lct-segment?vault=Freud-Chinese-Translation-Project&id=freud-02-01-0483)
-
 <!-- id: s5-21-0069 -->
 
 *‘肉铺关门了。’我们在这里无须发现这个梦的全部意义；只要已经证明它充满意义、绝非无辜，就足够了。*”
-
-> 参读弗洛伊德　[《释梦》· 梦中所说的话与白天的原话](obsidian://lct-segment?vault=Freud-Chinese-Translation-Project&id=freud-02-01-0483)
 
 <!-- id: s5-21-0070 -->
 
 ［我们的解释确实已经找到踪迹，这一点随后由蔬菜女贩事件中蕴含的种种暗示彼此呼应而得到证明。一种捆扎成束出售的蔬菜（她后来补充说，它是长形的），而且还是黑色的；这除了芦笋与黑萝卜在梦中的结合，还能是什么？对任何知情的男人或女人，我都无须解释芦笋；不过，另一种蔬菜——作为一句呼喊：*Schwarzer, rett’ dich!*（黑家伙，快救救自己！）[注]——看来同样指向我们从一开始就猜到的那个性主题；当时，我们想用“肉铺关门了”来替代整段梦叙。无需完整认清这个梦的意义；有一点已经确定：它富于意义，绝非无害。］
 
 > [注] 德文 *schwarzer Rettich* 是“黑萝卜”；弗洛伊德把 *Rettich* 拆听为 *rett’ dich*（救救自己），又让 *schwarzer*（黑色的／黑家伙）成为呼语。法译只保留了“暗示性主题”，没有呈现这层声音双关。
-
-> 参读弗洛伊德　[《释梦》· 梦中所说的话与白天的原话](obsidian://lct-segment?vault=Freud-Chinese-Translation-Project&id=freud-02-01-0483)
 
 <!-- id: s5-21-0071 -->
 
@@ -450,8 +410,6 @@ max_segment_id: 147
 
 </div>
 
-> 参读弗洛伊德　[《释梦》· 给钢琴调音的梦](obsidian://lct-segment?vault=Freud-Chinese-Translation-Project&id=freud-02-01-0485)
-
 <!-- id: s5-21-0087 -->
 
 这句话的意思近似于：“*不划算！*”
@@ -464,13 +422,9 @@ max_segment_id: 147
 
 </div>
 
-> 参读弗洛伊德　[《释梦》· 给钢琴调音的梦](obsidian://lct-segment?vault=Freud-Chinese-Translation-Project&id=freud-02-01-0485)
-
 <!-- id: s5-21-0089 -->
 
 正如分析将向我们展示的，她说的恰好同自己所想的相反；也就是说，她丈夫在婚前并不拥有它。
-
-> 参读弗洛伊德　[《释梦》· 给钢琴调音的梦](obsidian://lct-segment?vault=Freud-Chinese-Translation-Project&id=freud-02-01-0485)
 
 <!-- id: s5-21-0090 -->
 
@@ -481,8 +435,6 @@ max_segment_id: 147
 ［德文原文表达同一内容，并把词语关系写作：*Kasten*（箱子）补成 *Brustkasten*（胸廓）。］
 
 </div>
-
-> 参读弗洛伊德　[《释梦》· 给钢琴调音的梦](obsidian://lct-segment?vault=Freud-Chinese-Translation-Project&id=freud-02-01-0485)
 
 <!-- id: s5-21-0091 -->
 

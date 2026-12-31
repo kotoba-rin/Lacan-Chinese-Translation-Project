@@ -296,8 +296,6 @@ max_segment_id: 147
 
 从 *Sublimierung*［升华］一词出现之初，弗洛伊德就用毫不含糊的术语这样定义它：一方面是 *Zielgehemmt*，另一方面却是*不经任何转化、移置、托辞、压制、反应或防御而获得的满足*。
 
-> 参读弗洛伊德　[《驱力及其命运》· 目标受抑制的驱力](obsidian://lct-segment?vault=Freud-Chinese-Translation-Project&id=freud-10-11-0012)
-
 <!-- id: s14-12-0072 -->
 
 弗洛伊德就是这样把升华功能引入并摆到我们面前。

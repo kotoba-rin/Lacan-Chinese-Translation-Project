@@ -158,13 +158,9 @@ max_segment_id: 113
 
 </div>
 
-> 参读弗洛伊德　[《释梦》· 惩罚梦中的自我与被压抑者](obsidian://lct-segment?vault=Freud-Chinese-Translation-Project&id=freud-02-01-1398)
-
 <!-- id: s3-05-0031 -->
 
 这句话写于《释梦》时期，当时*自我*概念尚未取得支配地位；不过你们看到，它已经出现在弗洛伊德的思想里。
-
-> 参读弗洛伊德　[《释梦》· 惩罚梦中的自我与被压抑者](obsidian://lct-segment?vault=Freud-Chinese-Translation-Project&id=freud-02-01-1398)
 
 <!-- id: s3-05-0032 -->
 
@@ -177,8 +173,6 @@ max_segment_id: 113
 〔下列德文原文表达同一内容：惩罚梦一般并不以令人痛苦的白日残余为条件；它们最容易在相反的前提下产生，即白日残余虽有满足性质，却表达不被允许的满足。进入显梦的并非这些思想本身，而是它们的直接反面，正如a组梦中那样。因此，惩罚梦的本质在于：成为梦之形成者的不是来自被压抑者——无意识系统——的无意识欲望，而是反对它、属于自我、虽属无意识〔即前意识〕的惩罚欲望。〕
 
 </div>
-
-> 参读弗洛伊德　[《释梦》· 惩罚梦中的自我与被压抑者](obsidian://lct-segment?vault=Freud-Chinese-Translation-Project&id=freud-02-01-1398)
 
 <!-- id: s3-05-0033 -->
 

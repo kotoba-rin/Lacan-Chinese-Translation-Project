@@ -194,8 +194,6 @@ max_segment_id: 141
 
 与此同时，他写信给弗利斯，附上这份 *Entwurf*。它是一项真正高度展开的计划，远比他后来认为能够作出的概括丰富而严密。可以肯定，他本人不可能不在《*释梦*》这一章中继续以它为参照；他当时以 Ψ 装置之名构造的东西，正是调节有机体中所谓*快乐原则*功能的装置。
 
-> 参读弗洛伊德　[《释梦》· 心理装置的系统与次序](obsidian://lct-segment?vault=Freud-Chinese-Translation-Project&id=freud-02-01-1346)
-
 > 参读弗洛伊德　[《心理学草稿》· 快感与不快的量的条件](obsidian://lct-segment?vault=Freud-Chinese-Translation-Project&id=freud-nb-33-0069)
 
 <!-- id: s16-12-0036 -->
@@ -249,8 +247,6 @@ max_segment_id: 141
 <!-- id: s16-12-0045 -->
 
 即作为反射回路而构成 ϕ 系统的圆，以及中央那个界定封闭区域、构成自身平衡类型的圆，即 Ψ 系统。
-
-> 参读弗洛伊德　[《心理学草稿》· 感知与记忆两类神经元的区分](obsidian://lct-segment?vault=Freud-Chinese-Translation-Project&id=freud-nb-33-0026)
 
 <!-- id: s16-12-0046 -->
 
@@ -350,13 +346,9 @@ max_segment_id: 141
 
 只须查阅这份《*纲要*》、这份 *Entwurf*，便能看见这些格栅、这些经纬在问题衔接中的决定性重要性。
 
-> 参读弗洛伊德　[《心理学草稿》· 神经元网络示意图](obsidian://lct-segment?vault=Freud-Chinese-Translation-Project&id=freud-nb-33-0115)
-
 <!-- id: s16-12-0067 -->
 
 当然，我们早已不可能——弗洛伊德本人无疑已经有所怀疑——把这些路径、这些沿“神经元经纬”发生的位移，同我们用其他物理手段在别处辨认出的“*能量转移*”相认同。经验表明二者完全不同。因此，我们绝不能以这种方式找到我刚才称为*网络*、*格栅*的图式之恰当用途。
-
-> 参读弗洛伊德　[《心理学草稿》· 神经元网络示意图](obsidian://lct-segment?vault=Freud-Chinese-Translation-Project&id=freud-nb-33-0115)
 
 <!-- id: s16-12-0068 -->
 
@@ -376,8 +368,6 @@ max_segment_id: 141
 
 - 某个敲击、标记并可以说把症状铭刻成记忆痕迹的*词*。这些正是小图式所涉及的东西，请你们查阅。
 
-> 参读弗洛伊德　[《心理学草稿》· 埃玛症状的联想示意图](obsidian://lct-segment?vault=Freud-Chinese-Translation-Project&id=freud-nb-33-0235)
-
 <!-- id: s16-12-0072 -->
 
 去买一本《*精神分析的诞生*》……
@@ -395,8 +385,6 @@ max_segment_id: 141
 ……也就是神经元衔接；
 
 ……他找到的无非是最基本形式的能指衔接，以及能够固定下来的各种关系。同样形状的图式今天也会这样使用……
-
-> 参读弗洛伊德　[《心理学草稿》· 神经元彼此分立的假设](obsidian://lct-segment?vault=Freud-Chinese-Translation-Project&id=freud-nb-33-0017)
 
 <!-- id: s16-12-0075 -->
 
@@ -506,19 +494,13 @@ max_segment_id: 141
 
 你们会读到 *des alten Mannes*［那位老人］的梦；疲惫迫使他离开已故儿子的遗体，把它留在隔壁房间由另一位老人守护。
 
-> 参读弗洛伊德　[《释梦》· 父亲梦见死去的孩子着火](obsidian://lct-segment?vault=Freud-Chinese-Translation-Project&id=freud-02-01-1284)
-
 <!-- id: s16-12-0098 -->
 
 他梦见儿子站着、活着，走到床边，抓住他的手臂，以*满含责备的声音*说：“*Vater, siehst du denn nicht, daß ich verbrenne?*”——“*父亲，难道你没看见我正在燃烧吗？*”
 
-> 参读弗洛伊德　[《释梦》· 父亲梦见死去的孩子着火](obsidian://lct-segment?vault=Freud-Chinese-Translation-Project&id=freud-02-01-1284)
-
 <!-- id: s16-12-0099 -->
 
 还有什么比随后发生的事情更感人、更悲怆？父亲醒来，走进隔壁房间，看见守夜人睡着了；一支*蜡烛*确实倒下，点燃床单，并已经烧到尸体。
-
-> 参读弗洛伊德　[《释梦》· 父亲梦见死去的孩子着火](obsidian://lct-segment?vault=Freud-Chinese-Translation-Project&id=freud-02-01-1284)
 
 <!-- id: s16-12-0100 -->
 

@@ -424,13 +424,9 @@ max_segment_id: 142
 
 “*并不罕见……*”
 
-> 参读弗洛伊德　[《性学三论》· 父亲的缺席与性倒置（原注续段）](obsidian://lct-segment?vault=Freud-Chinese-Translation-Project&id=freud-05-03-0310)
-
 <!-- id: s5-11-0101 -->
 
 当他说“*并不罕见*”时，并非随口为之。他不是因为*态度软弱*才说“*并不罕见*”，而是因为经常见到。让我们重新读一遍：
-
-> 参读弗洛伊德　[《性学三论》· 父亲的缺席与性倒置（原注续段）](obsidian://lct-segment?vault=Freud-Chinese-Translation-Project&id=freud-05-03-0310)
 
 <!-- id: s5-11-0102 -->
 
@@ -439,8 +435,6 @@ max_segment_id: 142
 “*一种常见情形——它是可能性之一——是：一个禁止过度的父亲倒下，从而决定了倒置。*”
 
 </div>
-
-> 参读弗洛伊德　[《性学三论》· 父亲的缺席与性倒置（原注续段）](obsidian://lct-segment?vault=Freud-Chinese-Translation-Project&id=freud-05-03-0310)
 
 <!-- id: s5-11-0103 -->
 

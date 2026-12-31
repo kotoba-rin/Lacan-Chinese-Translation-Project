@@ -62,8 +62,6 @@ max_segment_id: 102
 
 ［“不可否认，克服转移现象给精神分析家造成了最大的困难；但不要忘记，恰恰是转移为我们提供了无法估量的服务：它使病人隐藏和遗忘的爱欲冲动成为当前而明显的东西，因为归根结底，没有人能够在缺席中或在肖像中被杀死。”（弗洛伊德：《转移的动力学》，1912年。）“我回答：要在一个人缺席时杀死他，几乎不可能。”（弗洛伊德：《鼠人：一例强迫性神经症病例的说明》，1909年。）］
 
-> 参读弗洛伊德　[《论移情的动力学》· 不能在缺席或仅有替身时作战](obsidian://lct-segment?vault=Freud-Chinese-Translation-Project&id=freud-08-19-0016)
-
 > 参读弗洛伊德　[《关于一例强迫性神经症的几点意见》· 杀死一个缺席的人](obsidian://lct-segment?vault=Freud-Chinese-Translation-Project&id=freud-07-13-0040)
 
 <!-- id: s11-05-0012 -->
@@ -186,8 +184,6 @@ max_segment_id: 102
 
 *梦是一个欲望的实现！*
 
-> 参读弗洛伊德　[《释梦》· 梦是一个愿望的满足](obsidian://lct-segment?vault=Freud-Chinese-Translation-Project&id=freud-02-01-0346)
-
 <!-- id: s11-05-0037 -->
 
 在《梦的解析》中，我们几乎第一次看见弗洛伊德在此引入一种表面上的*次要功能*：这个梦只满足了延长睡眠的需要。那么，弗洛伊德把它放在这里，并强调这个梦本身完全证实了他对梦所说的一切，究竟是什么意思？
@@ -202,13 +198,9 @@ max_segment_id: 102
 
 使人醒来的难道不是另一项现实——弗洛伊德在梦中这样描述它：
 
-> 参读弗洛伊德　[《释梦》· 父亲梦见死去的孩子着火](obsidian://lct-segment?vault=Freud-Chinese-Translation-Project&id=freud-02-01-1284)
-
 <!-- id: s11-05-0040 -->
 
 “*……孩子站在他的床边*”（*daß das Kind an seinem Bett steht*），“*抓住他的手臂*”（*ihn am Arme faßt*），并“*用责备的语调低声对他说*”（*Vorwurfsvoll zuraunt*）：“*父亲，你没看见我在燃烧吗？*”（*Vater, siehst du denn nicht, daß ich verbrenne?*）［“父亲睡了几个小时以后，梦见孩子站在床边，抓住他的手臂，用责备的语调低声对他说：父亲，你没看见我在燃烧吗？”（第七章《梦过程的心理学》）］
-
-> 参读弗洛伊德　[《释梦》· 父亲梦见死去的孩子着火](obsidian://lct-segment?vault=Freud-Chinese-Translation-Project&id=freud-02-01-1284)
 
 <!-- id: s11-05-0041 -->
 
@@ -234,8 +226,6 @@ max_segment_id: 102
 
 ［*Vielleicht hatte selbst der Vater die Besorgnis mit in den Schlaf hinübergenommen, daß der greise Wächter seiner Aufgabe nicht gewachsen sein dürfte.*］
 
-> 参读弗洛伊德　[《释梦》· 对孩子生前话语的推测](obsidian://lct-segment?vault=Freud-Chinese-Translation-Project&id=freud-02-01-1286)
-
 <!-- id: s11-05-0045 -->
 
 这里提到那句围绕*发烧*说出的话，难道不也同我最近一次讲述中所谓“*发烧的原因*”有关吗？
@@ -252,8 +242,6 @@ max_segment_id: 102
 
 面对这个永远失去生气的存在者，即使他正被火焰吞噬，从此还能有什么遭遇？不正是眼下发生的这一场吗：火焰偶然地、“*仿佛碰巧*”前来同他相遇。这个意外中的现实位于哪里？不正是它借助现实重复了某种归根结底更为致命的东西吗？在这项现实中，受命守在尸体旁的人仍在沉睡；甚至父亲醒来并赶到以后，他也还睡着。
 
-> 参读弗洛伊德　[《释梦》· 父亲梦见死去的孩子着火](obsidian://lct-segment?vault=Freud-Chinese-Translation-Project&id=freud-02-01-1284)
-
 <!-- id: s11-05-0049 -->
 
 因此，那场始终错失的遭遇……
@@ -269,8 +257,6 @@ max_segment_id: 102
 <!-- id: s11-05-0052 -->
 
 弗洛伊德把这个梦视为对欲望理论的确证并为之惊叹， *正是因为它涉及的绝不只是一个满足愿望的幻想！* 梦所维持的甚至不是“儿子仍活着”，而是这幅可怕景象标示了一个在梦中发出声音的彼岸。
-
-> 参读弗洛伊德　[《释梦》· 梦中孩子还活着的片刻](obsidian://lct-segment?vault=Freud-Chinese-Translation-Project&id=freud-02-01-1287)
 
 <!-- id: s11-05-0053 -->
 
@@ -303,8 +289,6 @@ max_segment_id: 102
 <!-- id: s11-05-0060 -->
 
 - 而躺在床上的那个人，某个好心人大概曾在床前说：“*看起来他好像睡着了。*”……当我们对那场意外只知道一件事——在这个完全沉睡的世界里，*只有一个声音得到听见：“父亲，你没看见吗，我在燃烧？”*——它究竟是什么？
-
-> 参读弗洛伊德　[《释梦》· 父亲梦见死去的孩子着火](obsidian://lct-segment?vault=Freud-Chinese-Translation-Project&id=freud-02-01-1284)
 
 <!-- id: s11-05-0061 -->
 
@@ -422,25 +406,17 @@ max_segment_id: 102
 
 > [注6] [亚里士多德：《论灵魂》](http://remacle.org/bloodwolf/philosophes/Aristote/ame1.htm)，第一卷第4章，408b，美文出版社，2002年：“声称是灵魂在发怒，大致等于说是灵魂在织网或造屋。也许更好的说法不是灵魂在怜悯、学习或思想，而是人凭借灵魂做这一切。”
 
-> 参读弗洛伊德　[《超越快感原则》· 借游戏重演母亲的离去](obsidian://lct-segment?vault=Freud-Chinese-Translation-Project&id=freud-13-01-0018)
-
 <!-- id: s11-05-0086 -->
 
 如果能指确实是主体的第一道标记，我们怎能不把它用于这里？这场游戏伴随着最早出现的音位对立之一，以恢复性的交替为它的向内卷回行动划分节奏。我们怎能不辨认出：这项对立在行动中施加于其上的东西，正是我们必须标示主体的地方——具体说，就是那只线轴；以后，我们会用拉康代数的名称，把它记作 *(a)*。
-
-> 参读弗洛伊德　[《超越快感原则》· 线轴的消失和重现](obsidian://lct-segment?vault=Freud-Chinese-Translation-Project&id=freud-13-01-0017)
 
 <!-- id: s11-05-0087 -->
 
 整项活动所象征的仍然是重复；它重复的绝不是某种要求母亲返回、并会直接在喊叫中显现的需要，而是母亲的*离去*——它在主体中造成一次 *Spaltung*（分裂）。克服这项分裂的是一种二选一的 *vel*：*fort-da*，也就是“*这里或那里*”；它的交替只瞄准成为一个“*da*”的 *fort*，以及一个 *fort* 的 *da*。
 
-> 参读弗洛伊德　[《超越快感原则》· 线轴的消失和重现](obsidian://lct-segment?vault=Freud-Chinese-Translation-Project&id=freud-13-01-0017)
-
 <!-- id: s11-05-0088 -->
 
 *然而，它瞄准的是作为被表象词项而本质上不在那里之物*；因为这场游戏正是 *Vorstellung*（表象）的 *Repräsentanz*（占位者）。当母亲的这个 *Repräsentanz* 再次以欲望点染、涂抹出的轮廓出现，却缺少 *Vorstellungsrepräsentanz*——表象占位者——时，*Vorstellung* 将会变成什么？
-
-> 参读弗洛伊德　[《压抑》· 原初压抑与表象代表的固着](obsidian://lct-segment?vault=Freud-Chinese-Translation-Project&id=freud-10-13-0008)
 
 <!-- id: s11-05-0089 -->
 

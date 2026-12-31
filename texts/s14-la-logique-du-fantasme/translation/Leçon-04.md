@@ -162,8 +162,6 @@ max_segment_id: 156
 
 > [注2] 参见 Orus Apollo Niliacus（亦作 Horapollo Niliacus）：《埃及人象形文字记号的意指》，巴黎：J. Kerver，1543；让·马丁据希腊文译成法文，第二卷第 23 节。另参见弗洛伊德《达·芬奇童年的一段回忆》中引用的《荷拉波罗象形文字集》（“秃鹫”），以及 *The Hieroglyphics of Horapollo*，普林斯顿大学出版社，1993。
 
-> 参读弗洛伊德　[《释梦》· 联想任意性的异议](obsidian://lct-segment?vault=Freud-Chinese-Translation-Project&id=freud-02-01-1321)
-
 <!-- id: s14-04-0035 -->
 
 ![[texts/s14-la-logique-du-fantasme/original/assets/image17.jpeg|116]]
@@ -570,19 +568,13 @@ max_segment_id: 156
 
 人们太缺乏逻辑训练，以至于没有看见：此刻不可能涉及……而且这种理解更加错误，因为在弗洛伊德的文本中，两个层次得到了区分：
 
-> 参读弗洛伊德　[《驱力及其命运》· 自我与非我（外界）的对立](obsidian://lct-segment?vault=Freud-Chinese-Translation-Project&id=freud-10-11-0052)
-
 <!-- id: s14-04-0130 -->
 
 *自我*与*非我*在 *Lust–Unlust*［快乐—不快］的对立中得到界定……它们绝不能被理解为*话语宇宙*所强加的那种互补关系；弗洛伊德把它同第一行所写的 *Ich–Aussenwelt*［自我—外部世界］区分开来，后者并不属于同一个语域。
 
-> 参读弗洛伊德　[《驱力及其命运》· 自我与非我（外界）的对立](obsidian://lct-segment?vault=Freud-Chinese-Translation-Project&id=freud-10-11-0052)
-
 <!-- id: s14-04-0131 -->
 
 如果*自我*与*非我*在这里意味着“*在一个话语宇宙中把握世界*”……
-
-> 参读弗洛伊德　[《驱力及其命运》· 自我与非我（外界）的对立](obsidian://lct-segment?vault=Freud-Chinese-Translation-Project&id=freud-10-11-0052)
 
 <!-- id: s14-04-0132 -->
 

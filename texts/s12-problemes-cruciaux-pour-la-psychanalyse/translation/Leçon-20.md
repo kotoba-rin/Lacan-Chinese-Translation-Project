@@ -126,13 +126,9 @@ MILLER 并没有对此保持沉默，*恰恰相反*。在第六、七页，他�
 
 > 参读弗洛伊德　[《论驱力的转化，特别是肛门爱欲的转化》· 粪便、金钱、孩子和阴茎的等值](obsidian://lct-segment?vault=Freud-Chinese-Translation-Project&id=freud-10-21-0006)
 
-> 参读弗洛伊德　[《一例幼儿期神经症的病史摘录》· 粪便、孩子和阴茎的无意识概念](obsidian://lct-segment?vault=Freud-Chinese-Translation-Project&id=freud-12-03-0178)
-
 <!-- id: s12-20-0027 -->
 
 这里引入了“*无意识概念*”、无意识概念的观念；而弗洛伊德首先想到的例子，是某件可以同身体分离的小东西，但更确切地说，是一件无差别、其自身并不独异的小东西。我们在这里面对的是某种*非自同一之物*的概念，还是它的现实？
-
-> 参读弗洛伊德　[《一例幼儿期神经症的病史摘录》· 粪便、孩子和阴茎的无意识概念](obsidian://lct-segment?vault=Freud-Chinese-Translation-Project&id=freud-12-03-0178)
 
 <!-- id: s12-20-0028 -->
 

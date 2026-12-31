@@ -256,8 +256,6 @@ max_segment_id: 114
 
 > [注1] 指让·伊波利特在 1953—1954 年《弗洛伊德技术著作》研讨班中所作的 *Verneinung* 报告；研讨班由瑟伊出版社于 1975 年出版。报告正文收入《文集》，瑟伊出版社，1966 年，第 879—887 页；另见 Points Seuil 版第 1 卷，第 527—537 页。
 
-> 参读弗洛伊德　[《否定》· 否定与压抑的解除](obsidian://lct-segment?vault=Freud-Chinese-Translation-Project&id=freud-14-02-0003)
-
 <!-- id: s24-07-0061 -->
 
 换句话说，某种伴随否定的东西……*Verneinung* 的反面并不会给出真理。
@@ -270,8 +268,6 @@ max_segment_id: 114
 
 典型的 *Verneinung* 可以通过一点辨认出来：必须说出一件虚假之事，才能成功使一项真理通过。
 
-> 参读弗洛伊德　[《否定》· 否定与压抑的解除](obsidian://lct-segment?vault=Freud-Chinese-Translation-Project&id=freud-14-02-0003)
-
 <!-- id: s24-07-0064 -->
 
 一件虚假之事并不等于谎言；只有当人有意把它当作谎言时，它才是谎言——这种情况经常发生——也就是它以让一个谎言被当作真理为目标时。
@@ -283,8 +279,6 @@ max_segment_id: 114
 <!-- id: s24-07-0066 -->
 
 正是在精神分析中，这种对 *Verneinung* 的提升……
-
-> 参读弗洛伊德　[《否定》· 否定与压抑的解除](obsidian://lct-segment?vault=Freud-Chinese-Translation-Project&id=freud-14-02-0003)
 
 <!-- id: s24-07-0067 -->
 

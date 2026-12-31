@@ -218,8 +218,6 @@ max_segment_id: 56
 
 1. *Urverdrängt* 是弗洛伊德用来指称原初被压抑者的德语词；这种原初压抑永远无法被解除。
 
-> 参读弗洛伊德　[《压抑》· 原初压抑与表象代表的固着](obsidian://lct-segment?vault=Freud-Chinese-Translation-Project&id=freud-10-13-0008)
-
 <!-- id: s27-07-0050 -->
 
 2. 原文写 *Urêka* 而不是 *Euréka*：这是同德语 *Ur-* 的文字游戏，*Ur-* 指向一切原初之物。

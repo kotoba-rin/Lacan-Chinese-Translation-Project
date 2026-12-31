@@ -406,8 +406,6 @@ max_segment_id: 189
 
 他把这个区分归给魏斯曼……我不能展开；魏斯曼说的并不完全是这个。
 
-> 参读弗洛伊德　[《超越快感原则》· 魏斯曼的躯体与生殖细胞之分](obsidian://lct-segment?vault=Freud-Chinese-Translation-Project&id=freud-13-01-0081)
-
 <!-- id: s21-08-0098 -->
 
 从种质与躯体的分离出发的人，是一个稍早生活、名叫努斯鲍姆的家伙。

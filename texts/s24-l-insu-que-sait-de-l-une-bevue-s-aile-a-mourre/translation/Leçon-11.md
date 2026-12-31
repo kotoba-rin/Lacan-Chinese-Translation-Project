@@ -306,8 +306,6 @@ max_segment_id: 98
 
 弗洛伊德急忙说，人们曾以为这把钥匙能打开那扇门，只是弄错了。
 
-> 参读弗洛伊德　[《日常生活的精神病理学》· 萨克斯混淆家门和事务所的钥匙](obsidian://lct-segment?vault=Freud-Chinese-Translation-Project&id=freud-04-01-0756)
-
 <!-- id: s24-11-0072 -->
 
 对于这个意识，“失误”确实是我们唯一还剩下的意义。

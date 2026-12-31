@@ -62,21 +62,15 @@ max_segment_id: 55
 
 > [注2] 西格蒙德·弗洛伊德：《[群体心理学与自我分析](http://classiques.uqac.ca/classiques/freud_sigmund/essais_de_psychanalyse/Essai_2_psy_collective/Freud_Psycho_collective.pdf)》，收入《精神分析论集》，前引书。
 
-> 参读弗洛伊德　[《群体心理学与自我分析》· 退行性认同与单一特征](obsidian://lct-segment?vault=Freud-Chinese-Translation-Project&id=freud-13-02-0135)
-
 <!-- id: s9-05-0012 -->
 
 恰恰在定义*第二种认同*的结尾，弗洛伊德把它称作退行性认同；只要它同某种放弃对象有关。他把这个对象界定为“*所爱对象*”——在[托普费尔](http://fr.wikipedia.org/wiki/Rodolphe_T%C3%B6pffer)[注3]的漫画中，这个词以连字符幽默地写出——而所爱对象从心仪的女人一直到珍本书。呸！我身边某人曾这样说，以几分愤慨表达对我藏书癖的不满。弗洛伊德告诉我们，这种退行状态总在某种程度上同放弃或失去这个对象有关，而认同正从中涌现。他随即强调了某种每次都令我们赞叹的东西：发现者指出自己经验中一项确定特征；乍看之下，似乎没有任何必然性要求它出现，它只是*偶然特征*。弗洛伊德除了自己的经验以外，也没有用别的东西来证明它。
 
 > [注3] 罗多尔夫·托普费尔（1799—1846），教育家、作家、政治家与漫画作者，被视为漫画这一体裁的创始人。
 
-> 参读弗洛伊德　[《群体心理学与自我分析》· 退行性认同与单一特征](obsidian://lct-segment?vault=Freud-Chinese-Translation-Project&id=freud-13-02-0135)
-
 <!-- id: s9-05-0013 -->
 
 十分值得注意的是，在这种认同中，*自我*有时复制情境中的不爱对象，有时复制所爱对象；但无论哪一种，认同都是*部分的*——*höchst beschränkte*，高度受限，而且重音落在狭窄、缩小之意上。它只取对象化之人的*nur einen einzigen Zug*，也就是*一道单一特征*，把它借来充当德语所谓“*Ersatz*”（替代物）。因此，你们也许会觉得，我从*第二种认同*进入问题，也是在使自己*beschränken*——限制自己、缩窄处理范围；因为还有另一种，即*第一种认同*：它格外具有双价性，并以*吞食—同化的图像*为背景。
-
-> 参读弗洛伊德　[《群体心理学与自我分析》· 退行性认同与单一特征](obsidian://lct-segment?vault=Freud-Chinese-Translation-Project&id=freud-13-02-0135)
 
 <!-- id: s9-05-0014 -->
 
