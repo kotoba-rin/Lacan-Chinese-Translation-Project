@@ -1,39 +1,49 @@
 filters:
   and:
     - file.ext == "md"
-    - file.inFolder("texts")
-    - file.folder.contains("/original")
-    - file.name.startsWith("Leçon-") || file.name.startsWith("Lecon-") || file.name.startsWith("lesson-")
+    - or:
+        - file.inFolder("texts") && file.folder.endsWith("/original") && file.path.split("/").length == 4 && /^(Leçon|Lecon|lesson)-[0-9]+$/i.matches(file.basename)
+        - (file.inFolder("texts") || file.inFolder("supplement")) && file.folder.endsWith("/translation") && file.path.split("/").length == 4 && /^[0-9]{2}_GW-/.matches(file.path.split("/")[1]) && /^[0-9]{2}-/.matches(file.basename)
+        - file.folder == "appendices/translation" && /^GW-[0-9]{2}-Vorwort-der-Herausgeber$/.matches(file.basename)
+        - file.folder == "appendices/bibliography/translation" && /^GW-[0-9]{2}-Bibliographische-Anmerkung$/.matches(file.basename)
 formulas:
-  seminarSlug: file.path.split("/")[1]
-  seminarCode: formula.seminarSlug.split("-")[0].lower()
-  seminarOrder: number(formula.seminarCode.replace("s19b", "19.5").replace("s", ""))
-  seminarGroup: if(formula.seminarOrder < 10, "0" + formula.seminarOrder, "" + formula.seminarOrder) + " · " + formula.seminarSlug
-  lessonPadded: file.basename.replace("Leçon-", "").replace("Lecon-", "").replace("lesson-", "")
-  lessonNumber: number(formula.lessonPadded)
-  lessonId: formula.seminarCode + "-" + formula.lessonNumber
-  lessonTitle: formula.lessonId + " · Leçon " + formula.lessonPadded
-  originalPath: file.path
-  translationPath: file.path.replace("/original/", "/translation/")
-  notesIndexPath: '"texts/" + formula.seminarSlug + "/notes/README.md"'
+  isFreud: file.folder.endsWith("/translation")
+  isAppendix: file.inFolder("appendices")
+  isSupplement: file.inFolder("supplement")
+  collection: if(formula.isFreud, "弗洛伊德全集", "拉康研讨班")
+  volumeNo: if(formula.isAppendix, file.basename.split("-")[1], if(formula.isFreud, file.path.split("/")[1].slice(0, 2), ""))
+  seminarSlug: if(formula.isAppendix, "GW-" + formula.volumeNo, file.path.split("/")[1])
+  seminarCode: if(formula.isFreud, if(formula.isSupplement, "freud-nb", "freud-" + formula.volumeNo), formula.seminarSlug.split("-")[0].lower())
+  seminarOrder: if(formula.isFreud, number(formula.volumeNo), number(formula.seminarCode.replace("s19b", "19.5").replace("s", "")))
+  seminarGroup: if(formula.isFreud, "弗洛伊德全集 · " + if(formula.isSupplement, "补遗卷", "GW " + formula.volumeNo), if(formula.seminarOrder < 10, "0" + formula.seminarOrder, "" + formula.seminarOrder) + " · " + formula.seminarSlug)
+  lessonPadded: if(formula.isAppendix, if(file.inFolder("appendices/bibliography"), "附", "序"), if(formula.isFreud, file.basename.slice(0, 2), file.basename.split("-")[1]))
+  lessonNumber: if(formula.isAppendix, if(formula.lessonPadded == "附", 100, -1), number(formula.lessonPadded))
+  lessonId: if(formula.isAppendix, if(formula.lessonPadded == "附", "gw-bib-", "gw-ed-") + formula.volumeNo, formula.seminarCode + "-" + if(formula.isFreud, formula.lessonPadded, formula.lessonNumber))
+  lessonTitle: if(formula.isFreud, file.basename, formula.lessonId + " · Leçon " + formula.lessonPadded)
+  sourcePath: if(formula.isFreud, file.path.replace("/translation/", if(formula.isAppendix, "/", "/original/")), file.path)
+  originalPath: if(formula.isSupplement && !link(formula.sourcePath).asFile(), "", formula.sourcePath)
+  translationPath: if(formula.isFreud, file.path, file.path.replace("/original/", "/translation/"))
+  notesIndexPath: if(formula.isFreud, file.folder.replace("/translation", "/notes/") + formula.lessonId + ".md", "texts/" + formula.seminarSlug + "/notes/README.md")
   translationFile: link(formula.translationPath).asFile()
   translationStatus: if(formula.translationFile, "已有译文", "译文不存在")
-  translationProgress: if(formula.translationFile, formula.translationFile.properties.translation_progress, 0)
-  translationProgressLabel: if(formula.translationFile, formula.translationFile.properties.translation_progress_label, "0.00%")
-  untranslatedCount: if(formula.translationFile, formula.translationFile.properties.untranslated_count, "")
-  maxSegmentId: if(formula.translationFile, formula.translationFile.properties.max_segment_id, "")
-  original: link(formula.originalPath, "打开原文")
+  translationProgress: if(formula.isFreud, "", if(formula.translationFile, formula.translationFile.properties.translation_progress, 0))
+  translationProgressLabel: if(formula.isFreud, "", if(formula.translationFile, formula.translationFile.properties.translation_progress_label, "0.00%"))
+  untranslatedCount: if(formula.translationFile && !formula.isFreud, formula.translationFile.properties.untranslated_count, "")
+  maxSegmentId: if(formula.translationFile && !formula.isFreud, formula.translationFile.properties.max_segment_id, "")
+  original: if(formula.originalPath, link(formula.originalPath, "打开原文"), "仅中译")
   translation: link(formula.translationPath, if(formula.translationFile, "打开译文", "新建翻译"))
   notes: link(formula.notesIndexPath, "阅读笔记")
 properties:
+  formula.collection:
+    displayName: 文库
   formula.lessonTitle:
-    displayName: Leçon
+    displayName: 文本
   formula.lessonId:
     displayName: 编号
   formula.seminarSlug:
-    displayName: 研讨班
+    displayName: 分卷目录
   formula.seminarGroup:
-    displayName: 研讨班
+    displayName: 分卷
   formula.original:
     displayName: 原文
   formula.translation:
@@ -55,7 +65,7 @@ properties:
   formula.maxSegmentId:
     displayName: 最大分段
   file.mtime:
-    displayName: 原文最近修改
+    displayName: 文本最近修改
 views:
   - type: lacan-lesson-list
     name: 文本清单
