@@ -1,8 +1,8 @@
 (function () {
   "use strict";
 
-  function read(key) {
-    try { return localStorage.getItem(key); } catch (error) { return null; }
+  function read(key, fallback) {
+    try { return localStorage.getItem(key); } catch (error) { return fallback || null; }
   }
 
   function save(key, value) {
@@ -52,6 +52,11 @@
       displayOptions.setAttribute("role", "group");
       options.prepend(displayOptions);
     }
+    // History traversal can restore stale form values after DOMContentLoaded.
+    // The controls must reflect the reader's preferences, not the history entry.
+    options.querySelectorAll("input").forEach(function (control) {
+      control.autocomplete = "off";
+    });
     var fonts = options.querySelector(".lacan-ebook-fonts");
     var sizeLabel = fonts.querySelector("output");
     var pagesChoice = options.querySelector('[value="pages"]');
@@ -89,8 +94,12 @@
     var sidebarWasOpen;
     var canPaginate = !!(window.CSS && CSS.supports && CSS.supports("column-fill", "auto"));
     pagesChoice.disabled = !canPaginate;
-    pagesChoice.checked = canPaginate && read("lacan-ebook-flow") !== "scroll";
-    scrollChoice.checked = !pagesChoice.checked;
+    function restoreFlowChoice() {
+      var flow = read("lacan-ebook-flow", scrollChoice.checked ? "scroll" : "pages");
+      pagesChoice.checked = canPaginate && flow !== "scroll";
+      scrollChoice.checked = !pagesChoice.checked;
+    }
+    restoreFlowChoice();
     var enabled = false;
     var paged = false;
     var size = Number(read("lacan-ebook-size")) || 20;
@@ -214,9 +223,20 @@
     function landmark(mark) {
       var block = (mark.id && document.getElementById(mark.id)) || blocks[mark.index];
       if (!block || block.getClientRects().length) return block;
-      // Hiding a translation or note can remove the current target. Prefer
-      // its paragraph, then the following text, then the last visible block.
+      // Parallel texts can repeat a fragment ID or qualify it by language.
+      // Prefer the corresponding visible anchor within this paragraph.
       var section = block.closest(".parallel-paragraph, .original-notes") || block;
+      if (block !== section && block.id) {
+        var id = block.id.replace(/^(orig|zh)-/, "");
+        var counterpart = Array.prototype.find.call(section.querySelectorAll("[id]"), function (node) {
+          return node.id.replace(/^(orig|zh)-/, "") === id && node.getClientRects().length;
+        });
+        if (counterpart) return counterpart;
+        // The folded summary may be alone at the foot of a column.
+        var text = section.querySelector(block.closest(".translation-block") ? ".original-paragraph" : ".translation-block");
+        if (text && text.getClientRects().length) return text;
+      }
+      // Fall back to the paragraph, the following text or the last visible block.
       var index = Array.prototype.indexOf.call(blocks, section);
       if (index < 0) return null;
       for (var i = index; i < blocks.length; i++) {
@@ -515,7 +535,11 @@
       clearTimeout(scrollTimer);
       scrollTimer = setTimeout(rememberScroll, 150);
     }, { passive: true });
-    window.addEventListener("pagehide", function () { rememberScroll(true); });
+    var cachedPosition;
+    window.addEventListener("pagehide", function (event) {
+      rememberScroll(true);
+      if (event.persisted) cachedPosition = paged ? position : bookmark();
+    });
     document.addEventListener("visibilitychange", function () {
       if (document.hidden) rememberScroll(true);
     });
@@ -538,13 +562,20 @@
     // restoration. DOMContentLoaded and load do not run on that path.
     window.addEventListener("pageshow", function (event) {
       if (!event.persisted) return;
-      var mark = history.state && history.state.lacanCardReturn;
-      if (!mark) return;
-      if (paged) layout(mark);
+      var mark = (history.state && history.state.lacanCardReturn) || cachedPosition ||
+        (paged ? position : bookmark());
+      // Settings may have changed in the chapter we just left. Restore the
+      // latest choices before locating the saved link in the new layout.
+      var mode = read("lacan-ebook");
+      var on = mode === null ? enabled : mode === "true";
+      restoreFlowChoice();
+      size = Number(read("lacan-ebook-size")) || size;
+      if (on !== enabled) setMode(on, mark);
       else {
-        restoreScroll(mark);
-        trackInitialScroll(mark);
+        if (enabled) setSize(size);
+        applyFlow(mark);
       }
+      trackInitialScroll(mark);
     });
 
     // Focus, browser find and fragment links can scroll an overflow:hidden
@@ -653,25 +684,55 @@
         reflow();
       }
     });
-    main.addEventListener("toggle", reflow, true);
+    // Browsers open a closed <details> before hashchange, even on Forward.
+    // While a source is folded, keep its fragment IDs on hidden siblings so
+    // ordinary links and history still work and landmark() can find the translation.
+    var folded = new WeakMap();
+    function updateSourceAnchors(source) {
+      if (source.open) {
+        if (!folded.has(source)) return;
+        folded.get(source).forEach(function (entry) {
+          entry.alias.remove();
+          entry.node.id = entry.alias.id;
+        });
+        folded.delete(source);
+        return;
+      }
+      var anchors = source.querySelectorAll("a[id], .anchor[id], .footnote-reference[id], :is(h1,h2,h3,h4,h5,h6)[id]");
+      folded.set(source, Array.from(anchors, function (node) {
+        var alias = document.createElement("span");
+        alias.hidden = true;
+        alias.id = node.id;
+        node.removeAttribute("id");
+        source.before(alias);
+        return { node: node, alias: alias };
+      }));
+    }
+    main.addEventListener("toggle", function (event) {
+      if (event.target.matches("details.original-block")) updateSourceAnchors(event.target);
+      reflow();
+    }, true);
     main.addEventListener("load", reflow, true);
     window.addEventListener("resize", reflow);
     function followLink() {
-      if (!enabled) return;
+      var mark = target();
       if (window.LacanNavigationSearch) window.LacanNavigationSearch.close();
-      var mark = target() || { page: 0 };
+      // Manual history restoration also applies to ordinary reading.
+      if (!enabled && !mark) return;
+      if (!mark) mark = { page: 0 };
       savePosition(mark);
       if (paged) layout(mark);
       else restoreScroll(mark);
     }
     window.addEventListener("hashchange", followLink);
     document.addEventListener("click", function (event) {
-      if (!enabled || event.defaultPrevented || event.metaKey || event.ctrlKey || event.shiftKey) return;
+      if (event.defaultPrevented || event.button !== 0 || event.metaKey || event.ctrlKey ||
+          event.shiftKey || event.altKey) return;
       var link = event.target.closest("a[href]");
-      if (link && link.hash && link.href === location.href) {
-        event.preventDefault();
-        followLink();
-      }
+      if (!link || !link.hash || link.href !== location.href || link.hasAttribute("download") ||
+          (link.target && link.target !== "_self") || !target()) return;
+      event.preventDefault();
+      followLink();
     });
     window.addEventListener("load", function () {
       // Native fragment scrolling can continue until the page finishes loading.

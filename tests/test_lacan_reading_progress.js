@@ -90,15 +90,17 @@ async (page) => {
     check((await reader.getByRole("status").filter({ hasText: "已清除" }).count()) === 1,
       "Report a successful clear");
     check(await noProgress(), "Clear all articles");
-    await other.close();
-    await reader.reload();
-    check(await noProgress() && await reader.evaluate(() => scrollY === 0),
-      "Closing an idle tab and reloading must not revive cleared progress");
+    // Check the clear action itself. WebKit can discard an ephemeral
+    // context's Cache Storage when the last document is reloaded.
     check(await reader.evaluate(async () => {
       if (!window.caches) return true;
       const content = await caches.match(location.href);
       return content && await content.text() === "cached article";
     }), "Clearing reading progress must leave page content caches intact");
+    await other.close();
+    await reader.reload();
+    check(await noProgress() && await reader.evaluate(() => scrollY === 0),
+      "Closing an idle tab and reloading must not revive cleared progress");
     check(await reader.evaluate(key => localStorage.getItem("lacan-ebook-size") === "22" &&
       localStorage.getItem("lacan-toggle-notes") === "false" && localStorage.getItem("unrelated") === "keep" &&
       (!key || localStorage.getItem(key) === "keep"), siblingKey),
