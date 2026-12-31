@@ -31,8 +31,6 @@ jobs:
         run: python3 -m unittest discover -s tests -p test_ebook_xml_security.py
 
   build:
-    env:
-      KOTOBA_FRONTEND_PREBUILT: "1"  # Private GitLab is unreachable from hosted runners.
     name: Build mdBook
     runs-on: ubuntu-latest
     permissions:
@@ -41,6 +39,8 @@ jobs:
     steps:
       - name: Checkout
         uses: actions/checkout@v6
+        with:
+          submodules: true
 
       - name: Verify the pinned reading theme and test navigation
         run: |

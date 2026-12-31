@@ -44,7 +44,7 @@ def fingerprint(revision, assets):
 
 def verify_prebuilt(revision):
     manifest = json.loads(MANIFEST.read_text(encoding="utf-8"))
-    # The internal GitLab is not available to public runners. Never fetch a moving branch.
+    # Verify offline assets against the pinned revision without fetching the submodule.
     assets = {p.name: p.read_bytes() for p in THEME.iterdir()
               if p.name != "lacan-analytics.js" and p.suffix in (".hbs", ".js", ".css")}
     if fingerprint(revision or manifest["gitlink"], assets) != manifest:
