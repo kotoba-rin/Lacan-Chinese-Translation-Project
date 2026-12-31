@@ -48,6 +48,7 @@ verified_at: 2026-09-14
 
 [[知识库/口腔要求、肛门礼物与回溯性.md|口腔要求、肛门礼物与回溯性]]
 [[知识库/驱力回路与让自己被.md|驱力回路与“让自己被……”]]
+[[知识库/驱力的四个要素与四种命运.md|驱力的四个要素与四种命运]]
 
 [[texts/s8-le-transfert/translation/Leçon-16.md#s8-16-0047|s8-16-0047]]
 [[texts/s8-le-transfert/translation/Leçon-16.md#s8-16-0048|s8-16-0048]]
