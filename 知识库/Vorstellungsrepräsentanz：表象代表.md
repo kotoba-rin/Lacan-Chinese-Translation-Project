@@ -7,6 +7,7 @@ aliases:
   - "表象代理"
   - "Vorstellungsrepraesentanz"
   - "Vorstellungsreprasentanz"
+  - "表象占位者"
 type: knowledge-card
 verification: 部分准确
 tags:
@@ -16,7 +17,7 @@ tags:
   - 研讨班XII
   - 研讨班XIII
   - 领域/精神分析/无意识与主体
-verified_at: 2026-09-26
+verified_at: 2026-12-31
 ---
 
 弗洛伊德的 *Vorstellungsrepräsentanz* 由 *Vorstellung*（表象、观念）与 *Repräsentanz*（代表、代理）构成，常译作“表象代表”“观念代表”或“表象代理”。它所回答的不是驱力本身长什么样，而是身体性的驱力如何在心理装置中取得可以被投注、联结和压抑的代表。
@@ -35,6 +36,8 @@ verified_at: 2026-09-26
 
 《研讨班 XIII》又把该词部署到绘画对象。拉康明确排除“画中内容是表象、画布或画架是它的代表”这种拆分，而把画作本身称作 *Vorstellungsrepräsentanz*：画中之画、画框、透视主体点与观看者被卷入的结构，使画作不再只是某物的普通图像。这个用法是拉康对弗洛伊德术语的再次扩展，不能倒写成弗洛伊德 1915 年已经把绘画规定为“表象代表”。
 
+回到《压抑》的措辞，原压抑使驱力在心理上的“（表象）代表”无法进入意识，固着由此发生。接下来起吸引作用的，是原先已经受到压抑的东西。再往后，弗洛伊德才要求分开追踪表象与附着于它的情感量。对应《研讨班 XI》的两次讲解，第十七课把 *Anziehung* 读为“吸引点”，第十八课把原压抑同最初那对能指中第二项 S₂ 的坠落联系起来。德文中的括号、法文的“表象的代表”和译文中出现的“表象占位者”分别标示了这几层读法。
+
 ## 来源
 
 - [IPA Dictionary：Drive-Presentation / Vorstellungsrepräsentanz](https://online.flippingbook.com/view/544664/749/)（英文；国际精神分析协会概念资料）
@@ -44,6 +47,11 @@ verified_at: 2026-09-26
 - [[texts/s12-problemes-cruciaux-pour-la-psychanalyse/original/Leçon-19.md#s12-19-0040|《研讨班 XII》第十九课 s12-19-0040—s12-19-0042]]（法文；表象、代表与欠缺之主体的位置）
 - [[texts/s13-l-objet-de-la-psychanalyse/original/Leçon-17.md#s13-17-0111|《研讨班 XIII》第十七课 s13-17-0111—s13-17-0114]]（法文；画中之画与绘画对象作为 *Vorstellungsrepräsentanz*）
 - [[texts/s13-l-objet-de-la-psychanalyse/original/Leçon-18.md#s13-18-0107|《研讨班 XIII》第十八课 s13-18-0107]]、[[texts/s13-l-objet-de-la-psychanalyse/original/Leçon-19.md#s13-19-0014|第十九课 s13-19-0014—s13-19-0018]]（法文；画作不是普通表象，而是“表象的代表”）
+- 弗洛伊德，《压抑》，GW X，第 250–251、254–255 页，`freud-10-13-0008`、`freud-10-13-0009`、`freud-10-13-0017`（德文，原压抑、吸引与情感量）
+- 弗洛伊德，《无意识》，GW X，第 264 页，`freud-10-14-0001`（德文，表象仍起作用，却被阻止成为意识）
+- 《研讨班 XI》[[texts/s11-les-quatre-concepts-fondamentaux-de-la-psychanalyse/original/Leçon-05.md#s11-05-0069|s11-05-0069]]（法文，表象占位者与缺失）
+- 《研讨班 XI》[[texts/s11-les-quatre-concepts-fondamentaux-de-la-psychanalyse/original/Leçon-17.md#s11-17-0005|s11-17-0005]]、[[texts/s11-les-quatre-concepts-fondamentaux-de-la-psychanalyse/original/Leçon-17.md#s11-17-0009|s11-17-0009]]、[[texts/s11-les-quatre-concepts-fondamentaux-de-la-psychanalyse/original/Leçon-17.md#s11-17-0012|s11-17-0012]]（法文，拉康对《压抑》的读法、翻译与吸引点）
+- 《研讨班 XI》[[texts/s11-les-quatre-concepts-fondamentaux-de-la-psychanalyse/original/Leçon-18.md#s11-18-0042|s11-18-0042]]（法文，最初一对能指的第二项）
 
 ## 关联
 
@@ -52,12 +60,18 @@ verified_at: 2026-09-26
 [[知识库/异化与分离：主体同大他者的两项操作.md|异化与分离：主体同大他者的两项操作]]
 [[知识库/《宫娥》：福柯的表象分析与拉康的凝视重读.md|《宫娥》：福柯的表象分析与拉康的凝视重读]]
 [[知识库/拉康的主体定义：一个能指为另一个能指代表主体.md|拉康的主体定义：一个能指为另一个能指代表主体]]
+[[知识库/驱力的四个要素与四种命运.md|驱力的四个要素与四种命运]]
 
 [[texts/s8-le-transfert/translation/Leçon-17.md#s8-17-0056|s8-17-0056]]
 [[texts/s10-l-angoisse/translation/Leçon-01.md#s10-01-0132|s10-01-0132]]
 [[texts/s10-l-angoisse/translation/Leçon-01.md#s10-01-0134|s10-01-0134]]
+[[texts/s11-les-quatre-concepts-fondamentaux-de-la-psychanalyse/translation/Leçon-05.md#s11-05-0069|s11-05-0069]]
+[[texts/s11-les-quatre-concepts-fondamentaux-de-la-psychanalyse/translation/Leçon-17.md#s11-17-0005|s11-17-0005]]
+[[texts/s11-les-quatre-concepts-fondamentaux-de-la-psychanalyse/translation/Leçon-17.md#s11-17-0009|s11-17-0009]]
 [[texts/s11-les-quatre-concepts-fondamentaux-de-la-psychanalyse/translation/Leçon-17.md#s11-17-0010|s11-17-0010]]
 [[texts/s11-les-quatre-concepts-fondamentaux-de-la-psychanalyse/translation/Leçon-17.md#s11-17-0011|s11-17-0011]]
+[[texts/s11-les-quatre-concepts-fondamentaux-de-la-psychanalyse/translation/Leçon-17.md#s11-17-0012|s11-17-0012]]
+[[texts/s11-les-quatre-concepts-fondamentaux-de-la-psychanalyse/translation/Leçon-18.md#s11-18-0042|s11-18-0042]]
 [[texts/s12-problemes-cruciaux-pour-la-psychanalyse/translation/Leçon-19.md#s12-19-0040|s12-19-0040]]
 [[texts/s12-problemes-cruciaux-pour-la-psychanalyse/translation/Leçon-19.md#s12-19-0042|s12-19-0042]]
 [[texts/s13-l-objet-de-la-psychanalyse/translation/Leçon-17.md#s13-17-0111|s13-17-0111]]

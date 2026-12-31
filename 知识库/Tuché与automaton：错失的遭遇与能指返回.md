@@ -43,6 +43,7 @@ verified_at: 2026-12-13
 [[知识库/斯多葛派的可说之物与情势：semeion、lekton与tugkanon.md|斯多葛派的可说之物与情势：sēmeion、lekton 与 tugkanon]]
 [[知识库/重复、移情与“把过去活在现在”.md|重复、移情与“把过去活在现在”]]
 [[知识库/重复强迫：恢复性倾向与能指链的坚持.md|重复强迫：恢复性倾向与能指链的坚持]]
+[[知识库/父亲梦见孩子着火：延长睡眠与错失的遭遇.md|父亲梦见孩子着火：延长睡眠与错失的遭遇]]
 
 [[texts/s11-les-quatre-concepts-fondamentaux-de-la-psychanalyse/translation/Leçon-04.md#s11-04-0078|s11-04-0078]]
 [[texts/s11-les-quatre-concepts-fondamentaux-de-la-psychanalyse/translation/Leçon-04.md#s11-04-0081|s11-04-0081]]
