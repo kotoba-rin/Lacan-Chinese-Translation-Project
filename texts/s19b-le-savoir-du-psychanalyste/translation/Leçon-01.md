@@ -298,7 +298,6 @@ max_segment_id: 284
 而他稍后在《​**文明及其不满（Malaise dans la civilisation）**​》里又重新回到这一主题——
 在那里出现了关于“哥白尼式革命（révolution copernicienne）”的最早一段重要论述。
 
-
 <!-- id: s19b-01-0112 -->
 <!-- ids: s19b-01-0112 s19b-01-0113 s19b-01-0114 s19b-01-0115 -->
 
@@ -530,7 +529,6 @@ max_segment_id: 284
 
 正是在这一点上，当弗洛伊德沿着那条通向“彼岸（Jenseits）”、即《​**超越快乐原则（Au-delà du principe du plaisir）​》的道路前行时，他在《​文明及其不满（Malaise dans la civilisation）**​》中又明确地向我们指出了什么？
 无非是这一点：在所谓的社会压抑（répression sociale）之上，很可能还存在着一种——他在文中亲笔写下的——**“有机的压抑（répression organique）”**​。
-
 
 
 <!-- id: s19b-01-0189 -->

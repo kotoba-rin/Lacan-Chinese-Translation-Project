@@ -384,7 +384,6 @@ max_segment_id: 218
 
 </div>
 
-
 <!-- id: s13-01-0087 -->
 
 <div class="text-quotation">
@@ -392,7 +391,6 @@ max_segment_id: 218
 “*它曾在之处，我应在那里作为主体到来。*”
 
 </div>
-
 
 <!-- id: s13-01-0088 -->
 
