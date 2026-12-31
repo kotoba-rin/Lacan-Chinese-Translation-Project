@@ -229,6 +229,25 @@ segments:
 
 知识卡使用 `[[texts/<seminar>/translation/Leçon-xx.md#分段ID|分段ID]]` 在 `## 关联` 中连接译文语境。构建时，知识卡会生成到 `build/知识库/`，对应译文段落底部则以与“阅读笔记”相同的紧凑样式显示“知识库：卡片标题”。同一分段关联多张卡时会合并显示并去重；不需要在译文源文件中重复维护反向链接。
 
+## 参读弗洛伊德
+
+研讨班明确引用或讨论弗洛伊德的某一文本时，核对原句、病例细节或论证后，选取弗洛伊德全集汉译计划中最相关的段落。在当前译段和注释之后另起一行，前后留空行。每个目标单列一条，书名后简述该段内容。只提到人名或无法确定出处时，暂不加链接。
+
+```markdown
+> 参读弗洛伊德　[《释梦》· 释梦与梦的意义](obsidian://lct-segment?vault=Freud-Chinese-Translation-Project&id=freud-02-01-0295)
+```
+
+本地将两个 Obsidian 库分别命名为 `Lacan-Chinese-Translation-Project` 和 `Freud-Chinese-Translation-Project`，两边都启用支持跨库定位的 LCTPlugin。点击书名直达弗洛伊德双语阅读中的对应段落，从该段的“拉康研讨班引用”返回。本地链接只传库名和段号。弗洛伊德原译文以 `<!-- id: freud-02-01-0295 -->` 标记分段，原注续段也有独立段号。
+
+增删参读链接、修改引用段落或更改弗洛伊德作品路径后，在本项目运行 `python3 scripts/check_freud_links.py --sources-only --write-backlinks`。此命令从并列存放的两个项目生成以下文件。
+
+- 本项目的 `scripts/freud_works.json` 记录正卷与补遗卷各篇的相对路径。单独构建研讨班时，脚本按段号查表得到弗洛伊德网页路径。
+- 弗洛伊德项目的 `references/lacan.json` 记录反向引用的卷次、课次、段号、主题和可提取的译文摘录。
+
+两份索引都随各自项目保存。去掉 `--write-backlinks` 可只核对源文件和索引。
+
+mdBook 按 WordPress 的同域路径生成 `/freud-gw/texts/…html#段号` 或 `/freud-gw/supplement/…html#段号`，返回链接使用 `/seminars/…html#段号`。重新构建两本书后，运行 `python3 scripts/check_freud_links.py` 核对网页和段落锚点，并在弗洛伊德项目运行 `python3 .github/scripts/check_book.py` 核对返回链接。
+
 ## 注释和笔记
 
 译文条目中的连续引用区块会被单独分类：

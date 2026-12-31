@@ -57,6 +57,7 @@ jobs:
       - name: Test Markdown build and emphasis rendering
         run: |
           python3 -m unittest discover -s tests -p test_build_from_texts.py
+          python3 -m unittest discover -s tests -p test_freud_links.py
           python3 -m unittest discover -s tests -p test_navigation_index.py
           python3 -m unittest discover -s tests -p test_markdown_emphasis.py
 

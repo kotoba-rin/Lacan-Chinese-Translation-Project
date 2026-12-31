@@ -65,7 +65,8 @@ async (page) => {
     const originalSummary = await summary.innerText();
     await button("电子书模式").tap();
     check(await background() === "rgb(255, 255, 255)", "Ink palette must override dark mode");
-    check(await idLabel.isHidden() && await summary.innerText() === "原文",
+    check(await idLabel.isHidden() && await summary.locator(".original-ids").isHidden() &&
+      (await summary.innerText()).trim() === "原文",
       "Hide both the paragraph label and the IDs in the source toggle");
     check((await main.boundingBox()).height > 530, "Use the full 568px screen for reading");
     await toggleBars(true);
