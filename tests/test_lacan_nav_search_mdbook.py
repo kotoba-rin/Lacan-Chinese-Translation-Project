@@ -1,3 +1,5 @@
+import subprocess
+import sys
 import unittest
 from pathlib import Path
 
@@ -6,6 +8,10 @@ ROOT = Path(__file__).resolve().parents[1]
 
 
 class LacanNavigationSearchMdBookTest(unittest.TestCase):
+    @classmethod
+    def setUpClass(cls):
+        subprocess.run([sys.executable, "frontend/build.py"], cwd=ROOT, check=True)
+
     def test_global_navigation_search_is_lazy_and_accessible(self):
         script = (ROOT / "theme" / "lacan-nav-search.js").read_text(encoding="utf-8")
         styles = (ROOT / "theme" / "lacan-nav-search.css").read_text(encoding="utf-8")

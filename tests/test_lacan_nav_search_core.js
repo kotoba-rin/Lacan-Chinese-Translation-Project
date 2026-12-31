@@ -1,6 +1,7 @@
 const assert = require("assert");
 const path = require("path");
 
+require("node:child_process").execFileSync("python3", [path.join(__dirname, "..", "frontend", "build.py")]);
 const core = require(path.join(__dirname, "..", "theme", "lacan-nav-search-core.js"));
 
 const index = {
