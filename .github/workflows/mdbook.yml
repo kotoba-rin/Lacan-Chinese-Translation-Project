@@ -44,7 +44,8 @@ jobs:
 
       - name: Verify the pinned reading theme and test navigation
         run: |
-          python3 frontend/build.py --prebuilt
+          python3 frontend/build.py
+          python3 frontend/build.py --check
           for script in theme/*.js; do node --check "$script"; done
           node tests/test_lacan_nav_search_core.js
           python3 -m unittest discover -s tests -p test_frontend.py
