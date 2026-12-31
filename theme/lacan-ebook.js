@@ -9,11 +9,71 @@
     try { localStorage.setItem(key, value); } catch (error) { /* Session only. */ }
   }
 
+  // Pair the printed labels within their paragraph. Repeated [注] follow
+  // reading order, whereas numbered notes can share a single quotation.
+  function linkTranslationNotes(main) {
+    var groups = new Map();
+    var markers = [];
+    var pattern = /[\[【〔［](原文注|译注|注)(\d*)[\]】〕］]|原文注(\d+)(?=：)/g;
+    var walker = document.createTreeWalker(main, NodeFilter.SHOW_TEXT);
+    var node;
+    while ((node = walker.nextNode())) {
+      if (!node.data.includes("注")) continue;
+      var parent = node.parentElement;
+      if (!parent.closest(".translation-block, div.note-block") ||
+          parent.closest("a:not(.header), code, pre, script, .original-block, .commentary-block")) continue;
+      var owner = parent.closest("[data-note-for], .parallel-paragraph");
+      if (!owner) continue;
+      var quote = parent.closest("blockquote");
+      var definition = parent.closest("div.note-block") ||
+        (quote && /^\s*\[注\]/.test(quote.textContent));
+      for (var match of node.data.matchAll(pattern)) {
+        // 〔原文注N〕 can be collected after several paragraphs of an appendix.
+        var key = (owner.dataset.noteFor || owner.id) + (match[1] === "译注" ? "-tr" : "-n") + match[2];
+        if (match[1] === "原文注" || match[3]) key = "src-" + (match[3] || match[2]);
+        if (!groups.has(key)) groups.set(key, { refs: 0, notes: 0 });
+        var group = groups.get(key);
+        var back = !!(definition || match[3]);
+        var index = back ? ++group.notes : ++group.refs;
+        markers.push({ node, match, group, back, suffix: key + "-" + index });
+      }
+    }
+
+    // Work backwards so splitting a text node preserves earlier offsets,
+    // including adjacent markers such as [注1][注].
+    markers.reverse().forEach(function (marker) {
+      var { node, match, group, back, suffix } = marker;
+      if (group.refs !== group.notes) return;
+      var link = document.createElement("a");
+      link.className = back ? "note-backref" : "note-ref";
+      link.id = (back ? "note-" : "ref-") + suffix;
+      link.href = (back ? "#ref-" : "#note-") + suffix;
+      link.title = back ? "返回正文注号" : "查看注释";
+      var text = node.splitText(match.index);
+      text.splitText(match[0].length);
+      text.replaceWith(link);
+      link.append(text);
+      // mdBook makes the whole heading a permalink. Keep the label outside
+      // that link, while preserving the heading ID and surrounding markup.
+      var header = link.closest("a.header");
+      if (header) {
+        var tail = document.createRange();
+        tail.selectNodeContents(header);
+        tail.setStartAfter(link);
+        var rest = header.cloneNode(false);
+        rest.append(tail.extractContents());
+        header.after(link);
+        if (rest.textContent) link.after(rest);
+      }
+    });
+  }
+
   function setup() {
     var root = document.documentElement;
     var main = document.querySelector("#mdbook-content main");
     var menu = document.getElementById("mdbook-menu-bar");
     if (!main || !menu || /\/print\.html$/.test(location.pathname)) return;
+    linkTranslationNotes(main);
 
     var toggle = document.createElement("button");
     toggle.className = "icon-button lacan-ebook-toggle";
@@ -232,6 +292,15 @@
           return node.id.replace(/^(orig|zh)-/, "") === id && node.getClientRects().length;
         });
         if (counterpart) return counterpart;
+        // mdBook's French footnotes have their own IDs. When the original
+        // is hidden, match the printed number in this translation only.
+        var number = block.classList.contains("footnote-reference") ? block.textContent : block.dataset.footnote;
+        if (number) {
+          var ref = Array.prototype.find.call(section.querySelectorAll(".translation-block .note-ref"), function (node) {
+            return node.textContent === "[注" + number + "]" && node.getClientRects().length;
+          });
+          if (ref) return ref;
+        }
         // The folded summary may be alone at the foot of a column.
         var text = section.querySelector(block.closest(".translation-block") ? ".original-paragraph" : ".translation-block");
         if (text && text.getClientRects().length) return text;
@@ -405,6 +474,18 @@
       if (!node || !main.contains(node)) return null;
       if (node.classList.contains("paragraph-anchor-alias")) node = node.parentNode;
       return { id: node.id };
+    }
+
+    // An explicit note link can reveal its destination without changing the
+    // saved visibility of other notes. A normal paragraph link stays unchanged.
+    var preview;
+    function prepareNote(mark) {
+      if (preview) preview.classList.remove("note-preview");
+      var node = mark && document.getElementById(mark.id);
+      if (!node || !node.matches(".note-ref, .note-backref, .footnote-reference, .footnote-definition > li")) return;
+      if (enabled) setControls(false);
+      preview = root.classList.contains("hide-notes") && node.closest(".note-block");
+      if (preview) preview.classList.add("note-preview");
     }
 
     function setSize(value) {
@@ -677,6 +758,7 @@
       }
     }, true);
     document.addEventListener("change", function (event) {
+      if (event.target.matches('[data-lacan-toggle="notes"]')) prepareNote(null);
       if (event.target === pagesChoice || event.target === scrollChoice) {
         save("lacan-ebook-flow", event.target.value);
         applyFlow(positionBeforeReflow());
@@ -703,6 +785,7 @@
         var alias = document.createElement("span");
         alias.hidden = true;
         alias.id = node.id;
+        if (node.classList.contains("footnote-reference")) alias.dataset.footnote = node.textContent;
         node.removeAttribute("id");
         source.before(alias);
         return { node: node, alias: alias };
@@ -716,13 +799,17 @@
     window.addEventListener("resize", reflow);
     function followLink() {
       var mark = target();
+      prepareNote(mark);
       if (window.LacanNavigationSearch) window.LacanNavigationSearch.close();
       // Manual history restoration also applies to ordinary reading.
       if (!enabled && !mark) return;
       if (!mark) mark = { page: 0 };
       savePosition(mark);
       if (paged) layout(mark);
-      else restoreScroll(mark);
+      else {
+        restoreScroll(mark);
+        trackInitialScroll(mark);
+      }
     }
     window.addEventListener("hashchange", followLink);
     document.addEventListener("click", function (event) {
@@ -760,7 +847,10 @@
     var linked = !returning && target();
     var ink = root.classList.contains("lacan-ink");
     var start = returning || linked || ((!location.hash || ink) && saved);
-    if (linked) savePosition(linked);
+    if (linked) {
+      prepareNote(linked);
+      savePosition(linked);
+    }
     if (ink) setMode(true, start || { page: 0 });
     else if (start) restoreScroll(start);
 

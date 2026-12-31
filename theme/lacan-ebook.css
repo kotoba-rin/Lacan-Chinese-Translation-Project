@@ -37,6 +37,18 @@ html:not(.lacan-ink) #lacan-ebook-options fieldset { display: none; }
 }
 
 @media screen {
+  .content main :is(.note-ref, .note-backref) {
+    white-space: nowrap;
+    text-decoration: underline;
+    text-underline-offset: 0.15em;
+    scroll-margin-top: var(--lacan-reading-offset);
+  }
+  .content main :is(.note-ref, .note-backref, .footnote-reference, .footnote-definition > li):target {
+    outline: 2px solid currentColor;
+    outline-offset: 2px;
+  }
+  html.hide-notes .content main .note-block.note-preview { display: block; }
+
   /* Set the palette before paint without changing the saved mdBook theme. */
   html.lacan-ink {
     --menu-bar-height: 44px;
@@ -266,6 +278,10 @@ html:not(.lacan-ink) #lacan-ebook-options fieldset { display: none; }
   .lacan-ink .lacan-lesson-number { display: inline; font-size: inherit; }
   .lacan-ink .lacan-lesson-date { display: inline-block; margin: 0 0 0 1em; letter-spacing: 0.03em; }
   .lacan-ink .content main .parallel-text { display: block; }
+  /* WebKit can report correct coordinates but leave later columns blank
+     when paragraphs in a very long chapter are positioned relatively. */
+  .lacan-ebook .content main :is(.parallel-paragraph, .note-block, .commentary-block),
+  .lacan-ebook .content main .paragraph-anchor-alias { position: static; }
   .lacan-ink .content main .paragraph-id,
   .lacan-ink .content main .original-ids { display: none; }
   .lacan-ink .content main .parallel-paragraph { padding: 0.35em 0; }
