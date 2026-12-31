@@ -13,6 +13,19 @@ output/ebooks/
 # Local Obsidian configuration and independently installed plugins
 .obsidian/
 
+# Freud volumes downloaded alongside the seminars through LCTPlugin
+/texts/[0-9][0-9]_GW-*/
+/supplement/19_GW-Nachtragsband_1885-1938/
+/appendices/GW-*-Vorwort-der-Herausgeber.md
+/appendices/translation/GW-*-Vorwort-der-Herausgeber.md
+/appendices/bibliography/GW-*-Bibliographische-Anmerkung.md
+/appendices/bibliography/translation/GW-*-Bibliographische-Anmerkung.md
+/appendices/notes/gw-ed-[0-9][0-9].md
+/appendices/bibliography/notes/gw-bib-[0-9][0-9].md
+/assets/gw/[0-9][0-9]-[0-9][0-9][0-9]*.png
+/assets/full/[0-9][0-9]-[0-9][0-9][0-9]*.png
+/references/lacan.json
+
 # Local workspaces
 weread/
 test/
