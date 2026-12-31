@@ -851,11 +851,9 @@ max_segment_id: 263
 
 “*我在这里不对它作批判……*
 
-
 <!-- id: s18-10-0206 -->
 
 他谈的是自己写下的东西，在 1938 年出版时，谈的是自己的历史假说，也就是他从泽林那里重新提出的假说……*因为一切已经取得的结果*——译者这样写道——*构成由这些结果推导而来、并不断与之相关的心理学推论……*”
-
 
 <!-- id: s18-10-0207 -->
 
@@ -865,26 +863,21 @@ max_segment_id: 263
 
 - “*denn sie bilden die Voraussetzung*”：*因为它们构成前提*；
 
-
 <!-- id: s18-10-0209 -->
 
 - “*der psychologischen Erörterungen*”：*那些心理学讨论的前提*；这些讨论从上述材料……
-
 
 <!-- id: s18-10-0210 -->
 
 - “*von ihnen ausgehen*”：*出发，并且一次又一次……*
 
-
 <!-- id: s18-10-0211 -->
 
 - “*auf sie zurückkommen*”：*返回这些材料*。
 
-
 <!-- id: s18-10-0212 -->
 
 ［*Ich beginne damit, die Ergebnisse meiner zweiten, der rein historischen Studie über Moses zu resümieren. Sie werden hier keiner neuerlichen Kritik unterzogen werden, <u>denn sie bilden die Voraussetzung</u> <u>der psychologischen Erörterungen</u>, die <u>von ihnen ausgehen</u> und immer wieder <u>auf sie zurückkommen</u>.*（第三章，前言二，*1938 年 6 月*）——“我先概述自己第二项、纯粹历史性的摩西研究之结果。这里不再重新批判这些结果，<u>因为它们构成心理学讨论的前提</u>；这些讨论<u>从它们出发</u>，又不断<u>返回它们</u>。”］
-
 
 <!-- id: s18-10-0213 -->
 
@@ -1050,7 +1043,6 @@ max_segment_id: 263
 
 这是怎样发生的？某种宗教建构的一切，真正系结于此；可惜，*这种建构无法被还原*，甚至无法被还原为弗洛伊德挂在自己的第二个神话——《图腾与禁忌》——上的东西，也就是不多不少，他的*第二拓扑学*。我们以后可以展开这一点。
 
-
 <!-- id: s18-10-0253 -->
 
 因为请注意，*第二拓扑学*的重大创新就是*超我*。*超我*的本质是什么？
@@ -1062,7 +1054,6 @@ max_segment_id: 263
 <!-- id: s18-10-0255 -->
 
 *超我*发出怎样的命令？确切地说，它起源于这个不仅仅属于神话的*原初父亲*，起源于作为此物本身的对*纯粹享乐*之*召唤*，也就是*同时*对*不阉割*的召唤。
-
 
 <!-- id: s18-10-0256 -->
 

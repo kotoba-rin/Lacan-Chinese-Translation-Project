@@ -16,6 +16,22 @@ spec.loader.exec_module(build_from_texts)
 
 
 class FreudReferenceTest(unittest.TestCase):
+    def test_lesson_rejects_repeated_target_even_with_a_different_label(self):
+        with tempfile.TemporaryDirectory() as directory:
+            path = Path(directory) / "Leçon-01.md"
+            first = (
+                "<!-- id: s1-01-0005 -->\n\n正文\n\n"
+                "> 参读弗洛伊德　[《释梦》· 梦的解释](obsidian://lct-segment?vault=Freud-Chinese-Translation-Project"
+                "&id=freud-02-01-0295)\n"
+            )
+            second = first.replace("0005", "0006").replace("梦的解释", "另一处讨论")
+            path.write_text(first + "\n" + second, encoding="utf-8")
+            with self.assertRaisesRegex(ValueError, "Duplicate Freud reference freud-02-01-0295"):
+                build_from_texts.parse_translation(path)
+            path.write_text(first + "\n" + second.replace("0295", "0296"), encoding="utf-8")
+            entries = build_from_texts.parse_translation(path)
+            self.assertEqual([len(entry.freud_links) for entry in entries], [1, 1])
+
     def test_vault_reference_stays_with_merged_translation_and_outside_prose(self):
         with tempfile.TemporaryDirectory() as directory:
             path = Path(directory) / "Leçon-01.md"

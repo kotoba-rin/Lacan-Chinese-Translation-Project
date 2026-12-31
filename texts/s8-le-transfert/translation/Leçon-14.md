@@ -118,7 +118,6 @@ max_segment_id: 93
 
 “医生通常无法使被分析者免于治疗的这一阶段；他必须让被分析者重新体验自己被遗忘的生活中的某个部分，同时必须留意使某种程度的 *Überlegenheit*（优越性）得以保留。凭借它，那种表面的现实（*die anscheinende Realität*）才能一次又一次被认作一段被遗忘的过去的映现，如同镜中的反射。”   
 
-
 <!-- id: s8-14-0021 -->
 
 德文原文:   
@@ -126,13 +125,11 @@ In der Regel kann der Arzt dem Analysierten diese Phase der Kur nicht ersparen; 
 und hat dafür zu sorgen, daß ein Maß von Überlegenheit erhalten bleibt, kraft dessen die anscheinende Realität doch immer wieder als Spiegelung einer vergessenen
 Vergangenheit erkannt wird.  
 
-
 <!-- id: s8-14-0022 -->
 
 天知道，对这处 *Überlegenheit* 的标示催生了多少阐释上的滥用。正是围绕它，整套同所谓“自我的健康部分”结盟的理论才得以建立。然而，这段文字里完全没有类似的意思。我要再怎么强调也不为过：你们应当已经注意到，此处的 *Überlegenheit* 具有某种中性（*neuter*）的性质[注]，它既不在这一边，也不在另一边。
 
 > [注] 德语 *Überlegenheit* 通常指“优越、占优势或居于上风”。弗洛伊德原句只说应当使“一定程度的 *Überlegenheit* 得以保留”（*daß ein Maß von Überlegenheit erhalten bleibt*），并未指明它由医生还是病人持有。
-
 
 
 <!-- id: s8-14-0023 -->
@@ -143,7 +140,6 @@ Vergangenheit erkannt wird.
 “……只须留意使病人保持某种程度的宁静优越性——原文里根本没有这种说法——以便他尽管如此仍能确认，自己重新体验和再生产的现实不过是表面的而已[注1]。”  
 
 > [注1] 参见西格蒙德·弗洛伊德：《精神分析论集》，Hesnard 译，巴黎：“Payot 小丛书”，1970年，第22页。
-
 
 <!-- id: s8-14-0025 -->
 
@@ -225,7 +221,6 @@ Vergangenheit erkannt wird.
 同这个事实构成两极关系的，还有另一端[注4]：原初主体不只要以大他者善意所赐的面包为食，更确确实实要以喂养者的身体为食。   
 
 > [注4] 弗洛伊德实际上直到1915年才把食人行为本身视为具有性意义（参见《性学三论》，伽利玛出版社“观念”丛书，1962年，第95页）。不过，弗洛伊德的文本中找不到“大他者的善意”这一说法，因此编者提出一种文本校订，以消除速记稿的歧义。拉康也可能确实说了速记员所听到并记下的那句话：“它提醒我们——这正是弗洛伊德最初的表述所遮蔽的——对人而言，进食系于大他者的善意，并通过一种两极关系同这一事实相连。”
-
 
 <!-- id: s8-14-0047 -->
 
