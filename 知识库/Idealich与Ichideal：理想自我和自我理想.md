@@ -51,6 +51,7 @@ verified_at: 2026-12-20
 [[知识库/倒置花束实验与拉康的光学图式.md|倒置花束实验与拉康的光学图式]]
 [[知识库/耶克尔斯、贝格勒与《转移与爱》.md|耶克尔斯、贝格勒与《转移与爱》]]
 [[知识库/自我心理学与适应概念.md|自我心理学与适应概念]]
+[[知识库/从群体图式到催眠：对象a与自我理想的距离.md|从群体图式到催眠：对象 (a) 与自我理想的距离]]
 
 [[texts/s1-les-ecrits-techniques-de-freud/translation/Leçon-12.md#s1-12-0102|s1-12-0102]]
 [[texts/s1-les-ecrits-techniques-de-freud/translation/Leçon-12.md#s1-12-0134|s1-12-0134]]
