@@ -15,6 +15,57 @@ sys.modules[spec.name] = build_from_texts
 spec.loader.exec_module(build_from_texts)
 
 
+class FreudReferenceTest(unittest.TestCase):
+    def test_vault_reference_stays_with_merged_translation_and_outside_prose(self):
+        with tempfile.TemporaryDirectory() as directory:
+            path = Path(directory) / "Leçon-01.md"
+            path.write_text(
+                "<!-- id: s1-01-0001 -->\n<!-- ids: s1-01-0001 s1-01-0002 -->\n\n"
+                "正文[注]\n\n> [注] 译注\n\n"
+                "> 参读弗洛伊德　[《释梦》· 梦的解释](obsidian://lct-segment?vault=Freud-Chinese-Translation-Project"
+                "&id=freud-02-01-0003)\n\n<!-- id: s1-01-0003 -->\n\n后段\n",
+                encoding="utf-8",
+            )
+            first, second = build_from_texts.parse_translation(path)
+        rendered = build_from_texts.render_translation_entry(first)
+        self.assertEqual(rendered.body, "正文[注]")
+        self.assertIn("译注", rendered.notes)
+        self.assertEqual(rendered.commentary, "")
+        self.assertEqual(second.freud_links, [])
+        html = "\n".join(build_from_texts.render_parallel_block(first.paragraph_ids, [], rendered))
+        self.assertIn('id="s1-01-0002"', html)
+        self.assertIn('href="/freud-gw/texts/02_GW-II-III_1900-1901/translation/'
+                      '01-Die-Traumdeutung-1900.html#freud-02-01-0003"', html)
+        self.assertNotIn("obsidian:", html)
+
+    def test_supplement_and_non_ascii_filename(self):
+        self.assertEqual(
+            build_from_texts.freud_reader_href("freud-nb-44-0030"),
+            "/freud-gw/supplement/19_GW-Nachtragsband_1885-1938/translation/"
+            "44-Originalnotizen-zu-einem-Fall-von-Zwangsneurose-Rattenmann-1907-1908.html#freud-nb-44-0030",
+        )
+        self.assertIn("02-%C3%9Cber", build_from_texts.freud_reader_href("freud-02-02-0001"))
+
+    def test_reject_missing_id_and_unsafe_or_wrong_work_path(self):
+        for target in ("texts/v/translation/example.md", "freud-99-99-9999", "freud-02-01-0003&file=a"):
+            with self.subTest(target=target), self.assertRaises(ValueError):
+                build_from_texts.freud_reader_href(target)
+        for path in ("//other.host/a.md", "texts/../translation/title.md",
+                     "texts/02_GW-II-III_1900-1901/translation/02-Wrong-1900.md"):
+            with self.subTest(path=path), self.assertRaises(ValueError):
+                build_from_texts.freud_reader_href("freud-02-01-0003", {"freud-02-01": path})
+
+    def test_old_block_links_and_mistyped_plugin_links_cannot_leak_into_book(self):
+        with tempfile.TemporaryDirectory() as directory:
+            path = Path(directory) / "Leçon-01.md"
+            for uri in ("open?vault=Freud-Chinese-Translation-Project&file=foo%23%5Efreud-02-01-0003",
+                        "lct-segment?vault=Wrong&id=freud-02-01-0003"):
+                path.write_text("<!-- id: s1-01-0001 -->\n\n正文\n\n> 参读弗洛伊德　[《释梦》](obsidian://" + uri + ")\n",
+                                encoding="utf-8")
+                with self.assertRaisesRegex(ValueError, "Malformed Freud reference"):
+                    build_from_texts.parse_translation(path)
+
+
 class DuplicateIdValidationTest(unittest.TestCase):
     def test_duplicate_id_markers_raise_with_file_and_line_numbers(self):
         source = "\n".join(

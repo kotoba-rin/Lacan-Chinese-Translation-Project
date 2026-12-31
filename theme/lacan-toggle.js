@@ -37,7 +37,7 @@
       var stored = window.localStorage.getItem(key(name));
       return stored === null || stored === "true";
     } catch (error) {
-      return true;
+      return !document.documentElement.classList.contains(toggles[name]);
     }
   }
 
@@ -1690,6 +1690,9 @@
     refineThemeMenu();
     ensureToolPanel();
     applyAll();
+    window.addEventListener("pageshow", function (event) {
+      if (event.persisted) applyAll();
+    });
 
     Array.prototype.forEach.call(document.querySelectorAll(".parallel-paragraph"), function (section) {
       ensureParagraphAnchors(section);

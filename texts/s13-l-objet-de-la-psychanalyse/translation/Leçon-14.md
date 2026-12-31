@@ -619,3 +619,4 @@ max_segment_id: 129
 尽管如此，弗洛伊德[注10]已经在某处指出这一点；谈到《文明及其不满》时，我们还必须沿这条路重新走过，以拾回自己的线索。
 
 > [注10] 西格蒙德·弗洛伊德（1929）：[《Das Unbehagen in der Kultur》](http://gutenberg.spiegel.de/buch/922/1)，法译[《文化中的不适》](http://classiques.uqac.ca/classiques/freud_sigmund/malaise_civilisation/malaise_civilisation.pdf)，巴黎：巴黎大学出版社，2004年。
+
