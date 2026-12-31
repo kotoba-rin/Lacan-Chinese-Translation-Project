@@ -1,0 +1,3 @@
+[submodule "kotoba-rin-front"]
+	path = frontend/kotoba-rin-front
+	url = http://yanlin-thinkpad:8888/TranslatingLacan/kotoba-rin-front.git
