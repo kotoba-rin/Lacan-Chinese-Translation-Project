@@ -35,6 +35,8 @@ import json
 import posixpath
 import re
 import shutil
+import subprocess
+import sys
 from dataclasses import dataclass, field
 from functools import lru_cache
 from html import escape
@@ -2092,6 +2094,7 @@ def parse_args() -> argparse.Namespace:
 
 def main() -> None:
     args = parse_args()
+    subprocess.run([sys.executable, str(ROOT / "frontend/build.py")], check=True)
     seminars = args.seminar or discover_text_seminars()
     if not seminars:
         raise SystemExit("No seminar directories found under texts/")

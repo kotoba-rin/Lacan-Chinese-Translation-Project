@@ -31,6 +31,8 @@ jobs:
         run: python3 -m unittest discover -s tests -p test_ebook_xml_security.py
 
   build:
+    env:
+      KOTOBA_FRONTEND_PREBUILT: "1"  # Private GitLab is unreachable from hosted runners.
     name: Build mdBook
     runs-on: ubuntu-latest
     permissions:
@@ -40,8 +42,14 @@ jobs:
       - name: Checkout
         uses: actions/checkout@v6
 
-      - name: Test site navigation
-        run: node tests/test_lacan_nav_search_core.js
+      - name: Verify the pinned reading theme and test navigation
+        run: |
+          python3 frontend/build.py --prebuilt
+          for script in theme/*.js; do node --check "$script"; done
+          node tests/test_lacan_nav_search_core.js
+          python3 -m unittest discover -s tests -p test_frontend.py
+          python3 -m unittest discover -s tests -p test_lacan_nav_search_mdbook.py
+          python3 -m unittest discover -s tests -p test_mdbook_configuration.py
 
       - name: Install mdBook
         env:

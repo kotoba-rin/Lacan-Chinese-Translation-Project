@@ -79,6 +79,8 @@ python3 -m pip install -r scripts/requirements.txt
 
 ## 生成发布展示层
 
+首次构建前请按下方「维护共享阅读前端」初始化子模块。
+
 `scripts/build_from_texts.py` 用来把长期维护的 `texts/` 内容合成为 mdBook 使用的 `build/` 展示层。日常翻译、校对和分段调整应优先修改 `texts/`；修改完成后再运行这个脚本重新生成 `build/`。
 
 从全部 `texts/<seminar>/original/` 目录生成 `build/`：
@@ -120,6 +122,23 @@ mdbook build
 python3 scripts/build_from_texts.py
 mdbook serve --open
 ```
+
+### 维护共享阅读前端
+
+本书用 Git 子模块 `frontend/kotoba-rin-front` 锁定共享主题。首次检出或切换父仓库版本后，在能访问内网 GitLab 的环境运行以下命令。只在初始化或更新子模块时需要访问 GitLab。
+
+```sh
+git submodule update --init --checkout -- frontend/kotoba-rin-front
+python3 frontend/build.py --check
+```
+
+常规 Python 构建会核对索引中的 gitlink 和子模块检出版本，再用子模块的 `build.py`、`src/` 和本项目的 `frontend/` 适配生成 `theme/` 中标有 Generated 的文件。只改适配时运行 `python3 frontend/build.py` 即可重新生成，`mdbook serve` 和 `mdbook build` 本身不调用 Python。不要直接改生成文件，不要运行子模块内旧版的 `sync.py`。
+
+更新公共代码时先在共享仓库发布提交，再把子模块检出到该提交，运行 `git add -- frontend/kotoba-rin-front` 记录新版本，然后重新生成。提交父仓库时一并纳入 gitlink、适配改动、`frontend/manifest.json` 和生成的主题文件。构建不跟随远端分支，不读取同级工作区。
+
+GitHub Actions 和缺少子模块的 Jenkins 检出会用已提交的主题成品。脚本会核对 gitlink、适配及成品的 SHA-256 校验清单，失败时中止。可用 `python3 frontend/build.py --prebuilt` 单独核验。无内网权限时可在检出后设置 `KOTOBA_FRONTEND_PREBUILT=1` 使用同一流程。源码归档没有 Git 索引，显式选择成品模式时只能核对随附清单中的版本与文件内容。
+
+本书的卷课和段号规则在 `frontend/nav/`，标题、首页与课文排版在 `frontend/reader/`，预生成的显示控件和分享正文在 `frontend/toggle/`，知识卡回跳选择器与 MathJax 2 配置在 `frontend/ebook/`。统计脚本 `theme/lacan-analytics.js` 仅由本书加载。
 
 ## 输入目录约定
 
@@ -310,7 +329,7 @@ $$
 [CI](./.github/workflows/mdbook.yml) 使用 mdBook 0.5.2。[book.toml](./book.toml) 在 `[output.html]` 下启用 `mathjax-support = true`，浏览器从 CDN 加载 MathJax 2.7.1（含 AMS）。它只支持部分 TeX/LaTeX 数学语法，可用命令见 [MathJax 2.7 命令表](https://docs.mathjax.org/en/v2.7/tex.html#supported-latex-commands)，留意表中标注的扩展。不要写 LaTeX 文档导言或依赖 `\usepackage`。
 
 - 常用写法有 `$a^2$`、`$\sqrt{5}$`、`$\not S\mathbin{\lozenge}a$` 和 `$\neg P\lor Q$`。按底本保留符号区别，不把斜杠和上横线互换。
-- [主题](./theme/head.hbs) 已加载 `cancel.js`，可直接写 `$\cancel{S}$`。画圆圈可用 `$\require{enclose}\enclose{circle}{A}$`。当前版本不识别小写 `\rule`，需要撑高时可用 `\vphantom{\frac{1}{2}}`。
+- [主题配置](./frontend/ebook/mathjax.hbs) 已加载 `cancel.js`，可直接写 `$\cancel{S}$`。画圆圈可用 `$\require{enclose}\enclose{circle}{A}$`。当前版本不识别小写 `\rule`，需要撑高时可用 `\vphantom{\frac{1}{2}}`。
 
 按[本地预览步骤](#生成发布展示层)重新生成页面，再在浏览器检查对应段落。构建成功只说明 HTML 已生成。若公式仍显示源码，先核对上表的两个转换步骤，检查公式中间是否插入了 `<em>` 等标签，再确认 MathJax 和扩展加载成功。遇到红色命令名，核对命令大小写和所需扩展。
 

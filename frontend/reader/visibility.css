@@ -1,0 +1,11 @@
+.original-block summary::after { content: "SOURCE"; }
+
+.original-notes::before {
+  content: "原文 Notes";
+}
+
+html.hide-original .original-block,
+html.hide-notes .note-block,
+html.hide-commentary .commentary-block {
+  display: none;
+}

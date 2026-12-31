@@ -321,6 +321,9 @@ def export_tree(root: Path, revision: str, destination: Path) -> dict:
     destination.mkdir(parents=True, exist_ok=True)
     with BlobReader(root) as reader:
         for entry in entries:
+            # Like git archive, do not copy a local submodule or follow its working tree.
+            if (entry.path, entry.kind, entry.mode) == ("frontend/kotoba-rin-front", "commit", "160000"):
+                continue
             if entry.kind != "blob" or entry.mode not in {"100644", "100755"}:
                 raise ValueError(f"Export supports only regular tracked files: {entry.path}")
             target = destination / entry.path

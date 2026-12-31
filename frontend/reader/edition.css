@@ -1,0 +1,14 @@
+.lacan-lesson-number { display: block; font: 700 42px/1.2 var(--lacan-elegant-display); letter-spacing: -0.02em; }
+.lacan-title-separator { position: absolute; width: 1px; height: 1px; overflow: hidden; clip-path: inset(50%); white-space: nowrap; }
+.lacan-lesson-date { display: block; margin-top: 14px; color: var(--lacan-elegant-muted); font: 14px/1.5 var(--lacan-elegant-sans); letter-spacing: 0.08em; }
+.content main .original-block summary::after { content: "FR"; }
+.content main .reading-note-links { margin: 16px 0 0; color: var(--lacan-elegant-muted); font: 11px/1.8 var(--lacan-elegant-sans); text-align: left; }
+.reading-note-links-title { font: inherit; }
+.content main .reading-note-links a { margin-right: 8px; }
+.lacan-home-subtitle { display: none; }
+.content main.lacan-home img[src*="qq-group"] { width: 240px; }
+
+@media (max-width: 700px) {
+  .lacan-lesson-number { font-size: 34px; }
+  .lacan-lesson-date { font-size: 12px; }
+}
