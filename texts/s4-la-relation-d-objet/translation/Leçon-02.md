@@ -32,6 +32,8 @@ max_segment_id: 92
 
 - 它存在于《文明及其不满》中；
 
+> 参读弗洛伊德　[《文明及其不满》· 性机能与充分满足的限度（原注续段）](obsidian://lct-segment?vault=Freud-Chinese-Translation-Project&id=freud-14-15-0085)
+
 <!-- id: s4-02-0006 -->
 
 - 也存在于《精神分析新论》的那一讲中。
@@ -43,6 +45,8 @@ max_segment_id: 92
 <!-- id: s4-02-0008 -->
 
 - 对象首先总是在对*失落对象*的寻求中呈现；
+
+> 参读弗洛伊德　[《性学三论》· 发现对象也是重新发现对象](obsidian://lct-segment?vault=Freud-Chinese-Translation-Project&id=freud-05-03-0259)
 
 <!-- id: s4-02-0009 -->
 

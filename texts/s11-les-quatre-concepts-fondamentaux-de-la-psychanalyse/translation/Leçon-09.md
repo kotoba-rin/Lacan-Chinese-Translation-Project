@@ -206,6 +206,8 @@ max_segment_id: 133
 >
 > [注4] 列奥纳多·达·芬奇：《圣母子与圣安娜》（1510），巴黎卢浮宫藏。
 
+> 参读弗洛伊德　[《列奥纳多·达·芬奇的一则童年记忆》· 画中圣母与列奥纳多的两位母亲](obsidian://lct-segment?vault=Freud-Chinese-Translation-Project&id=freud-08-08-0111)
+
 <!-- id: s11-09-0046 -->
 
 ![[texts/s11-les-quatre-concepts-fondamentaux-de-la-psychanalyse/original/assets/image24.jpeg|129]]
@@ -213,6 +215,8 @@ max_segment_id: 133
 <!-- id: s11-09-0047 -->
 
 那么，是否应当认为，艺术创造的原则在于它提取出某种占位者——请记住我怎样翻译 *Vorstellungsrepräsentanz*：它是“*表象的占位者*”？我把画面同表象区分开来，难道是要把你们引向这里吗？当然不是；除非在极少数作品中，除非在某种有时确实浮现、显现的*梦幻绘画*中。但这种绘画何其罕见，而且几乎无法在绘画功能中定位。也许我们应当在这条界线上标出所谓精神病理艺术。
+
+> 参读弗洛伊德　[《压抑》· 原初压抑与表象代表的固着](obsidian://lct-segment?vault=Freud-Chinese-Translation-Project&id=freud-10-13-0008)
 
 <!-- id: s11-09-0048 -->
 

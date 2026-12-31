@@ -22,7 +22,7 @@ or a grouped alignment:
 
 Grouped alignments are rendered once with all corresponding original
 paragraphs. Each rendered block is ordered as original, translation, notes,
-commentary, reading note links, and knowledge-card links. Quote blocks in
+commentary, Freud references, reading note links, and knowledge-card links. Quote blocks in
 translation content are classified as notes when their first visible text
 starts with "注"; other quote blocks are rendered as commentary. Reading notes
 and knowledge cards are linked back to translation paragraphs by segment ID.
@@ -36,9 +36,11 @@ import posixpath
 import re
 import shutil
 from dataclasses import dataclass, field
+from functools import lru_cache
 from html import escape
 from pathlib import Path
 from typing import Iterable
+from urllib.parse import quote
 
 
 ROOT = Path(__file__).resolve().parents[1]
@@ -51,6 +53,12 @@ ID_RE = re.compile(r"<!--\s*id:\s*([^>\s]+)\s*-->")
 IDS_RE = re.compile(r"<!--\s*ids:\s*([^>]+?)\s*-->")
 HTML_COMMENT_RE = re.compile(r"<!--.*?-->", re.DOTALL)
 COMMENTARY_MARKER_RE = re.compile(r"<!--\s*笔记\s*-->")
+FREUD_WORKS = Path(__file__).with_name("freud_works.json")
+FREUD_ID = re.compile(r"freud-([0-9]{2}|nb)-([0-9]{2})-[0-9]{4}")
+FREUD_LINK_RE = re.compile(
+    r"^> 参读弗洛伊德　\[([^\]\n]+)\]\(obsidian://lct-segment\?vault=Freud-Chinese-Translation-Project"
+    r"&id=([a-z0-9-]+)\)$", re.MULTILINE
+)
 LESSON_FILE_RE = re.compile(r"^(?:Leçon|Lecon|lesson)-(\d+)\.md$", re.IGNORECASE)
 CANONICAL_LESSON_PREFIX = "Leçon"
 NOTE_HEADING_RE = re.compile(r"^##\s+Notes\s*$", re.MULTILINE)
@@ -127,6 +135,7 @@ class TranslationEntry:
     paragraph_ids: list[str]
     content: str
     untranslated: bool = False
+    freud_links: list[tuple[str, str]] = field(default_factory=list)
 
 
 @dataclass
@@ -134,6 +143,7 @@ class RenderedTranslation:
     body: str = ""
     notes: str = ""
     commentary: str = ""
+    freud_links: list[tuple[str, str]] = field(default_factory=list)
 
 
 @dataclass(frozen=True)
@@ -889,6 +899,26 @@ def strip_metadata_comments(text: str) -> str:
     return "\n".join(lines).strip("\n")
 
 
+@lru_cache(maxsize=1)
+def freud_works() -> dict[str, str]:
+    """Ship the work paths with this book so CI can build either repository alone."""
+    return json.loads(FREUD_WORKS.read_text(encoding="utf-8"))
+
+
+def freud_reader_href(paragraph: str, works: dict[str, str] | None = None) -> str:
+    """Resolve a local LCTPlugin segment ID to its same-origin WordPress page."""
+    match = FREUD_ID.fullmatch(paragraph)
+    if not match:
+        raise ValueError(f"Invalid Freud paragraph ID: {paragraph}")
+    volume, number = match.groups()
+    prefix = "supplement/19" if volume == "nb" else f"texts/{volume}"
+    key = paragraph.rsplit("-", 1)[0]
+    path = (freud_works() if works is None else works).get(key, "")
+    if not re.fullmatch(rf"{prefix}_GW-[\w-]+/translation/{number}-[\w-]+\.md", path):
+        raise ValueError(f"Missing or invalid Freud work for {paragraph}: {path}")
+    return f"/freud-gw/{quote(path[:-3])}.html#{paragraph}"
+
+
 def parse_translation(path: Path) -> list[TranslationEntry]:
     if not path.exists():
         return []
@@ -923,6 +953,11 @@ def parse_translation(path: Path) -> list[TranslationEntry]:
             block,
         )
         block = strip_metadata_comments(block)
+        freud_links = [(label, freud_reader_href(target))
+                       for label, target in FREUD_LINK_RE.findall(block)]
+        block = FREUD_LINK_RE.sub("", block)
+        if "> 参读弗洛伊德　" in block or "vault=Freud-Chinese-Translation-Project" in block:
+            raise ValueError(f"Malformed Freud reference in {path} at {anchor_id}")
 
         entries.append(
             TranslationEntry(
@@ -930,6 +965,7 @@ def parse_translation(path: Path) -> list[TranslationEntry]:
                 paragraph_ids=paragraph_ids,
                 content=block.strip(),
                 untranslated=untranslated,
+                freud_links=freud_links,
             )
         )
 
@@ -1463,6 +1499,7 @@ def render_translation_entry(entry: TranslationEntry) -> RenderedTranslation:
         body="\n".join(body).strip(),
         notes="\n".join(notes).strip(),
         commentary="\n".join(commentary).strip(),
+        freud_links=entry.freud_links,
     )
 
 
@@ -1624,6 +1661,16 @@ def render_parallel_block(
         out.extend(["", translation.notes])
     if translation.commentary:
         out.extend(["", translation.commentary])
+    if translation.freud_links:
+        links = " · ".join(
+            f'<a href="{escape(href, quote=True)}">{escape(label)}</a>'
+            for label, href in translation.freud_links
+        )
+        out.extend([
+            "", '<div class="reading-note-links freud-links" aria-label="参读弗洛伊德">',
+            '<span class="reading-note-links-title">参读弗洛伊德</span>',
+            f'<span class="reading-note-links-list">{links}</span>', "</div>",
+        ])
     if reading_notes:
         out.extend(["", *render_reading_note_links(reading_notes)])
     if knowledge_cards:

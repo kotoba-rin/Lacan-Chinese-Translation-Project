@@ -706,6 +706,8 @@ max_segment_id: 179
 
 - 在“*一个孩子挨打*”这句话里，无论它处在“*一个孩子*”的层面，
 
+> 参读弗洛伊德　[《一个孩子挨打》· 病人所能说出的那一句话](obsidian://lct-segment?vault=Freud-Chinese-Translation-Project&id=freud-12-06-0010)
+
 <!-- id: s16-01-0158 -->
 
 - 处在“*挨打*”的层面，

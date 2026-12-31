@@ -46,6 +46,8 @@ max_segment_id: 89
 
 > [注1] 西格蒙德·弗洛伊德：《[超越快乐原则](http://classiques.uqac.ca/classiques/freud_sigmund/essais_de_psychanalyse/Essai_1_au_dela/Au_dela_principe_plaisir.pdf)》，收入《精神分析论集》，巴黎：Payot，2006年；德文原作[*Jenseits des Lustprinzips*（1920）](http://www.textlog.de/sigmund-freud-jenseits-des-lustprinzips.html)。
 
+> 参读弗洛伊德　[《超越快感原则》· 线轴的消失和重现](obsidian://lct-segment?vault=Freud-Chinese-Translation-Project&id=freud-13-01-0017)
+
 <!-- id: s9-04-0009 -->
 
 既然弗洛伊德从一个拿来又扔开的对象——玩耍的是他的外孙——那里看出了游戏的*开创性动作*，我们也照着做一次。拿起这个小对象，一只*乒乓球*：*我把它拿起来，藏起来，再给孩子看。*“*乒乓球*”就是“*乒乓球*”，但它不是能指，而是对象。我们可以借此接近一句话：“这个*小a*是一个*小a*。”
@@ -225,6 +227,8 @@ max_segment_id: 89
 <!-- id: s9-04-0050 -->
 
 这要把你们引向*能指本质的构成方式*。我会用能指*最简单的形式*来作最好的说明，并非没有原因；一段时间以来，我们一直把这个形式称作*einziger Zug*。我在这里瞄准的*einziger Zug*，正是赋予这项功能以价值、行动与动力的东西。
+
+> 参读弗洛伊德　[《群体心理学与自我分析》· 退行性认同与单一特征](obsidian://lct-segment?vault=Freud-Chinese-Translation-Project&id=freud-13-02-0135)
 
 <!-- id: s9-04-0051 -->
 

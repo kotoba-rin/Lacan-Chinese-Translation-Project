@@ -333,6 +333,10 @@ L’a-mur——我在此就以此名指称之物——借助人们恰恰称为�
 
 他在《一个幻觉的未来》（L’avenir d’une illusion）以及《文明及其不满》等文本中，都把自己对“普遍之爱”（amour universel）这一观念的厌恶表露得再清楚不过。
 
+> 参读弗洛伊德　[《一个幻象的未来》· 宗教观念与愿望的满足](obsidian://lct-segment?vault=Freud-Chinese-Translation-Project&id=freud-14-11-0057)
+
+> 参读弗洛伊德　[《文明及其不满》· 对一切人的普遍之爱](obsidian://lct-segment?vault=Freud-Chinese-Translation-Project&id=freud-14-15-0075)
+
 <!-- id: s19b-06-0177 -->
 <!-- ids: s19b-06-0177 s19b-06-0178 s19b-06-0179 -->
 

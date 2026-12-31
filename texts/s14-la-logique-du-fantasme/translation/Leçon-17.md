@@ -116,6 +116,8 @@ max_segment_id: 143
 
 > [注] 米勒定本第 274 页保留了 *mener en bateau*（把人耍得团团转）与 *prendre des vessies pour des lanternes*（字面“把膀胱当灯笼”，意为把假当真）两层口语。这里指弗洛伊德《梦的解释》第四章“聪明的肉商太太”之梦：病人以一个愿望未能实现的梦向“每个梦都是愿望满足”的命题提出反例；梦中只剩熏鲑鱼，商店又关门，电话也坏了，晚宴只得取消。
 
+> 参读弗洛伊德　[《释梦》· 病人对愿望满足说的反驳](obsidian://lct-segment?vault=Freud-Chinese-Translation-Project&id=freud-02-01-0389)
+
 <!-- id: s14-17-0027 -->
 
 当时那一代弟子还相当稚嫩，以至于必须把这件事当作一桩丑闻向他们解释。
@@ -123,6 +125,8 @@ max_segment_id: 143
 <!-- id: s14-17-0028 -->
 
 说实话，很容易摆脱困难：*梦是通往无意识的王道*……但梦本身*并不是无意识*。
+
+> 参读弗洛伊德　[《释梦》· 认识无意识的王道](obsidian://lct-segment?vault=Freud-Chinese-Translation-Project&id=freud-02-01-1499)
 
 <!-- id: s14-17-0029 -->
 <!-- ids: s14-17-0029 s14-17-0030 s14-17-0031 -->

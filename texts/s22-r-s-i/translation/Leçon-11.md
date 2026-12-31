@@ -542,6 +542,8 @@ max_segment_id: 283
 
 弗洛伊德说的是，说话之在的梦……
 
+> 参读弗洛伊德　[《释梦》· 继续睡的愿望](obsidian://lct-segment?vault=Freud-Chinese-Translation-Project&id=freud-02-01-0584)
+
 <!-- id: s22-11-0130 -->
 
 因为他并没有拿老鼠做实验，也没有拿任何我们有证据表明会做梦的东西做实验。没人知道苍蝇或老鼠会不会做梦；我们可以想象，因为我们每个人在某一面都多少像*老鼠*（*rat*），尤其都是*失败者*（*ratés*）〔笑声〕！而这里所说的实验比其他实验更加失败；这些人是“*被鼠化—被认可*”（*ratifiés*）的，是“*鼠人*”〔笑声〕。总之，身为人，就会被许多“鼠人”占据；至少，我们有科学的“鼠人”[注]。
@@ -551,6 +553,8 @@ max_segment_id: 283
 <!-- id: s22-11-0131 -->
 
 ……弗洛伊德说，梦所保护的不是需要，而是*睡眠的欲望*。
+
+> 参读弗洛伊德　[《释梦》· 梦是睡眠的守护者](obsidian://lct-segment?vault=Freud-Chinese-Translation-Project&id=freud-02-01-0583)
 
 <!-- id: s22-11-0132 -->
 
@@ -1068,6 +1072,8 @@ max_segment_id: 283
 
 因为我想以某种有实质的东西结束……弗洛伊德难道没有明确说过，在*认同*中……
 
+> 参读弗洛伊德　[《群体心理学与自我分析》· 父亲认同与最早的情感联结](obsidian://lct-segment?vault=Freud-Chinese-Translation-Project&id=freud-13-02-0131)
+
 <!-- id: s22-11-0259 -->
 
 他确实说过！但没人看见它的支撑，也就是它的意涵……唯有朝向第四项、也就是*父之名*的认同，才会有*爱*。
@@ -1075,6 +1081,8 @@ max_segment_id: 283
 <!-- id: s22-11-0260 -->
 
 奇怪的难道不是：他只向我们陈述了三种*认同*，而在这三种之中，已经具备读取我的*博罗米结*所需的一切？
+
+> 参读弗洛伊德　[《群体心理学与自我分析》· 三种认同的区别](obsidian://lct-segment?vault=Freud-Chinese-Translation-Project&id=freud-13-02-0137)
 
 <!-- id: s22-11-0261 -->
 
@@ -1097,6 +1105,8 @@ max_segment_id: 283
 <!-- id: s22-11-0265 -->
 
 它只由*实存性*书写出来；弗洛伊德把这称作“*单一特征*”——没有比这更准确的说法了！
+
+> 参读弗洛伊德　[《群体心理学与自我分析》· 退行性认同与单一特征](obsidian://lct-segment?vault=Freud-Chinese-Translation-Project&id=freud-13-02-0135)
 
 <!-- id: s22-11-0266 -->
 
@@ -1169,3 +1179,5 @@ max_segment_id: 283
 <!-- id: s22-11-0283 -->
 
 也就是我为*小对象 $a$* 定位的地方；它支配着弗洛伊德提出的第三种认同可能性：*癔症者的欲望*。
+
+> 参读弗洛伊德　[《群体心理学与自我分析》· 寄宿学校女孩的癔症性认同](obsidian://lct-segment?vault=Freud-Chinese-Translation-Project&id=freud-13-02-0136)

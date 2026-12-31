@@ -536,9 +536,15 @@ max_segment_id: 149
 
 ### ……《关于丹尼尔·拉加什的一篇报告的评论》为题写的文章。要想在围绕认同的弗洛伊德文本中辨清方向，它不可或缺；因为关于……
 
+> 参读弗洛伊德　[《群体心理学与自我分析》· 父亲认同与最早的情感联结](obsidian://lct-segment?vault=Freud-Chinese-Translation-Project&id=freud-13-02-0131)
+
 <!-- id: s16-16-0122 -->
 
 ### ……弗洛伊德所谓*力比多储库*究竟是什么，他的著作和陈述中存在漂移与明显矛盾；
+
+> 参读弗洛伊德　[《超越快感原则》· 自我是力比多原初的储存库](obsidian://lct-segment?vault=Freud-Chinese-Translation-Project&id=freud-13-01-0104)
+
+> 参读弗洛伊德　[《自我与本我》· 本我是力比多的大储存库](obsidian://lct-segment?vault=Freud-Chinese-Translation-Project&id=freud-13-06-0159)
 
 <!-- id: s16-16-0123 -->
 
@@ -548,9 +554,13 @@ max_segment_id: 149
 
 - 时而被说成 *Ich*［自我］，也就是*自恋*；
 
+> 参读弗洛伊德　[《超越快感原则》· 自我是力比多原初的储存库](obsidian://lct-segment?vault=Freud-Chinese-Translation-Project&id=freud-13-01-0104)
+
 <!-- id: s16-16-0125 -->
 
 - 时而相反被说成*本我*。自我显然同自恋不可分离，并且处在一个成问题的位置：
+
+> 参读弗洛伊德　[《自我与本我》· 本我是力比多的大储存库](obsidian://lct-segment?vault=Freud-Chinese-Translation-Project&id=freud-13-06-0159)
 
 <!-- id: s16-16-0126 -->
 

@@ -398,13 +398,19 @@ max_segment_id: 284
 
 > [注5] 西格蒙德·弗洛伊德：《精神分析论文集》，巴黎：帕约袖珍文库，1981年。
 
+> 参读弗洛伊德　[《超越快感原则》· 快感原则让位给现实原则](obsidian://lct-segment?vault=Freud-Chinese-Translation-Project&id=freud-13-01-0007)
+
 <!-- id: s20-06-0093 -->
 
 其中有某种类似*发展*观念的东西，不是吗？［［一］*快乐原则* →［二］*现实原则*。］
 
+> 参读弗洛伊德　[《超越快感原则》· 快感原则让位给现实原则](obsidian://lct-segment?vault=Freud-Chinese-Translation-Project&id=freud-13-01-0007)
+
 <!-- id: s20-06-0094 -->
 
 在现实自我［*Real-Ich*］之前，有一个快乐自我［*Lust-Ich*］。
+
+> 参读弗洛伊德　[《驱力及其命运》· 从现实自我到纯化的快感自我](obsidian://lct-segment?vault=Freud-Chinese-Translation-Project&id=freud-10-11-0055)
 
 <!-- id: s20-06-0095 -->
 
@@ -992,6 +998,8 @@ max_segment_id: 284
 
 在弗洛伊德那里，这一点留下了标记和痕迹：他之所以谈到 *Urverdrängung*、谈到*原压抑*，恰恰因为真正的、好端端的日常压抑不是第一位，而是第二位……人们压抑所谓*享乐*，是因为它不宜被*说出*；理由恰恰是，关于它的*说*只能是：
 
+> 参读弗洛伊德　[《压抑》· 原初压抑与表象代表的固着](obsidian://lct-segment?vault=Freud-Chinese-Translation-Project&id=freud-10-13-0008)
+
 <!-- id: s20-06-0237 -->
 
 - “*作为享乐，它并不适配*”；
@@ -1003,6 +1011,8 @@ max_segment_id: 284
 <!-- id: s20-06-0239 -->
 
 ［*原压抑［Urverdrängung］不可挽回地造出了“裂隙”；它同次级压抑及其以菲勒斯功能形式出现的“被压抑者回返”不属于同一秩序。后者绝望地试图重新找回一种神话性的“失落享乐”，但最终只抵达并不适配的享乐：“并不是那个”。*］
+
+> 参读弗洛伊德　[《压抑》· 原初压抑与表象代表的固着](obsidian://lct-segment?vault=Freud-Chinese-Translation-Project&id=freud-10-13-0008)
 
 <!-- id: s20-06-0240 -->
 

@@ -58,6 +58,8 @@ max_segment_id: 222
 
 ……我让它作为*主体同 (a) 之关系的一项结构特征*在你们面前涌现……
 
+> 参读弗洛伊德　[《论一例女性同性恋的心理起源》· 十八岁的姑娘和她追求的女士](obsidian://lct-segment?vault=Freud-Chinese-Translation-Project&id=freud-12-08-0003)
+
 <!-- id: s10-09-0012 -->
 
 这是一项根本可能性，是一项可以说普遍涉及 *(a)* 的关系；因为你们会在每个层次上始终重新找到它。我会说，它是 *(a)* 最具特征性的内涵，因为它恰好同*余数功能*相连……
@@ -69,6 +71,8 @@ max_segment_id: 222
 这个词借自弗洛伊德的词汇和文本；在女性同性恋病例中，正是一次*付诸行动*把她带到弗洛伊德那里……
 
 ……“*任其坠落（laisser-tomber）*”，即 *niederkommen lassen*。
+
+> 参读弗洛伊德　[《论一例女性同性恋的心理起源》· 自杀未遂与坠落的双重意义](obsidian://lct-segment?vault=Freud-Chinese-Translation-Project&id=freud-12-08-0033)
 
 <!-- id: s10-09-0014 -->
 
@@ -92,9 +96,13 @@ max_segment_id: 222
 
 女性同性恋病例中的女人越过一道小护栏，跳进维也纳那条半地下小电车经过的沟渠。
 
+> 参读弗洛伊德　[《论一例女性同性恋的心理起源》· 自杀未遂与坠落的双重意义](obsidian://lct-segment?vault=Freud-Chinese-Translation-Project&id=freud-12-08-0033)
+
 <!-- id: s10-09-0019 -->
 
 朵拉则在窘迫达到顶点的时刻……
+
+> 参读弗洛伊德　[《一例癔症分析的片断》· 湖边求爱与一记耳光](obsidian://lct-segment?vault=Freud-Chinese-Translation-Project&id=freud-05-05-0064)
 
 <!-- id: s10-09-0020 -->
 
@@ -102,9 +110,13 @@ max_segment_id: 222
 
 ……她付诸行动：“*一记耳光*”。
 
+> 参读弗洛伊德　[《一例癔症分析的片断》· K先生对妻子的怨言与朵拉的耳光](obsidian://lct-segment?vault=Freud-Chinese-Translation-Project&id=freud-05-05-0196)
+
 <!-- id: s10-09-0021 -->
 
 这记耳光在此只能表达最彻底的含混：她爱的是 K 先生，还是 K 太太？耳光当然不会告诉我们。不过，这样一记耳光属于命运中的一类迹象、一类关键时刻；我们会看到，它以转辙器的价值在一份命运中代代回弹。
+
+> 参读弗洛伊德　[《一例癔症分析的片断》· 朵拉对K夫妇的两重感情](obsidian://lct-segment?vault=Freud-Chinese-Translation-Project&id=freud-05-05-0085)
 
 <!-- id: s10-09-0022 -->
 
@@ -193,9 +205,15 @@ max_segment_id: 222
 
 ……按照弗洛伊德最后的思想，我们看到*焦虑是自我中的一个信号*。
 
+> 参读弗洛伊德　[《抑制、症状与焦虑》· 自我是焦虑的所在](obsidian://lct-segment?vault=Freud-Chinese-Translation-Project&id=freud-14-06-0106)
+
 <!-- id: s10-09-0041 -->
 
 既然焦虑是*自我<u>中的信号</u>*，它就应当位于图式中*理想自我*［***i’**(a)*］的位置附近。如果它确实在某处，我想自己已经充分提示你们：它必定在这里［X］，是自我想象场域的一项*边缘现象*。“边缘”一词有弗洛伊德本人的断言作为根据：*自我是一个表面*；他甚至还说，是*一个表面的投射*。我在适当时候已经回顾过这一点。
+
+> 参读弗洛伊德　[《自我与本我》· 身体自我与表面的投射](obsidian://lct-segment?vault=Freud-Chinese-Translation-Project&id=freud-13-06-0037)
+
+> 参读弗洛伊德　[《抑制、症状与焦虑》· 自我是焦虑的所在](obsidian://lct-segment?vault=Freud-Chinese-Translation-Project&id=freud-14-06-0106)
 
 <!-- id: s10-09-0042 -->
 
@@ -208,6 +226,8 @@ max_segment_id: 222
 ……它产生在镜面本身［*i’(a)*］的边缘；镜面作为镜面，是实在表面的倒置。别忘了，这里的 ***i**(a)* 是一幅*<u>实像</u>*，我们称它为*理想自我*；自我正是凭借这个功能，通过一系列认同而构成。认同于什么？某些对象！弗洛伊德在 [*《自我与本我》*](http://www.textlog.de/sigmund-freud-das-ich-und-das-es.html)[注1] 中以这些对象为线索，根本上提出*认同与爱的含混*。你们知道，他强调了这个问题，也让它继续困扰自己。
 
 > [注1] S. Freud：《自我与本我》，载《精神分析论文集》，Payot出版社，1968年，第177页。
+
+> 参读弗洛伊德　[《自我与本我》· 放弃对象与自我的认同](obsidian://lct-segment?vault=Freud-Chinese-Translation-Project&id=freud-13-06-0048)
 
 <!-- id: s10-09-0044 -->
 
@@ -229,6 +249,8 @@ max_segment_id: 222
 
 ……这个作为认同对象的 *(a)*，之所以同时也是爱的对象 *(a)*，只因为这个 *(a)* 使“爱者”……
 
+> 参读弗洛伊德　[《自我与本我》· 放弃对象与自我的认同](obsidian://lct-segment?vault=Freud-Chinese-Translation-Project&id=freud-13-06-0048)
+
 <!-- id: s10-09-0048 -->
 
 使用中世纪与传统术语……
@@ -239,9 +261,13 @@ max_segment_id: 222
 
 这个 *(a)* 在我们的话语中之所以叫 *(a)*，不仅因为我们前几天说明的*代数同一性功能*；我还可以幽默地说，因为它是“*人不再拥有（n’a plus）的东西*”。所以，人可以沿回归道路以*认同*的形式重新找到它，也就是*<u>成为这个不再拥有的 (a)</u>*。
 
+> 参读弗洛伊德　[《自我与本我》· 放弃对象与自我的认同](obsidian://lct-segment?vault=Freud-Chinese-Translation-Project&id=freud-13-06-0048)
+
 <!-- id: s10-09-0050 -->
 
 这恰好就是为什么弗洛伊德在精确说明*认同*与*爱*的关系时，把*回归*一词放在这个点上。
+
+> 参读弗洛伊德　[《自我与本我》· 放弃对象与自我的认同](obsidian://lct-segment?vault=Freud-Chinese-Translation-Project&id=freud-13-06-0048)
 
 <!-- id: s10-09-0051 -->
 
@@ -289,6 +315,8 @@ max_segment_id: 222
 
 好，请注意：弗洛伊德告诉我们，焦虑是一项边缘现象，是*自我*边界上针对不应在此处［X］出现之物的信号——作为 *(a)* 的*余数*受到大写 A 之大他者的厌弃。那么，反思的运动、经验的向导与轨道为何竟把分析家们引向……
 
+> 参读弗洛伊德　[《抑制、症状与焦虑》· 自我是焦虑的所在](obsidian://lct-segment?vault=Freud-Chinese-Translation-Project&id=freud-14-06-0106)
+
 <!-- id: s10-09-0062 -->
 
 先是 Rank，继而在这一点上还有弗洛伊德……
@@ -304,6 +332,8 @@ max_segment_id: 222
 <!-- id: s10-09-0064 -->
 
 这里有某样东西证明：焦虑的确可以被界定为信号，界定为自我构成以后自我中的边缘现象；但这项界定肯定并不穷尽焦虑。
+
+> 参读弗洛伊德　[《抑制、症状与焦虑》· 自我是焦虑的所在](obsidian://lct-segment?vault=Freud-Chinese-Translation-Project&id=freud-14-06-0106)
 
 <!-- id: s10-09-0065 -->
 
@@ -391,6 +421,8 @@ max_segment_id: 222
 
 走到这里，我是否应该停下来，讨论同*出生焦虑*相连的这场分离、切割意味着什么？那里仍有某种不精确之物持续存在，引发种种混淆。
 
+> 参读弗洛伊德　[《抑制、症状与焦虑》· 出生焦虑与母婴分离](obsidian://lct-segment?vault=Freud-Chinese-Translation-Project&id=freud-14-06-0102)
+
 <!-- id: s10-09-0083 -->
 
 说实话，时间不足，我只能作出指示；以后会回到这里。不过请知道：在这个位置上，对焦虑现象的结构化必须保留极大的谨慎。
@@ -398,6 +430,8 @@ max_segment_id: 222
 <!-- id: s10-09-0084 -->
 
 所以，只须回到弗洛伊德的文本。你们会看到，弗洛伊德认为方便之处在于：在*出生焦虑*层面构成了一整组运动，主要是血管运动与呼吸运动；他称之为“*真实的组合*”。这组运动随后会被移用到信号功能中，如同癔症发作的构成方式；他说，癔症发作本身也是一些运动的再现，而这些运动从某些情绪时刻的表达中继承下来。
+
+> 参读弗洛伊德　[《抑制、症状与焦虑》· 出生焦虑的运动与癔症发作](obsidian://lct-segment?vault=Freud-Chinese-Translation-Project&id=freud-14-06-0093)
 
 <!-- id: s10-09-0085 -->
 
@@ -471,9 +505,13 @@ max_segment_id: 222
 
 在*女性同性恋病例*中，如果自杀企图是一次*付诸行动*，那么同那位名声可疑、被提升到至高对象功能的贵妇之间的整个事件，就是一场*行动化*。
 
+> 参读弗洛伊德　[《论一例女性同性恋的心理起源》· 自杀未遂与坠落的双重意义](obsidian://lct-segment?vault=Freud-Chinese-Translation-Project&id=freud-12-08-0033)
+
 <!-- id: s10-09-0102 -->
 
 如果朵拉的一记耳光是*付诸行动*，那么弗洛伊德立即以极敏锐眼光发现的、朵拉在 K 夫妇家中全部悖论性行为，就是一场*行动化*。
+
+> 参读弗洛伊德　[《一例癔症分析的片断》· 湖边求爱与一记耳光](obsidian://lct-segment?vault=Freud-Chinese-Translation-Project&id=freud-05-05-0064)
 
 <!-- id: s10-09-0103 -->
 
@@ -482,6 +520,8 @@ max_segment_id: 222
 <!-- id: s10-09-0104 -->
 
 在*女性同性恋病例*中，弗洛伊德反复强调：这发生在众目睽睽之下；她的公开行为越显得骇人听闻，这位年轻女同性恋者的举止就越加强。
+
+> 参读弗洛伊德　[《论一例女性同性恋的心理起源》· 公开交往与私下隐瞒](obsidian://lct-segment?vault=Freud-Chinese-Translation-Project&id=freud-12-08-0004)
 
 <!-- id: s10-09-0105 -->
 
@@ -492,6 +532,8 @@ max_segment_id: 222
 我们一步一步向前……
 
 ……根本上把自己展示为*别的东西*，展示为不同于它所是的东西。没有人知道“它”究竟是什么；但没有人怀疑它是“别的东西”！在年轻女同性恋者的病例中，弗洛伊德还是说出了“它”的所是：“她曾想从父亲那里得到一个孩子。”
+
+> 参读弗洛伊德　[《论一例女性同性恋的心理起源》· 想从父亲那里得到一个孩子](obsidian://lct-segment?vault=Freud-Chinese-Translation-Project&id=freud-12-08-0024)
 
 <!-- id: s10-09-0107 -->
 
@@ -526,13 +568,19 @@ max_segment_id: 222
 
 这位年轻女同性恋者想要这个*孩子*，确实是把它当成*另一种东西*。感谢上帝，这个“*东西*”也没有逃过弗洛伊德：她想把孩子作为*阳具*来拥有；也就是按照弗洛伊德学说最充分的表述，把它作为某样东西的替代物、代用品。于是它完全落入我们关于*切割*与*缺失*的辩证运动：作为坠落物的 *(a)*、作为缺失的 *(a)*。
 
+> 参读弗洛伊德　[《论一例女性同性恋的心理起源》· 想从父亲那里得到一个孩子](obsidian://lct-segment?vault=Freud-Chinese-Translation-Project&id=freud-12-08-0024)
+
 <!-- id: s10-09-0114 -->
 
 这使她在欲望实现失败以后，可以既以另一种方式、又以同样方式实现欲望：她成为 ἔρόν［erôn，爱者］。
 
+> 参读弗洛伊德　[《论一例女性同性恋的心理起源》· 失望之后放弃女性角色](obsidian://lct-segment?vault=Freud-Chinese-Translation-Project&id=freud-12-08-0026)
+
 <!-- id: s10-09-0115 -->
 
 换言之，她把自己放在自己没有的东西——*阳具*——中；而为了清楚展示自己拥有它，她把它给出去。这确实是一种极具示范性的方式。弗洛伊德告诉我们，她像一位侍奉贵妇的骑士、像一个男人那样对待大写 D 的贵妇，也就是能够为她牺牲自己所拥有之物——*阳具*——的人。
+
+> 参读弗洛伊德　[《论一例女性同性恋的心理起源》· 姑娘对所爱者采取男性态度](obsidian://lct-segment?vault=Freud-Chinese-Translation-Project&id=freud-12-08-0026)
 
 <!-- id: s10-09-0116 -->
 
@@ -834,9 +882,13 @@ Phillis Greenacre 是一位非常、非常出色的女性……
 
 现在回到弗洛伊德和*女性同性恋病例*。围绕它，我们已经有许多令人赞叹的记述；因为弗洛伊德一方面告诉我们：
 
+> 参读弗洛伊德　[《论一例女性同性恋的心理起源》· 移情、分析中断与转介建议](obsidian://lct-segment?vault=Freud-Chinese-Translation-Project&id=freud-12-08-0035)
+
 <!-- id: s10-09-0183 -->
 
 “*很清楚，这里没有任何东西表明发生了所谓移情。*”
+
+> 参读弗洛伊德　[《论一例女性同性恋的心理起源》· 移情、分析中断与转介建议](obsidian://lct-segment?vault=Freud-Chinese-Translation-Project&id=freud-12-08-0035)
 
 <!-- id: s10-09-0184 -->
 
@@ -845,6 +897,8 @@ Phillis Greenacre 是一位非常、非常出色的女性……
 <!-- id: s10-09-0185 -->
 
 “*不过，绝不能在‘没有移情’这项假设上停留哪怕一刻。那会完全误认移情关系的实情。*”
+
+> 参读弗洛伊德　[《论一例女性同性恋的心理起源》· 移情、分析中断与转介建议](obsidian://lct-segment?vault=Freud-Chinese-Translation-Project&id=freud-12-08-0035)
 
 <!-- id: s10-09-0186 -->
 
@@ -856,17 +910,25 @@ Phillis Greenacre 是一位非常、非常出色的女性……
 
 ……她在梦里对他撒谎，弗洛伊德正这样描述病例。关于女性同性恋的这篇话语中最珍贵的 ἄγαλμα［agalma］，就在于弗洛伊德面对这一点愕然停顿片刻。他也自问自答，说：
 
+> 参读弗洛伊德　[《论一例女性同性恋的心理起源》· 姑娘的梦与欺骗医生的意图](obsidian://lct-segment?vault=Freud-Chinese-Translation-Project&id=freud-12-08-0036)
+
 <!-- id: s10-09-0188 -->
 
 “*那么，你们会问：无意识也会撒谎吗？*”
+
+> 参读弗洛伊德　[《论一例女性同性恋的心理起源》· 说谎的梦与无意识的愿望](obsidian://lct-segment?vault=Freud-Chinese-Translation-Project&id=freud-12-08-0037)
 
 <!-- id: s10-09-0189 -->
 
 你们知道，这位患者每天的梦都标志着她朝自己“*命定的*”性别取得更大进展。弗洛伊德一个字也不信，而且有充分理由：同一个患者一边向他讲梦，一边又说：
 
+> 参读弗洛伊德　[《论一例女性同性恋的心理起源》· 姑娘的梦与欺骗医生的意图](obsidian://lct-segment?vault=Freud-Chinese-Translation-Project&id=freud-12-08-0036)
+
 <!-- id: s10-09-0190 -->
 
 “*当然，这会让我能够结婚，同时也让我更能自由地同女人交往。*”
+
+> 参读弗洛伊德　[《论一例女性同性恋的心理起源》· 姑娘的梦与欺骗医生的意图](obsidian://lct-segment?vault=Freud-Chinese-Translation-Project&id=freud-12-08-0036)
 
 <!-- id: s10-09-0191 -->
 
@@ -876,9 +938,13 @@ Phillis Greenacre 是一位非常、非常出色的女性……
 
 “*那么，这个我们习惯视为最深处、视为真正真理的无意识，也能欺骗我们吗？*”
 
+> 参读弗洛伊德　[《论一例女性同性恋的心理起源》· 说谎的梦与无意识的愿望](obsidian://lct-segment?vault=Freud-Chinese-Translation-Project&id=freud-12-08-0037)
+
 <!-- id: s10-09-0193 -->
 
 他的全部争辩都围绕这项 *Zutrauen*、这份应当给予的*信任*运转：“*我们还能保留它吗？*”他说。
+
+> 参读弗洛伊德　[《论一例女性同性恋的心理起源》· 说谎的梦与无意识的愿望](obsidian://lct-segment?vault=Freud-Chinese-Translation-Project&id=freud-12-08-0037)
 
 <!-- id: s10-09-0194 -->
 
@@ -888,6 +954,8 @@ Phillis Greenacre 是一位非常、非常出色的女性……
 
 “*这个无意识始终值得信任。*”他告诉我们：“*梦的话语不同于无意识；它由一个来自无意识的欲望制成。*”
 
+> 参读弗洛伊德　[《论一例女性同性恋的心理起源》· 说谎的梦与无意识的愿望](obsidian://lct-segment?vault=Freud-Chinese-Translation-Project&id=freud-12-08-0037)
+
 <!-- id: s10-09-0196 -->
 
 不过，他也同时承认了下述事实，尽管没有走到亲自表述出来：
@@ -896,13 +964,19 @@ Phillis Greenacre 是一位非常、非常出色的女性……
 
 “*那么，她的确欲望着某样来自无意识的东西，正是这个欲望通过这些谎言得到表达。*”
 
+> 参读弗洛伊德　[《论一例女性同性恋的心理起源》· 说谎的梦与无意识的愿望](obsidian://lct-segment?vault=Freud-Chinese-Translation-Project&id=freud-12-08-0037)
+
 <!-- id: s10-09-0198 -->
 
 她亲口告诉他，自己的梦在撒谎。弗洛伊德停下的地方，是一切症状性谎言的问题。看看孩子的谎言是什么：主体通过撒谎*想说什么*。
 
+> 参读弗洛伊德　[《论一例女性同性恋的心理起源》· 说谎的梦与无意识的愿望](obsidian://lct-segment?vault=Freud-Chinese-Translation-Project&id=freud-12-08-0037)
+
 <!-- id: s10-09-0199 -->
 
 奇怪的是，面对所有齿轮在这里卡死，弗洛伊德却“*任其坠落*”；他不去关注恰好使齿轮卡住的东西，也就是*废料*、*这份小小余数*——令一切停下、也正是问题所在的东西。
+
+> 参读弗洛伊德　[《论一例女性同性恋的心理起源》· 移情、分析中断与转介建议](obsidian://lct-segment?vault=Freud-Chinese-Translation-Project&id=freud-12-08-0035)
 
 <!-- id: s10-09-0200 -->
 

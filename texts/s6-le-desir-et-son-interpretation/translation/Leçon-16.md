@@ -290,6 +290,8 @@ max_segment_id: 192
 
 这里，我使用弗洛伊德在《抑制、症状与焦虑》中提供的术语：“*Erwartung〔期待〕*”……
 
+> 参读弗洛伊德　[《抑制、症状与焦虑》· 对某物的焦虑与无对象性](obsidian://lct-segment?vault=Freud-Chinese-Translation-Project&id=freud-14-06-0152)
+
 <!-- id: s6-16-0068 -->
 
 他明确把这个词同“*abwarten*”、即“*挺起后背等待*”区分开来
@@ -297,6 +299,8 @@ max_segment_id: 192
 <!-- id: s6-16-0069 -->
 
 ……“*Erwartung*”，即主动意义上的“*等待它*”，同时也是“*让它等待*”。这种围绕*相遇时刻*的游戏，从根本上支配强迫症者的关系。
+
+> 参读弗洛伊德　[《抑制、症状与焦虑》· 对某物的焦虑与无对象性](obsidian://lct-segment?vault=Freud-Chinese-Translation-Project&id=freud-14-06-0152)
 
 <!-- id: s6-16-0070 -->
 
@@ -333,6 +337,10 @@ max_segment_id: 192
 <!-- id: s6-16-0078 -->
 
 很清楚、很明显，这里存在某种东西；我今年正是借此——并非偶然——把你们引入*以字式为欲望问题之钥匙的这场启蒙*。请记得那个关于*快乐原则*与现实的极简单之梦：死去的父亲出现；我在上方线条、即梦的陈述线条上为你们标出“*他不知道*”。言说主体服从能指，必然卷入随之而来的戏剧；沉浸其中的人拥有一种幸福的无知，而这种无知就在这里。我要顺带提醒你们，没有人向你们解释为什么。
+
+> 参读弗洛伊德　[《关于心理活动的两条原则的表述》· 亡父之梦与省略的愿望](obsidian://lct-segment?vault=Freud-Chinese-Translation-Project&id=freud-08-12-0017)
+
+> 参读弗洛伊德　[《释梦》· 亡父梦中省去的愿望](obsidian://lct-segment?vault=Freud-Chinese-Translation-Project&id=freud-02-01-1095)
 
 <!-- id: s6-16-0079 -->
 
@@ -405,6 +413,8 @@ max_segment_id: 192
 我们已经得知，最初的相遇来自下方。弗洛伊德在无法使诸位上界神明弯腰时，选择搅动阿刻戎河；哈姆雷特最清楚地位于这种口头的、地狱般的关系中。[注2] 这当然只是一则十分简单、显而易见的评论；颇为*奇怪*的是，那些作者……
 
 > [注2] “*Flectere si nequeo Superos, Acheronta movebo〔如果我无法使上界诸神弯腰，我将撼动地狱。〕*”出自维吉尔《埃涅阿斯纪》第七卷第312行，弗洛伊德将其置于《梦的解析》序言卷首。
+
+> 参读弗洛伊德　[《释梦》· 搅动冥河的题词](obsidian://lct-segment?vault=Freud-Chinese-Translation-Project&id=freud-02-01-1498)
 
 <!-- id: s6-16-0096 -->
 

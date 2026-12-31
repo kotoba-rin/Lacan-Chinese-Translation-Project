@@ -88,6 +88,8 @@ max_segment_id: 163
 
 然而，若参照《性学三论》，弗洛伊德本人恰好反驳了伯恩费尔德关于升华概念起源的断言，因为他明确说，这个概念是从社会学借来的。他说，社会学家似乎一致认为，那些创造了所有被称为升华的过程的力量，是最重要的因素之一。我们很愿意补充，同一过程也在个体发展中发挥作用。弗洛伊德同其评论者之间的这一点小分歧，由此把我们带向一个根本性的方法问题：我们将如何解释精神分析，也就是像弗洛伊德这里所说的，怎样定位精神分析同社会学的关系。
 
+> 参读弗洛伊德　[《性学三论》· 性冲动的升华与文化成就](obsidian://lct-segment?vault=Freud-Chinese-Translation-Project&id=freud-05-03-0157)
+
 <!-- id: s7-12-0020 -->
 
 正是从这句话出发，我开始追查弗洛伊德所指的社会学家可能是谁。对此我没有任何线索；我猜想，应该能找到相关文献。因此，我多少是偶然地读到这一位或那一位作者，最后遇到三个名字：[耶林（Ihering）](http://fr.wikipedia.org/wiki/Rudolf_von_Jhering)、[菲尔坎特（Vierkandt）](http://fr.wikipedia.org/wiki/Alfred_Vierkandt)，以及[齐美尔（Simmel）](http://fr.wikipedia.org/wiki/Georg_Simmel)。
@@ -164,9 +166,19 @@ max_segment_id: 163
 
 总的来说，伯恩费尔德对这些文本的系统整理并没有提出特别原创的东西。下面是他声称依据弗洛伊德给出的升华定义。首先，他说，由于驱力目标在外部或内部遭到拒绝，升华便成为性驱力必须承受的一种命运。为此，他援引《列奥纳多·达·芬奇》《性学三论》、论肛欲的文章以及《论自恋：一篇导论》。
 
+> 参读弗洛伊德　[《列奥纳多·达·芬奇的一则童年记忆》· 性欲升华为求知欲](obsidian://lct-segment?vault=Freud-Chinese-Translation-Project&id=freud-08-08-0167)
+
+> 参读弗洛伊德　[《论自恋的引入》· 升华与理想化的区别](obsidian://lct-segment?vault=Freud-Chinese-Translation-Project&id=freud-10-08-0045)
+
+> 参读弗洛伊德　[《性学三论》· 性冲动的升华与文化成就](obsidian://lct-segment?vault=Freud-Chinese-Translation-Project&id=freud-05-03-0157)
+
 <!-- id: s7-12-0039 -->
 
 其次，他说，这项特殊命运发生在涉及客体力比多之处。它意味着驱力转移到另一个目标上，远离性满足；重点在于它偏离了性。他随后援引《[群体心理学](http://www.textlog.de/sigmund-freud-massenpsychologie-ich-analyse.html)……》中的一段文字。
+
+> 参读弗洛伊德　[《论自恋的引入》· 升华与理想化的区别](obsidian://lct-segment?vault=Freud-Chinese-Translation-Project&id=freud-10-08-0045)
+
+> 参读弗洛伊德　[《群体心理学与自我分析》· 目标的偏离与升华的开端](obsidian://lct-segment?vault=Freud-Chinese-Translation-Project&id=freud-13-02-0235)
 
 <!-- id: s7-12-0040 -->
 
@@ -176,13 +188,19 @@ max_segment_id: 163
 
 “因此，性驱力目标的偏斜界定了升华……”
 
+> 参读弗洛伊德　[《论自恋的引入》· 升华与理想化的区别](obsidian://lct-segment?vault=Freud-Chinese-Translation-Project&id=freud-10-08-0045)
+
 <!-- id: s7-12-0042 -->
 
 接着，他引用弗洛伊德说：
 
+> 参读弗洛伊德　[《论自恋的引入》· 升华与理想的形成](obsidian://lct-segment?vault=Freud-Chinese-Translation-Project&id=freud-10-08-0046)
+
 <!-- id: s7-12-0043 -->
 
 “*deren Abteilung vom Idealich ausgeht*”〔它的分出源自理想自我〕。
+
+> 参读弗洛伊德　[《论自恋的引入》· 理想的推动与升华的独立性](obsidian://lct-segment?vault=Freud-Chinese-Translation-Project&id=freud-10-08-0046)
 
 <!-- id: s7-12-0044 -->
 
@@ -192,9 +210,13 @@ max_segment_id: 163
 
 “……它的完成、实现完全不依赖于这样一种激发、这样一种刺激。”
 
+> 参读弗洛伊德　[《论自恋的引入》· 理想的推动与升华的独立性](obsidian://lct-segment?vault=Freud-Chinese-Translation-Project&id=freud-10-08-0046)
+
 <!-- id: s7-12-0046 -->
 
 但《意象》文本给出的是“*angeregt macht*”〔使之受到激发〕。也就是说，依照我们现在看到的文本，它不再说升华起源于理想自我，不再说升华从理想自我发出，而只是说升华可以受到激发、受到刺激。这里可以提出两种假设：要么伯恩费尔德读错了文本，要么文本后来被修改过。
+
+> 参读弗洛伊德　[《论自恋的引入》· 理想的推动与升华的独立性](obsidian://lct-segment?vault=Freud-Chinese-Translation-Project&id=freud-10-08-0046)
 
 <!-- id: s7-12-0047 -->
 
@@ -354,6 +376,8 @@ max_segment_id: 163
 
 文章开头，他还引用弗洛伊德，说《性学三论》的文本存在某种歧义。不过，他又说，升华同反向形成的差异仍很明确：升华中的力比多没有受到压抑。
 
+> 参读弗洛伊德　[《性学三论》· 升华与反向形成的区别](obsidian://lct-segment?vault=Freud-Chinese-Translation-Project&id=freud-05-03-0370)
+
 <!-- id: s7-12-0085 -->
 
 拉康
@@ -362,17 +386,25 @@ max_segment_id: 163
 
 实际上，在《性学三论》中，反向形成与升华之间的关系极其含混。问题正是从《弗洛伊德全集》第78—79页的这段文字开始的。
 
+> 参读弗洛伊德　[《性学三论》· 升华与反向形成的区别](obsidian://lct-segment?vault=Freud-Chinese-Translation-Project&id=freud-05-03-0370)
+
 <!-- id: s7-12-0087 -->
 
 这里的表述给评论者造成了很多困难：依照其中某些段落，人们不知道弗洛伊德是把升华当作反应、反向形成的一种特殊形式，还是反过来，应当把反向形成放进一个范围更大的形式，而升华在其中具有更广的作用域。
+
+> 参读弗洛伊德　[《性学三论》· 升华与反向形成的区别](obsidian://lct-segment?vault=Freud-Chinese-Translation-Project&id=freud-05-03-0370)
 
 <!-- id: s7-12-0088 -->
 
 我认为，唯一值得记住、也十分重要的，是第79页注释底部的一小句话。伯恩费尔德在文章中说得很准确：这项区分没有在别处得到细致说明，人们也从未真正进入或展开它。这句话为关于反向形成与升华的整段文字作了结论：
 
+> 参读弗洛伊德　[《性学三论》· 升华与反向形成的区别](obsidian://lct-segment?vault=Freud-Chinese-Translation-Project&id=freud-05-03-0370)
+
 <!-- id: s7-12-0089 -->
 
 “还可能通过其他而且更简单的机制发生升华。”
+
+> 参读弗洛伊德　[《性学三论》· 升华与反向形成的区别](obsidian://lct-segment?vault=Freud-Chinese-Translation-Project&id=freud-05-03-0370)
 
 <!-- id: s7-12-0090 -->
 
@@ -494,9 +526,15 @@ max_segment_id: 163
 
 我认为，他所形成的自我目的概念反而把问题弄混了，因为他描述升华时完全没有参照现实原则，也没有参照弗洛伊德在《精神活动的两条原则》中对现实原则的分析。诚然，弗洛伊德在那里或许没有说出“升华”一词，但所谈的恰恰就是升华。
 
+> 参读弗洛伊德　[《关于心理活动的两条原则的表述》· 艺术使两条原则和解](obsidian://lct-segment?vault=Freud-Chinese-Translation-Project&id=freud-08-12-0015)
+
 <!-- id: s7-12-0120 -->
 
 那篇文章同《精神分析引论》的相关文字完全平行，不过《两条原则》对两个原则的说明密集得多，也精确得多。弗洛伊德在那里说，艺术在某种意义上是向现实（*Realität*）回返，但它回返的是一种新型现实，即*Wirklichkeit*。他于是以十分令人满意的方式提出升华问题：升华确实回到现实，却不是回到人们以为的那种现实。
+
+> 参读弗洛伊德　[《精神分析引论》· 从幻想返回现实的艺术之路](obsidian://lct-segment?vault=Freud-Chinese-Translation-Project&id=freud-11-01-0718)
+
+> 参读弗洛伊德　[《关于心理活动的两条原则的表述》· 艺术使两条原则和解](obsidian://lct-segment?vault=Freud-Chinese-Translation-Project&id=freud-08-12-0015)
 
 <!-- id: s7-12-0121 -->
 

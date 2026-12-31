@@ -896,9 +896,13 @@ max_segment_id: 258
 
 我们不知道他沿着什么道路……竟能够这样陈述：存在一种 *Urverdrängung*〔原初压抑〕，存在一种永远不会被取消的压抑。
 
+> 参读弗洛伊德　[《压抑》· 原初压抑与表象代表的固着](obsidian://lct-segment?vault=Freud-Chinese-Translation-Project&id=freud-10-13-0008)
+
 <!-- id: s23-02-0220 -->
 
 象征界的本性本身就在于包含这个洞；我所瞄准、并在 *Urverdrängung* 本身中认出的，就是这个洞。
+
+> 参读弗洛伊德　[《压抑》· 原初压抑与表象代表的固着](obsidian://lct-segment?vault=Freud-Chinese-Translation-Project&id=freud-10-13-0008)
 
 <!-- id: s23-02-0221 -->
 

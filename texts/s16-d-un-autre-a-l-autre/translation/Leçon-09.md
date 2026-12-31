@@ -306,11 +306,15 @@ a 的系数也同样如此。不过，如你们所见，a 在这里总比整数�
 
 ……弗洛伊德陈述的三种认同中，问题发生在中间一种……
 
+> 参读弗洛伊德　[《群体心理学与自我分析》· 退行性认同与单一特征](obsidian://lct-segment?vault=Freud-Chinese-Translation-Project&id=freud-13-02-0135)
+
 <!-- id: s16-09-0069 -->
 
 ……他严格地把它放在神经症场域中；
 
 ……*einziger Zug*、我从中抽取出来的这个*一元特征*问题，正是在那里出现并被提出的。
+
+> 参读弗洛伊德　[《群体心理学与自我分析》· 退行性认同与单一特征](obsidian://lct-segment?vault=Freud-Chinese-Translation-Project&id=freud-13-02-0135)
 
 <!-- id: s16-09-0070 -->
 
@@ -675,6 +679,8 @@ a 的系数也同样如此。不过，如你们所见，a 在这里总比整数�
 ……必须把所有这些表述并置起来，才能把握弗洛伊德所衔接的东西；
 
 ……也就是《*图腾与禁忌*》的表述。
+
+> 参读弗洛伊德　[《图腾与禁忌》· 兄弟联合弑父并将他吞食](obsidian://lct-segment?vault=Freud-Chinese-Translation-Project&id=freud-09-01-0420)
 
 <!-- id: s16-09-0152 -->
 

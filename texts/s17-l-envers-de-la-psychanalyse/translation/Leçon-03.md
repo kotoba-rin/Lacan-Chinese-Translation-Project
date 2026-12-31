@@ -271,6 +271,10 @@ max_segment_id: 236
 
 使重复成为必需的，是享乐；这个术语被明确点出。
 
+> 参读弗洛伊德　[《超越快感原则》· 超越快感原则的重复强迫](obsidian://lct-segment?vault=Freud-Chinese-Translation-Project&id=freud-13-01-0034)
+
+> 参读弗洛伊德　[《释梦》· 梦的形成与无意识愿望](obsidian://lct-segment?vault=Freud-Chinese-Translation-Project&id=freud-02-01-1390)
+
 <!-- id: s17-03-0103 -->
 <!-- ids: s17-03-0103 s17-03-0104 s17-03-0105 s17-03-0106 s17-03-0107 -->
 
@@ -284,6 +288,8 @@ max_segment_id: 236
 <!-- ids: s17-03-0108 s17-03-0109 -->
 
 对于任何把无意识同本能逐字等同的人而言，这个外推至今仍令人震惊。弗洛伊德由此衔接出“死本能”：重复不只是生命所包含的循环——需求和满足的循环——的功能；它还是循环之外的另一种东西，最终带走生命本身，使之回归无机状态。这个回归点当然不是一个视域点、理想点或图式之外的点；然而，严格的结构分析从享乐那里完美地指明了它的意义。
+
+> 参读弗洛伊德　[《超越快感原则》· 一切生命的目标是死亡](obsidian://lct-segment?vault=Freud-Chinese-Translation-Project&id=freud-13-01-0063)
 
 <!-- id: s17-03-0110 -->
 <!-- ids: s17-03-0110 s17-03-0111 s17-03-0112 s17-03-0113 -->
@@ -313,6 +319,8 @@ max_segment_id: 236
 
 - 它是最简单的标记形式；
 - 严格说来，它是能指的起源。
+
+> 参读弗洛伊德　[《受虐的经济问题》· 受虐的三种形式](obsidian://lct-segment?vault=Freud-Chinese-Translation-Project&id=freud-13-12-0007)
 
 <!-- id: s17-03-0124 -->
 <!-- ids: s17-03-0124 s17-03-0125 s17-03-0126 -->
@@ -436,6 +444,8 @@ max_segment_id: 236
 
 我所唤起的性实践——直说吧，就是鞭打，以防这里有人耳朵特别背——所用的“享乐”一词带有一种歧义。正是在这个层次、而且只在这个层次，留下标记的动作与身体之间的等价性才被触及。
 
+> 参读弗洛伊德　[《一个孩子挨打》· 挨打幻想的临床材料](obsidian://lct-segment?vault=Freud-Chinese-Translation-Project&id=freud-12-06-0003)
+
 <!-- id: s17-03-0173 -->
 <!-- ids: s17-03-0173 s17-03-0174 s17-03-0175 s17-03-0176 s17-03-0177 -->
 
@@ -449,6 +459,8 @@ max_segment_id: 236
 事情并不含糊。在《超越快乐原则》中，弗洛伊德有力地标明：归根结底，自我装置之镜像的真正承底和一致性在于，它从内部得到支撑；它只不过包裹着那个丧失的对象。享乐正是通过这个对象被引入主体存在的维度。
 
 因为很清楚，如果享乐遭到禁止，那么它起初只凭一次偶然、一种可能性、一桩事故才入场。正常运转的生命体只会在快乐中呼呼作响。
+
+> 参读弗洛伊德　[《超越快感原则》· 自恋与自我的力比多投注](obsidian://lct-segment?vault=Freud-Chinese-Translation-Project&id=freud-13-01-0104)
 
 <!-- id: s17-03-0180 -->
 <!-- ids: s17-03-0180 s17-03-0181 s17-03-0182 -->
@@ -476,6 +488,8 @@ max_segment_id: 236
 那就是空处和裂口。最初，一批仿佛预先适配、专为充当对象(a)之“塞子”的对象前来填补它。
 
 ![[texts/s17-l-envers-de-la-psychanalyse/original/assets/image22.jpeg|185]]
+
+> 参读弗洛伊德　[《群体心理学与自我分析》· 共同的自我理想与群体成员的认同](obsidian://lct-segment?vault=Freud-Chinese-Translation-Project&id=freud-13-02-0163)
 
 <!-- id: s17-03-0187 -->
 <!-- ids: s17-03-0187 s17-03-0188 s17-03-0189 s17-03-0190 -->
@@ -538,6 +552,8 @@ max_segment_id: 236
 
 我本不该再作这些未免太书本气的提醒。[笑声]
 
+> 参读弗洛伊德　[《释梦》· 不可毁灭的愿望与过去](obsidian://lct-segment?vault=Freud-Chinese-Translation-Project&id=freud-02-01-1527)
+
 <!-- id: s17-03-0215 -->
 <!-- ids: s17-03-0215 s17-03-0216 s17-03-0217 -->
 
@@ -584,6 +600,8 @@ max_segment_id: 236
 ![[texts/s17-l-envers-de-la-psychanalyse/original/assets/image5.jpeg|130]]
 
 分析家若能占据左上方那个决定其话语的位置，恰恰因为他在那里绝不是为了自己。
+
+> 参读弗洛伊德　[《精神分析引论新编》· 本我曾在的地方，自我应当生成](obsidian://lct-segment?vault=Freud-Chinese-Translation-Project&id=freud-15-01-0122)
 
 <!-- id: s17-03-0236 -->
 

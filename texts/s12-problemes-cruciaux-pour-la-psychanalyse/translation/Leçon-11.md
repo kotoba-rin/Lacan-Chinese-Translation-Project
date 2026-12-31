@@ -388,6 +388,8 @@ max_segment_id: 149
 
 > [注9] 西格蒙德·弗洛伊德：[*Zur Einführung des Narzißmus*](http://www.irwish.de/PDF/Sigmund%20Freud%20-%20Zur%20Einfuhrung%20des%20Narzi%DFmus.pdf)（1914）；法译[*《论自恋的引入》*](http://www.megapsy.com/Textes/Freud/index_freud.htm)，载《性生活》，巴黎，法国大学出版社，1972年，第2章。
 
+> 参读弗洛伊德　[《论自恋的引入》· 自我力比多与对象力比多](obsidian://lct-segment?vault=Freud-Chinese-Translation-Project&id=freud-10-08-0005)
+
 <!-- id: s12-11-0089 -->
 
 当然，这只是重新覆盖了一些很早就已知的事物。我没有在这里抄出《*道德经*》第二章的第一句[注10]，因为那样的话，我必须逐字评注。

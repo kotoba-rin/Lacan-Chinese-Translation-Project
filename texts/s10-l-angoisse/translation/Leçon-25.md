@@ -20,6 +20,8 @@ max_segment_id: 164
 
 Freud 在其著作终点把焦虑界定为*信号*。
 
+> 参读弗洛伊德　[《抑制、症状与焦虑》· 危险、无助与焦虑信号](obsidian://lct-segment?vault=Freud-Chinese-Translation-Project&id=freud-14-06-0158)
+
 <!-- id: s10-25-0003 -->
 
 他把它界定为*信号*……
@@ -43,6 +45,8 @@ Freud 在其著作终点把焦虑界定为*信号*。
 焦虑发挥功能的这个时刻，先于客体的让渡。因为经验不允许我们不去……
 正如其接合本身的必要性也迫使 Freud 那样
 ……把某种比危险情境的接合更原初的东西——只要我们像刚才那样界定危险——安置在*客体让渡*以前的一个层次、一个时刻。
+
+> 参读弗洛伊德　[《抑制、症状与焦虑》· 危险、无助与焦虑信号](obsidian://lct-segment?vault=Freud-Chinese-Translation-Project&id=freud-14-06-0158)
 
 <!-- id: s10-25-0008 -->
 
@@ -457,6 +461,8 @@ Oedipus 的罪是 *cupido sciendi*［求知欲］：*他想知道*。他为此�
 
 按照我上次向你们描述的参照表——第四层次的《抑制、症状与焦虑》——我大致会这样来接合它：
 
+> 参读弗洛伊德　[《抑制、症状与焦虑》· 抑制与症状的区别](obsidian://lct-segment?vault=Freud-Chinese-Translation-Project&id=freud-14-06-0003)
+
 <!-- id: s10-25-0100 -->
 
 |  |  |  |  |
@@ -529,13 +535,19 @@ Oedipus 的罪是 *cupido sciendi*［求知欲］：*他想知道*。他为此�
 
 不过，对我们重要的是在这里再次找到对若干真理的证实；我们已经从别的路径接近过这些真理。Freud 在其焦虑思辨的终点接合的，不正是下面这件事吗？
 
+> 参读弗洛伊德　[《抑制、症状与焦虑》· 丧失对象时的焦虑、疼痛与哀悼](obsidian://lct-segment?vault=Freud-Chinese-Translation-Project&id=freud-14-06-0164)
+
 <!-- id: s10-25-0116 -->
 
 “*在我刚才向你们说过并提出的、关于焦虑同客体丧失之关系的一切以后，*”他说，“*究竟还有什么能把焦虑同哀悼区分开来？*”
 
+> 参读弗洛伊德　[《抑制、症状与焦虑》· 丧失对象时的焦虑、疼痛与哀悼](obsidian://lct-segment?vault=Freud-Chinese-Translation-Project&id=freud-14-06-0164)
+
 <!-- id: s10-25-0117 -->
 
 他那篇文章的整则附记、整份附录——你们可以回去查阅——所标明的，无非是最极端的窘迫：如何理解这两项由他赋予同一参照的功能竟有如此不同的显现？
+
+> 参读弗洛伊德　[《抑制、症状与焦虑》· 丧失对象时的焦虑、疼痛与哀悼](obsidian://lct-segment?vault=Freud-Chinese-Translation-Project&id=freud-14-06-0164)
 
 <!-- id: s10-25-0118 -->
 
@@ -575,6 +587,8 @@ Hamlet 的话语中，还有什么比下面这种关系更值得怀疑？他以�
 
 Freud 向我们指出，哀悼主体面对一项任务：以某种方式，把心爱客体因命运事故而造成的丧失再完成一次。
 
+> 参读弗洛伊德　[《抑制、症状与焦虑》· 在每次投注中与对象分离](obsidian://lct-segment?vault=Freud-Chinese-Translation-Project&id=freud-14-06-0171)
+
 <!-- id: s10-25-0126 -->
 
 这是什么意思？
@@ -583,9 +597,13 @@ Freud 向我们指出，哀悼主体面对一项任务：以某种方式，把�
 
 “*哀悼工作*”难道没有在一种既相同又相反的光线下，向我们显现为这样一项工作：它旨在维持并支撑所有这些细部联结？
 
+> 参读弗洛伊德　[《哀悼与忧郁症》· 哀悼中逐一解除对象投注](obsidian://lct-segment?vault=Freud-Chinese-Translation-Project&id=freud-10-23-0005)
+
 <!-- id: s10-25-0128 -->
 
 天知道，Freud 多么正确地坚持哀悼回忆那种细密而详尽的一面；它涉及同心爱客体的联结中经历过的一切。
+
+> 参读弗洛伊德　[《抑制、症状与焦虑》· 在每次投注中与对象分离](obsidian://lct-segment?vault=Freud-Chinese-Translation-Project&id=freud-14-06-0171)
 
 <!-- id: s10-25-0129 -->
 
@@ -611,9 +629,15 @@ Freud 向我们指出，哀悼主体面对一项任务：以某种方式，把�
 
 这也构成它同*忧郁*和*躁狂*中所发生之事的差别。如果我们不区分*对象小a* 与 *i(a)*，就无法设想 Freud 在同一篇附记中、以及在著名文章《哀悼与忧郁》中所重新提出并有力接合的东西：*忧郁*与*哀悼*之间存在根本差别。
 
+> 参读弗洛伊德　[《哀悼与忧郁症》· 哀悼与忧郁中的不同丧失](obsidian://lct-segment?vault=Freud-Chinese-Translation-Project&id=freud-10-23-0007)
+
+> 参读弗洛伊德　[《抑制、症状与焦虑》· 丧失对象时的焦虑、疼痛与哀悼](obsidian://lct-segment?vault=Freud-Chinese-Translation-Project&id=freud-14-06-0164)
+
 <!-- id: s10-25-0134 -->
 
 我还需要翻阅笔记，向你们提醒那段话吗？在那里，Freud 已经采用一种观念：据说*客体性的力比多*会*返回*、会*缩减*到主体自己的*自我*上；随后他承认，在忧郁中，这个过程显然没有完成——*这是他亲口说的*：*客体压倒了它的方向；获胜的是客体*。
+
+> 参读弗洛伊德　[《哀悼与忧郁症》· 对象的阴影落在自我上](obsidian://lct-segment?vault=Freud-Chinese-Translation-Project&id=freud-10-23-0013)
 
 <!-- id: s10-25-0135 -->
 

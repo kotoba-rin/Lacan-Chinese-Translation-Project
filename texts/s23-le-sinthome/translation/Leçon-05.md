@@ -1408,6 +1408,8 @@ max_segment_id: 442
 
 ‘接着，他谈到了梵蒂冈的米开朗琪罗《摩西像》。’
 
+> 参读弗洛伊德　[《米开朗琪罗的〈摩西〉》· 雕像中的摩西如何克制怒火](obsidian://lct-segment?vault=Freud-Chinese-Translation-Project&id=freud-10-09-0048)
+
 <!-- id: s23-05-0335 -->
 
 ‘——啊！’

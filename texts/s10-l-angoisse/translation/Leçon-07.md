@@ -18,19 +18,27 @@ max_segment_id: 197
 
 > [注1] S. Freud：《[精神分析新论](http://classiques.uqac.ca/classiques/freud_sigmund/nouvelles_conferences/Nouv_conf_psychalyse.pdf)》，Anne Bermann 译，Gallimard出版社，1984年；“新讲演”第4讲《焦虑与驱力生活》。把1916年《精神分析导论》此前28讲算在内，这是第32讲；其法译本由 S. Jankélévitch 医生于1921年译出，巴黎：Payot出版社，1965年。
 
+> 参读弗洛伊德　[《精神分析引论新编》· 第三十二讲开篇论思辨与观察](obsidian://lct-segment?vault=Freud-Chinese-Translation-Project&id=freud-15-01-0125)
+
 <!-- id: s10-07-0002 -->
 
 然而，人们却给了我们一段难以理解的法语，你们可以自行判断：“*不过，真正涉及的只能是构想。*”——句号！——“*事实上，问题在于找到恰当的抽象观念，把它们应用于观察的原始材料，就会给后者带来秩序与清晰。*”[注2] 我刚才指出的地方，德文并没有句号，这句话也毫无谜团。
 
 > [注2] S. Freud：《精神分析新讲演》，Anne Berman 译，1936年，第4讲《焦虑与驱力生活》开篇：“女士们，先生们，如果我告诉你们，我们关于焦虑与精神生活根本驱力的构想已经发展并发生改变，你们不会十分惊讶。你们也不会惊讶地得知，这些新材料都不足以彻底解决问题。我有意使用‘构想’一词。没有什么任务比我们的更艰难；并不是因为观察数量不足——恰恰是最频繁、最普通的现象向我们提出待解之谜——也不是因为这里涉及抽象思辨，后者只扮演很小的角色；可是，真正涉及的只能是构想。事实上，问题在于找到恰当的抽象观念，把它们应用于观察的原始材料，就会给后者带来秩序与清晰。”
 
+> 参读弗洛伊德　[《精神分析引论新编》· 第三十二讲开篇论思辨与观察](obsidian://lct-segment?vault=Freud-Chinese-Translation-Project&id=freud-15-01-0125)
+
 <!-- id: s10-07-0003 -->
 
 弗洛伊德告诉我们：“*问题在于——sondern es handelt sich wirklich*”，不是“*真的*”，而是“*实际上涉及‘构想’*”，逗号——也就是说，我指的是 *Vorstellungen*，即正确的抽象表象；问题在于把它们 *einzuführen*：引入，让这些构想显露出来。把它们应用于 *Rohstoff*［原材料］，即观察（*Beobachtung*）的粗糙质料，就会让秩序与透明性从中产生。
 
+> 参读弗洛伊德　[《精神分析引论新编》· 用恰当的抽象表象整理观察材料](obsidian://lct-segment?vault=Freud-Chinese-Translation-Project&id=freud-15-01-0125)
+
 <!-- id: s10-07-0004 -->
 
 ［*Sondern es handelt sich wirklich um Auffassungen, d. h. darum, die richtigen abstrakten Vorstellungen einzuführen, deren Anwendung auf den Rohstoff der Beobachtung Ordnung und Durchsichtigkeit in ihm entstehen läßt.*］
+
+> 参读弗洛伊德　[《精神分析引论新编》· 用恰当的抽象表象整理观察材料](obsidian://lct-segment?vault=Freud-Chinese-Translation-Project&id=freud-15-01-0125)
 
 <!-- id: s10-07-0005 -->
 
@@ -54,6 +62,8 @@ max_segment_id: 197
 
 - 两者之间可以进行一种相通的摆动；弗洛伊德把它称为*自身身体的力比多*同*对象力比多*之间的可逆性。
 
+> 参读弗洛伊德　[《论自恋的引入》· 自我力比多与对象力比多](obsidian://lct-segment?vault=Freud-Chinese-Translation-Project&id=freud-10-08-0005)
+
 <!-- id: s10-07-0010 -->
 
 在这份可逆力比多从 ***i**(a)* 到 ***i’**(a)* 的经济性摆动中，有某样东西——我们不说它*逃脱*了，而说它以一种介入方式发挥作用；其扰乱方式正是我们今年研究的东西。这一*对象a*介入最耀眼的显现、它发出的信号，就是*焦虑*。
@@ -61,6 +71,8 @@ max_segment_id: 197
 <!-- id: s10-07-0011 -->
 
 这并不意味着这个*对象*只是*焦虑的反面*，只在同焦虑相关时才介入、才发挥作用。弗洛伊德已经教导我们，焦虑相对于*某样东西*发挥*信号功能*。我说，它是一个信号，同主体的关系中正在发生的事情有关……
+
+> 参读弗洛伊德　[《抑制、症状与焦虑》· 危险、无助与焦虑信号](obsidian://lct-segment?vault=Freud-Chinese-Translation-Project&id=freud-14-06-0158)
 
 <!-- id: s10-07-0012 -->
 
@@ -328,6 +340,8 @@ max_segment_id: 197
 
 我们缺少的术语就在这里：“*我要把它割掉。*”那位被称为具有阉割性的妈妈说。那么，割掉之后，它在哪里？就是*小汉斯*观察中所谓的 *Wiwimacher*［撒尿器］。
 
+> 参读弗洛伊德　[《一个五岁男孩的恐怖症分析》· 母亲威胁让医生割掉阴茎](obsidian://lct-segment?vault=Freud-Chinese-Translation-Project&id=freud-07-12-0011)
+
 <!-- id: s10-07-0073 -->
 
 假定我们的经验一直让这项威胁呈现，而它真的实现了，那么它就会处在*普通对象*、*可交换对象*的操作场域中：落在把它割下来的母亲手里。情境中的*陌异*恰恰就在这里。
@@ -361,6 +375,8 @@ max_segment_id: 197
 以及向可操持之物、器具一侧的整个过渡……
 
 ……在*小汉斯*观察中也由一个梦向我们标示：它引入“水管工”，后者要把它旋下来再旋上去，使整个讨论从……
+
+> 参读弗洛伊德　[《一个五岁男孩的恐怖症分析》· 管子工用钳子换掉屁股和撒尿器](obsidian://lct-segment?vault=Freud-Chinese-Translation-Project&id=freud-07-12-0955)
 
 <!-- id: s10-07-0081 -->
 
@@ -446,6 +462,8 @@ max_segment_id: 197
 
 我会说，初步列这份清单时只差两个；它们总体对应弗洛伊德在《*抑制、症状与焦虑*》中标出的*五种丧失形式*——*loss*、*Verlust*——也就是信号出现的主要时刻。
 
+> 参读弗洛伊德　[《抑制、症状与焦虑》· 各发展阶段的危险情境](obsidian://lct-segment?vault=Freud-Chinese-Translation-Project&id=freud-14-06-0108)
+
 <!-- id: s10-07-0100 -->
 
 在进一步进入这个问题以前，我想回到转辙器的另一条支线；刚才你们看见我在两条路之间作选择。我要在那里提出一项评论；我想，它的旁支会给你们带来一些启发。
@@ -482,6 +500,8 @@ max_segment_id: 197
 
 - 为什么存在 *Vorlust*，即所谓“*前快感*”，而它恰恰在于把这个最低水平尽可能抬高？
 
+> 参读弗洛伊德　[《性学三论》· 前快感与终快感](obsidian://lct-segment?vault=Freud-Chinese-Translation-Project&id=freud-05-03-0235)
+
 <!-- id: s10-07-0109 -->
 
 至于性高潮的介入：同准备活动规范性相连的水平上升，从哪一刻开始中断？
@@ -517,6 +537,10 @@ max_segment_id: 197
 <!-- id: s10-07-0117 -->
 
 从分析中我们知道，同妓女的关系几乎直接啮合于对母亲的参照。在另一些情形中，*Liebesleben*［爱欲生活］的败坏与降格则关联于以下对立：
+
+> 参读弗洛伊德　[《论男子选择对象的一种特殊类型》· 男孩对母亲与娼妓的幻想](obsidian://lct-segment?vault=Freud-Chinese-Translation-Project&id=freud-08-03-0013)
+
+> 参读弗洛伊德　[《论爱情生活中最普遍的贬低现象》· 爱与欲求的分离](obsidian://lct-segment?vault=Freud-Chinese-Translation-Project&id=freud-08-04-0009)
 
 <!-- id: s10-07-0118 -->
 
@@ -632,6 +656,8 @@ max_segment_id: 197
 
 我认为，*把分析家的功能分析为部分对象场域的空间*，正是弗洛伊德在《*有终结与无终结的分析*》一文中，从分析角度把我们挡住的地方。如果从下面这个观念出发：弗洛伊德的界限在于……
 
+> 参读弗洛伊德　[《有尽与无尽的分析》· 分析的限度与天然岩盘](obsidian://lct-segment?vault=Freud-Chinese-Translation-Project&id=freud-16-06-0069)
+
 <!-- id: s10-07-0142 -->
 
 从他的全部观察中都能重新看到……
@@ -644,13 +670,23 @@ max_segment_id: 197
 
 ……这正是他在朵拉、在“女性同性恋病例”那位女性身上的干预为何失败的动力。尤其会看出：弗洛伊德为什么在阉割焦虑中向我们标示他所谓“*分析的界限*”；恰恰因为对他的受分析者而言，他仍是这个部分对象的所在地与处所。
 
+> 参读弗洛伊德　[《一例癔症分析的片断》· 未及时把握移情与分析中断](obsidian://lct-segment?vault=Freud-Chinese-Translation-Project&id=freud-05-05-0221)
+
+> 参读弗洛伊德　[《论一例女性同性恋的心理起源》· 移情、分析中断与转介建议](obsidian://lct-segment?vault=Freud-Chinese-Translation-Project&id=freud-12-08-0035)
+
+> 参读弗洛伊德　[《有尽与无尽的分析》· 分析的限度与天然岩盘](obsidian://lct-segment?vault=Freud-Chinese-Translation-Project&id=freud-16-06-0069)
+
 <!-- id: s10-07-0144 -->
 
 如果弗洛伊德告诉我们，分析让男人和女人都仍不满足：男人停在严格说来属于男性的所谓“*阉割情结*”领域；
 
+> 参读弗洛伊德　[《有尽与无尽的分析》· 两性对阉割情结的态度](obsidian://lct-segment?vault=Freud-Chinese-Translation-Project&id=freud-16-06-0065)
+
 <!-- id: s10-07-0145 -->
 
 - 女人则停在“*Penisneid*［阴茎羡妒］”上；
+
+> 参读弗洛伊德　[《有尽与无尽的分析》· 阴茎羡妒和男性对被动的抗拒](obsidian://lct-segment?vault=Freud-Chinese-Translation-Project&id=freud-16-06-0065)
 
 <!-- id: s10-07-0146 -->
 
@@ -661,6 +697,8 @@ max_segment_id: 197
 它是有限分析同弗洛伊德一起停下的界限；也是那条无限逼近的平行线——即渐近线——继续追随的界限。弗洛伊德[注9]所谓*不定的、无界限的分析*——而不是无限分析——之所以如此，是因为某样东西……
 
 > [注9] S. Freud：《有终结与无终结的分析》，载《结果、观念与问题》第2卷，巴黎：PUF出版社，2001年。
+
+> 参读弗洛伊德　[《有尽与无尽的分析》· 分析的限度与天然岩盘](obsidian://lct-segment?vault=Freud-Chinese-Translation-Project&id=freud-16-06-0069)
 
 <!-- id: s10-07-0148 -->
 
@@ -690,6 +728,8 @@ max_segment_id: 197
 
 为说明我的意思，我要引用文献中一个*真正典范性的*参照：*鼠人*那个著名的夜间举动。他让自己在镜子前勃起以后，便打开通向门厅的平台门，迎接他想象中的亡父幽灵，把自己性器当下的状态呈现在幽灵眼前。
 
+> 参读弗洛伊德　[《关于一例强迫性神经症的几点意见》· 夜半开门迎接亡父](obsidian://lct-segment?vault=Freud-Chinese-Translation-Project&id=freud-07-13-0072)
+
 <!-- id: s10-07-0154 -->
 
 因此，如果只在对分析家进行*口交*的幻想层面分析问题……
@@ -699,6 +739,8 @@ max_segment_id: 197
 那位作者［Bouvet］把这个幻想同他所谓“*靠近的技术*”、同距离关系紧密相连；他认为距离对强迫症结构至关重要而且根本，尤其关涉强迫症同精神病的关系……
 
 ……我认为，这样做只是允许、甚至鼓励主体在*鼠人*式幻想关系中承担那个大他者的角色。这个大他者在这里的临在方式恰恰由死亡构成；它是观看的大他者。作者甚至把主体推得稍远一点——我会说只是在幻想上稍远一点，也就是口交。
+
+> 参读弗洛伊德　[《关于一例强迫性神经症的几点意见》· 夜半开门迎接亡父](obsidian://lct-segment?vault=Freud-Chinese-Translation-Project&id=freud-07-13-0072)
 
 <!-- id: s10-07-0156 -->
 
@@ -719,6 +761,8 @@ max_segment_id: 197
 <!-- id: s10-07-0160 -->
 
 从这里出发，你们会看到：去年我为何长时间坚持围绕*认同功能*作拓扑学思考。我已经明确说过，那是在欲望层面，也就是弗洛伊德关于认同的文章所标出的第三种类型；他在癔症中找到它的主要例子。
+
+> 参读弗洛伊德　[《群体心理学与自我分析》· 寄宿学校女孩的癔症性认同](obsidian://lct-segment?vault=Freud-Chinese-Translation-Project&id=freud-13-02-0136)
 
 <!-- id: s10-07-0161 -->
 
@@ -753,6 +797,8 @@ max_segment_id: 197
 相信弗洛伊德的论断，哪怕是*最格言式*的论断，通常都会得到回报……
 
 ……“自我不仅是一个表面，而且是一个表面的投射”，那么问题就必须用纯粹表面的拓扑学术语来提出。
+
+> 参读弗洛伊德　[《自我与本我》· 身体自我与表面的投射](obsidian://lct-segment?vault=Freud-Chinese-Translation-Project&id=freud-13-06-0037)
 
 <!-- id: s10-07-0169 -->
 

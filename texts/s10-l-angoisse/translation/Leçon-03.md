@@ -228,11 +228,15 @@ max_segment_id: 193
 
 弗洛伊德思想中由《梦的解析》完成的开创性一步，我从中提取并强调了什么？不正是这一点……
 
+> 参读弗洛伊德　[《释梦》· 费希纳论梦的另一舞台](obsidian://lct-segment?vault=Freud-Chinese-Translation-Project&id=freud-02-01-1344)
+
 <!-- id: s10-03-0049 -->
 
 我再次提醒你们，我曾经强调过它……
 
 ……弗洛伊德谈到梦时，首先把无意识引入为一个他称作 *ein anderer Schauplatz*——“另一个场景”——的场所。
+
+> 参读弗洛伊德　[《释梦》· 费希纳论梦的另一舞台](obsidian://lct-segment?vault=Freud-Chinese-Translation-Project&id=freud-02-01-1344)
 
 <!-- id: s10-03-0050 -->
 
@@ -454,17 +458,25 @@ max_segment_id: 193
 
 - 这种*同对象的认同*；弗洛伊德向我们指出，它是哀悼功能的主要动力；
 
+> 参读弗洛伊德　[《自我与本我》· 对象丧失与认同](obsidian://lct-segment?vault=Freud-Chinese-Translation-Project&id=freud-13-06-0048)
+
 <!-- id: s10-03-0097 -->
 
 - 弗洛伊德为哀悼给出的这种——我要说——毫不留情的定义；
+
+> 参读弗洛伊德　[《哀悼与忧郁症》· 哀悼的工作](obsidian://lct-segment?vault=Freud-Chinese-Translation-Project&id=freud-10-23-0005)
 
 <!-- id: s10-03-0098 -->
 
 - 他在献给亡者的泪水背后指出的这种反面；
 
+> 参读弗洛伊德　[《哀悼与忧郁症》· 丧亲后的自责与两歧性](obsidian://lct-segment?vault=Freud-Chinese-Translation-Project&id=freud-10-23-0028)
+
 <!-- id: s10-03-0099 -->
 
 - 不愿从失去之人的现实中记起任何东西，只愿记起他留下的种种*惋惜*；这项事实背后所含的责难底色。
+
+> 参读弗洛伊德　[《哀悼与忧郁症》· 丧亲后的自责与两歧性](obsidian://lct-segment?vault=Freud-Chinese-Translation-Project&id=freud-10-23-0028)
 
 <!-- id: s10-03-0100 -->
 
@@ -820,9 +832,15 @@ max_segment_id: 193
 
 > [注8] 西格蒙德·弗洛伊德：[《Das Unheimliche》](http://staferla.free.fr/Freud/freud.htm)，1919年；法译《令人不安的陌异》，载《应用精神分析论文集》，巴黎：伽利玛出版社，Idées丛书，1976年。
 
+> 参读弗洛伊德　[《诡异》· 诡异与恐惧](obsidian://lct-segment?vault=Freud-Chinese-Translation-Project&id=freud-12-07-0003)
+
 <!-- id: s10-03-0182 -->
 
 如同我借*诙谐语*处理无意识一样，今年我会借 *Unheimlich* 处理焦虑。*Unheimlich* 就是出现在这个位置上的东西。而本应处在这个位置上的……
+
+> 参读弗洛伊德　[《笑话及其与无意识的关系》· 笑话与梦共有的技巧](obsidian://lct-segment?vault=Freud-Chinese-Translation-Project&id=freud-06-01-0525)
+
+> 参读弗洛伊德　[《诡异》· 诡异与恐惧](obsidian://lct-segment?vault=Freud-Chinese-Translation-Project&id=freud-12-07-0003)
 
 <!-- id: s10-03-0183 -->
 
@@ -865,6 +883,8 @@ max_segment_id: 193
 <!-- id: s10-03-0191 -->
 
 因此，从现在起，我允许你们同我一起重新阅读弗洛伊德关于焦虑的最后一篇重要文章，即《*抑制、症状与焦虑*》；我们为了作出最初勾勒，已经从它出发。
+
+> 参读弗洛伊德　[《抑制、症状与焦虑》· 危险、无助与焦虑信号](obsidian://lct-segment?vault=Freud-Chinese-Translation-Project&id=freud-14-06-0158)
 
 <!-- id: s10-03-0192 -->
 

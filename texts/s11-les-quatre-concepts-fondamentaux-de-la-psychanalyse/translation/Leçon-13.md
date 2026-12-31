@@ -54,9 +54,13 @@ max_segment_id: 76
 
 > [注1] 西格蒙德·弗洛伊德：《[超越快乐原则](http://classiques.uqac.ca/classiques/freud_sigmund/essais_de_psychanalyse/Essai_1_au_dela/Au_dela_principe_plaisir.pdf)》，载《精神分析论文集》，帕约出版社，2004年。
 
+> 参读弗洛伊德　[《超越快感原则》· 重复强迫与恢复先前状态的驱力](obsidian://lct-segment?vault=Freud-Chinese-Translation-Project&id=freud-13-01-0060)
+
 <!-- id: s11-13-0011 -->
 
 这难道是一个相当*简单*的观念，只须再参照把这种惯性系泊在某项*给定之物*上的东西，即我们在这里以隐晦方式偶尔称作固着、*Fixierung* 的东西？我不仅不这样认为，而且认为，对弗洛伊德阐发驱力概念的认真考察正好与之相反：*驱力*不是*推动力*，*Trieb* 不是 *Drang*。
+
+> 参读弗洛伊德　[《驱力及其命运》· 驱力的推动力](obsidian://lct-segment?vault=Freud-Chinese-Translation-Project&id=freud-10-11-0011)
 
 <!-- id: s11-13-0012 -->
 
@@ -66,21 +70,33 @@ max_segment_id: 76
 >
 > [注3] 西格蒙德·弗洛伊德：《驱力及其命运》，载《元心理学》，伽利玛出版社“观念”丛书，1968年。
 
+> 参读弗洛伊德　[《论自恋的引入》· 自我力比多与对象力比多](obsidian://lct-segment?vault=Freud-Chinese-Translation-Project&id=freud-10-08-0005)
+
+> 参读弗洛伊德　[《驱力及其命运》· 推动力、目标、对象和来源](obsidian://lct-segment?vault=Freud-Chinese-Translation-Project&id=freud-10-11-0010)
+
 <!-- id: s11-13-0013 -->
 
 - 先列出 *Drang*，即*推动力*；它只是驱力的一部分；
+
+> 参读弗洛伊德　[《驱力及其命运》· 推动力与工作量](obsidian://lct-segment?vault=Freud-Chinese-Translation-Project&id=freud-10-11-0011)
 
 <!-- id: s11-13-0014 -->
 
 - *Quelle*：来源；
 
+> 参读弗洛伊德　[《驱力及其命运》· 器官与驱力的来源](obsidian://lct-segment?vault=Freud-Chinese-Translation-Project&id=freud-10-11-0014)
+
 <!-- id: s11-13-0015 -->
 
 - *Objekt*：对象；
 
+> 参读弗洛伊德　[《驱力及其命运》· 驱力对象的可变性](obsidian://lct-segment?vault=Freud-Chinese-Translation-Project&id=freud-10-11-0013)
+
 <!-- id: s11-13-0016 -->
 
 - *Ziel*：目标。
+
+> 参读弗洛伊德　[《驱力及其命运》· 满足与目标受抑制的驱力](obsidian://lct-segment?vault=Freud-Chinese-Translation-Project&id=freud-10-11-0012)
 
 <!-- id: s11-13-0017 -->
 
@@ -90,9 +106,13 @@ max_segment_id: 76
 
 首先必须重申，弗洛伊德本人在文章开头便告诉我们：驱力是一个 *Grundbegriff*，一个*基本概念*。他像一位优秀的认识论家那样指出：从他把这个概念引入科学的时刻起，后来的一切都有可能。
 
+> 参读弗洛伊德　[《驱力及其命运》· 驱力作为基本概念](obsidian://lct-segment?vault=Freud-Chinese-Translation-Project&id=freud-10-11-0002)
+
 <!-- id: s11-13-0019 -->
 
 两种情况必居其一：它要么*得到保留*，要么*遭到抛弃*。如果它能够“*运作*”——用今天的说法——它就会被保留；我的说法则是，如果它在我们试图进入的实在中开辟道路，它就会被保留，正如科学领域中其他一切 *Grundbegriff*。我们在这里看见弗洛伊德当时头脑里最具现实性的东西逐渐显出轮廓：即*物理学的基本概念*以及物理学已经抵达的发展阶段。
+
+> 参读弗洛伊德　[《驱力及其命运》· 驱力作为基本概念](obsidian://lct-segment?vault=Freud-Chinese-Translation-Project&id=freud-10-11-0002)
 
 <!-- id: s11-13-0020 -->
 
@@ -102,9 +122,13 @@ max_segment_id: 76
 
 “*知识的进步，*”他说，“*无法容忍任何 Starrheit*”——我会译作——“*无法容忍对定义的僵化迷恋*”。
 
+> 参读弗洛伊德　[《驱力及其命运》· 科学的基本概念如何形成](obsidian://lct-segment?vault=Freud-Chinese-Translation-Project&id=freud-10-11-0001)
+
 <!-- id: s11-13-0022 -->
 
 他在别处说，*驱力*在某种意义上属于我们的*神话*。就驱力而言，我会排除“神话”一词。而且在这篇文章的第一段中，弗洛伊德使用的是 *Konvention*［约定］，这更接近问题所在；我会采用一个“边沁式”术语来称呼它，我曾精确定位并让跟随我的人认识这个词：一项*虚构*。
+
+> 参读弗洛伊德　[《精神分析引论新编》· 驱力学说是我们的神话](obsidian://lct-segment?vault=Freud-Chinese-Translation-Project&id=freud-15-01-0143)
 
 <!-- id: s11-13-0023 -->
 
@@ -113,6 +137,8 @@ max_segment_id: 76
 <!-- id: s11-13-0024 -->
 
 现在，让我们追问：仔细考察驱力的四个项，最先显现的是什么？简略地说，只要认真看弗洛伊德的论述，这四个项便只能显得彼此分离。
+
+> 参读弗洛伊德　[《驱力及其命运》· 推动力、目标、对象和来源](obsidian://lct-segment?vault=Freud-Chinese-Translation-Project&id=freud-10-11-0010)
 
 <!-- id: s11-13-0025 -->
 
@@ -126,6 +152,10 @@ max_segment_id: 76
 
 > [注4] 西格蒙德·弗洛伊德：《[科学心理学纲要](http://www.lutecium.fr/Jacques_Lacan/transcriptions/freud_esquisse_fr.pdf)》（1895），埃雷斯出版社，2011年。
 
+> 参读弗洛伊德　[《驱力及其命运》· 驱力和刺激的区别](obsidian://lct-segment?vault=Freud-Chinese-Translation-Project&id=freud-10-11-0004)
+
+> 参读弗洛伊德　[《心理学草稿》· 神经元及兴奋量的记号](obsidian://lct-segment?vault=Freud-Chinese-Translation-Project&id=freud-nb-33-0006)
+
 <!-- id: s11-13-0027 -->
 
 但弗洛伊德立即对此作出一条影响深远的评论，它从一开始便触及问题的出发点。
@@ -134,13 +164,19 @@ max_segment_id: 76
 
 这里无疑也有刺激、兴奋——使用弗洛伊德在这个层次上的术语，即 *Reiz*［兴奋］。初读看来，就驱力而言的 *Reiz* 不同于一切来自外部世界的刺激；它是一项*内部 Reiz*。
 
+> 参读弗洛伊德　[《驱力及其命运》· 驱力和刺激的区别](obsidian://lct-segment?vault=Freud-Chinese-Translation-Project&id=freud-10-11-0004)
+
 <!-- id: s11-13-0029 -->
 
 这是什么意思？为作说明，我们有“需要”的观念；它也确实存在于文本中：*Not*［匮乏之需］在有机体中以各个层次显现，首先是饥与渴。这看起来已足以说明，人们用*内部 Reiz*、内部兴奋同外部兴奋的区分想要表达什么。
 
+> 参读弗洛伊德　[《驱力及其命运》· 驱力刺激是一股恒定的力](obsidian://lct-segment?vault=Freud-Chinese-Translation-Project&id=freud-10-11-0005)
+
 <!-- id: s11-13-0030 -->
 
 但必须清楚地说并仔细权衡：就在最初几页、最初几行，弗洛伊德已经以最明确、最形式化的方式界定并设定这个真正具有奠基意义的点： *这里绝不可能涉及饥（Hunger）或渴（Durst）这类需要的压力；Trieb 所涉及的完全不是这个！* 他接下来会提出一个立即摆到我们面前的问题：*Trieb* 的坚持，是否在有机体整体、其总体状态的层次上发挥作用？
+
+> 参读弗洛伊德　[《驱力及其命运》· 凭肌肉动作区分内外](obsidian://lct-segment?vault=Freud-Chinese-Translation-Project&id=freud-10-11-0006)
 
 <!-- id: s11-13-0031 -->
 
@@ -150,6 +186,10 @@ max_segment_id: 76
 
 不，始终并且尤其涉及的正是这个场域本身；它采用弗洛伊德最初赋予的、最未分化的形式。回到我方才提到的《纲要》，这个层次被称作 *Ich*、*Real-Ich*［实在自我］。
 
+> 参读弗洛伊德　[《驱力及其命运》· 从现实自我到纯化的快感自我](obsidian://lct-segment?vault=Freud-Chinese-Translation-Project&id=freud-10-11-0055)
+
+> 参读弗洛伊德　[《心理学草稿》· 自我与恒定投注的神经元](obsidian://lct-segment?vault=Freud-Chinese-Translation-Project&id=freud-nb-33-0111)
+
 <!-- id: s11-13-0033 -->
 
 最初，人们并不认为整个有机体支撑 *Real-Ich*；支撑它的是*整个神经系统*，因为神经系统的网络及其所接收的*刺激*调节释放。
@@ -158,9 +198,13 @@ max_segment_id: 76
 
 这里的 *Ich* 具有平面化主体、客观化主体的特征。我强调这个场域的表面特征，并以一个表面的形式对它作拓扑处理，试图向你们表明：以这种形式把握它，能够满足我们运用它的一切需要。这一点很根本，因为仔细观察以后，我们会看到，*Triebreiz*［驱力兴奋］使这个场域中的某些要素成为弗洛伊德所谓 *Triebbesetzt*［受驱力投入］。
 
+> 参读弗洛伊德　[《驱力及其命运》· 凭肌肉动作区分内外](obsidian://lct-segment?vault=Freud-Chinese-Translation-Project&id=freud-10-11-0006)
+
 <!-- id: s11-13-0035 -->
 
 这向我们表明——我接下来的说法无疑值得更充分展开，但我不能被带得太远，必须贴近弗洛伊德的文本，而那里已经提供全部要素——如果我们不得不设想某种值得在弗洛伊德文本中停留的东西，是因为他明确说出：这项*投入*把我们置于能量领域，而且不是任意一种能量，而是*势能*。最引人注意的是，弗洛伊德以最强烈的方式阐明：*驱力*的特征是成为一项 *konstante Kraft*、一股*恒定的力*；它不能被设想成一项 *momentane Stosskraft*。
+
+> 参读弗洛伊德　[《驱力及其命运》· 驱力刺激是一股恒定的力](obsidian://lct-segment?vault=Freud-Chinese-Translation-Project&id=freud-10-11-0005)
 
 <!-- id: s11-13-0036 -->
 
@@ -170,9 +214,13 @@ max_segment_id: 76
 
 这里的 *momentane Stosskraft* 或许并不完全取“因素”的意义，而取运动学中“矩”的意义。这项 *Stosskraft*、冲击力，我认为正是对*活力、动能*的参照。*这里涉及的并非动能*；换句话说，并不是要由*运动*来调节的东西。这里所说的*释放具有完全不同的性质，位于完全不同的平面*。
 
+> 参读弗洛伊德　[《驱力及其命运》· 驱力刺激是一股恒定的力](obsidian://lct-segment?vault=Freud-Chinese-Translation-Project&id=freud-10-11-0005)
+
 <!-- id: s11-13-0038 -->
 
 无论如何，就推动力而言，更奇特的是这种恒定性；它如此强烈地反对把驱力等同于任何其他东西，即生物功能，因为生物功能总有*节律*。弗洛伊德关于*驱力*说的第一件事，可以这样表达：它没有白天或黑夜，没有春天或秋天，没有上升或下降；*它是一股“恒定”的力*。
+
+> 参读弗洛伊德　[《驱力及其命运》· 驱力刺激是一股恒定的力](obsidian://lct-segment?vault=Freud-Chinese-Translation-Project&id=freud-10-11-0005)
 
 <!-- id: s11-13-0039 -->
 
@@ -181,6 +229,8 @@ max_segment_id: 76
 <!-- id: s11-13-0040 -->
 
 你们会说：“*这很简单。驱力满足，就是达到它的目标、它的 Ziel。野兽走出洞穴，找到能塞进牙缝的东西，就得到满足并开始消化。*”这幅图像竟能被唤起，已经充分表明人们任由它作为和声，同严格说来的*驱力神话学*共鸣。
+
+> 参读弗洛伊德　[《驱力及其命运》· 满足与目标受抑制的驱力](obsidian://lct-segment?vault=Freud-Chinese-Translation-Project&id=freud-10-11-0012)
 
 <!-- id: s11-13-0041 -->
 
@@ -192,9 +242,15 @@ max_segment_id: 76
 
 ……它就是弗洛伊德一开始提出的四项根本*命运*之一。奇怪的是，就像驱力有四个要素一样，命运同样有四项。它是*第三项*，紧接在弗洛伊德没有在本文处理、而推迟到下一篇《压抑》的第四项以前——*第三项就是升华*。［参见1974年罗马《[第三篇](http://www.ecole-lacanienne.net/documents/1974-11-01.doc)》。］
 
+> 参读弗洛伊德　[《驱力及其命运》· 驱力的几种命运](obsidian://lct-segment?vault=Freud-Chinese-Translation-Project&id=freud-10-11-0021)
+
+> 参读弗洛伊德　[《压抑》· 原初压抑与表象代表的固着](obsidian://lct-segment?vault=Freud-Chinese-Translation-Project&id=freud-10-13-0008)
+
 <!-- id: s11-13-0043 -->
 
 在这篇文章以及成千次其他场合，弗洛伊德明确告诉我们：*升华*同样能够给出*驱力满足*，即使它在目标上受到抑制——*zielgehemmt*——换句话说，它并未抵达目标。*但它仍然是驱力满足*，而且*没有压抑*。换句话说，我现在没有在干那件事，而是在对你们讲话。好吧，我可以得到同干那件事完全相同的满足。它就是这个意思；而这当然也提出了一个问题：我实际上到底有没有在干那件事。
+
+> 参读弗洛伊德　[《驱力及其命运》· 升华作为驱力的一种命运](obsidian://lct-segment?vault=Freud-Chinese-Translation-Project&id=freud-10-11-0025)
 
 <!-- id: s11-13-0044 -->
 
@@ -252,9 +308,13 @@ max_segment_id: 76
 
 弗洛伊德也正会这样告诉我们。请看原文：
 
+> 参读弗洛伊德　[《驱力及其命运》· 驱力对象的可变性](obsidian://lct-segment?vault=Freud-Chinese-Translation-Project&id=freud-10-11-0013)
+
 <!-- id: s11-13-0058 -->
 
 “*必须知道，就驱力中的对象而言，严格说来它毫不重要。它完全无所谓。*”
+
+> 参读弗洛伊德　[《驱力及其命运》· 驱力对象的可变性](obsidian://lct-segment?vault=Freud-Chinese-Translation-Project&id=freud-10-11-0013)
 
 <!-- id: s11-13-0059 -->
 
@@ -263,6 +323,8 @@ max_segment_id: 76
 <!-- id: s11-13-0060 -->
 
 有人提醒我们“*驱力中的对象毫不重要*”，大概正因为就我们在口腔驱力中用来指称它的“*乳房*”而言，它作为*对象*的功能必须得到彻底修订。恰恰在其对象功能中，它是*对象(a)*。在我自己带来的这一特定阐发阶段，*乳房*作为*对象(a)*、作为欲望之因，必须被赋予弗洛伊德最初指定给它的一项功能，使我们能够说明它在*驱力满足*中的位置。对我们而言，最好的公式看来是：*驱力绕着它兜圈子*。
+
+> 参读弗洛伊德　[《驱力及其命运》· 驱力对象的可变性](obsidian://lct-segment?vault=Freud-Chinese-Translation-Project&id=freud-10-11-0013)
 
 <!-- id: s11-13-0061 -->
 
@@ -304,6 +366,8 @@ max_segment_id: 76
 
 如果我们把刚才在 *Drang*、对象与驱力目标层面界定的*悖论*放在一起，我想，我们会得到这样一幅图像：某个不知什么玩意儿向我们展示——
 
+> 参读弗洛伊德　[《驱力及其命运》· 推动力、目标、对象和来源](obsidian://lct-segment?vault=Freud-Chinese-Translation-Project&id=freud-10-11-0010)
+
 <!-- id: s11-13-0071 -->
 
 <div class="text-quotation">
@@ -313,6 +377,8 @@ max_segment_id: 76
 而事情开始变得有趣，是因为弗洛伊德用*驱力*界定的，正是所有能够把这种机制倒转的形式。我不是说把*发电机*翻过来，而是把导线展开；导线变成孔雀羽毛，煤气插座插进女人嘴里，中间伸出一个屁股。这就是他作为展开实例向我们展示的东西。
 
 </div>
+
+> 参读弗洛伊德　[《驱力及其命运》· 驱力的主动与被动反转](obsidian://lct-segment?vault=Freud-Chinese-Translation-Project&id=freud-10-11-0027)
 
 <!-- id: s11-13-0072 -->
 

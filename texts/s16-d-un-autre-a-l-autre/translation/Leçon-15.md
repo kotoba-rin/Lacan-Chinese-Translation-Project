@@ -784,9 +784,13 @@ max_segment_id: 207
 
 这个意指世界是什么？为了解释它，文本举出 *fort-da* 的例子。
 
+> 参读弗洛伊德　[《超越快感原则》· 线轴的消失和重现](obsidian://lct-segment?vault=Freud-Chinese-Translation-Project&id=freud-13-01-0017)
+
 <!-- id: s16-15-0188 -->
 
 但事情变糟了，因为这个 *fort-da* 的例子……
+
+> 参读弗洛伊德　[《超越快感原则》· 线轴的消失和重现](obsidian://lct-segment?vault=Freud-Chinese-Translation-Project&id=freud-13-01-0017)
 
 <!-- id: s16-15-0189 -->
 
@@ -837,6 +841,8 @@ max_segment_id: 207
 <!-- id: s16-15-0199 -->
 
 拉普朗什还说：“*……每个词从一个定义到另一个定义，经由一系列等价项指向其他词；一切同义替换都得到容许，正如弗洛伊德在精神分裂症者那里指出的那样；但它最终闭合为同义反复，始终没能钩住哪怕一个所指。*”
+
+> 参读弗洛伊德　[《无意识》· 精神分裂症中词的凝缩与移置](obsidian://lct-segment?vault=Freud-Chinese-Translation-Project&id=freud-10-14-0142)
 
 <!-- id: s16-15-0200 -->
 

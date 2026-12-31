@@ -166,6 +166,8 @@ max_segment_id: 115
 
 - 主体在 Ψ 系统、即精神系统中建立的最初关系，以能指元素凝絮、结晶；这个系统又服从稳态和快乐原则的法则；
 
+> 参读弗洛伊德　[《心理学草稿》· 快感与不快的量的条件](obsidian://lct-segment?vault=Freud-Chinese-Translation-Project&id=freud-nb-33-0069)
+
 <!-- id: s7-09-0038 -->
 
 - 我们通过考察和操作患者所认识的精神装置，受到这套能指组织支配；

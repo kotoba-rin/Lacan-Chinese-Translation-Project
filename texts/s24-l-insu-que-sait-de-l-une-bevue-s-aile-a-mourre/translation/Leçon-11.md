@@ -108,9 +108,13 @@ max_segment_id: 98
 
 这把我们带入弗洛伊德所凸显其根本要点的“否定”（*Verneinung*）。
 
+> 参读弗洛伊德　[《否定》· 否定与压抑的解除](obsidian://lct-segment?vault=Freud-Chinese-Translation-Project&id=freud-14-02-0003)
+
 <!-- id: s24-11-0025 -->
 
 他的陈述是：否定以一项“肯定”（*Bejahung*）为前提；人们从某种以肯定形式陈述的东西出发，写下否定。
+
+> 参读弗洛伊德　[《否定》· 肯定与否定的驱力根源](obsidian://lct-segment?vault=Freud-Chinese-Translation-Project&id=freud-14-02-0008)
 
 <!-- id: s24-11-0026 -->
 
@@ -296,9 +300,13 @@ max_segment_id: 98
 
 在德语中，它意为“无意识”；但译作“一桩—失误”以后，它意味着完全不同的东西：意味着一次碰壁、一次绊倒、一次从一个词滑向另一个词。我们拿错钥匙去开一扇恰恰无法由这把钥匙打开的门时，问题正在于此。
 
+> 参读弗洛伊德　[《日常生活的精神病理学》· 萨克斯混淆家门和事务所的钥匙](obsidian://lct-segment?vault=Freud-Chinese-Translation-Project&id=freud-04-01-0756)
+
 <!-- id: s24-11-0071 -->
 
 弗洛伊德急忙说，人们曾以为这把钥匙能打开那扇门，只是弄错了。
+
+> 参读弗洛伊德　[《日常生活的精神病理学》· 萨克斯混淆家门和事务所的钥匙](obsidian://lct-segment?vault=Freud-Chinese-Translation-Project&id=freud-04-01-0756)
 
 <!-- id: s24-11-0072 -->
 

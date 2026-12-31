@@ -148,6 +148,8 @@ max_segment_id: 156
 
 而在《梦的解析》的某个确切位置，当有人向他提出异议时……
 
+> 参读弗洛伊德　[《释梦》· 联想任意性的异议](obsidian://lct-segment?vault=Freud-Chinese-Translation-Project&id=freud-02-01-1321)
+
 <!-- id: s14-04-0033 -->
 
 我碰巧没有带来今天本已替你们标好页码的那一册……他必须回答下面这项异议：
@@ -159,6 +161,8 @@ max_segment_id: 156
 我当初从 *Orus Apollo*[注2] 中摘出那幅小图——它碰巧来自十六世纪对埃及象形文字的一种解释——，把它放在一本如今已经烟消云散、名叫《精神分析》的期刊上，并非毫无理由：“*耳朵与桥*”。
 
 > [注2] 参见 Orus Apollo Niliacus（亦作 Horapollo Niliacus）：《埃及人象形文字记号的意指》，巴黎：J. Kerver，1543；让·马丁据希腊文译成法文，第二卷第 23 节。另参见弗洛伊德《达·芬奇童年的一段回忆》中引用的《荷拉波罗象形文字集》（“秃鹫”），以及 *The Hieroglyphics of Horapollo*，普林斯顿大学出版社，1993。
+
+> 参读弗洛伊德　[《释梦》· 联想任意性的异议](obsidian://lct-segment?vault=Freud-Chinese-Translation-Project&id=freud-02-01-1321)
 
 <!-- id: s14-04-0035 -->
 
@@ -214,13 +218,19 @@ max_segment_id: 156
 
 他问：*真理*的标准在哪里？如果不是沿着这条线索、出于这项特有要求，他就不会写出《狼人》：“这是真的，还是假的？”“*这是真的吗？*”
 
+> 参读弗洛伊德　[《一例幼儿期神经症的病史摘录》· 原初场景是幻想还是亲历](obsidian://lct-segment?vault=Freud-Chinese-Translation-Project&id=freud-12-03-0211)
+
 <!-- id: s14-04-0048 -->
 
 他以询问《狼人》的重复梦中显现的那个根本形象时所发现的东西，来支撑这个问题。
 
+> 参读弗洛伊德　[《一例幼儿期神经症的病史摘录》· 窗外树上的白狼](obsidian://lct-segment?vault=Freud-Chinese-Translation-Project&id=freud-12-03-0042)
+
 <!-- id: s14-04-0049 -->
 
 而“*这是真的吗？*”并不可以缩减成：他是否确实在某个年龄经历过借助这个梦中形象重构出来的事情。关键在于——只要阅读弗洛伊德，你们就会看见——主体“狼人”如何能够验证这个场景，以他的全部存在验证它。他是通过自己的症状来验证的。
+
+> 参读弗洛伊德　[《一例幼儿期神经症的病史摘录》· 做梦也是一种回忆](obsidian://lct-segment?vault=Freud-Chinese-Translation-Project&id=freud-12-03-0102)
 
 <!-- id: s14-04-0050 -->
 
@@ -514,6 +524,8 @@ max_segment_id: 156
 
 这项技术区分——我的意思是，可以用形式逻辑严格表述的区分——必然极为重要；它使我们能够质疑弗洛伊德所说的那句话。自从他说出这句话以来，人们就一直复述它，却从未有过哪怕最微小的考察开端：“*无意识不知道矛盾。*”
 
+> 参读弗洛伊德　[《无意识》· 相反的愿望冲动可以并存](obsidian://lct-segment?vault=Freud-Chinese-Translation-Project&id=freud-10-14-0043)
+
 <!-- id: s14-04-0120 -->
 
 某些说法以这种照明箭矢的形式射出——因为它们确实把我们带上通向最根本展开的道路——，却始终悬在那里，实在令人悲哀。以至于一位确实正式拥有“公主”头衔的女士，也能够复述它，还以为自己说出了某种东西！
@@ -552,21 +564,31 @@ max_segment_id: 156
 
 也就是——我会非常明确地向你们指出——弗洛伊德在表述经验的第一步时提出的东西，而它一直受到误认。这项经验由快乐原则构成结构；弗洛伊德说，它“*被安排为一个‘自我’与一个‘非我’*”。
 
+> 参读弗洛伊德　[《驱力及其命运》· 自我与非我（外界）的对立](obsidian://lct-segment?vault=Freud-Chinese-Translation-Project&id=freud-10-11-0052)
+
 <!-- id: s14-04-0129 -->
 
 人们太缺乏逻辑训练，以至于没有看见：此刻不可能涉及……而且这种理解更加错误，因为在弗洛伊德的文本中，两个层次得到了区分：
+
+> 参读弗洛伊德　[《驱力及其命运》· 自我与非我（外界）的对立](obsidian://lct-segment?vault=Freud-Chinese-Translation-Project&id=freud-10-11-0052)
 
 <!-- id: s14-04-0130 -->
 
 *自我*与*非我*在 *Lust–Unlust*［快乐—不快］的对立中得到界定……它们绝不能被理解为*话语宇宙*所强加的那种互补关系；弗洛伊德把它同第一行所写的 *Ich–Aussenwelt*［自我—外部世界］区分开来，后者并不属于同一个语域。
 
+> 参读弗洛伊德　[《驱力及其命运》· 自我与非我（外界）的对立](obsidian://lct-segment?vault=Freud-Chinese-Translation-Project&id=freud-10-11-0052)
+
 <!-- id: s14-04-0131 -->
 
 如果*自我*与*非我*在这里意味着“*在一个话语宇宙中把握世界*”……
 
+> 参读弗洛伊德　[《驱力及其命运》· 自我与非我（外界）的对立](obsidian://lct-segment?vault=Freud-Chinese-Translation-Project&id=freud-10-11-0052)
+
 <!-- id: s14-04-0132 -->
 
 而当人们认为*原初自恋可以介入精神分析会谈*时，严格说来唤起的正是这种看法……那么，这就意味着：弗洛伊德所标示的婴儿主体在快乐原则最初运作的那个点上，已经能够进行逻辑运算。
+
+> 参读弗洛伊德　[《驱力及其命运》· 自恋状态中的自我与快感](obsidian://lct-segment?vault=Freud-Chinese-Translation-Project&id=freud-10-11-0053)
 
 <!-- id: s14-04-0133 -->
 

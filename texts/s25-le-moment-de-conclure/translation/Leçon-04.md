@@ -230,6 +230,8 @@ max_segment_id: 78
 
 无意识中肯定存在书写，哪怕只是因为*梦*——无意识的原则，这是弗洛伊德的说法——*口误*，乃至*诙谐*，都是由*可读性*来界定的：
 
+> 参读弗洛伊德　[《释梦》· 图画文字与画谜](obsidian://lct-segment?vault=Freud-Chinese-Translation-Project&id=freud-02-01-0676)
+
 <!-- id: s25-04-0054 -->
 
 - 一个*梦*，人们把它做出来，却不知道为什么；事后，它就可以被阅读，
@@ -241,6 +243,8 @@ max_segment_id: 78
 <!-- id: s25-04-0056 -->
 
 - 而弗洛伊德关于*诙谐*所说的一切，正是把它视为与书写这种经济相连——一种相对于言说的经济。
+
+> 参读弗洛伊德　[《笑话及其与无意识的关系》· 心理耗费的节省](obsidian://lct-segment?vault=Freud-Chinese-Translation-Project&id=freud-06-01-0510)
 
 <!-- id: s25-04-0057 -->
 

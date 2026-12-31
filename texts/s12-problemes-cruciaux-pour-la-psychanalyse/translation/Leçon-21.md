@@ -284,6 +284,8 @@ LACAN
 
 </div>
 
+> 参读弗洛伊德　[《一例幼儿期神经症的病史摘录》· 小指被割断的幻觉](obsidian://lct-segment?vault=Freud-Chinese-Translation-Project&id=freud-12-03-0180)
+
 <!-- id: s12-21-0064 -->
 
 这段文字中令我感到奇特的是：我认为这些小东西没有一次被定性为*能指*。然而，依照拉康的正统说法，它们就是*能指*。

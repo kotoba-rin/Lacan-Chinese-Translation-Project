@@ -204,6 +204,8 @@ max_segment_id: 379
 
 弗洛伊德援引陀思妥耶夫斯基的一篇文本，也不足以让我们说：迄今仍是大学话语保留猎场的文本批评，因为精神分析而获得了更多空气。
 
+> 参读弗洛伊德　[《陀思妥耶夫斯基与弑父》· 三部文学作品中的弑父主题](obsidian://lct-segment?vault=Freud-Chinese-Translation-Project&id=freud-14-14-0021)
+
 <!-- id: s18-07-0046 -->
 
 ![[texts/s18-d-un-discours-qui-ne-serait-pas-du-semblant/original/assets/image51.jpeg|129]] → ![[texts/s18-d-un-discours-qui-ne-serait-pas-du-semblant/original/assets/image52.jpeg|111]]
@@ -670,11 +672,15 @@ Marie 根本不碰它！[注8]
 
 即便我认为弗洛伊德在《**纲要**》中提出的模型可以接受——他用它描述印象性道路的开通、钻凿——我也不会因此采用书写的隐喻。
 
+> 参读弗洛伊德　[《心理学草稿》· 记忆与接触屏障的易化](obsidian://lct-segment?vault=Freud-Chinese-Translation-Project&id=freud-nb-33-0028)
+
 <!-- id: s18-07-0152 -->
 
 而且，恰恰在这个点上，我认为它不可接受：**书写不是印象**；无论围绕著名的“**神奇写字板**”（*Wunderblock*）[注15]产生过多少唠叨，都是如此。
 
 > [注15] Sigmund Freud：〈“神奇写字板”札记〉（*Notiz über den Wunderblock*，1925），载《结果、观念、问题》第二卷（1921—1938），PUF，2001 年。
+
+> 参读弗洛伊德　[《关于“神奇书写板”的札记》· 一只手书写，另一只手揭起蒙片](obsidian://lct-segment?vault=Freud-Chinese-Translation-Project&id=freud-14-01-0012)
 
 <!-- id: s18-07-0153 -->
 
@@ -1245,6 +1251,8 @@ $(S_1 \to S_2 \to a) \to (S_1 \to S_2 \to a) \to (S_1 \to S_2 \to a)$……如�
 <!-- id: s18-07-0289 -->
 
 - 罗马数字五点钟的 $V$ 可以在那里拍打［$V$ 按字母读音发声；参见下文“音读”］——这见于《狼人》；
+
+> 参读弗洛伊德　[《一例幼儿期神经症的病史摘录》· 蝴蝶的翅膀与罗马数字五](obsidian://lct-segment?vault=Freud-Chinese-Translation-Project&id=freud-12-03-0191)
 
 <!-- id: s18-07-0290 -->
 

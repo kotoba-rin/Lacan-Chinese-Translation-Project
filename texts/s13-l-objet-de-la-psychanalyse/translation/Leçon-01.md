@@ -74,6 +74,14 @@ max_segment_id: 218
 
 > [注3] 西格蒙德·弗洛伊德：《[神经症与精神病中的现实丧失](http://espace.freud.pagesperso-orange.fr/topos/psycha/psysem/perterea.htm)》（1924），载《神经症、精神病与倒错》，巴黎：法国大学出版社，1999。德文题名：[*Der Realitätsverlust bei Neurose und Psychose*](http://www.textlog.de/freud-psychoanalyse-realitaetsverlust-neurose-psychose.html)。
 
+> 参读弗洛伊德　[《防御过程中的自我分裂》· 彼此矛盾的两种反应同时成立](obsidian://lct-segment?vault=Freud-Chinese-Translation-Project&id=freud-17-08-0002)
+
+> 参读弗洛伊德　[《神经症与精神病中现实的丧失》· 神经症回避现实，精神病改造现实](obsidian://lct-segment?vault=Freud-Chinese-Translation-Project&id=freud-13-11-0007)
+
+> 参读弗洛伊德　[《神经症与精神病》· 自我同本我或外界的冲突](obsidian://lct-segment?vault=Freud-Chinese-Translation-Project&id=freud-13-13-0002)
+
+> 参读弗洛伊德　[《恋物癖》· 对父亲死亡的两种态度](obsidian://lct-segment?vault=Freud-Chinese-Translation-Project&id=freud-14-09-0008)
+
 <!-- id: s13-01-0015 -->
 
 自我裂分（*Ichspaltung*）、也就是自我的裂分——他的手正停在这里——丝毫没有预设把某种装置实体化[注4]；恰恰是*主体*被它指示为有待阐明的项。
@@ -370,6 +378,10 @@ max_segment_id: 218
 
 > [注9] 西格蒙德·弗洛伊德：《精神分析新论》（1932）第 31 讲，巴黎：伽利玛出版社，1984。德文原文见 [*Neue Folge der Vorlesungen zur Einführung in die Psychoanalyse*](http://gutenberg.spiegel.de/buch/925/3)：“*Wo Es war, soll Ich werden. Es ist Kulturarbeit etwa wie die Trockenlegung der Zuydersee.*”（“凡它曾在之处，我应当到那里去。这是一项文化工作，正如围垦须德海。”）
 
+> 参读弗洛伊德　[《精神分析引论新编》· 本我曾在的地方，自我应当生成](obsidian://lct-segment?vault=Freud-Chinese-Translation-Project&id=freud-15-01-0122)
+
+> 参读弗洛伊德　[《精神分析引论新编》· 须德海的围垦工程](obsidian://lct-segment?vault=Freud-Chinese-Translation-Project&id=freud-15-01-0123)
+
 <!-- id: s13-01-0086 -->
 
 <div class="text-quotation">
@@ -378,6 +390,8 @@ max_segment_id: 218
 
 </div>
 
+> 参读弗洛伊德　[《精神分析引论新编》· 本我曾在的地方，自我应当生成](obsidian://lct-segment?vault=Freud-Chinese-Translation-Project&id=freud-15-01-0122)
+
 <!-- id: s13-01-0087 -->
 
 <div class="text-quotation">
@@ -385,6 +399,8 @@ max_segment_id: 218
 “*它曾在之处，我应在那里作为主体到来。*”
 
 </div>
+
+> 参读弗洛伊德　[《精神分析引论新编》· 本我曾在的地方，自我应当生成](obsidian://lct-segment?vault=Freud-Chinese-Translation-Project&id=freud-15-01-0122)
 
 <!-- id: s13-01-0088 -->
 
@@ -457,6 +473,8 @@ max_segment_id: 218
 > [注15] 西格蒙德·弗洛伊德：[*Zur Einführung des Narzißmus*](http://www.archive.org/details/Freud_1924_Narzissmus_k)（1914），《论自恋：一篇导论》，载《全集》第十二卷，法国大学出版社，2005。
 
 > [注16] 雅克·拉康：《研讨班》第三卷《精神病》（1955—1956），巴黎：瑟伊出版社，1981。
+
+> 参读弗洛伊德　[《论自恋的引入》· 自我力比多与对象力比多](obsidian://lct-segment?vault=Freud-Chinese-Translation-Project&id=freud-10-08-0005)
 
 <!-- id: s13-01-0102 -->
 
@@ -543,6 +561,8 @@ max_segment_id: 218
 <!-- id: s13-01-0120 -->
 
 这种“关于真的真话”的欠缺，使元语言因其假象与逻辑而构成的一切跌落成为必要；这里恰恰就是 *Urverdrängung*、即*原初压抑*的位置，它把其他一切压抑吸引到自身。至于其他修辞效应……要辨认它们，我们手中只有科学的主体。
+
+> 参读弗洛伊德　[《压抑》· 原初压抑与表象代表的固着](obsidian://lct-segment?vault=Freud-Chinese-Translation-Project&id=freud-10-13-0008)
 
 <!-- id: s13-01-0121 -->
 
@@ -943,6 +963,8 @@ max_segment_id: 218
 <!-- id: s13-01-0214 -->
 
 弗洛伊德告诉我们，主体在这里面对现实发生分裂：一方面，他看见一道深渊在那里裂开，并会用一种恐怖症筑垒抵御它；另一方面，他又以一片表面遮盖它，并在这片表面上竖起恋物，也就是维持阴茎的存在，尽管这个存在已经发生移置。
+
+> 参读弗洛伊德　[《防御过程中的自我分裂》· 恋物与自我分裂](obsidian://lct-segment?vault=Freud-Chinese-Translation-Project&id=freud-17-08-0005)
 
 <!-- id: s13-01-0215 -->
 

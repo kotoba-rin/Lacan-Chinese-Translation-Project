@@ -334,6 +334,8 @@ max_segment_id: 189
 
 为此，你们必须去读那篇著名的《超越快乐原则》——又是如此偶然。
 
+> 参读弗洛伊德　[《超越快感原则》· 超越快感原则的重复强迫](obsidian://lct-segment?vault=Freud-Chinese-Translation-Project&id=freud-13-01-0034)
+
 <!-- id: s21-08-0081 -->
 
 在这篇《超越……》中，他为这样一件事烦心：某种东西的模型在于维持在一定阈值，也就是尽可能保持最低张力；他说，这正是生命喜欢的东西。
@@ -390,6 +392,8 @@ max_segment_id: 189
 
 无论如何，同《超越快乐原则》的这个问题相伴，弗洛伊德陷入了另一个更贴近死亡是什么的问题。
 
+> 参读弗洛伊德　[《超越快感原则》· 魏斯曼的躯体与生殖细胞之分](obsidian://lct-segment?vault=Freud-Chinese-Translation-Project&id=freud-13-01-0081)
+
 <!-- id: s21-08-0095 -->
 
 他从……出发……
@@ -401,6 +405,8 @@ max_segment_id: 189
 <!-- id: s21-08-0097 -->
 
 他把这个区分归给魏斯曼……我不能展开；魏斯曼说的并不完全是这个。
+
+> 参读弗洛伊德　[《超越快感原则》· 魏斯曼的躯体与生殖细胞之分](obsidian://lct-segment?vault=Freud-Chinese-Translation-Project&id=freud-13-01-0081)
 
 <!-- id: s21-08-0098 -->
 

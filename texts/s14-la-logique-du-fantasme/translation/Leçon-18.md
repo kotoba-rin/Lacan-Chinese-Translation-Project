@@ -350,6 +350,8 @@ max_segment_id: 157
 
 我记得自己只是在弗洛伊德文本中把它拾取出来时，一位极其敏锐的听众发出绝望喊声；它就是 *einziger Zug*［单一特征］，此前从那位听众眼前溜过，而他本来很想*亲自发现它*……不过，不要以为它只存在在那里；弗洛伊德并没有发现一元特征。
 
+> 参读弗洛伊德　[《群体心理学与自我分析》· 退行性认同与单一特征](obsidian://lct-segment?vault=Freud-Chinese-Translation-Project&id=freud-13-02-0135)
+
 <!-- id: s14-18-0079 -->
 
 例如，如果你们愿意——我稍后当然会谈到希腊人，不过暂且留在当下——，只须翻开优秀杂志《*亚洲艺术*》最新一期，便会看见一篇非常精美的绘画论翻译；幸好我有幸收藏了作者的几幅小型*挂物*，[注4]这位画家名叫石涛。[注5]他非常重视这道*一元特征*：*寥寥数页中，他谈论的只有这个；是的，只有这个。*[注]
@@ -365,6 +367,8 @@ max_segment_id: 157
 它在中文中叫作——而且并不只供画家使用，因为哲学家谈论它很多——*yi*，意思是“一”；*sua*，意思是“画、笔画”。这就是*一元特征*。我向你们保证，早在我不断向你们唠叨它以前，它就已经发挥了大量作用。[注]
 
 > [注] 各听课稿都把拉康的记音传作 *yi, sua*；石涛《画语录》的实际术语是“一画”（*yī huà*），吕克芒译作 *l’Unique Trait de Pinceau*［唯一的一笔／独一笔画］。因此 *sua* 不是另一个中文词，而应是对 *huà* 的误听或转录变形。拉康借“一画”对读弗洛伊德的 *einziger Zug*，译文保留他的现场记音，同时在此校明汉字与读音。
+
+> 参读弗洛伊德　[《群体心理学与自我分析》· 退行性认同与单一特征](obsidian://lct-segment?vault=Freud-Chinese-Translation-Project&id=freud-13-02-0135)
 
 <!-- id: s14-18-0081 -->
 
@@ -496,6 +500,8 @@ max_segment_id: 157
 
 > [注] 拉康当场不确定是第三十一还是第三十二讲；确切出处是第三十一讲《精神人格的分解》（*Die Zerlegung der psychischen Persönlichkeit*）。弗洛伊德把它我写成“一个混沌、一个装满沸腾兴奋的大锅”（*ein Chaos, einen Kessel voll brodelnder Erregungen*），下一段“里面正煮得沸腾”正从这一比喻而来。
 
+> 参读弗洛伊德　[《精神分析引论新编》· 本我的比喻、矛盾和时间](obsidian://lct-segment?vault=Freud-Chinese-Translation-Project&id=freud-15-01-0113)
+
 <!-- id: s14-18-0109 -->
 
 按照人们可能形成的某种形象，大锅大概会发出这样的声音：“*里面正煮得沸腾。*”
@@ -528,21 +534,33 @@ max_segment_id: 157
 
 > [注] “借来的大锅”辩解最早见于弗洛伊德《梦的解析》对伊尔玛注射梦的分析，后来又收入《诙谐及其与无意识的关系》：没借过、借来时已有洞、归还时完好无损，三个理由彼此抵消，却共同服务于否认债务。拉康看重的正是这种不服从无矛盾律、却把欲望位置暴露出来的无意识逻辑。
 
+> 参读弗洛伊德　[《释梦》· 借锅的三重辩解](obsidian://lct-segment?vault=Freud-Chinese-Translation-Project&id=freud-02-01-0341)
+
+> 参读弗洛伊德　[《笑话及其与无意识的关系》· 借铜锅的三重答辩](obsidian://lct-segment?vault=Freud-Chinese-Translation-Project&id=freud-06-01-0230)
+
 <!-- id: s14-18-0115 -->
 
 - *第一*，他从未借过大锅；
+
+> 参读弗洛伊德　[《笑话及其与无意识的关系》· 借铜锅的三重答辩](obsidian://lct-segment?vault=Freud-Chinese-Translation-Project&id=freud-06-01-0230)
 
 <!-- id: s14-18-0116 -->
 
 - *第二*，借来时大锅就已经有洞；
 
+> 参读弗洛伊德　[《笑话及其与无意识的关系》· 借铜锅的三重答辩](obsidian://lct-segment?vault=Freud-Chinese-Translation-Project&id=freud-06-01-0230)
+
 <!-- id: s14-18-0117 -->
 
 - *第三*，他归还的大锅完好无损。
 
+> 参读弗洛伊德　[《笑话及其与无意识的关系》· 借铜锅的三重答辩](obsidian://lct-segment?vault=Freud-Chinese-Translation-Project&id=freud-06-01-0230)
+
 <!-- id: s14-18-0118 -->
 
 这套公式当然具有全部讽刺和 *Witz* 价值；不过，一旦涉及分析家的功能，它在这里尤其具有典范意义。因为分析家确实会使用这个位置；我很愿意承认，应当用大锅之类的东西代表它，但条件恰恰是：知道这是一口破洞的大锅。因此，借它来熬果酱完全徒劳；而且我们本来就没有借它。
+
+> 参读弗洛伊德　[《笑话及其与无意识的关系》· 借铜锅的三重答辩](obsidian://lct-segment?vault=Freud-Chinese-Translation-Project&id=freud-06-01-0230)
 
 <!-- id: s14-18-0119 -->
 
@@ -713,6 +731,8 @@ max_segment_id: 157
 <!-- id: s14-18-0155 -->
 
 这又是很不错的法英混合语！一种“*罐藏享乐*”；弗洛伊德在原初父亲及其谋杀的神话中，把它指为原初功能。没有它，我们甚至无法开始设想接下来将成为我们问题的东西。
+
+> 参读弗洛伊德　[《图腾与禁忌》· 兄弟联合弑父并将他吞食](obsidian://lct-segment?vault=Freud-Chinese-Translation-Project&id=freud-09-01-0420)
 
 <!-- id: s14-18-0156 -->
 

@@ -88,6 +88,8 @@ max_segment_id: 120
 
 它的结构不同于任何表象。正是在这个意义上，我坚持从弗洛伊德借来的“*表象代表*”（*Vorstellungsrepräsentanz*）一词所构成的本质差别。
 
+> 参读弗洛伊德　[《压抑》· 原初压抑与表象代表的固着](obsidian://lct-segment?vault=Freud-Chinese-Translation-Project&id=freud-10-13-0008)
+
 <!-- id: s13-19-0019 -->
 
 ![[texts/s13-l-objet-de-la-psychanalyse/original/assets/image144.jpeg|313]]

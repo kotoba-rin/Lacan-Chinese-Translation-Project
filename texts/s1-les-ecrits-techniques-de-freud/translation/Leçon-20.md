@@ -294,21 +294,31 @@ W. 格拉诺夫
 
 > [注1] 弗朗茨·亚历山大：《情感的逻辑及其动力背景》（“*The Logic of Emotions and Its Dynamic Background*”，1935），收入《[精神分析的范围](https://archive.org/details/scopeofpsychoana012068mbp)》（*The Scope of Psychoanalysis*，1921—1961），纽约：Basic Books，第116页。
 
+> 参读弗洛伊德　[《施雷伯病例》· 对我爱他这句话的不同反驳](obsidian://lct-segment?vault=Freud-Chinese-Translation-Project&id=freud-08-13-0125)
+
 <!-- id: s1-20-0071 -->
 
 - 爱他的不是我；
+
+> 参读弗洛伊德　[《施雷伯病例》· 嫉妒妄想中爱的主体的更换](obsidian://lct-segment?vault=Freud-Chinese-Translation-Project&id=freud-08-13-0121)
 
 <!-- id: s1-20-0072 -->
 
 - 我爱的不是他；
 
+> 参读弗洛伊德　[《施雷伯病例》· 钟情妄想中爱的对象与投射](obsidian://lct-segment?vault=Freud-Chinese-Translation-Project&id=freud-08-13-0118)
+
 <!-- id: s1-20-0073 -->
 
 - 我不爱他；
 
+> 参读弗洛伊德　[《施雷伯病例》· 迫害妄想中爱与恨的颠倒](obsidian://lct-segment?vault=Freud-Chinese-Translation-Project&id=freud-08-13-0113)
+
 <!-- id: s1-20-0074 -->
 
 - 他恨我；
+
+> 参读弗洛伊德　[《施雷伯病例》· 迫害妄想中爱与恨的颠倒](obsidian://lct-segment?vault=Freud-Chinese-Translation-Project&id=freud-08-13-0113)
 
 <!-- id: s1-20-0075 -->
 
@@ -317,6 +327,8 @@ W. 格拉诺夫
 <!-- id: s1-20-0076 -->
 
 由此最终推演出各种妄想形式：*嫉妒妄想、激情妄想、迫害妄想、钟情妄想*等等。我们在这里看得再清楚不过：这些东西已经构造于一个不仅是*象征性的*、而且是*高度象征化的*层面，因为它已经引入语法上最复杂形式的全部展开。只有在这个层面，我们才能把握前意识秩序中所发生之事的不同转化及其新陈代谢本身。
+
+> 参读弗洛伊德　[《施雷伯病例》· 对我爱他这句话的不同反驳](obsidian://lct-segment?vault=Freud-Chinese-Translation-Project&id=freud-08-13-0125)
 
 <!-- id: s1-20-0077 -->
 
@@ -596,6 +608,8 @@ W. 格拉诺夫
 
 因为我在这里是为了评注弗洛伊德的文本，指出这种解释严格正统，毕竟并非不合时宜。如果你们在弗洛伊德全部著作中寻找 *Übertragung*、*转移*一词最初在何处出现：
 
+> 参读弗洛伊德　[《释梦》· 转移与前意识表象](obsidian://lct-segment?vault=Freud-Chinese-Translation-Project&id=freud-02-01-1405)
+
 <!-- id: s1-20-0143 -->
 
 - 它并不在《*技术著作*》中，也不是谈主体同他人之间的*现实*关系——不管怎样——*想象性*甚至*象征性*关系时出现；
@@ -607,6 +621,8 @@ W. 格拉诺夫
 <!-- id: s1-20-0145 -->
 
 - 它出现在《*梦的解析*》（*Traumdeutung*）第七部分“*梦过程的心理学*”中，谈论*梦中的愿望实现*。
+
+> 参读弗洛伊德　[《释梦》· 转移与前意识表象](obsidian://lct-segment?vault=Freud-Chinese-Translation-Project&id=freud-02-01-1405)
 
 <!-- id: s1-20-0146 -->
 
@@ -620,9 +636,13 @@ W. 格拉诺夫
 
 那么，弗洛伊德把什么称作 *Übertragung*？他说，是：
 
+> 参读弗洛伊德　[《释梦》· 无意识愿望的移情](obsidian://lct-segment?vault=Freud-Chinese-Translation-Project&id=freud-02-01-1405)
+
 <!-- id: s1-20-0149 -->
 
 “*这样一种现象：主体的某个遭压抑欲望，不可能得到直接翻译……*”
+
+> 参读弗洛伊德　[《释梦》· 转移与前意识表象](obsidian://lct-segment?vault=Freud-Chinese-Translation-Project&id=freud-02-01-1405)
 
 <!-- id: s1-20-0150 -->
 
@@ -651,6 +671,8 @@ W. 格拉诺夫
 <!-- id: s1-20-0155 -->
 
 弗洛伊德第一次界定 *Übertragung* 时告诉我们什么？*日间残余（Tagesreste）*有什么用？它们是能指材料——当然，他没有完全这样表述。他说，从欲望角度看，它们已经撤回投注；对于梦与做梦状态而言，它们是一些游荡的形式。它们对主体变得不那么重要，仿佛已经被抽空自身意义。每当我们面对能指材料时，实际发生的正是这种事情。
+
+> 参读弗洛伊德　[《释梦》· 白日残余与转移](obsidian://lct-segment?vault=Freud-Chinese-Translation-Project&id=freud-02-01-1407)
 
 <!-- id: s1-20-0156 -->
 

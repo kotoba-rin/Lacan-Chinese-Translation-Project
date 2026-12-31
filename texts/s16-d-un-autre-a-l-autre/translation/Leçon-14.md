@@ -122,6 +122,8 @@ max_segment_id: 155
 
 ……如果有人愿意主动把这件事校订清楚……
 
+> 参读弗洛伊德　[《压抑》· 原初压抑与表象代表的固着](obsidian://lct-segment?vault=Freud-Chinese-Translation-Project&id=freud-10-13-0008)
+
 <!-- id: s16-14-0024 -->
 
 ……它便会带来一种始终必要的益处：让那些参照我的教学、当然也通过学生的研究来补充、滋养和陪伴它的人，能够公开澄清其中某些得到补足、有时也得到说明的陈述；
@@ -144,13 +146,21 @@ max_segment_id: 155
 
 ……当然还有许多段落可以引用，但这一段至关重要，见《*论自恋：一篇导论*》；
 
+> 参读弗洛伊德　[《论自恋的引入》· 升华与理想化的区别](obsidian://lct-segment?vault=Freud-Chinese-Translation-Project&id=freud-10-08-0045)
+
 <!-- id: s16-14-0029 -->
 
 - 首先是理想化 *am Objekt*，即*相对于对象*的关系；
 
+> 参读弗洛伊德　[《论自恋的引入》· 升华与理想化的区别](obsidian://lct-segment?vault=Freud-Chinese-Translation-Project&id=freud-10-08-0045)
+
 <!-- id: s16-14-0030 -->
 
 - 其次，*升华从根本上同驱力的命运、变迁，即 Schicksal 相连*。弗洛伊德在题为《*驱力及其命运*》（*Trieb und Triebschicksal*）的文章中陈述了这些*命运*；升华是其中第四种，而这第四种的特征是：它发生于 *mit dem Trieb*——“*同驱力一道*”。
+
+> 参读弗洛伊德　[《论自恋的引入》· 升华与理想化的区别](obsidian://lct-segment?vault=Freud-Chinese-Translation-Project&id=freud-10-08-0045)
+
+> 参读弗洛伊德　[《驱力及其命运》· 升华作为驱力的一种命运](obsidian://lct-segment?vault=Freud-Chinese-Translation-Project&id=freud-10-11-0025)
 
 <!-- id: s16-14-0031 -->
 
@@ -168,21 +178,31 @@ max_segment_id: 155
 
 ……它是下列四项的组装：
 
+> 参读弗洛伊德　[《驱力及其命运》· 推动力、目标、对象和来源](obsidian://lct-segment?vault=Freud-Chinese-Translation-Project&id=freud-10-11-0010)
+
 <!-- id: s16-14-0034 -->
 
 - *源头：Quelle*；
+
+> 参读弗洛伊德　[《驱力及其命运》· 器官与驱力的来源](obsidian://lct-segment?vault=Freud-Chinese-Translation-Project&id=freud-10-11-0014)
 
 <!-- id: s16-14-0035 -->
 
 - *Drang：推动力*；
 
+> 参读弗洛伊德　[《驱力及其命运》· 推动力与工作量](obsidian://lct-segment?vault=Freud-Chinese-Translation-Project&id=freud-10-11-0011)
+
 <!-- id: s16-14-0036 -->
 
 - *对象：Objekt*；
 
+> 参读弗洛伊德　[《驱力及其命运》· 驱力对象的可变性](obsidian://lct-segment?vault=Freud-Chinese-Translation-Project&id=freud-10-11-0013)
+
 <!-- id: s16-14-0037 -->
 
 - *目的：Ziel*。
+
+> 参读弗洛伊德　[《驱力及其命运》· 满足与目标受抑制的驱力](obsidian://lct-segment?vault=Freud-Chinese-Translation-Project&id=freud-10-11-0012)
 
 <!-- id: s16-14-0038 -->
 
@@ -352,9 +372,13 @@ max_segment_id: 155
 
 我只能说或提醒你们：弗洛伊德通过 *Nebenmensch*［邻人］的功能引入它。
 
+> 参读弗洛伊德　[《心理学草稿》· 身旁之人与认识的起点](obsidian://lct-segment?vault=Freud-Chinese-Translation-Project&id=freud-nb-33-0144)
+
 <!-- id: s16-14-0078 -->
 
 这个离我最近的人，这个因为无法加以定位而含混的人，究竟是什么？福音书中的公式“*爱你的邻人如同爱你自己*”让“邻人”一词回响；但我们要在哪里把握他？
+
+> 参读弗洛伊德　[《文明及其不满》· 爱邻如己的诫命](obsidian://lct-segment?vault=Freud-Chinese-Translation-Project&id=freud-14-15-0090)
 
 <!-- id: s16-14-0079 -->
 
@@ -411,6 +435,8 @@ max_segment_id: 155
 <!-- id: s16-14-0092 -->
 
 因为这就是弗洛伊德在《梦的解析》最后一句表达的东西：这里所涉及的*欲望*，即*无意识欲望*，以不动情的方式保持稳定，传递着弗洛伊德所谓——无论正确与否——过去的要求。不能因为这里有 *Vergänglichkeit*［消逝性］，便立即滑入关于良好或不良*印象*的念头，滑入每个人内心永远持续的幼儿创伤性神经症之类陈词滥调——它们当然并非全无用处。但根本之处在于这种*永久性、这种恒常性*；由此，这种完全可以还原为*形式*的*欲望之不动情*，究竟意味着什么？
+
+> 参读弗洛伊德　[《释梦》· 不可毁灭的愿望与过去](obsidian://lct-segment?vault=Freud-Chinese-Translation-Project&id=freud-02-01-1527)
 
 <!-- id: s16-14-0093 -->
 
@@ -519,6 +545,8 @@ max_segment_id: 155
 <!-- id: s16-14-0117 -->
 
 有了这些前提，我们现在可以略为推进*升华*问题。我刚才已经充分讲过弗洛伊德如何衔接它，无须重复：*zielgehemmt*［目的受抑］、对象的*理想化*，并且“*同驱力一道*”运作。弗洛伊德指出了若干条升华可能发生的路径。最简单的当然是*反应形成*（*Reaktionsbildungen*）。如果我们知道屏障位于享乐一侧，那么显然可以设想并分类——虽说分类本身无法阐明它——把升华放在接近享乐时的*反应形成*之中。但这仍不足以解释它怎样脱钩。
+
+> 参读弗洛伊德　[《论自恋的引入》· 升华与对象理想化的区分](obsidian://lct-segment?vault=Freud-Chinese-Translation-Project&id=freud-10-08-0045)
 
 <!-- id: s16-14-0118 -->
 
@@ -632,6 +660,8 @@ max_segment_id: 155
 
 不过，还有另一面，即*升华*同所谓*艺术作品*的关系。弗洛伊德说，*升华*使驱力得到满足；这种满足发生在一种生产中，而社会为何对其赋予尊重，则完全没有得到解释。
 
+> 参读弗洛伊德　[《文明及其不满》· 升华与艺术家创作的满足](obsidian://lct-segment?vault=Freud-Chinese-Translation-Project&id=freud-14-15-0042)
+
 <!-- id: s16-14-0143 -->
 
 见鬼，我们已经有那么多烦恼，为什么还会这样做？当然，除非采用消遣假说：我们之所以喜欢那些以小说、绘画、诗歌和短篇故事形式倾倒在我们购买力范围内的东西，恰恰是为了不去理会更加重要的烦恼。从这个角度看，问题似乎没有出路。
@@ -663,6 +693,8 @@ max_segment_id: 155
 <!-- id: s16-14-0150 -->
 
 而且，*对象（a）*具有不止一种形式。弗洛伊德分析驱力时明确指出，对象可以极其多变，它会不断转换；不过，我们已经在下列对象中陈述出四种：
+
+> 参读弗洛伊德　[《驱力及其命运》· 驱力的对象最为多变](obsidian://lct-segment?vault=Freud-Chinese-Translation-Project&id=freud-10-11-0013)
 
 <!-- id: s16-14-0151 -->
 

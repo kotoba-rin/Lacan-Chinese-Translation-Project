@@ -282,13 +282,19 @@ max_segment_id: 107
 
 弗洛伊德在最初谈到*转移*时便向我们指出：
 
+> 参读弗洛伊德　[《论移情的动力学》· 移情是抵抗的武器](obsidian://lct-segment?vault=Freud-Chinese-Translation-Project&id=freud-08-19-0009)
+
 <!-- id: s11-10-0065 -->
 
 - *转移从根本上具有抵抗性，是 Übertragungswiderstand［转移抵抗］；*
 
+> 参读弗洛伊德　[《论移情的动力学》· 移情是抵抗的武器](obsidian://lct-segment?vault=Freud-Chinese-Translation-Project&id=freud-08-19-0009)
+
 <!-- id: s11-10-0066 -->
 
 - *转移是无意识交流由此中断的手段；*
+
+> 参读弗洛伊德　[《论移情的动力学》· 移情抵抗中的中断](obsidian://lct-segment?vault=Freud-Chinese-Translation-Project&id=freud-08-19-0015)
 
 <!-- id: s11-10-0067 -->
 

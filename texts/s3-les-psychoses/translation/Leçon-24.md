@@ -486,9 +486,13 @@ max_segment_id: 148
 
 就在这时，那个使施雷伯主席个案的所有评论者挠头的奇特现象发生了：用他的话说，令人困惑的“灵魂谋杀”。对他而言，这是进入精神病的信号。当然，对我们这些分析评论者而言，它可以具有各种含义；不过，我们仍总把它放进想象场域，即把它联系到情感关系的短路。短路把大他者变成纯粹欲望的存在；在人类想象层次上，这种存在只能同时是一个纯粹相互毁灭的存在。
 
+> 参读弗洛伊德　[《施雷伯病例》· 弗莱希希与灵魂谋杀](obsidian://lct-segment?vault=Freud-Chinese-Translation-Project&id=freud-08-13-0073)
+
 <!-- id: s3-24-0111 -->
 
 这种纯粹二元关系正是攻击性在其最彻底根源上的层次。就施雷伯主席的个案而言，弗洛伊德无疑是在同性恋关系本身的层次上评论我们的攻击性这种纯粹二元的涌现。
+
+> 参读弗洛伊德　[《施雷伯病例》· 弗洛伊德对发病诱因的解释](obsidian://lct-segment?vault=Freud-Chinese-Translation-Project&id=freud-08-13-0083)
 
 <!-- id: s3-24-0112 -->
 
@@ -509,6 +513,8 @@ max_segment_id: 148
 <!-- id: s3-24-0116 -->
 
 在“父之名”出现以前，并没有父亲，而有各种其他东西。弗洛伊德本人也隐约看到那里可能有什么、可以沿哪个方向去看——他正因如此才写了《图腾与禁忌》。不过可以肯定，在“父亲”这个词被确立到某个层次以前，从历史上说并没有父亲。
+
+> 参读弗洛伊德　[《图腾与禁忌》· 兄弟联合弑父并将他吞食](obsidian://lct-segment?vault=Freud-Chinese-Translation-Project&id=freud-09-01-0420)
 
 <!-- id: s3-24-0117 -->
 
@@ -574,21 +580,31 @@ max_segment_id: 148
 
 首先是弗洛伊德的观点。它丝毫没有改变真相的布局、布景以及各边界的总体平衡：潜在同性恋蕴含一个女性位置，而跳跃恰好发生在这里。弗洛伊德说，这是一种受孕、被授精的幻想，仿佛事情不言自明；也就是仿佛接受女性位置，便会额外蕴含那个在施雷伯妄想中如此充分发展的层次，使他后来成为上帝的女人。
 
+> 参读弗洛伊德　[《施雷伯病例》· 变成女人与救主观念](obsidian://lct-segment?vault=Freud-Chinese-Translation-Project&id=freud-08-13-0020)
+
 <!-- id: s3-24-0133 -->
 
 弗洛伊德关于这一点的理论是：这是施雷伯回避阉割恐惧之结果的唯一方式。他将承受：
+
+> 参读弗洛伊德　[《施雷伯病例》· 施雷伯的父亲情结](obsidian://lct-segment?vault=Freud-Chinese-Translation-Project&id=freud-08-13-0101)
 
 <!-- id: s3-24-0134 -->
 
 - 但它也可以不是去势，而只是去男性化或转变成女人；
 
+> 参读弗洛伊德　[《施雷伯病例》· 去势妄想与变成女人](obsidian://lct-segment?vault=Freud-Chinese-Translation-Project&id=freud-08-13-0020)
+
 <!-- id: s3-24-0135 -->
 
 - 不过，正如施雷伯本人在某处指出，做一个精神上的女人，难道不比做一个完全受压迫、悲惨、甚至被阉割的可怜男人更好吗？
 
+> 参读弗洛伊德　[《施雷伯病例》· 上帝取代医生与冲突的化解](obsidian://lct-segment?vault=Freud-Chinese-Translation-Project&id=freud-08-13-0088)
+
 <!-- id: s3-24-0136 -->
 
 总之，正是在扩展到施雷伯式上帝宇宙本身的尺度中，潜在同性恋引发的冲突得到解决。
+
+> 参读弗洛伊德　[《施雷伯病例》· 上帝取代医生与冲突的化解](obsidian://lct-segment?vault=Freud-Chinese-Translation-Project&id=freud-08-13-0088)
 
 <!-- id: s3-24-0137 -->
 
@@ -606,13 +622,19 @@ max_segment_id: 148
 
 尤其当问题涉及进入精神病的时刻时，更不应该在这项探究前退缩。顺便注意，在施雷伯第二次复发时……
 
+> 参读弗洛伊德　[《施雷伯病例》· 第二次发病与再度求治](obsidian://lct-segment?vault=Freud-Chinese-Translation-Project&id=freud-08-13-0010)
+
 <!-- id: s3-24-0141 -->
 
 - 施雷伯极度不安地来到弗莱希希的诊室；
 
+> 参读弗洛伊德　[《施雷伯病例》· 失眠与弗莱希希的诊所](obsidian://lct-segment?vault=Freud-Chinese-Translation-Project&id=freud-08-13-0010)
+
 <!-- id: s3-24-0142 -->
 
 - 弗莱希希对他而言已经被提升到一位显赫父亲人物的价值；
+
+> 参读弗洛伊德　[《施雷伯病例》· 弗莱希希、上帝与父兄的角色](obsidian://lct-segment?vault=Freud-Chinese-Translation-Project&id=freud-08-13-0091)
 
 <!-- id: s3-24-0143 -->
 
@@ -622,13 +644,19 @@ max_segment_id: 148
 
 可以说，它们使父职功能进入警戒或悬置：从他本人的证词中，我们知道他曾希望成为父亲；我们还知道，在第一次危机与第二次危机相隔的八年间，他的妻子经历过数次自然流产
 
+> 参读弗洛伊德　[《施雷伯病例》· 未能如愿生育子女](obsidian://lct-segment?vault=Freud-Chinese-Translation-Project&id=freud-08-13-0103)
+
 <!-- id: s3-24-0145 -->
 
 ……有一句话显得格外有意义，甚至很不幸。弗莱希希对他说了这句话；这个人物已经在他的梦中、通过“做一个承受交媾的女人会多么美好”这一意象的侵入显现出来。各种相互印证还告诉我们，弗莱希希对他说，自从上一次以后，精神病学已经取得巨大进步；人们会让他享受一种非常“富有成效／丰产”（*fécond*）的小睡眠。
 
+> 参读弗洛伊德　[《施雷伯病例》· 半梦半醒时关于做女人的念头](obsidian://lct-segment?vault=Freud-Chinese-Translation-Project&id=freud-08-13-0026)
+
 <!-- id: s3-24-0146 -->
 
 也许这恰恰是绝不该说的话，因为从这一刻起，我们的施雷伯完全不再入睡，而且当晚宁愿尝试上吊。总之，我们在这里进入生育关系与主体同死亡的根本关系相牵连的层次。我希望把它留到下次。
+
+> 参读弗洛伊德　[《施雷伯病例》· 第二次发病与再度求治](obsidian://lct-segment?vault=Freud-Chinese-Translation-Project&id=freud-08-13-0010)
 
 <!-- id: s3-24-0147 -->
 

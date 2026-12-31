@@ -138,9 +138,13 @@ max_segment_id: 75
 
 > [注] 法文两次使用 *L’interprétation des rêves*：前一处明确是弗洛伊德的书名，后一处在句法上又可指“解释梦”这项活动。Cormac Gallagher 的英译稿把后一处按普通名词 *the interpretation of dreams* 处理；正文用斜杠保留书名与活动的重叠。
 
+> 参读弗洛伊德　[《释梦》· 解释的限度与梦的脐](obsidian://lct-segment?vault=Freud-Chinese-Translation-Project&id=freud-02-01-1318)
+
 <!-- id: s25-10-0031 -->
 
 完全不可能理解弗洛伊德想在《*梦的解释*》中说什么。
+
+> 参读弗洛伊德　[《释梦》· 解释的限度与梦的脐](obsidian://lct-segment?vault=Freud-Chinese-Translation-Project&id=freud-02-01-1318)
 
 <!-- id: s25-10-0032 -->
 

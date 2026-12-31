@@ -24,13 +24,21 @@ max_segment_id: 125
 
 我完全承担提出原物的责任。只有随着它被证明为推进论述所必需，你们才能衡量、把握它的确切范围；也只有在它的功能与实际运用中，才能判断它是否站得住脚。但我仍要再谈一次，因为有人可能会说或认为，我只是从弗洛伊德文本的一个小细节里捞出了它——我确实是在《纲要》中把它钓出来的。
 
+> 参读弗洛伊德　[《心理学草稿》· 作为整体留下的“物”](obsidian://lct-segment?vault=Freud-Chinese-Translation-Project&id=freud-nb-33-0145)
+
 <!-- id: s7-08-0004 -->
 
 可经验首先告诉我们：在弗洛伊德这样的文本中，没有什么是陈旧失效的；没有哪句话只是从别处借来，以学究式鹦鹉学舌的方式混进文本，而没有打上那种强大表述必然性的印记。正是这种必然性区分了弗洛伊德的话语，也让我们必须注意那些仍然敞开、仍然裂开的点。这些点同样包含一种必然；我想，自己已经不止一次让你们感受到它。随着我们继续前进，你们会认出：按照我试图呈现的位置和范围，原物对弗洛伊德思想完全不可或缺。
 
+> 参读弗洛伊德　[《心理学草稿》· 身旁之人复合体的两部分](obsidian://lct-segment?vault=Freud-Chinese-Translation-Project&id=freud-nb-33-0145)
+
 <!-- id: s7-08-0005 -->
 
 这个“被排除的内部”，用《纲要》原话来说，就是在内部遭到排除。它在当时、确切说就在那个时刻，同实在自我（*Real-Ich*）一起得到表述；后者指精神组织的最终实在，被当作一种假设，因为快乐自我（*Lust-Ich*）必然以它为预设。精神组织的最初轮廓在快乐自我中显现，也就是这个 ψ 有机体……
+
+> 参读弗洛伊德　[《驱力及其命运》· 从现实自我到纯化的快感自我](obsidian://lct-segment?vault=Freud-Chinese-Translation-Project&id=freud-10-11-0055)
+
+> 参读弗洛伊德　[《心理学草稿》· 自我与恒定投注的神经元](obsidian://lct-segment?vault=Freud-Chinese-Translation-Project&id=freud-nb-33-0111)
 
 <!-- id: s7-08-0006 -->
 
@@ -110,6 +118,10 @@ max_segment_id: 125
 
 弗洛伊德思想明确走向一个方向：始终把情感列入“信号”一栏。到其思想表述的末期，他甚至把焦虑本身归入信号，这已足以给我们提示。所以，我们要到快乐自我的组织之外去寻找。就现象性质而言，快乐自我完全同表象代表（*Vorstellungsrepräsentanzen*）系统——也就是精神中的能指元素——受到多少投注相连。至少在操作上，这套系统恰好使我们能够界定原物的领域；我们要在伦理学地带前进，因而需要这个操作性界定。
 
+> 参读弗洛伊德　[《压抑》· 原初压抑与表象代表的固着](obsidian://lct-segment?vault=Freud-Chinese-Translation-Project&id=freud-10-13-0008)
+
+> 参读弗洛伊德　[《抑制、症状与焦虑》· 危险、无助与焦虑信号](obsidian://lct-segment?vault=Freud-Chinese-Translation-Project&id=freud-14-06-0158)
+
 <!-- id: s7-08-0025 -->
 
 弗洛伊德思想从治疗起点一路推进，而我主张，这能让我们界定主体的领域：主体不只是主体间性的主体，不只是服从能指中介的主体；在这个主体背后还有某种东西。
@@ -132,6 +144,10 @@ max_segment_id: 125
 
 那里同时有善的意志和恶的意志，即 *volens nolens*〔愿与不愿〕；在爱与恨的层面把握所谓矛盾情感，远没有抓准它的真义。弗洛伊德在善的意志与恶的意志的层面——甚至在负性治疗反应偏爱恶的意志的层面——于思想末期重新找到原物的领域，并为我们指向《超越快乐原则》的平面。
 
+> 参读弗洛伊德　[《超越快感原则》· 超越快感原则的重复强迫](obsidian://lct-segment?vault=Freud-Chinese-Translation-Project&id=freud-13-01-0034)
+
+> 参读弗洛伊德　[《自我与本我》· 负性治疗反应](obsidian://lct-segment?vault=Freud-Chinese-Translation-Project&id=freud-13-06-0103)
+
 <!-- id: s7-08-0030 -->
 
 原物的领域最终作为一个伦理悖论被重新找到。弗洛伊德在那里指出，生命中有某种东西能够偏爱死亡。他由此比任何人都更接近恶的问题，更确切地说，更接近以恶本身为目标的谋划。
@@ -139,6 +155,8 @@ max_segment_id: 125
 <!-- id: s7-08-0031 -->
 
 我们一开始看到的这个东西，能否被留在某个角落，当作偶然甚至已经过时的细节放过去？弗洛伊德的全部思想都表明，情况远非如此。他最后指出，这个领域真正使快乐原则的领域极化、得到组织并围绕它旋转；在此意义上，快乐原则的领域正是《超越快乐原则》所揭示的领域，因为快乐、生命倾向以及生命具有组织、统一和爱欲性质的倾向，都不足以安排它；不能把生命有机体本身、生命的必然与需要，简单当作精神发展的中心。
+
+> 参读弗洛伊德　[《超越快感原则》· 降低兴奋与复归无机界](obsidian://lct-segment?vault=Freud-Chinese-Translation-Project&id=freud-13-01-0132)
 
 <!-- id: s7-08-0032 -->
 
@@ -360,6 +378,8 @@ max_segment_id: 125
 
 > [注] Staferla 逐字稿在 *Triebe* 后另有 *aux instincts comme tels*；米勒编定本的 Porter 英译（第 111 页）这里只呈现 *Triebe*，作 *He attaches sublimation to the Triebe as such*，下一段又明确指出把 *Triebe* 译作 *instincts* 并不恰当。正文据此将该处理解为对 *Triebe* 的释说，而非并列出另一个“本能”概念。
 
+> 参读弗洛伊德　[《论自恋的引入》· 升华与驱力目标](obsidian://lct-segment?vault=Freud-Chinese-Translation-Project&id=freud-10-08-0045)
+
 <!-- id: s7-08-0085 -->
 
 问题是……
@@ -371,6 +391,8 @@ max_segment_id: 125
 <!-- id: s7-08-0087 -->
 
 ……按照弗洛伊德最明确的说法，升华涉及诸驱力的某种满足形式。
+
+> 参读弗洛伊德　[《论自恋的引入》· 升华与驱力目标](obsidian://lct-segment?vault=Freud-Chinese-Translation-Project&id=freud-10-08-0045)
 
 <!-- id: s7-08-0088 -->
 
@@ -394,9 +416,13 @@ max_segment_id: 125
 
 ——如果我没记错，就是在《论自恋：一篇导论》中——
 
+> 参读弗洛伊德　[《论自恋的引入》· 升华与理想化的区别](obsidian://lct-segment?vault=Freud-Chinese-Translation-Project&id=freud-10-08-0045)
+
 <!-- id: s7-08-0093 -->
 
 ……强调了升华同理想化之间，客体功能的差别。理想化具有完全不同的功能，因为它引入主体对某个客体的认同。
+
+> 参读弗洛伊德　[《论自恋的引入》· 升华与理想化的区别](obsidian://lct-segment?vault=Freud-Chinese-Translation-Project&id=freud-10-08-0045)
 
 <!-- id: s7-08-0094 -->
 

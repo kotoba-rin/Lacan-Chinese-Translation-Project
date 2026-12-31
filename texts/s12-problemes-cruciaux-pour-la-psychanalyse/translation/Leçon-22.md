@@ -58,6 +58,8 @@ max_segment_id: 137
 
 如果存在 *Zwang*……如果症状中有某种以晦暗方式显现、*从字面上说*在迫使主体的同时又分裂主体的东西，那么使用 *Zwang* 一词便十分重要，因为 *Zwang* 关联于 *zwei*［二］。正如各位在旁边这个小图上看到的——我还没有向各位揭开它的谜底——这里确实涉及一种 *Entzweiung*［分裂为二］：弗洛伊德不断追索、发现并标画的东西，直到他的最后一篇著作在主体的 *Spaltung*［裂分］观念中达到顶点；后者本质上就是一种 *Entzweiung*。
 
+> 参读弗洛伊德　[《防御过程中的自我分裂》· 相互冲突的反应与自我分裂](obsidian://lct-segment?vault=Freud-Chinese-Translation-Project&id=freud-17-08-0002)
+
 <!-- id: s12-22-0012 -->
 
 ![[assets/image115.jpeg]]

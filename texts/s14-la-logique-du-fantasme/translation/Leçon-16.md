@@ -910,6 +910,8 @@ $b=\sqrt{-1}=i$（原稿写作：$b=$ ![[texts/s14-la-logique-du-fantasme/origin
 
 像“小汉斯”如此可爱地提出的公式那样……把*小水龙头拧下来*！它当然必须留在原位。
 
+> 参读弗洛伊德　[《一个五岁男孩的恐怖症分析》· 管子工用钳子换掉屁股和撒尿器](obsidian://lct-segment?vault=Freud-Chinese-Translation-Project&id=freud-07-12-0955)
+
 <!-- id: s14-16-0148 -->
 
 *问题所在*——而且分析理论到处都把它摊开来——是：*主体不可能在自身那里取得自身享乐*。

@@ -187,6 +187,10 @@ max_segment_id: 227
 > Ça 和无意识语法真理的关系是，ca 像一个焖锅，将本能驱力（pulsion）的满足 (satisfaction)带入快乐原则 principe de plaisir 的遵守中。  
 > ——以上来自田惠宁的翻译注释。
 
+> 参读弗洛伊德　[《压抑》· 表象与情感量的区别](obsidian://lct-segment?vault=Freud-Chinese-Translation-Project&id=freud-10-13-0017)
+
+> 参读弗洛伊德　[《无意识》· 词表象与物表象的区别](obsidian://lct-segment?vault=Freud-Chinese-Translation-Project&id=freud-10-14-0084)
+
 <!-- id: s14-15-0042 -->
 
 - 随后我们将讨论*重复*【répétition】同历时性【diachronie】的关系；
@@ -229,6 +233,8 @@ max_segment_id: 227
 
 > [注] 弗洛伊德的德语原句是 *Wo Es war, soll Ich werden*。项目底本误录为 *Wo est War Soll ich verden*，其中 *est* 和 *verden* 都不是正确德语；正文据原句校正。*Es* 与 *Ich* 的大写同时标示“它我”与“自我”，后面列出的几种译法正是拉康对这句话的持续改写。
 
+> 参读弗洛伊德　[《精神分析引论新编》· 本我曾在的地方，自我应当生成](obsidian://lct-segment?vault=Freud-Chinese-Translation-Project&id=freud-15-01-0122)
+
 <!-- id: s14-15-0051 -->
 
 拉康曾给出多种译法：
@@ -237,9 +243,13 @@ max_segment_id: 227
 
 - 在《*弗洛伊德之物*》中：“*它我曾在那里，我必须在那里出现。*”
 
+> 参读弗洛伊德　[《精神分析引论新编》· 本我曾在的地方，自我应当生成](obsidian://lct-segment?vault=Freud-Chinese-Translation-Project&id=freud-15-01-0122)
+
 <!-- id: s14-15-0053 -->
 
 - 随后在《*字母在无意识中的动因*》中：“*它我曾在那里，我必须在那里来临。*”
+
+> 参读弗洛伊德　[《精神分析引论新编》· 本我曾在的地方，自我应当生成](obsidian://lct-segment?vault=Freud-Chinese-Translation-Project&id=freud-15-01-0122)
 
 <!-- id: s14-15-0054 -->
 
@@ -248,6 +258,8 @@ max_segment_id: 227
 <!-- id: s14-15-0055 -->
 
 “*它曾在那里，我必须在那里作为主体来临。*”
+
+> 参读弗洛伊德　[《精神分析引论新编》· 本我曾在的地方，自我应当生成](obsidian://lct-segment?vault=Freud-Chinese-Translation-Project&id=freud-15-01-0122)
 
 <!-- id: s14-15-0056 -->
 
@@ -289,6 +301,8 @@ max_segment_id: 227
        
 词表象具有听觉性，而视觉表象显然没有听觉性。
 
+> 参读弗洛伊德　[《自我与本我》· 词表象与听觉记忆](obsidian://lct-segment?vault=Freud-Chinese-Translation-Project&id=freud-13-06-0145)
+
 <!-- id: s14-15-0064 -->
 
 随后他会说，这些*无意识表象*要进入意识，必然经过前意识阶段；另有一类现象永远不会经过前意识状态，而会直接从无意识状态进入意识状态。这就是情感。回顾这一点有什么意义？
@@ -296,6 +310,10 @@ max_segment_id: 227
 <!-- id: s14-15-0065 -->
 
 恰恰是为了明确：无意识至少包含两个部分，即表象部分和情感部分；表象会支撑*词表象*或*事物表象*的组合，而情感则无法进入任何组合。不过，如果我们维持我曾在这里捍卫的立场，把情感视为能指，就会看见：就情感而言，我们在缝合问题上遇到了阻碍。
+
+> 参读弗洛伊德　[《压抑》· 表象与情感量的区别](obsidian://lct-segment?vault=Freud-Chinese-Translation-Project&id=freud-10-13-0017)
+
+> 参读弗洛伊德　[《无意识》· 词表象与物表象的区别](obsidian://lct-segment?vault=Freud-Chinese-Translation-Project&id=freud-10-14-0084)
 
 <!-- id: s14-15-0066 -->
 
@@ -321,25 +339,37 @@ max_segment_id: 227
 
 > [注] 这里保留格林现场说的“第三十二讲”，但他所摘述的“幽暗、无法进入的部分”、“沸腾的大锅”及它我的逻辑特征，实际出自《精神分析新论》第三十一讲《心理人格的解剖》。格林在下文也改口说“第三十一讲（？）”，因此应将此处视为口误，不宜在正文中悄然删改。
 
+> 参读弗洛伊德　[《精神分析引论新编》· 本我的比喻、矛盾和时间](obsidian://lct-segment?vault=Freud-Chinese-Translation-Project&id=freud-15-01-0113)
+
 <!-- id: s14-15-0071 -->
 
 我们通过类比接近*它我*，把它称作“*充满沸腾兴奋的大锅*”；我们想象它的一端向躯体影响敞开，并在那里把驱力需要接收到自身之内。这些需要在它我中取得心理表达，但我们说不出它以何种*基质*为基础。来自驱力的能量充满它我，但它我没有组织，不产生任何共同意志，只尝试让驱力需要在遵守*快乐原则*的条件下得到满足。
+
+> 参读弗洛伊德　[《精神分析引论新编》· 本我的比喻、矛盾和时间](obsidian://lct-segment?vault=Freud-Chinese-Translation-Project&id=freud-15-01-0113)
 
 <!-- id: s14-15-0072 -->
 
 思想的逻辑规律不适用于*它我*；这首先适用于不矛盾律。弗洛伊德随后会用完全相同的措辞，重新拾起自己描述原过程和无意识时提出的那些为你们熟知的不同特征，也就是：
 
+> 参读弗洛伊德　[《精神分析引论新编》· 本我的比喻、矛盾和时间](obsidian://lct-segment?vault=Freud-Chinese-Translation-Project&id=freud-15-01-0113)
+
 <!-- id: s14-15-0073 -->
 
 - 对立项并存；
+
+> 参读弗洛伊德　[《精神分析引论新编》· 本我的比喻、矛盾和时间](obsidian://lct-segment?vault=Freud-Chinese-Translation-Project&id=freud-15-01-0113)
 
 <!-- id: s14-15-0074 -->
 
 - 否定缺席；
 
+> 参读弗洛伊德　[《精神分析引论新编》· 本我的比喻、矛盾和时间](obsidian://lct-segment?vault=Freud-Chinese-Translation-Project&id=freud-15-01-0113)
+
 <!-- id: s14-15-0075 -->
 
 - 不存在*时空参照*；而且弗洛伊德极为强调这种*无时间性*。
+
+> 参读弗洛伊德　[《精神分析引论新编》· 本我的比喻、矛盾和时间](obsidian://lct-segment?vault=Freud-Chinese-Translation-Project&id=freud-15-01-0113)
 
 <!-- id: s14-15-0076 -->
 
@@ -347,13 +377,21 @@ max_segment_id: 227
 
 > [注] 项目底本与可得的另一份法文转写均作 *tout ce qu’il y a dans le temps*（“时间中所有的东西”），但这与正在摘述的弗洛伊德原文相冲突。《心理人格的解剖》此处的意思是“在我们看来，这就是它我所包含的全部”；正文据弗洛伊德原典校正，并在此记录转写异文。
 
+> 参读弗洛伊德　[《精神分析引论新编》· 本我的经济因素与驱力投注](obsidian://lct-segment?vault=Freud-Chinese-Translation-Project&id=freud-15-01-0115)
+
 <!-- id: s14-15-0077 -->
 
 弗洛伊德仍然坚持，这些*释放特征*完全不顾及被投注者的性质，也就是我们在自我中会称作观念的东西。好吧，我请你们去看那几页；但我还想提醒你们，谈到第三十一讲（？）时，弗洛伊德说：我们将不再以系统意义使用无意识一词，而会给迄今描述的东西一个更好的、不再引起误解的名称；依照尼采的用词，并采纳格罗代克的建议，从今以后，我们将把它称作*它我*。
 
+> 参读弗洛伊德　[《精神分析引论新编》· 本我的经济因素与驱力投注](obsidian://lct-segment?vault=Freud-Chinese-Translation-Project&id=freud-15-01-0115)
+
+> 参读弗洛伊德　[《精神分析引论新编》· 以本我取代无意识系统的称呼](obsidian://lct-segment?vault=Freud-Chinese-Translation-Project&id=freud-15-01-0111)
+
 <!-- id: s14-15-0078 -->
 
 这就是弗洛伊德的立场。我们只能说，去世前几年写作《*精神分析纲要*》时，他会沿着我所谓*更加激进*的方向重新采用这些表述。弗洛伊德甚至明确说明它我包含什么；他说：遗传而来之物、出生时已经在场之物、在体质中固定之物，首先就是起源于躯体组织、并以我们所不知道的形式取得心理表达的驱力。
+
+> 参读弗洛伊德　[《精神分析纲要》· 本我所包含的先天成分](obsidian://lct-segment?vault=Freud-Chinese-Translation-Project&id=freud-17-09-0028)
 
 <!-- id: s14-15-0079 -->
 
@@ -375,6 +413,8 @@ max_segment_id: 227
 
 人们没有充分注意到，第二地形学的这项重组同死亡驱力的引入彼此连带；我甚至要说，两者几乎同质共体。事实上，若要谈论象征化，就必须谈论结构；这也是我将在整个报告中展开的中心点：结构诞生于一项同行爱欲与死亡驱力的*对抗*相联系的行动。
 
+> 参读弗洛伊德　[《超越快感原则》· 生命驱力与死亡驱力的对立](obsidian://lct-segment?vault=Freud-Chinese-Translation-Project&id=freud-13-01-0106)
+
 <!-- id: s14-15-0084 -->
 
 语法真理、连锁和缝合，都是一项工作的结果；而这项工作包含死亡驱力的反向工作。
@@ -390,6 +430,10 @@ max_segment_id: 227
 1. 我从未向 B 借过锅；
 2. 我向 B 借锅时，锅上已经有洞；
 3. 我归还的锅完好无损。
+
+> 参读弗洛伊德　[《精神分析引论新编》· 本我如一口盛满沸腾兴奋的大锅](obsidian://lct-segment?vault=Freud-Chinese-Translation-Project&id=freud-15-01-0113)
+
+> 参读弗洛伊德　[《笑话及其与无意识的关系》· 借铜锅的三重答辩](obsidian://lct-segment?vault=Freud-Chinese-Translation-Project&id=freud-06-01-0230)
 
 <!-- id: s14-15-0087 -->
 
@@ -407,9 +451,13 @@ max_segment_id: 227
 
 > [注] “女巫元心理学”（*die Hexe Metapsychologie*）出自弗洛伊德《有终结的分析与无终结的分析》，其中借用了歌德《浮士德》“终究还得请女巫出马”的话。格林紧接着转向《麦克白》的女巫与大锅，于是两组原本来自不同作品的“女巫”叠合在一起。
 
+> 参读弗洛伊德　[《有尽与无尽的分析》· 元心理学这位女巫](obsidian://lct-segment?vault=Freud-Chinese-Translation-Project&id=freud-16-06-0019)
+
 <!-- id: s14-15-0090 -->
 
 让我们恰恰去询问《麦克白》中的这些女巫；弗洛伊德在讨论例外的文章中分析过她们。女巫俯身围着大锅作出预言；这恰好是反过来的俄狄浦斯情境：不是俄狄浦斯——也不是麦克白——回答一道谜题，而是一个答案被交给他；但它是一个谬误答案，我们马上会看到怎样如此。
+
+> 参读弗洛伊德　[《精神分析工作中所见的几种性格类型》· 命运姐妹对麦克白和班柯的预言](obsidian://lct-segment?vault=Freud-Chinese-Translation-Project&id=freud-10-18-0035)
 
 <!-- id: s14-15-0091 -->
 
@@ -438,6 +486,8 @@ max_segment_id: 227
 最后一个例子：让我们看看弗洛伊德面对米开朗琪罗的《*摩西*》时发生了什么。这里同样有两个部分：一道谜题，一种情感。这种情感就是：弗洛伊德感觉自己被摩西雕像注视；他无法把目光移开。他走进圣伯多禄锁链堂（San Pietro in Vincoli），仿佛成为组成以色列部族的那些小犹太人之一，成为弗洛伊德所说的那群不配之众中的一员，试图承受摩西愤怒而轻蔑的目光。[注]
 
 > [注] 米开朗琪罗的《摩西》位于罗马圣伯多禄锁链堂，并非梵蒂冈的圣伯多禄大殿。项目底本的 *soufflant le regard de Moïse* 不成句；弗洛伊德在《米开朗琪罗的摩西》中说，他常试图“承受／支撑”这位英雄愤怒、轻蔑的目光，自己有时仿佛也是那群不配之众的一员。正文据弗洛伊德原典恢复这层意思。
+
+> 参读弗洛伊德　[《米开朗琪罗的〈摩西〉》· 雕像中的摩西如何克制怒火](obsidian://lct-segment?vault=Freud-Chinese-Translation-Project&id=freud-10-09-0048)
 
 <!-- id: s14-15-0097 -->
 
@@ -581,6 +631,8 @@ max_segment_id: 227
 
 它本质上涉及围绕图腾构成的死去父亲之功能。丧葬仪式重新建立同逝者的联系；死亡曾取消这些联系，而记忆则对它们表示尊崇。死亡是使贫乏的记号能够有效运作的必要条件。从经济角度看，这项操作产生的效果，可以同弗洛伊德赋予思想运作的效果相比较；相对于感官投注或力比多投注，思想具有大幅节省的优势。
 
+> 参读弗洛伊德　[《图腾与禁忌》· 图腾动物是父亲的替身](obsidian://lct-segment?vault=Freud-Chinese-Translation-Project&id=freud-09-01-0417)
+
 <!-- id: s14-15-0131 -->
 
 主体通过记忆及仪式对联系的维护而同逝者联结；这些联系非常脆弱，因此同样要求大幅提高投注水平，才能对抗它们始终面临的消解威胁。
@@ -594,6 +646,10 @@ max_segment_id: 227
 图腾不再是物，也不满足于充当见证；它是由下层过程所神圣化的缺席。凭借幻觉——也就是欲望——的权能，对逝者的放大……*lerguhätgung*［德语转写无法复原］，格林说这是弗洛伊德的一个术语……填满整个场景，甚至成为哈姆雷特的父亲或俄瑞斯忒斯的父亲。但与此同时，死去的父亲也受到自己位置的约束；无限延长其在场，同他必须给予的保护、善意——或者更确切地说，善意的中立——结成了同盟。因此，理想功能构造幻觉场域；它恰恰可以通过死亡、父亲之死与母亲的阉割，同拉康的大他者发生联系。驱力中重复的既有生命驱力的强迫，也有死亡驱力的强迫。[注]
 
 > [注] 项目底本、Staferla 与辅助转写均留下 *lerguhätgung* 一类不成德语的字形，无一见证可靠到足以在几个可能的德语之间作出选择。正文只翻译上下文可确定的 *l’agrandissement du disparu*（“对逝者的放大”），不伪造一个弗洛伊德德语术语。
+
+> 参读弗洛伊德　[《超越快感原则》· 性驱力与重复强迫的问题](obsidian://lct-segment?vault=Freud-Chinese-Translation-Project&id=freud-13-01-0110)
+
+> 参读弗洛伊德　[《图腾与禁忌》· 杀父后的悔恨与事后的服从](obsidian://lct-segment?vault=Freud-Chinese-Translation-Project&id=freud-09-01-0421)
 
 <!-- id: s14-15-0134 -->
 
@@ -615,11 +671,17 @@ max_segment_id: 227
 
 “……*当弗洛伊德试图表述驱力时，他只能经过语法结构……*”（1967 年 1 月 18 日研讨班）
 
+> 参读弗洛伊德　[《驱力及其命运》· 驱力的主动与被动反转](obsidian://lct-segment?vault=Freud-Chinese-Translation-Project&id=freud-10-11-0027)
+
 <!-- id: s14-15-0139 -->
 
 拉康以《*驱力及其命运*》为参照，并举出 *Ein Kind wird geschlagen*［一个孩子正挨打］的例子，最终得到如下思考：[注]
 
 > [注] 弗洛伊德的德语题句是 *Ein Kind wird geschlagen*。项目底本误录为 *Ein kin wind schlagen*；正文据弗洛伊德原文校正格变、助动词与过去分词。
+
+> 参读弗洛伊德　[《驱力及其命运》· 施虐与观看中的主动被动反转](obsidian://lct-segment?vault=Freud-Chinese-Translation-Project&id=freud-10-11-0028)
+
+> 参读弗洛伊德　[《一个孩子挨打》· 病人所能说出的那一句话](obsidian://lct-segment?vault=Freud-Chinese-Translation-Project&id=freud-12-06-0010)
 
 <!-- id: s14-15-0140 -->
 
@@ -629,6 +691,8 @@ max_segment_id: 227
 
 - *唯有在语言世界中，正如我上次顺便指出的，‘一个孩子正挨打’才具有枢纽价值。*
 
+> 参读弗洛伊德　[《一个孩子挨打》· 挨打幻想的转变](obsidian://lct-segment?vault=Freud-Chinese-Translation-Project&id=freud-12-06-0020)
+
 <!-- id: s14-15-0142 -->
 
 - *唯有在语言世界中，行动的主体才会让支撑它的问题涌现出来，也就是：他为谁行动？*”（1967 年 1 月 18 日）
@@ -637,21 +701,33 @@ max_segment_id: 227
 
 第一项意见是：人们一旦试图把驱力功能同语言联结起来，就总会把这种联结保留给死亡驱力以前的著作——这里涉及的是 1915—1919 年的文本。语言世界同表象的组合相联系。然而，在《*驱力及其命运*》中，弗洛伊德从未提及 *Vorstellungsrepräsentanz*［表象占位者］；它只随压抑出现，也就是出现在《*论压抑*》中。《驱力及其命运》完全以对部分驱力的分析为基础：窥视欲和施虐—受虐。驱力的命运有四种：
 
+> 参读弗洛伊德　[《驱力及其命运》· 驱力的几种命运](obsidian://lct-segment?vault=Freud-Chinese-Translation-Project&id=freud-10-11-0021)
+
+> 参读弗洛伊德　[《压抑》· 原初压抑与表象代表的固着](obsidian://lct-segment?vault=Freud-Chinese-Translation-Project&id=freud-10-13-0008)
+
 <!-- id: s14-15-0144 -->
 
 - 转回自身；
+
+> 参读弗洛伊德　[《驱力及其命运》· 驱力转向自身](obsidian://lct-segment?vault=Freud-Chinese-Translation-Project&id=freud-10-11-0023)
 
 <!-- id: s14-15-0145 -->
 
 - 转化为其反面；
 
+> 参读弗洛伊德　[《驱力及其命运》· 反转为对立面](obsidian://lct-segment?vault=Freud-Chinese-Translation-Project&id=freud-10-11-0022)
+
 <!-- id: s14-15-0146 -->
 
 - 压抑；
 
+> 参读弗洛伊德　[《驱力及其命运》· 作为驱力命运的压抑](obsidian://lct-segment?vault=Freud-Chinese-Translation-Project&id=freud-10-11-0024)
+
 <!-- id: s14-15-0147 -->
 
 - 升华——这一章弗洛伊德始终没能写出来……［……］这里把占位者问题放在一旁。你们可以做一个有趣的小练习，正如拉康曾在你们面前多次做过的那样：拿一条纸带，让它朝外，再把它转向自己，随后转化成反面，也就是把上下翻转。这样得到的就是经常有人向你们谈起的*莫比乌斯带*。
+
+> 参读弗洛伊德　[《驱力及其命运》· 升华与压抑的讨论范围](obsidian://lct-segment?vault=Freud-Chinese-Translation-Project&id=freud-10-11-0026)
 
 <!-- id: s14-15-0148 -->
 
@@ -679,13 +755,21 @@ max_segment_id: 227
 
 1915 年，弗洛伊德给出驱力定义时，心理之物由于同躯体相联系而被强加了一项工作要求。因此，我们可以从中分离出三个词项：躯体之物、心理之物、心理工作，亦即：源头、对象、目标。
 
+> 参读弗洛伊德　[《驱力及其命运》· 身心之间的驱力与工作要求](obsidian://lct-segment?vault=Freud-Chinese-Translation-Project&id=freud-10-11-0009)
+
 <!-- id: s14-15-0154 -->
 
 后来，在《*文明及其不满*》中，弗洛伊德会提出另一项重要得多——也许并非更重要，但必须纳入考虑——的命题：从源头走向目标的行程之间，不论我们愿不愿意，驱力都会在心理上开始运作。我们在这里见证源头—对象的缝合：它从身体出发，又通过 *Befriedigung*［满足］回到身体；驱力凭借缝合操作在这个间隔中得到心理构成。
 
+> 参读弗洛伊德　[《文明及其不满》· 文化发展中的驱力目标与满足](obsidian://lct-segment?vault=Freud-Chinese-Translation-Project&id=freud-14-15-0067)
+
+> 参读弗洛伊德　[《精神分析引论新编》· 从来源到目标的驱力活动](obsidian://lct-segment?vault=Freud-Chinese-Translation-Project&id=freud-15-01-0144)
+
 <!-- id: s14-15-0155 -->
 
 最近一篇文章把这种东西称作“生物学实体化”，并视作弗洛伊德思想的不连贯；在该文作者看来，这是弗洛伊德没能摆脱过去、没能摆脱医生偏见的错误。对我、对我们而言，它却是一项必要性。仅仅谴责它并不够；直到《纲要》，弗洛伊德仍不断回到这里，让那些想摆脱这个碍眼见证的人大为不快。我来读一段：
+
+> 参读弗洛伊德　[《精神分析纲要》· 心理学研究的生物学一面](obsidian://lct-segment?vault=Freud-Chinese-Translation-Project&id=freud-17-09-0130)
 
 <!-- id: s14-15-0156 -->
 
@@ -694,6 +778,8 @@ max_segment_id: 227
 <!-- id: s14-15-0157 -->
 
 继沙尔科之后，弗洛伊德说：“*这并不妨碍它存在。*”哲学家不爱自己的身体；他把爱献给了智慧，如果要折腾身体，也必须为了某项正当事业。相反，真正需要说明的是：为何一种哲学倾向如此执着地排除生物学。我们又一次见证了*拒斥*、对大他者的排斥；这里为什么不能同样涉及一场拒斥，而且其后果至少会同样灾难性？
+
+> 参读弗洛伊德　[《夏尔科》· 夏尔科对理论和事实的回答](obsidian://lct-segment?vault=Freud-Chinese-Translation-Project&id=freud-01-02-0004)
 
 <!-- id: s14-15-0158 -->
 
@@ -710,6 +796,10 @@ max_segment_id: 227
 <!-- id: s14-15-0161 -->
 
 弗洛伊德把这种语言称作“*智性进步*”；必须提醒的是，这种智性进步以一场幻觉为代价才得到建立。引自《*摩西与一神教*》：“*我们假定，思想的全能是人类骄傲的一种表达；语言的发展使智力活动取得如此非同寻常的进步，而这种骄傲正是在语言发展中出现的。*”
+
+> 参读弗洛伊德　[《图腾与禁忌》· “思想的全能”这一说法的来历](obsidian://lct-segment?vault=Freud-Chinese-Translation-Project&id=freud-09-01-0245)
+
+> 参读弗洛伊德　[《摩西与一神教》· 语言的发展与思想的全能](obsidian://lct-segment?vault=Freud-Chinese-Translation-Project&id=freud-16-07-0228)
 
 <!-- id: s14-15-0162 -->
 
@@ -753,9 +843,15 @@ max_segment_id: 227
 
 > [注] 此段连续环扣 *force*（力量）、*sens*（意义）与 *sens fort*（强义／强势意义）：力量转化为意义，意义又携带力量返回。“强义”不是现成中文术语，而是为保留这条词语链所作的局部直译。
 
+> 参读弗洛伊德　[《受虐的经济问题》· 受虐的三种形式](obsidian://lct-segment?vault=Freud-Chinese-Translation-Project&id=freud-13-12-0007)
+
 <!-- id: s14-15-0171 -->
 
 工作——这个词就在弗洛伊德那里：梦工作、哀悼工作、治疗工作；而凡说工作，也就是在说价值。
+
+> 参读弗洛伊德　[《哀悼与忧郁症》· 哀悼中逐一解除对象投注](obsidian://lct-segment?vault=Freud-Chinese-Translation-Project&id=freud-10-23-0005)
+
+> 参读弗洛伊德　[《释梦》· 梦的工作如何改造梦思](obsidian://lct-segment?vault=Freud-Chinese-Translation-Project&id=freud-02-01-1281)
 
 <!-- id: s14-15-0172 -->
 
@@ -795,21 +891,33 @@ max_segment_id: 227
 
 这是我报告中最危险的一点；我担心无法取得拉康赞同，我可以承受这一点，但我不知道他能否一路跟随并仍然同意。所谓驱力类别，是我随弗洛伊德区分出的两类：一边是*部分驱力*，另一边是*目标受抑制的驱力*。我并不质疑部分驱力的地位；它已经得到完美表述，我完全同意。
 
+> 参读弗洛伊德　[《驱力及其命运》· 满足与目标受抑制的驱力](obsidian://lct-segment?vault=Freud-Chinese-Translation-Project&id=freud-10-11-0012)
+
+> 参读弗洛伊德　[《性学三论》· 部分驱力与性感带](obsidian://lct-segment?vault=Freud-Chinese-Translation-Project&id=freud-05-03-0133)
+
 <!-- id: s14-15-0181 -->
 
 我主要想处理所谓目标受抑制的驱力；只能很快带过，请你们参看我在《*无意识*》上发表的文章，其中有一节专门讨论它。我想说明，目标受抑制的驱力远不只是一种同其他命运无异的驱力命运；事实上，它们构成一种驱力类别，从一开始就应当同目标未受抑制的驱力相对立。
+
+> 参读弗洛伊德　[《驱力及其命运》· 满足与目标受抑制的驱力](obsidian://lct-segment?vault=Freud-Chinese-Translation-Project&id=freud-10-11-0012)
 
 <!-- id: s14-15-0182 -->
 
 我本来可以给你们作出非常精确的论证。这里只说一点：从 1912 年到 1932 年，弗洛伊德始终给它们留有位置。1932 年，所谓目标受抑制的驱力怎样得到界定？
 
+> 参读弗洛伊德　[《精神分析引论新编》· 目标受抑制的驱力](obsidian://lct-segment?vault=Freud-Chinese-Translation-Project&id=freud-15-01-0144)
+
 <!-- id: s14-15-0183 -->
 
 “*此外，我们有理由区分目标受抑制的驱力：这些驱力运动来自我们熟知的源头，具有毫不含混的目标，却在通往满足的道路上停顿；结果便产生持久的对象投注和恒定的倾向。例如温柔关系就是如此；它们无疑起源于性需要，却始终放弃这些需要的满足。*”（《新编精神分析引论》）
 
+> 参读弗洛伊德　[《精神分析引论新编》· 目标受抑制的驱力](obsidian://lct-segment?vault=Freud-Chinese-Translation-Project&id=freud-15-01-0144)
+
 <!-- id: s14-15-0184 -->
 
 如果尝试围绕这两个驱力范畴加以表述，我们能说什么？可以回忆弗洛伊德的另一段话：儿童正是在失去乳房之际，才有能力看见提供满足的器官所归属的完整人物；而弗洛伊德说：“*这时，驱力变成自体性欲的。*”
+
+> 参读弗洛伊德　[《性学三论》· 发现对象也是重新发现对象](obsidian://lct-segment?vault=Freud-Chinese-Translation-Project&id=freud-05-03-0259)
 
 <!-- id: s14-15-0185 -->
 
@@ -940,6 +1048,8 @@ max_segment_id: 227
 <!-- id: s14-15-0215 -->
 
 只有采取冲突视角、真正从字面把握 0，把它理解为弗洛伊德所谓爱欲同死亡驱力的对抗，才同主体作为结构的构想相容。如果生命的一切喧嚣都来自爱欲，那么死亡驱力会说出最后一句话。
+
+> 参读弗洛伊德　[《超越快感原则》· 生命驱力与死亡驱力的对立](obsidian://lct-segment?vault=Freud-Chinese-Translation-Project&id=freud-13-01-0106)
 
 <!-- id: s14-15-0216 -->
 

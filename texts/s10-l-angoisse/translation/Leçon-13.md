@@ -32,17 +32,23 @@ max_segment_id: 148
 
 在《*抑制、症状与焦虑*》附录 B“*Ergänzung zur Angst［焦虑补遗］*”中，有一句话紧接在 Freud 依循传统、把焦虑同*不确定性*、同 *Objektlosigkeit［无对象性］*联系起来之前……
 
+> 参读弗洛伊德　[《抑制、症状与焦虑》· 对某物的焦虑与无对象性](obsidian://lct-segment?vault=Freud-Chinese-Translation-Project&id=freud-14-06-0152)
+
 <!-- id: s10-13-0006 -->
 
 ……终究，我只须提醒你们整篇文章的体量，就足以说明“没有对象”这个特征无法成立……
 
 ……可就在前一句，Freud 说：
 
+> 参读弗洛伊德　[《抑制、症状与焦虑》· 对某物的焦虑与无对象性](obsidian://lct-segment?vault=Freud-Chinese-Translation-Project&id=freud-14-06-0152)
+
 <!-- id: s10-13-0007 -->
 
 “*焦虑，Angst，是 Angst vor etwas；它本质上是面对某物的焦虑。*”
 
 ［B“焦虑补遗”：“*焦虑这种情感显示出某些特征，对它们的研究有望带来进一步澄清。焦虑与期待之间存在一种不容错认的关系；焦虑是面对某物的焦虑。*”］
+
+> 参读弗洛伊德　[《抑制、症状与焦虑》· 对某物的焦虑与无对象性](obsidian://lct-segment?vault=Freud-Chinese-Translation-Project&id=freud-14-06-0152)
 
 <!-- id: s10-13-0008 -->
 
@@ -141,6 +147,8 @@ max_segment_id: 148
 Freud 的这个“*vor etwas［面对某物］*”[注2]，当然很容易立刻得到支撑，因为 Freud 在文章中以各种方式表述了它：那就是他所谓的*内部危险*——*Gefahr* 或 *Gefährdung*——即从内部而来的危险。
 
 > [注2] “*sie ist Angst vor etwas*”：它是面对某物的焦虑。
+
+> 参读弗洛伊德　[《抑制、症状与焦虑》· 对某物的焦虑与无对象性](obsidian://lct-segment?vault=Freud-Chinese-Translation-Project&id=freud-14-06-0152)
 
 <!-- id: s10-13-0031 -->
 

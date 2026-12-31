@@ -48,6 +48,8 @@ max_segment_id: 196
 
 > [注1] 西格蒙德·弗洛伊德：《*梦的解析*》（*Die Traumdeutung*），PUF，1926、1967、2000 年版。
 
+> 参读弗洛伊德　[《释梦》· 俄狄浦斯悲剧与童年愿望](obsidian://lct-segment?vault=Freud-Chinese-Translation-Project&id=freud-02-01-0641)
+
 <!-- id: s5-09-0008 -->
 
 无意识揭示的重要性在于儿童期遗忘；它涉及什么？
@@ -90,11 +92,15 @@ max_segment_id: 196
 
 如果存在*俄狄浦斯*，如果它被视为表现一个阶段，如果主体演进在某个根本时刻达到成熟，俄狄浦斯便始终在那里。弗洛伊德自己在著作的最初时期、《梦的解析》出版五年后，很快提出的东西——我的意思是从
 
+> 参读弗洛伊德　[《性学三论》· 前生殖器的性组织](obsidian://lct-segment?vault=Freud-Chinese-Translation-Project&id=freud-05-03-0202)
+
 <!-- id: s5-09-0018 -->
 
 《*性学三论*》中返回的一切[注3]——足以使我们听见，*俄狄浦斯之前发生的事情*同样重要。
 
 > [注3] 西格蒙德·弗洛伊德：《[*性学理论三篇*](http://gutenberg.spiegel.de/buch/910/1)》（*Drei Abhandlungen zur Sexualtheorie*），1905 年。
+
+> 参读弗洛伊德　[《性学三论》· 前生殖器的性组织](obsidian://lct-segment?vault=Freud-Chinese-Translation-Project&id=freud-05-03-0202)
 
 <!-- id: s5-09-0019 -->
 
@@ -482,11 +488,15 @@ max_segment_id: 196
 
 我不知道这对你们而言是否不言自明；不过，阅读弗洛伊德或随便哪位作者的任何文章：每当涉及俄狄浦斯问题，人们总会惊讶于*反向俄狄浦斯*功能所发挥的极为流动、细腻而令人困惑的作用。*反向俄狄浦斯*从不缺席于*俄狄浦斯*功能；我的意思是，对父亲的*爱*这一成分无法删略。恰恰是它让*俄狄浦斯情结*结束，使其衰退。而这一切发生在*爱*与*认同*仍然高度歧义的辩证法中；也就是说，*认同*扎根于*爱*，同时又并不是同一件事。两者并不相同，可是这*两个词项*彼此紧密联系，绝对*无法分离*。
 
+> 参读弗洛伊德　[《俄狄浦斯情结的消亡》· 取代父亲或母亲的两种可能](obsidian://lct-segment?vault=Freud-Chinese-Translation-Project&id=freud-13-14-0008)
+
 <!-- id: s5-09-0114 -->
 
 请阅读弗洛伊德[注5]关于*情结的衰退*所写的文章，看看他对作为解决办法的最终认同作出的解释：正因为父亲受到爱，主体才认同于他，并找到*俄狄浦斯*的解决与终点：
 
 > [注5] 西格蒙德·弗洛伊德：《*俄狄浦斯情结的衰退*》（“*Der Untergang des Ödipuskomplexes*”），载《性生活》，1924 年，PUF，1968 年。
+
+> 参读弗洛伊德　[《俄狄浦斯情结的消亡》· 认同、超我和潜伏期](obsidian://lct-segment?vault=Freud-Chinese-Translation-Project&id=freud-13-14-0009)
 
 <!-- id: s5-09-0115 -->
 
@@ -537,6 +547,8 @@ max_segment_id: 196
 <!-- id: s5-09-0126 -->
 
 我们立刻在这个层面作一项评论：为什么是父亲？经验表明，母亲同样会这样做。请记住小汉斯的观察。母亲对他说：“*把它收起来，不许这样。*”而且，大多数时候正是母亲说：
+
+> 参读弗洛伊德　[《一个五岁男孩的恐怖症分析》· 母亲威胁让医生割掉阴茎](obsidian://lct-segment?vault=Freud-Chinese-Translation-Project&id=freud-07-12-0011)
 
 <!-- id: s5-09-0127 -->
 
@@ -755,6 +767,8 @@ max_segment_id: 196
 守望什么？你们知道，守望就是弗洛伊德在《*施雷伯主席*》[注6]中所做的事情。
 
 > [注6] 西格蒙德·弗洛伊德：《*对一例自传所述偏执狂病例的精神分析评论——施雷伯主席*》（“*Psychoanalytische Bemerkungen zu einem autobiographisch beschriebenen Fall von Paranoia*”），载《五个精神分析案例》，PUF，1970 年。
+
+> 参读弗洛伊德　[《施雷伯病例》· 施雷伯回忆录与病例研究](obsidian://lct-segment?vault=Freud-Chinese-Translation-Project&id=freud-08-13-0003)
 
 <!-- id: s5-09-0179 -->
 

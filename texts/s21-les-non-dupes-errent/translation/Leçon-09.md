@@ -502,17 +502,25 @@ max_segment_id: 238
 
 他的天才在于，分析话语借他的笔突显了我所谓“野生的词项”。请读《群体心理学与自我分析》，尤其是“认同”这一章，从而把握他在那里区分三种认同时展现了怎样的天才：
 
+> 参读弗洛伊德　[《群体心理学与自我分析》· 三种认同的区别](obsidian://lct-segment?vault=Freud-Chinese-Translation-Project&id=freud-13-02-0137)
+
 <!-- id: s21-09-0121 -->
 
 - 第一种是我以单一特征、*einziger Zug* 标示并突出的认同；
+
+> 参读弗洛伊德　[《群体心理学与自我分析》· 退行性认同与单一特征](obsidian://lct-segment?vault=Freud-Chinese-Translation-Project&id=freud-13-02-0135)
 
 <!-- id: s21-09-0122 -->
 
 - 以及他怎样把这种认同同爱情区分开来；爱情被导向一个词项，而这无疑正是我们试图抵达的词项，也就是由父亲传达的大他者功能；
 
+> 参读弗洛伊德　[《群体心理学与自我分析》· 认同与热恋中对象的位置](obsidian://lct-segment?vault=Freud-Chinese-Translation-Project&id=freud-13-02-0158)
+
 <!-- id: s21-09-0123 -->
 
 - 另一方面，还有另一种形式，即所谓癔症性认同：从欲望到欲望。他把这三种认同形式彼此区分开来。
+
+> 参读弗洛伊德　[《群体心理学与自我分析》· 寄宿学校女孩的癔症性认同](obsidian://lct-segment?vault=Freud-Chinese-Translation-Project&id=freud-13-02-0136)
 
 <!-- id: s21-09-0124 -->
 

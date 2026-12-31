@@ -110,6 +110,8 @@ max_segment_id: 263
 
 我把一张本可让你们再等一阵才看到的牌立刻摊开：根本没有*求知欲望*，没有弗洛伊德在某处指出的那个著名 *Wissentrieb*［求知冲动］。
 
+> 参读弗洛伊德　[《性学三论》· 儿童的求知驱力](obsidian://lct-segment?vault=Freud-Chinese-Translation-Project&id=freud-05-03-0192)
+
 <!-- id: s20-11-0025 -->
 
 在这里，弗洛伊德自相矛盾。
@@ -747,6 +749,10 @@ max_segment_id: 263
 > [注4] 西格蒙德·弗洛伊德：《性欲三论》，伽利玛出版社，1962 年。
 
 > [注5] 原编者不能确定“那些著作”指《性学三论》，还是《元心理学》中的《驱力及其命运》。
+
+> 参读弗洛伊德　[《驱力及其命运》· 驱力的几种命运](obsidian://lct-segment?vault=Freud-Chinese-Translation-Project&id=freud-10-11-0021)
+
+> 参读弗洛伊德　[《性学三论》· 部分驱力与性感带](obsidian://lct-segment?vault=Freud-Chinese-Translation-Project&id=freud-05-03-0133)
 
 <!-- id: s20-11-0175 -->
 

@@ -276,6 +276,8 @@ max_segment_id: 207
 
 > [注3] 西格蒙德·弗洛伊德：[*Fetischismus*](http://www.textlog.de/freud-psychoanalyse-fetischismus.html)，《恋物癖》，前引书。
 
+> 参读弗洛伊德　[《恋物癖》· 恋物对象所替代的东西](obsidian://lct-segment?vault=Freud-Chinese-Translation-Project&id=freud-14-09-0003)
+
 <!-- id: s13-03-0064 -->
 
 这样，我们便被带向了这项欠缺功能；它连着一项名为*切割*的原初之物，并处在*书写规定语言场域*的那一点上。我之所以特意写下“言说的功能与语言的场域”，是因为“*功能*”对应“*言说*”，“*场域*”对应“*语言*”。场域具有*完全精确的数学定义*。
@@ -374,13 +376,19 @@ max_segment_id: 207
 
 我们在这里仍处于*隐喻*层面。然而，只须稍微停留片刻，就能在那里找到一项宝贵指示，尤其是我们经验完全指明的一件事；它可以叫作欧拉圆功能的倒转。我们仍会处在属性赋予操作的场域中，并重新接上通向弗洛伊德所谓 *Bejahung*［肯定］的必经道路；唯有这项肯定首先发生，*Verneinung*［否定］才变得可构想。
 
+> 参读弗洛伊德　[《否定》· 肯定与否定的驱力根源](obsidian://lct-segment?vault=Freud-Chinese-Translation-Project&id=freud-14-02-0008)
+
 <!-- id: s13-03-0087 -->
 
 存在一项 *Bejahung*，而 *Bejahung* 是一项*属性判断*。它不预先裁定存在，也不说“*关于真的真话*”。
 
+> 参读弗洛伊德　[《否定》· 肯定与否定的驱力根源](obsidian://lct-segment?vault=Freud-Chinese-Translation-Project&id=freud-14-02-0008)
+
 <!-- id: s13-03-0088 -->
 
 它让真实之物开始出发，也就是让某种东西得到发展：ποῖος（*poios*），某种*性质规定*、*何所是*——这两者况且并不完全相同。精神分析经验为我们提供了一个例子；对我们今天的对象来说，它位居首要：这就是*阳具*。在经验的某一层面——严格说来，就是小汉斯病例所分析的经验——，*阳具是弗洛伊德所谓“有生命存在”的属性*。如果没有更好的称呼，暂且保留这个说法。
+
+> 参读弗洛伊德　[《一个五岁男孩的恐怖症分析》· 以撒尿器区分有生命和无生命之物](obsidian://lct-segment?vault=Freud-Chinese-Translation-Project&id=freud-07-12-0017)
 
 <!-- id: s13-03-0089 -->
 

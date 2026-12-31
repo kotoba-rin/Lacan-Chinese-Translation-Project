@@ -128,11 +128,17 @@ max_segment_id: 226
 
 > [注6] 西格蒙德·弗洛伊德（1914，G.W. X）：《回忆、重复与修通》，收入《精神分析技术》，巴黎：巴黎大学出版社，1999年。
 
+> 参读弗洛伊德　[《论治疗的开端》· 建立可供治疗使用的移情](obsidian://lct-segment?vault=Freud-Chinese-Translation-Project&id=freud-08-25-0039)
+
+> 参读弗洛伊德　[《回忆、重复与修通》· 给病人修通抵抗的时间](obsidian://lct-segment?vault=Freud-Chinese-Translation-Project&id=freud-10-07-0020)
+
 <!-- id: s13-11-0027 -->
 
 后来，在1916年的讲座《[精神分析引论](http://classiques.uqac.ca/classiques/freud_sigmund/intro_a_la_psychanalyse/intro_psychanalyse_2.pdf)》中，弗洛伊德[注7]强调：认为接受治疗的患者之神经症已经不再是活跃过程，是不合情理的；它只是改变了作用点。神经症把全部分量压在转移关系中，正因此，我们常常看到患者放弃原有的神经症症状。
 
 > [注7] 西格蒙德·弗洛伊德（G.W. XI）：《精神分析引论：转移》，巴黎：帕约出版社，1922年。
+
+> 参读弗洛伊德　[《精神分析引论》· 感情怎样移到医生身上](obsidian://lct-segment?vault=Freud-Chinese-Translation-Project&id=freud-11-01-0836)
 
 <!-- id: s13-11-0028 -->
 
@@ -151,6 +157,8 @@ max_segment_id: 226
 他由此明确表示，治疗的终结及其成功取决于能否解决转移神经症。我们知道，他在《有终结与无终结的分析》[注8]中撞在了这一点上。在转移神经症中，分析家是中心吗？换言之，如拉康所提出的问题：分析家拥有那个使另一个人的转移聚焦的对象吗？超越他所拥有的东西，他自己又是什么？
 
 > [注8] 西格蒙德·弗洛伊德（G.W. XVI）：《有终结与无终结的分析》，巴黎：巴黎大学出版社，1985年。
+
+> 参读弗洛伊德　[《有尽与无尽的分析》· 抵抗是否采取移情的形式](obsidian://lct-segment?vault=Freud-Chinese-Translation-Project&id=freud-16-06-0069)
 
 <!-- id: s13-11-0031 -->
 
@@ -176,13 +184,21 @@ max_segment_id: 226
 
 > [注10] 西格蒙德·弗洛伊德（1920，G.W. XIII）：《精神分析论文集·[超越快乐原则](http://classiques.uqac.ca/classiques/freud_sigmund/essais_de_psychanalyse/Essai_1_au_dela/Au_dela_principe_plaisir.pdf)》，巴黎：帕约出版社，2006年。
 
+> 参读弗洛伊德　[《超越快感原则》· 在移情中重复被压抑物](obsidian://lct-segment?vault=Freud-Chinese-Translation-Project&id=freud-13-01-0028)
+
 <!-- id: s13-11-0036 -->
 
 弗洛伊德告诉我们，可取的是患者保留某种优越余地，凭借它，他能够认出自己所再生产之物的现实不过是一种反映，是被遗忘过去在镜中的显现。
 
+> 参读弗洛伊德　[《超越快感原则》· 在移情中重复被压抑物](obsidian://lct-segment?vault=Freud-Chinese-Translation-Project&id=freud-13-01-0028)
+
 <!-- id: s13-11-0037 -->
 
 一旦这项任务成功，我们最终会取得患者的确信，以及随之而来的治疗后果。这一切界定的是转移及其操作，而不是转移神经症；按弗洛伊德自己的说法，后者是应当避免的。如果《有终结与无终结的分析》表明确如其是，他相信自己拥有分析在其欲望中瞄准的某种东西，那么他本人也没有避开它。
+
+> 参读弗洛伊德　[《超越快感原则》· 在移情中重复被压抑物](obsidian://lct-segment?vault=Freud-Chinese-Translation-Project&id=freud-13-01-0028)
+
+> 参读弗洛伊德　[《有尽与无尽的分析》· 抵抗是否采取移情的形式](obsidian://lct-segment?vault=Freud-Chinese-Translation-Project&id=freud-16-06-0069)
 
 <!-- id: s13-11-0038 -->
 
@@ -219,6 +235,8 @@ max_segment_id: 226
 <!-- id: s13-11-0046 -->
 
 一种造成异化的意象是神经症的关键。人们会构成一种新神经症：转移神经症。我们不仅必须考虑神经症的结构，也必须考虑它如何被卷入精神分析关系中发生的完整关系。《[超越快乐原则](http://classiques.uqac.ca/classiques/freud_sigmund/essais_de_psychanalyse/Essai_1_au_dela/Au_dela_principe_plaisir.pdf)》第七章中那个希望尽可能缩减转移关系的理想意象，已经过时了；它正走向结构。转移神经症的原因，在于人们分析转移的方式。必须用拉康代数学写出同镜像意象 i(a) 之关系的精确公式；正确分析转移，并不是每时每刻追问“患者想对我说什么？”
+
+> 参读弗洛伊德　[《超越快感原则》· 在移情中重复被压抑物](obsidian://lct-segment?vault=Freud-Chinese-Translation-Project&id=freud-13-01-0028)
 
 <!-- id: s13-11-0047 -->
 
@@ -275,6 +293,8 @@ max_segment_id: 226
 <!-- id: s13-11-0060 -->
 
 而焦虑将使我们能够研究它。为了防御焦虑、遮盖焦虑，神经症者运用并组织自己的幻想。对象(a)在幻想中发挥功能；但这是一个冒牌的(a)，他正是在这个意义上防御焦虑。它也是他用来吊住大他者的诱饵；可以举布洛伊尔为例，他在分析安娜·O.时被这个诱饵套住了。
+
+> 参读弗洛伊德　[《癔症研究》· 布洛伊尔在安娜身上运用宣泄法](obsidian://lct-segment?vault=Freud-Chinese-Translation-Project&id=freud-01-05-0795)
 
 <!-- id: s13-11-0061 -->
 
@@ -349,6 +369,8 @@ max_segment_id: 226
 <!-- id: s13-11-0078 -->
 
 但她不知道事情为什么如此。我认为，如果想知道原因，就必须指出一件在我看来十分明显的事：你们知道，弗洛伊德在着手运用自己的技术、即宣泄疗法之初，发现转移的同时也发现了阻抗。转移当时显得是一桩意外，是分析的一个复杂化因素；但他很快便认出它不可避免。后来弗洛伊德改变了看法；如今全世界所有教学机构都告诉我们，精神分析治疗首先在于分析转移。这是可能的。不仅可能，甚至是真的。
+
+> 参读弗洛伊德　[《论移情的动力学》· 移情如何成为抵抗](obsidian://lct-segment?vault=Freud-Chinese-Translation-Project&id=freud-08-19-0012)
 
 <!-- id: s13-11-0079 -->
 
@@ -515,6 +537,8 @@ max_segment_id: 226
 <!-- id: s13-11-0119 -->
 
 当弗洛伊德说自我理想是原初自恋的继承者时，我们恰恰在这种继承中看到：从挫折的想象界语域——人不会承担挫折，只会抱怨挫折，不可能有别的方式——过渡到阉割的象征界语域，自我理想随之构成。我们必须研究这个自我理想相对于另一个位置处在哪里；在另一个位置上，患者以自己的受挫感把分析家安放为力量之源。
+
+> 参读弗洛伊德　[《论自恋的引入》· 自我理想与原发性自恋](obsidian://lct-segment?vault=Freud-Chinese-Translation-Project&id=freud-10-08-0060)
 
 <!-- id: s13-11-0120 -->
 
@@ -812,6 +836,8 @@ max_segment_id: 226
 
 人们经常倾向于把阉割同弗洛伊德患者所说的话混为一谈。他在《有终结与无终结的分析》中提到，患者说：“无论如何，我们这几年做了这么多工作，确实很好，可我仍然不会有阴茎。”
 
+> 参读弗洛伊德　[《有尽与无尽的分析》· 拒绝女性气质与天然岩盘](obsidian://lct-segment?vault=Freud-Chinese-Translation-Project&id=freud-16-06-0069)
+
 <!-- id: s13-11-0194 -->
 
 如果患者是女人。或者：“既然它存在、既然我有一个，我毕竟始终面临失去它的风险。我可能失去它。”
@@ -843,6 +869,8 @@ max_segment_id: 226
 <!-- id: s13-11-0201 -->
 
 这恰恰就是布洛伊尔在安娜·O.那里陷入的位置。拉康说的是同一件事。而且，自我理想确实同阉割有关，因为在弗洛伊德那里，它是在俄狄浦斯情结衰退时出现的。
+
+> 参读弗洛伊德　[《俄狄浦斯情结的消亡》· 认同与超我的形成](obsidian://lct-segment?vault=Freud-Chinese-Translation-Project&id=freud-13-14-0009)
 
 <!-- id: s13-11-0202 -->
 

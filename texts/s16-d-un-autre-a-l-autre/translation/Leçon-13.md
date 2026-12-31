@@ -474,6 +474,8 @@ $1-a:\ \text{真理}-\text{知识}$。*在我刚才这样写出的无意识陈�
 
 > [注7] 指弗洛伊德 1895 年《科学心理学纲要》中的“癔症的 *proton pseudos*（原初谎言）”。
 
+> 参读弗洛伊德　[《心理学草稿》· 癔症的第一个谬误](obsidian://lct-segment?vault=Freud-Chinese-Translation-Project&id=freud-nb-33-0245)
+
 <!-- id: s16-13-0105 -->
 
 这里所涉及的，是这个*一*的功能，因为它支配着整个被恰当地标为形而上学的场域：
@@ -524,15 +526,25 @@ $1-a:\ \text{真理}-\text{知识}$。*在我刚才这样写出的无意识陈�
 
 ……不过，回到眼下的问题：弗洛伊德在衔接升华时强调，*如果它同对象相关*，是以他在引入这一问题的层次加以运用并称为*理想化*的东西为中介；但升华的本质则是 *mit dem Trieb*：*同驱力一道*。
 
+> 参读弗洛伊德　[《论自恋的引入》· 升华与理想化的区别](obsidian://lct-segment?vault=Freud-Chinese-Translation-Project&id=freud-10-08-0045)
+
 <!-- id: s16-13-0116 -->
 
 这见于《论自恋：一篇导论》；至于其他文本，也有若干，我想不必逐一列举——从《性学三论》到《群体心理学》。重音始终落在这一点：同作为*压抑*（*Verdrängung*）特征的审查干预相反……
+
+> 参读弗洛伊德　[《论自恋的引入》· 升华与理想化的区别](obsidian://lct-segment?vault=Freud-Chinese-Translation-Project&id=freud-10-08-0045)
+
+> 参读弗洛伊德　[《群体心理学与自我分析》· 目标的偏离与升华的开端](obsidian://lct-segment?vault=Freud-Chinese-Translation-Project&id=freud-13-02-0235)
+
+> 参读弗洛伊德　[《性学三论》· 性冲动的升华与文化成就](obsidian://lct-segment?vault=Freud-Chinese-Translation-Project&id=freud-05-03-0157)
 
 <!-- id: s16-13-0117 -->
 
 ……说到底，也就是同阻碍工作显现的原则相反；
 
 ……严格来说，*升华本身就是驱力的一种满足方式*。它同驱力一道——弗洛伊德称之为 *zielgehemmt* 的驱力——偏离了自己的*目的*，人们通常这样翻译。我已经尝试衔接这个*目的*是什么：也许应当在目的层次上，把道路同严格意义上的*靶点*区分开来，才能看得更清楚。然而，在我今天向你们展示的东西之后，又何须这类繁琐辨析？
+
+> 参读弗洛伊德　[《驱力及其命运》· 目标受抑制的驱力](obsidian://lct-segment?vault=Freud-Chinese-Translation-Project&id=freud-10-11-0012)
 
 <!-- id: s16-13-0118 -->
 

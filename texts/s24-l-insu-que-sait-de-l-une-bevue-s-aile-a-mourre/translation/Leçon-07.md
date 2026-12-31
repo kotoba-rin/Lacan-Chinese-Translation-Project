@@ -248,11 +248,15 @@ max_segment_id: 114
 
 它通常通过 *Verneinung*（否定）来表达自己；但 *Verneinung* 的反面……
 
+> 参读弗洛伊德　[《否定》· 否定与压抑的解除](obsidian://lct-segment?vault=Freud-Chinese-Translation-Project&id=freud-14-02-0003)
+
 <!-- id: s24-07-0060 -->
 
 正如某个人[注1]所作的出色陈述；他曾好心在我的第一期研讨班中发言……*Verneinung* 的反面……
 
 > [注1] 指让·伊波利特在 1953—1954 年《弗洛伊德技术著作》研讨班中所作的 *Verneinung* 报告；研讨班由瑟伊出版社于 1975 年出版。报告正文收入《文集》，瑟伊出版社，1966 年，第 879—887 页；另见 Points Seuil 版第 1 卷，第 527—537 页。
+
+> 参读弗洛伊德　[《否定》· 否定与压抑的解除](obsidian://lct-segment?vault=Freud-Chinese-Translation-Project&id=freud-14-02-0003)
 
 <!-- id: s24-07-0061 -->
 
@@ -266,6 +270,8 @@ max_segment_id: 114
 
 典型的 *Verneinung* 可以通过一点辨认出来：必须说出一件虚假之事，才能成功使一项真理通过。
 
+> 参读弗洛伊德　[《否定》· 否定与压抑的解除](obsidian://lct-segment?vault=Freud-Chinese-Translation-Project&id=freud-14-02-0003)
+
 <!-- id: s24-07-0064 -->
 
 一件虚假之事并不等于谎言；只有当人有意把它当作谎言时，它才是谎言——这种情况经常发生——也就是它以让一个谎言被当作真理为目标时。
@@ -277,6 +283,8 @@ max_segment_id: 114
 <!-- id: s24-07-0066 -->
 
 正是在精神分析中，这种对 *Verneinung* 的提升……
+
+> 参读弗洛伊德　[《否定》· 否定与压抑的解除](obsidian://lct-segment?vault=Freud-Chinese-Translation-Project&id=freud-14-02-0003)
 
 <!-- id: s24-07-0067 -->
 
@@ -419,6 +427,8 @@ max_segment_id: 114
 <!-- id: s24-07-0101 -->
 
 这对某种东西构成障碍：如果只停留在“我知道他知道”，就会向神秘学、心灵感应敞开大门。弗洛伊德之所以偶尔会受到所谓“灵异现象”的挠动，是因为他没有充分、没有足够清楚地把握反—知识，也就是反—无意识的地位……
+
+> 参读弗洛伊德　[《梦与心灵感应》· 神秘现象与梦理论的关系](obsidian://lct-segment?vault=Freud-Chinese-Translation-Project&id=freud-13-03-0001)
 
 <!-- id: s24-07-0102 -->
 

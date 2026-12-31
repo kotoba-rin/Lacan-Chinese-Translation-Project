@@ -932,6 +932,8 @@ max_segment_id: 240
 
 父亲没有遭到阉割，否则他怎么能占有所有女人？你们想想！
 
+> 参读弗洛伊德　[《图腾与禁忌》· 独占所有女性的父亲](obsidian://lct-segment?vault=Freud-Chinese-Translation-Project&id=freud-09-01-0419)
+
 <!-- id: s19-02-0228 -->
 
 女人也只有在那里才作为“全体”存在；因为适用于女人的其实是“非全”。不过，我很快会在后面评注这一点。

@@ -78,6 +78,8 @@ max_segment_id: 114
 
 > [注3] 西格蒙德·弗洛伊德：《一个孩子正在被打——对性倒错发生的贡献》，德文全集第 12 卷第 197 页；法译载《法国精神分析评论》第 6 卷第 3—4 期，巴黎，Denoël & Steele 出版社，1933 年；另收于《结果、观念、问题》第一卷，巴黎，法国大学出版社，1998 年。
 
+> 参读弗洛伊德　[《一个孩子挨打》· 病人所能说出的那一句话](obsidian://lct-segment?vault=Freud-Chinese-Translation-Project&id=freud-12-06-0010)
+
 <!-- id: s15-06-0016 -->
 
 这是最可靠的资料点；围绕它……
@@ -87,6 +89,8 @@ max_segment_id: 114
 我们也以纪律性规定为名提出：不存在元语言，逻辑本身必须从语言这项资料中提取出来……反过来，我们让那套三重操作围绕这种逻辑旋转；通过某种尝试、猜测性试验和冒险，我们给予它克莱因四元群的形式。我们最初按照接近它时的原始路径，把这些操作标为异化、真理与转移[注4]。
 
 > [注4] 参见 1966—1967 年《幻想的逻辑》研讨班：自 1966 年 12 月 14 日起讨论克莱因四元群；1967 年 1 月 11 日一讲则围绕语法主体参照幻想句 *Ein Kind wird geschlagen*。
+
+> 参读弗洛伊德　[《一个孩子挨打》· 病人所能说出的那一句话](obsidian://lct-segment?vault=Freud-Chinese-Translation-Project&id=freud-12-06-0010)
 
 <!-- id: s15-06-0018 -->
 
@@ -476,9 +480,13 @@ max_segment_id: 114
 
 *Wo Es war*——他对我们说——*soll Ich werden*。
 
+> 参读弗洛伊德　[《精神分析引论新编》· 本我曾在的地方，自我应当生成](obsidian://lct-segment?vault=Freud-Chinese-Translation-Project&id=freud-15-01-0122)
+
 <!-- id: s15-06-0112 -->
 
 上次我教你们这样重读它：*Wo* S *war*。请允许我把这个 *Es* 写成这里这个被划杠的字母：在能指曾经行动之处；“曾经”具有双重意义——它刚刚停止行动，又正要行动。这里不是 *soll Ich werden*（我应当成为），而是 *muß Ich*：我这个行动者，我这个——如前几天所说——向世界投出某种可供人们诉诸为一项理由之物的人；*muss Ich klein (a)*，*muss Ich (a) werden*：就我引入世界的新秩序而言，我必须成为废弃物。
+
+> 参读弗洛伊德　[《精神分析引论新编》· 本我曾在的地方，自我应当生成](obsidian://lct-segment?vault=Freud-Chinese-Translation-Project&id=freud-15-01-0122)
 
 <!-- id: s15-06-0113 -->
 

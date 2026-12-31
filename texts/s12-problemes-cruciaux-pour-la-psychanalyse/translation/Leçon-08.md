@@ -318,6 +318,8 @@ max_segment_id: 170
 
 > [注4] 关于 *Verkleidung*，参见《[笑话及其与无意识的关系](http://classiques.uqac.ca/classiques/freud_sigmund/le_mot_d_esprit/freud_le_mot_d_esprit.pdf)》；*Kleid* 意为衣服。
 
+> 参读弗洛伊德　[《笑话及其与无意识的关系》· 思想借助笑话的伪装](obsidian://lct-segment?vault=Freud-Chinese-Translation-Project&id=freud-06-01-0473)
+
 <!-- id: s12-08-0074 -->
 
 但 *Verkleidung*〔着装、装饰、乔装〕是另一回事；它同某件衣服有关。这时，一位已故王后对儿子说的话便可供我们使用：“*裁得很好，可现在必须缝起来。*”[注5]

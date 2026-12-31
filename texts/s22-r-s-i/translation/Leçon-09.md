@@ -696,6 +696,8 @@ max_segment_id: 191
 
 弗洛伊德从一开始就强调 *Verneinung*，即否定……它是在唯一可能作出承认的地方承认。因为*想象界*是一切真理得到陈述的场所；被否定的真理同得到承认的真理具有同样的*想象界*分量，*否定*（*Verneinung*）与*肯定*（*Bejahung*）亦然。
 
+> 参读弗洛伊德　[《否定》· 否定与压抑的解除](obsidian://lct-segment?vault=Freud-Chinese-Translation-Project&id=freud-14-02-0003)
+
 <!-- id: s22-09-0168 -->
 
 怎么会……
@@ -778,6 +780,8 @@ max_segment_id: 191
 
 为了结束今天这一课，我向你们提出如下东西：对于弗洛伊德所提出的*三重认同*，我以如下方式给出定义：
 
+> 参读弗洛伊德　[《群体心理学与自我分析》· 三种认同的区别](obsidian://lct-segment?vault=Freud-Chinese-Translation-Project&id=freud-13-02-0137)
+
 <!-- id: s22-09-0187 -->
 
 - 如果存在一个*实在的*大他者，它只在结本身之中；正是在这个意义上，*不存在大他者的大他者*。
@@ -786,9 +790,13 @@ max_segment_id: 191
 
 - 让自己认同于这个实在大他者的*想象界*：于是，你们得到*癔症者对大他者欲望的认同*，它发生在这里这个中心点。
 
+> 参读弗洛伊德　[《群体心理学与自我分析》· 寄宿学校女孩的癔症性认同](obsidian://lct-segment?vault=Freud-Chinese-Translation-Project&id=freud-13-02-0136)
+
 <!-- id: s22-09-0189 -->
 
 - 让自己认同于实在大他者的*象征界*：于是，你们得到我用 *einziger Zug*、也就是*单一特征*所规定的那种认同。
+
+> 参读弗洛伊德　[《群体心理学与自我分析》· 退行性认同与单一特征](obsidian://lct-segment?vault=Freud-Chinese-Translation-Project&id=freud-13-02-0135)
 
 <!-- id: s22-09-0190 -->
 

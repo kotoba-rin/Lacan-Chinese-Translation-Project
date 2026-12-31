@@ -878,6 +878,8 @@ max_segment_id: 257
 
 这完全就像我在所谓“*美女屠夫*”之梦中凸显的东西：你们知道，她愿意要烟熏三文鱼，条件是不要把它端上来。
 
+> 参读弗洛伊德　[《释梦》· 屠夫太太请客未遂的梦](obsidian://lct-segment?vault=Freud-Chinese-Translation-Project&id=freud-02-01-0390)
+
 <!-- id: s22-08-0211 -->
 
 她只有在没有它时才会给予它。这就是所谓的爱。
@@ -1047,6 +1049,8 @@ max_segment_id: 257
 但这种事情只能从*无意识*中被梦想出来；因为必须说，这条路已经迷失于那条“王者之说”（*dire royale*）[注]。“王”（*roi*）只是这桩*事情*中的又一个名字；人人都知道，它总会从*父之名*这桩*事情*里重新跳出来。
 
 > [注] *Dire royale*“王者之说”改写了 *voie royale*“王者之路”；拉康把通往无意识的“王道”换成一项“说”，并立即从“王”滑回父之名。
+
+> 参读弗洛伊德　[《释梦》· 认识无意识的王道](obsidian://lct-segment?vault=Freud-Chinese-Translation-Project&id=freud-02-01-1499)
 
 <!-- id: s22-08-0252 -->
 

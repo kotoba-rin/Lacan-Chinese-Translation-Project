@@ -48,9 +48,13 @@ max_segment_id: 236
 
 ……从弗洛伊德最初提出这一理论时起，人们就何等强调双重铭写。
 
+> 参读弗洛伊德　[《无意识》· 同一表象能否在两处登记](obsidian://lct-segment?vault=Freud-Chinese-Translation-Project&id=freud-10-14-0018)
+
 <!-- id: s18-01-0010 -->
 
 而我当时要让你们亲手触及的，正是一种双重铭写的可能性……
+
+> 参读弗洛伊德　[《无意识》· 同一表象能否在两处登记](obsidian://lct-segment?vault=Freud-Chinese-Translation-Project&id=freud-10-14-0018)
 
 <!-- id: s18-01-0011 -->
 
@@ -830,6 +834,8 @@ max_segment_id: 236
 
 > [注11] 此人是让·伊波利特。参见《著作集》第 369—381 页，以及 1953—1954 年研讨班《弗洛伊德的技术性著作》。
 
+> 参读弗洛伊德　[《否定》· 否定与压抑的解除](obsidian://lct-segment?vault=Freud-Chinese-Translation-Project&id=freud-14-02-0003)
+
 <!-- id: s18-01-0198 -->
 
 他逐字逐句评注弗洛伊德时，十分清楚地察觉到……
@@ -838,9 +844,13 @@ max_segment_id: 236
 
 ……弗洛伊德明明白白地写道：**肯定**（*Bejahung*）只包含一个**属性判断**……
 
+> 参读弗洛伊德　[《否定》· 属性判断与内摄、排除](obsidian://lct-segment?vault=Freud-Chinese-Translation-Project&id=freud-14-02-0005)
+
 <!-- id: s18-01-0200 -->
 
 ……弗洛伊德在这里确实表现出异乎寻常的敏锐与能力。因为在他写下这段文字的时期，只有少数传播范围不大的逻辑学家能够强调这一点：**属性判断**丝毫不预断某物是否**存在**；而只要设定一个**否认**（*Verneinung*），就已经蕴含着某个东西的存在——它恰恰就是被否认的东西。
+
+> 参读弗洛伊德　[《否定》· 现实检验与重新找到对象](obsidian://lct-segment?vault=Freud-Chinese-Translation-Project&id=freud-14-02-0006)
 
 <!-- id: s18-01-0201 -->
 
@@ -857,6 +867,8 @@ max_segment_id: 236
 <!-- id: s18-01-0204 -->
 
 当然，弗洛伊德在《**超越快乐原则**》中迈出的那一步，既独特又谨慎；它已经为我们准备好了地面。
+
+> 参读弗洛伊德　[《超越快感原则》· 超越快感原则的重复强迫](obsidian://lct-segment?vault=Freud-Chinese-Translation-Project&id=freud-13-01-0034)
 
 <!-- id: s18-01-0205 -->
 

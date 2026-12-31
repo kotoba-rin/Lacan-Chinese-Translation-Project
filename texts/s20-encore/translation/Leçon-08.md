@@ -790,9 +790,13 @@ max_segment_id: 251
 
 有趣的是——对吧？——弗洛伊德起初把这些倒错归给了女人。
 
+> 参读弗洛伊德　[《性学三论》· 儿童的多形倒错禀赋](obsidian://lct-segment?vault=Freud-Chinese-Translation-Project&id=freud-05-03-0187)
+
 <!-- id: s20-08-0190 -->
 
 在《*性学三论*》里看到这一点，实在……实在非常、非常有趣。
+
+> 参读弗洛伊德　[《性学三论》· 儿童的多形倒错禀赋](obsidian://lct-segment?vault=Freud-Chinese-Translation-Project&id=freud-05-03-0187)
 
 <!-- id: s20-08-0191 -->
 

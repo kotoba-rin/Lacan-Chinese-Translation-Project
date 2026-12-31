@@ -172,6 +172,8 @@ max_segment_id: 100
 
 请看这个松垮的口袋：在那篇题为《*自我与本我*》（*Das Ich und das Es*）的文章中，它作为本我的联结而出现。
 
+> 参读弗洛伊德　[《自我与本我》· 自我与本我示意图](obsidian://lct-segment?vault=Freud-Chinese-Translation-Project&id=freud-13-06-0033)
+
 <!-- id: s27-13-0041 -->
 
 这个口袋据说是驱力的容器。
@@ -251,6 +253,8 @@ max_segment_id: 100
 <!-- id: s27-13-0060 -->
 
 我只须指出：赋予“本我”本身的沉默，预设了闲谈。
+
+> 参读弗洛伊德　[《自我与本我》· 本我中的沉默与驱力冲突](obsidian://lct-segment?vault=Freud-Chinese-Translation-Project&id=freud-13-06-0130)
 
 <!-- id: s27-13-0061 -->
 
@@ -407,6 +411,8 @@ max_segment_id: 100
 <!-- id: s27-13-0094 -->
 
 弗洛伊德认为，死亡本能可以由如下变化来解释：把身体所能容许的紧张阈值下移到最低点。弗洛伊德把这一点称为快乐原则的彼岸——也就是身体快乐的彼岸。
+
+> 参读弗洛伊德　[《超越快感原则》· 生命驱力与死亡驱力的对立](obsidian://lct-segment?vault=Freud-Chinese-Translation-Project&id=freud-13-01-0106)
 
 <!-- id: s27-13-0095 -->
 

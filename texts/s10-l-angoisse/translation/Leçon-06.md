@@ -96,6 +96,8 @@ max_segment_id: 184
 
 “*这种中断，*”他说——这里只是强化弗洛伊德告诉我们的东西——“*首先以性感性从阴蒂（女性阴茎）移置到阴道腔为特征。然而，分析经验迫使我们假定：在女性那里，不仅阴道，身体的其他部位也能以癔症的方式被生殖器化；尤其是乳头及其周围区域。*”［2002年版，第82页］
 
+> 参读弗洛伊德　[《性学三论》· 从阴蒂到阴道口的转移](obsidian://lct-segment?vault=Freud-Chinese-Translation-Project&id=freud-05-03-0257)
+
 <!-- id: s10-06-0018 -->
 
 <div class="text-quotation">
@@ -234,9 +236,13 @@ max_segment_id: 184
 
 分析史上这个奠基性的梦——*狼人*的梦——向你们显示了什么？它的特殊之处在于：如同偶尔会明确发生的那样，幻想的一种纯粹而图式化的形式在梦中出现。
 
+> 参读弗洛伊德　[《一例幼儿期神经症的病史摘录》· 窗外树上的白狼](obsidian://lct-segment?vault=Freud-Chinese-Translation-Project&id=freud-12-03-0042)
+
 <!-- id: s10-06-0047 -->
 
 *狼人*反复出现的梦之所以如此重要，正因为它是结构被揭露的纯粹幻想；弗洛伊德选择它来组织这项观察。对我们来说，这项观察仍未被穷尽、且不可穷尽，只因为它从头到尾*根本上*涉及幻想同*实在*的关系。
+
+> 参读弗洛伊德　[《一例幼儿期神经症的病史摘录》· 窗外树上的白狼](obsidian://lct-segment?vault=Freud-Chinese-Translation-Project&id=freud-12-03-0042)
 
 <!-- id: s10-06-0048 -->
 
@@ -278,6 +284,8 @@ max_segment_id: 184
 
 ……树枝末梢有什么？对一位精神分裂症患者来说，它所扮演的角色，正如狼在*狼人*这个边缘病例中所扮演的角色：这里是*<u>能指</u>*。
 
+> 参读弗洛伊德　[《一例幼儿期神经症的病史摘录》· 窗外树上的白狼](obsidian://lct-segment?vault=Freud-Chinese-Translation-Project&id=freud-12-03-0042)
+
 <!-- id: s10-06-0057 -->
 
 正是在树枝之外，这位精神分裂症女性写下她的秘密公式：“*Io sono sempre vista*”，也就是她此前从未能说出的：“*我总是被看见。*”
@@ -305,6 +313,8 @@ max_segment_id: 184
 我们在法语中用这些词尽力翻译那个精妙的 *unheimlich*……
 
 ……通过一扇扇小窗呈现；对我们而言，*焦虑的场域正是被“框起来”才得到定位的*。
+
+> 参读弗洛伊德　[《诡异》· 词义走向自己的反面](obsidian://lct-segment?vault=Freud-Chinese-Translation-Project&id=freud-12-07-0036)
 
 <!-- id: s10-06-0063 -->
 
@@ -352,6 +362,8 @@ max_segment_id: 184
 
 在某种意义上，当然是；这个意外出现的*陌生客人*，同 *unheimlich* 中遇到的东西完全有关。不过，仅仅这样称呼它还不够，因为这个法语词这一次恰好清楚地向你们指出：
 
+> 参读弗洛伊德　[《诡异》· 被压抑的熟悉事物重现](obsidian://lct-segment?vault=Freud-Chinese-Translation-Project&id=freud-12-07-0063)
+
 <!-- id: s10-06-0074 -->
 
 - 通常意义上的这个*客人*，早已受到等待的充分加工；
@@ -364,6 +376,8 @@ max_segment_id: 184
 
 - 通常意义上的这个*客人*并不是 *heimlich*，并非家中的居住者；他是被驯服、安抚并接纳的*敌对者*。
 
+> 参读弗洛伊德　[《诡异》· 熟悉与隐秘的双重含义](obsidian://lct-segment?vault=Freud-Chinese-Translation-Project&id=freud-12-07-0020)
+
 <!-- id: s10-06-0077 -->
 
 属于 *heim*、属于 *Geheimnis*［秘密］的东西从未经过这些迂回；归根结底，它从未经过辨认的网络与筛网。它一直是 *unheimlich*：与其说它不宜居（inhabitable），不如说它不居于其中（inhabitant）；与其说它不寻常（inhabituel），不如说它无人居住（inhabité）。
@@ -371,6 +385,8 @@ max_segment_id: 184
 <!-- id: s10-06-0078 -->
 
 焦虑现象，正是 *heimlich* 在框架中的这一涌现；所以说“焦虑没有对象”是错误的。焦虑拥有一种不同于任何经过准备和结构化的把握的对象。由什么来结构化？
+
+> 参读弗洛伊德　[《诡异》· 词义走向自己的反面](obsidian://lct-segment?vault=Freud-Chinese-Translation-Project&id=freud-12-07-0036)
 
 <!-- id: s10-06-0079 -->
 
@@ -548,9 +564,13 @@ max_segment_id: 184
 
 如果你们还没有自行说明这项关系，我来给它一个*例证*。当然，若没有分析，我便无法谈论它；但分析在第一个转角就遇到了它。以*阳具*为例：*小汉斯*——同亚里士多德一样是个逻辑学家——提出了这个等式：“*一切有生命的存在者都有阳具。*”
 
+> 参读弗洛伊德　[《一个五岁男孩的恐怖症分析》· 以撒尿器区分有生命和无生命之物](obsidian://lct-segment?vault=Freud-Chinese-Translation-Project&id=freud-07-12-0017)
+
 <!-- id: s10-06-0120 -->
 
 我当然假定，我面对的是听过我讲解*小汉斯*分析的人。他们应该还记得：去年讨论所谓“*全称肯定命题*”时，我曾特意强调我想借此让你们看到的意义，即所谓全称的“肯定命题”，其意义只在于：*从不可能出发界定实在*。
+
+> 参读弗洛伊德　[《一个五岁男孩的恐怖症分析》· 以撒尿器区分有生命和无生命之物](obsidian://lct-segment?vault=Freud-Chinese-Translation-Project&id=freud-07-12-0017)
 
 <!-- id: s10-06-0121 -->
 

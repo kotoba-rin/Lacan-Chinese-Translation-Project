@@ -368,6 +368,8 @@ max_segment_id: 135
 
 这正是弗洛伊德《草案》（*Entwurf*）的故事；但记忆是不可靠的。
 
+> 参读弗洛伊德　[《心理学草稿》· 易化与印象的强度和次数](obsidian://lct-segment?vault=Freud-Chinese-Translation-Project&id=freud-nb-33-0030)
+
 <!-- id: s24-10-0088 -->
 
 我们知道的是：我们对所谓活的身体造成的某些损伤，会中止记忆；或者至少，当所涉及的是话语的记忆时，它们使人无法依靠那些被归于身体的痕迹。

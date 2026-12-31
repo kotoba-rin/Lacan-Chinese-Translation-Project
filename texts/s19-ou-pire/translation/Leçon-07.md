@@ -96,6 +96,8 @@ max_segment_id: 218
 
 奇怪的是，弗洛伊德所区分的第二种*认同形式*——*einziger Zug*——此前竟从未引起他们注意。
 
+> 参读弗洛伊德　[《群体心理学与自我分析》· 退行性认同与单一特征](obsidian://lct-segment?vault=Freud-Chinese-Translation-Project&id=freud-13-02-0135)
+
 <!-- id: s19-07-0021 -->
 
 不过，我今天用来统摄这番话的那个词是全新的。造出它，仿佛是出于一种防备，因为“一”其实牵涉太多东西。

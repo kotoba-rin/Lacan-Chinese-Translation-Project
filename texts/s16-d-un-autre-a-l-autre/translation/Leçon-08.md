@@ -20,6 +20,8 @@ max_segment_id: 157
 
 有一天，我从弗洛伊德那里抽取出这个词；我还记得，一位听众惊讶地赞叹：“*啊！您怎么会抓住这个词——Einziger Zug——的？*”我把它译成了一个沿用至今的术语：*一元特征*（*trait unaire*）。
 
+> 参读弗洛伊德　[《群体心理学与自我分析》· 退行性认同与单一特征](obsidian://lct-segment?vault=Freud-Chinese-Translation-Project&id=freud-13-02-0135)
+
 <!-- id: s16-08-0003 -->
 
 弗洛伊德正是用这个词标示他所谓*认同*的诸形式之一。

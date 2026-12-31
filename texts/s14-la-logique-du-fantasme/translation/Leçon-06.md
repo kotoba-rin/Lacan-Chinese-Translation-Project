@@ -162,6 +162,8 @@ max_segment_id: 88
 > 之后，拉康更进一步明确表示，“我”不是去赶走它我，而是去“住进它的逻辑”。  
 > [弗洛伊德原文与初版页影](https://www.freudedition.net/en/werke/xxxi-die-zerlegung-der-psychischen-personlichkeit/druckschrift)
 
+> 参读弗洛伊德　[《精神分析引论新编》· 本我曾在的地方，自我应当生成](obsidian://lct-segment?vault=Freud-Chinese-Translation-Project&id=freud-15-01-0122)
+
 <!-- id: s14-06-0033 -->
 <!-- ids: s14-06-0033 s14-06-0034 -->
 
@@ -171,6 +173,8 @@ max_segment_id: 88
 
 > [注] 本项目将弗洛伊德的德文 *Topik*／法文 *topique* 统一译作“地形学”：第一地形学区分意识、前意识与无意识，第二地形学区分它我、自我与超我。这里的“地形”是对精神装置中“精神地点”及各系统／审级关系的比喻性刻画，不是脑部的解剖定位。与此相对，拉康的 *topologie* 译“拓扑学”，处理连续变形下的邻接、边界、内外与切割等结构关系；莫比乌斯带、环面、克莱因瓶、交叉帽与结属于这一层面，不能同弗洛伊德的第二地形学混译。参见迪伦·埃文斯《拉康精神分析介绍性辞典》“拓扑学”条，第 392—394 页，以及[[知识库/弗洛伊德的第一与第二地形学.md|弗洛伊德的第一与第二地形学]]。
 
+> 参读弗洛伊德　[《精神分析引论新编》· 本我曾在的地方，自我应当生成](obsidian://lct-segment?vault=Freud-Chinese-Translation-Project&id=freud-15-01-0122)
+
 <!-- id: s14-06-0035 -->
 
 正如我曾在你们面前重新点燃 *cogito* 的意义，*给“我在”加上使它得到照明的引号*，我也会以同样方式处理弗洛伊德的格言。
@@ -179,11 +183,15 @@ max_segment_id: 88
 
 我们可以［刻下？］一个比他曾梦想的“这里发现了梦的秘密”更值得刻在石头上的公式：*Wo es war, soll Ich werden*……
 
+> 参读弗洛伊德　[《精神分析引论新编》· 本我曾在的地方，自我应当生成](obsidian://lct-segment?vault=Freud-Chinese-Translation-Project&id=freud-15-01-0122)
+
 <!-- id: s14-06-0037 -->
 
 *如果你们把它刻下来，千万要去掉逗号*[注]……正是在那里，如弗洛伊德所希望的，*Ich 必须来临*。
 
 > [注] 德语通行印本通常在从句 *Wo Es war* 后加逗号。拉康要求去掉逗号，是要阻止读者把前半句只当作一个已经封闭的地点状语，并让 *Wo Es war soll Ich werden* 整体保持为主体来临的连续书写；这是他的句法操作，不是一般德语标点规范。
+
+> 参读弗洛伊德　[《精神分析引论新编》· 本我曾在的地方，自我应当生成](obsidian://lct-segment?vault=Freud-Chinese-Translation-Project&id=freud-15-01-0122)
 
 <!-- id: s14-06-0038 -->
 
@@ -192,6 +200,8 @@ max_segment_id: 88
 <!-- id: s14-06-0039 -->
 
 在弗洛伊德放置这个公式的位置，也就是他某篇文章结尾的位置……*这意味着*……
+
+> 参读弗洛伊德　[《精神分析引论新编》· 本我曾在的地方，自我应当生成](obsidian://lct-segment?vault=Freud-Chinese-Translation-Project&id=freud-15-01-0122)
 
 <!-- id: s14-06-0040 -->
 
@@ -368,6 +378,8 @@ max_segment_id: 88
 <!-- id: s14-06-0082 -->
 
 因为谁也说不准……弗洛伊德的著作同样无处可寻……设法找来《[诙谐语及其与无意识的关系](http://classiques.uqac.ca/classiques/freud_sigmund/le_mot_d_esprit/le_mot_d_esprit.html)》，让自己沉浸其中。如果我自己也必须休假，那么在过去的研讨班中，我会首先尝试把关于它的研讨班转写成一份书面文本。
+
+> 参读弗洛伊德　[《笑话及其与无意识的关系》· 笑话与梦共有的技巧](obsidian://lct-segment?vault=Freud-Chinese-Translation-Project&id=freud-06-01-0525)
 
 <!-- id: s14-06-0083 -->
 

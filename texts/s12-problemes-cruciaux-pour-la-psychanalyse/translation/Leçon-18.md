@@ -370,6 +370,8 @@ max_segment_id: 118
 
 > [注9] 参见 S. Freud：《精神分析新论》《精神分析纲要》。
 
+> 参读弗洛伊德　[《精神分析纲要》· 研究心理生活的两个起点](obsidian://lct-segment?vault=Freud-Chinese-Translation-Project&id=freud-17-09-0026)
+
 <!-- id: s12-18-0084 -->
 
 那里究竟是什么，才使知识……

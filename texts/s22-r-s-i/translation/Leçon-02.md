@@ -70,6 +70,8 @@ max_segment_id: 194
 
 在《精神分析新论》中的某个地方……这个东西被认为容纳着——容纳什么？说来好笑：容纳着各种驱力。弗洛伊德把它称为*本我*（*Ça*）。
 
+> 参读弗洛伊德　[《精神分析引论新编》· 本我的比喻、矛盾和时间](obsidian://lct-segment?vault=Freud-Chinese-Translation-Project&id=freud-15-01-0113)
+
 <!-- id: s22-02-0015 -->
 
 当然，这迫使他再添上若干器具：一种月牙形构件，突然把这个袋子变成某种卵黄，胚胎仿佛会在上面分化出来。
@@ -746,9 +748,13 @@ max_segment_id: 194
 
 为重新回到弗洛伊德，我现在就提出一个要点：他曾用《*抑制、症状与焦虑*》说出某种三元结构。
 
+> 参读弗洛伊德　[《抑制、症状与焦虑》· 抑制与症状的区别](obsidian://lct-segment?vault=Freud-Chinese-Translation-Project&id=freud-14-06-0003)
+
 <!-- id: s22-02-0180 -->
 
 我要说，正如弗洛伊德本人所衔接的，抑制始终是身体的问题，也就是功能的问题。
+
+> 参读弗洛伊德　[《抑制、症状与焦虑》· 抑制是对自我机能的限制](obsidian://lct-segment?vault=Freud-Chinese-Translation-Project&id=freud-14-06-0015)
 
 <!-- id: s22-02-0181 -->
 

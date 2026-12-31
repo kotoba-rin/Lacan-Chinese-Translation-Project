@@ -168,6 +168,8 @@ max_segment_id: 152
 
 这是什么意思？它真的无法逾越吗？分析辩证法在阉割焦虑前的这种*停顿*意味着什么？即使只看我使用的图式化方式，你们难道还没有看见我打算把你们带往的道路逐渐显现？这条路从更好地阐发一项经验事实开始，也就是弗洛伊德所指出的“神经症者被阉割焦虑阻挡”。
 
+> 参读弗洛伊德　[《有尽与无尽的分析》· 分析的限度与天然岩盘](obsidian://lct-segment?vault=Freud-Chinese-Translation-Project&id=freud-16-06-0069)
+
 <!-- id: s10-04-0037 -->
 
 我向你们提出的开口在于：我在这里向你们论证的辩证运动，使我们能够阐发——构成神经症者最终*绝境*的，并不是*阉割焦虑*本身。因为阉割形式本身、具有想象性结构的阉割，在这里已经完成：
@@ -234,6 +236,8 @@ max_segment_id: 152
 
 我们按照最低限度的定义，把焦虑视为“*信号*”。这个定义虽然位于弗洛伊德思想发展终点，却并不像人们以为的那样，是他放弃最初立场——把焦虑视为能量代谢产物——的结果；它既不是放弃，也不是新近征服，因为就在弗洛伊德把焦虑视为力比多转化的时期，已经有迹象表明焦虑可以充当信号。
 
+> 参读弗洛伊德　[《抑制、症状与焦虑》· 自我发出信号的能量来源](obsidian://lct-segment?vault=Freud-Chinese-Translation-Project&id=freud-14-06-0105)
+
 <!-- id: s10-04-0053 -->
 
 借助文本，我很容易在行进途中向你们证明这一点。今年关于焦虑，我有太多东西必须同你们一起提出来，不能在这些文本解释上停滞太久。
@@ -241,6 +245,8 @@ max_segment_id: 152
 <!-- id: s10-04-0054 -->
 
 我已经告诉你们，焦虑同一切可能在这个位置［***i’**(a)*］显现的东西相关。一个现象为我们保证了这一点；正因为人们太少关注它，才始终无法为我们经验场域中焦虑的一切功能给出令人满意的统一表述。这个现象就是 *Unheimlich*。
+
+> 参读弗洛伊德　[《诡异》· 诡异与恐惧](obsidian://lct-segment?vault=Freud-Chinese-Translation-Project&id=freud-12-07-0003)
 
 <!-- id: s10-04-0055 -->
 
@@ -259,6 +265,8 @@ max_segment_id: 152
 <!-- id: s10-04-0058 -->
 
 你们阅读弗洛伊德如何引入 *Unheimlich* 概念、如何查阅词典考察这个词时，第二件映入眼中的事情是：*Unheimlich* 的定义就是*成为 heimlich*。
+
+> 参读弗洛伊德　[《诡异》· 熟悉与隐秘的双重含义](obsidian://lct-segment?vault=Freud-Chinese-Translation-Project&id=freud-12-07-0020)
 
 <!-- id: s10-04-0059 -->
 
@@ -280,6 +288,8 @@ max_segment_id: 152
 
 如果它——这种事确会发生——显露出自己的本来面貌，也就是那项使这个位置成为*不在场*的“*别处临场*”，它便成为整场游戏的女王：它攫取支撑自己的*意象*，而*镜像*变成*替身的意象*，并带来根本性的陌异……
 
+> 参读弗洛伊德　[《诡异》· 分身与镜像](obsidian://lct-segment?vault=Freud-Chinese-Translation-Project&id=freud-12-07-0051)
+
 <!-- id: s10-04-0064 -->
 
 用一些通过同黑格尔术语对立而取得意义的词来说：
@@ -292,9 +302,13 @@ max_segment_id: 152
 
 > [注2] 恩斯特·特奥多尔·威廉·霍夫曼：[《沙人》](http://beq.ebooksgratuits.com/vents-xpdf/Hoffmann-2.pdf)，巴黎：Flammarion出版社，2005年；[《魔鬼的灵液》](http://www.ebooksgratuits.com/pdf/hoffmann_elixirs_du_diable.pdf)，巴黎：Phébus出版社，2005年。
 
+> 参读弗洛伊德　[《诡异》· 沙人与眼睛的恐惧](obsidian://lct-segment?vault=Freud-Chinese-Translation-Project&id=freud-12-07-0045)
+
 <!-- id: s10-04-0066 -->
 
 可是，故事中的人偶——主人公隔着巫师的窗户窥视她，巫师正围绕她进行某种我也说不清的魔法操作——严格说来就是这幅意象；而使它完整起来的东西，在故事形式中同它绝对有别，也就是眼睛。这里涉及的眼睛只能是故事主人公自己的眼睛。有人想要*夺走他的这只眼睛*；这个主题提供了贯穿整个故事的解释线索。
+
+> 参读弗洛伊德　[《诡异》· 人偶奥林匹娅的眼睛](obsidian://lct-segment?vault=Freud-Chinese-Translation-Project&id=freud-12-07-0043)
 
 <!-- id: s10-04-0067 -->
 
@@ -314,6 +328,8 @@ max_segment_id: 152
 
 </div>
 
+> 参读弗洛伊德　[《诡异》· 霍夫曼小说中的分身](obsidian://lct-segment?vault=Freud-Chinese-Translation-Project&id=freud-12-07-0050)
+
 <!-- id: s10-04-0070 -->
 
 他显然没有继续进去，仿佛被这部短小小说实有的繁茂压倒。它的版本并不那么容易找到；不过，多亏在场某个我仍不知道是谁的人，我竟然*找到了一本*……我要感谢你，或者感谢那位有关人士……它就在*这个讲台上*。事实上，手边有不止一本确实很有用。
@@ -328,6 +344,8 @@ max_segment_id: 152
 
 > [注3] 西格蒙德·弗洛伊德：《令人不安的陌异》，第182—183页注。
 
+> 参读弗洛伊德　[《诡异》· 霍夫曼小说中的分身](obsidian://lct-segment?vault=Freud-Chinese-Translation-Project&id=freud-12-07-0050)
+
 <!-- id: s10-04-0073 -->
 
 不过，很清楚的是：为了通过每一个弯道，主体只有不断以自己的某个替身取代自己，才能到达自己的欲望。
@@ -335,6 +353,8 @@ max_segment_id: 152
 <!-- id: s10-04-0074 -->
 
 弗洛伊德坚持认为，虚构场域为我们的 *Unheimlich* 经验赋予了根本维度，这并非毫无理由。在现实中，它太过短暂；虚构能把它显示得更好，甚至以更稳定的方式产生它，因为阐发得更加充分。
+
+> 参读弗洛伊德　[《诡异》· 现实与虚构中的诡异](obsidian://lct-segment?vault=Freud-Chinese-Translation-Project&id=freud-12-07-0083)
 
 <!-- id: s10-04-0075 -->
 
@@ -456,9 +476,13 @@ max_segment_id: 152
 
 我很久以前就借“*美女屠夫的梦*”向你们说明这项功能。“*美女屠夫*”当然喜欢鱼子酱，可她偏偏不要；她不要，是因为那很可能会让她那个粗野强壮的丈夫过分高兴——丈夫能把鱼子酱连同其余饭菜一起大口吞下，这点东西根本拦不住他。
 
+> 参读弗洛伊德　[《释梦》· 屠夫太太请客未遂的梦](obsidian://lct-segment?vault=Freud-Chinese-Translation-Project&id=freud-02-01-0390)
+
 <!-- id: s10-04-0103 -->
 
 美女屠夫感兴趣的当然绝不是给丈夫喂鱼子酱；因为正如我告诉过你们的，他终究还会在后面添上一整套菜单，这个屠夫胃口很大……*美女屠夫*唯一关心的是：丈夫去欲求那一点被她保留起来的*微不足道之物*。
+
+> 参读弗洛伊德　[《释梦》· 不愿得到的鱼子酱](obsidian://lct-segment?vault=Freud-Chinese-Translation-Project&id=freud-02-01-0393)
 
 <!-- id: s10-04-0104 -->
 
@@ -467,6 +491,8 @@ max_segment_id: 152
 <!-- id: s10-04-0105 -->
 
 有一位叫安娜·O.的人，对*歇斯底里游戏的操纵方式*颇有了解；她把自己的全部小故事、全部幻想交给布洛伊尔和弗洛伊德两位先生，他们就像水里的小鱼一样猛冲进去。在《*癔症研究*》某一页——我也不记得了，大概第271页——，弗洛伊德惊叹：安娜·O.身上竟然没有丝毫*防御*。她就这样把整套把戏全部交出来，根本不必穷追猛打，就能拿到全部材料。
+
+> 参读弗洛伊德　[《癔症研究》· 布洛伊尔在安娜身上运用宣泄法](obsidian://lct-segment?vault=Freud-Chinese-Translation-Project&id=freud-01-05-0795)
 
 <!-- id: s10-04-0106 -->
 
@@ -491,6 +517,8 @@ max_segment_id: 152
 <!-- id: s10-04-0111 -->
 
 不过，他显然比另一个人——我是说布洛伊尔——更难被钓到。正因如此，我们才经由*幻想*进入分析机制，并进入*转移的合理使用*。
+
+> 参读弗洛伊德　[《论精神分析运动史》· 布洛伊尔与第一位女病人的移情](obsidian://lct-segment?vault=Freud-Chinese-Translation-Project&id=freud-10-05-0012)
 
 <!-- id: s10-04-0112 -->
 
@@ -586,25 +614,37 @@ max_segment_id: 152
 
 这里我仍不会停留于徒劳的迂回，而要直取池塘中央。在《*抑制、症状与焦虑*》中，弗洛伊德*告诉我们*——或者看起来告诉我们——，*焦虑是对失去对象作出的“信号反应”*。他列举了：
 
+> 参读弗洛伊德　[《抑制、症状与焦虑》· 母亲的缺席与焦虑信号](obsidian://lct-segment?vault=Freud-Chinese-Translation-Project&id=freud-14-06-0101)
+
 <!-- id: s10-04-0134 -->
 
 - 出生时失去*包围胎儿的子宫环境*；
+
+> 参读弗洛伊德　[《抑制、症状与焦虑》· 出生焦虑与母婴分离](obsidian://lct-segment?vault=Freud-Chinese-Translation-Project&id=freud-14-06-0102)
 
 <!-- id: s10-04-0135 -->
 
 - 可能失去作为对象的*母亲*；
 
+> 参读弗洛伊德　[《抑制、症状与焦虑》· 母亲的缺席与焦虑信号](obsidian://lct-segment?vault=Freud-Chinese-Translation-Project&id=freud-14-06-0101)
+
 <!-- id: s10-04-0136 -->
 
 - 失去*阴茎*；
+
+> 参读弗洛伊德　[《抑制、症状与焦虑》· 回到母腹的幻想与阉割威胁](obsidian://lct-segment?vault=Freud-Chinese-Translation-Project&id=freud-14-06-0103)
 
 <!-- id: s10-04-0137 -->
 
 - 失去*对象之爱*；
 
+> 参读弗洛伊德　[《抑制、症状与焦虑》· 失去对象之爱的危险](obsidian://lct-segment?vault=Freud-Chinese-Translation-Project&id=freud-14-06-0109)
+
 <!-- id: s10-04-0138 -->
 
 - 以及失去*超我之爱*。
+
+> 参读弗洛伊德　[《抑制、症状与焦虑》· 从阉割危险到超我焦虑](obsidian://lct-segment?vault=Freud-Chinese-Translation-Project&id=freud-14-06-0104)
 
 <!-- id: s10-04-0139 -->
 
@@ -630,11 +670,15 @@ max_segment_id: 152
 
 到了更高层次、下一个时刻，也就是所谓“*失去阴茎*”的时刻，涉及的是什么？在*小汉斯*恐怖症开端，我们看到了什么？人们曾经以一个并未瞄准中心的方式强调……
 
+> 参读弗洛伊德　[《一个五岁男孩的恐怖症分析》· 焦虑的出现与恐惧对象的确定](obsidian://lct-segment?vault=Freud-Chinese-Translation-Project&id=freud-07-12-0996)
+
 <!-- id: s10-04-0145 -->
 
 据称，焦虑同母亲禁止手淫实践有关……
 
 ……可是，儿童实际体验和感知到的，是母亲的欲望在场并作用于他。
+
+> 参读弗洛伊德　[《一个五岁男孩的恐怖症分析》· 母亲威胁让医生割掉阴茎](obsidian://lct-segment?vault=Freud-Chinese-Translation-Project&id=freud-07-12-0011)
 
 <!-- id: s10-04-0146 -->
 

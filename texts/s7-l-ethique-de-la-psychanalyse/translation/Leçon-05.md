@@ -24,45 +24,69 @@ max_segment_id: 124
 
 上次，我试着说明《纲要》在弗洛伊德心理学中的意义和重要性。弗洛伊德曾围绕这份早期文本组织自己对神经症经验的最初直觉。我也试着向你们表明，我们必须赋予一个在弗洛伊德文字转折处遇见的东西以怎样的枢纽功能。这个转折不可错过，尤其因为我已经说明：直到思想末期，弗洛伊德总以各种形式重新走到这里，而根本要点正是原物（*das Ding*）。
 
+> 参读弗洛伊德　[《心理学草稿》· 作为整体留下的“物”](obsidian://lct-segment?vault=Freud-Chinese-Translation-Project&id=freud-nb-33-0145)
+
 <!-- id: s7-05-0004 -->
 
 要理解弗洛伊德在1925年那篇资源丰富、同样也充满问题的《否定》中所说的一切，原物都绝不可少。在精神活动组织世界的起点——逻辑上、同时也是时间上的起点——原物作为陌异的一项显现并被隔离出来；*Vorstellung*（表象）的全部运动都将围绕它旋转。
+
+> 参读弗洛伊德　[《否定》· 现实检验与重新找到对象](obsidian://lct-segment?vault=Freud-Chinese-Translation-Project&id=freud-14-02-0006)
+
+> 参读弗洛伊德　[《心理学草稿》· 身旁之人复合体的两部分](obsidian://lct-segment?vault=Freud-Chinese-Translation-Project&id=freud-nb-33-0145)
 
 <!-- id: s7-05-0005 -->
 
 弗洛伊德向我们表明，*Vorstellung* 的运动主要受一个称为快乐原则的调节原则引导和支配。这个原则同一套装置、即神经元装置的运作相连。人的适应性进展极为特殊，因为象征过程同它不可分割地交织在一起；整个进展都围绕这里转动。
 
+> 参读弗洛伊德　[《心理学草稿》· 快感与不快的量的条件](obsidian://lct-segment?vault=Freud-Chinese-Translation-Project&id=freud-nb-33-0069)
+
 <!-- id: s7-05-0006 -->
 
 我已经告诉你们，我们还会在一条必须视为根本的表述中重新找到同一个原物；它被放在《否定》的中心，几乎成为文本的谜点。原物必须同 *wiederzufinden*、即重新找到的趋向等同起来。对弗洛伊德而言，人的主体正是由此朝对象定向。请注意，弗洛伊德甚至没有告诉我们这是哪个对象。我们确实可以在这里赋予文本批评以分量；它对能指的执着有时看上去像塔木德式研读。
+
+> 参读弗洛伊德　[《否定》· 现实检验与重新找到对象](obsidian://lct-segment?vault=Freud-Chinese-Translation-Project&id=freud-14-02-0006)
 
 <!-- id: s7-05-0007 -->
 
 弗洛伊德从未明确表述这里的对象，这一点要看清。既然关键在于重新找到它，我们便称它为丧失的对象；但说到底，这个对象从未丧失，尽管要做的根本事情正是重新找到它。主体朝对象定向时，*Vorstellungen* 的经纬受到调节。表象依照记忆组织、记忆复合体以及 *Bahnung* 的法则彼此组织、相互召唤。*Bahnung* 可以译作“通道开辟”，更有力地说，也可称为“连缀成链”；神经元装置或许以物质形式让我们瞥见了这种运作。
 
+> 参读弗洛伊德　[《心理学草稿》· 记忆与易化程度的差别](obsidian://lct-segment?vault=Freud-Chinese-Translation-Project&id=freud-nb-33-0029)
+
 <!-- id: s7-05-0008 -->
 
 通道开辟（*Bahnung*）的运作本身受快乐原则的法则调节；这项法则迫使它绕行，同终点保持距离。因为快乐原则支配的是寻找。词源在这里很有意思：即便法语用 *rechercher* 取代了古老的 *quérir*，“寻找”中仍有 *circa*，即绕行。快乐原则的功能，就是阻止兴奋量从一个表象（*Vorstellung*）直接转移到另一个表象，使它始终停留在外围，同自己围绕其旋转的东西保持距离。那个有待重新找到的对象赋予运动以不可见的法则，却并不直接规定、建立或固定它的路径；不过，路径的返回无疑由它塑形。
+
+> 参读弗洛伊德　[《心理学草稿》· 记忆与易化程度的差别](obsidian://lct-segment?vault=Freud-Chinese-Translation-Project&id=freud-nb-33-0029)
 
 <!-- id: s7-05-0009 -->
 
 这种返回始终被维持在远处，因为同一法则使它最终只能沿途遇见若干满足“生命的紧迫要求”（*Not des Lebens*）的东西。这些满足无疑同对象关系相连，并受其极化；但在每一刻，它们都会依照快乐原则自身的法则塑造、调节并支撑主体的步骤。外部世界带来的刺激和兴奋，使 $Q$ 成为临近而具有威胁的量；与它性质不同的某种 $Qή$ 则形成一个不得越过的水平，否则便会出现某种东西，为快乐原则设下界限。
 
+> 参读弗洛伊德　[《心理学草稿》· 生命的紧迫要求与兴奋量的储备](obsidian://lct-segment?vault=Freud-Chinese-Translation-Project&id=freud-nb-33-0031)
+
 <!-- id: s7-05-0010 -->
 
 这个界限不同于 *Lust-Unlust*、快乐—不快的两极；后两者只是同一种调节、即快乐原则得以表达的两种形式。
+
+> 参读弗洛伊德　[《心理学草稿》· 快感与不快的量的条件](obsidian://lct-segment?vault=Freud-Chinese-Translation-Project&id=freud-nb-33-0069)
 
 <!-- id: s7-05-0011 -->
 
 无论来自内部还是外部，当兴奋量超过某个限度，这个时刻便到来了。弗洛伊德近乎用一种可以照字面理解的隐喻来表述它：传导道路的宽度、有机体自身能够承受的直径，规定着兴奋量的进入。越过界限以后，量便转化为复杂化。
 
+> 参读弗洛伊德　[《心理学草稿》· 刺激强度与神经通路的分布](obsidian://lct-segment?vault=Freud-Chinese-Translation-Project&id=freud-nb-33-0083)
+
 <!-- id: s7-05-0012 -->
 
 强烈的精神冲动增加并越过某个水平时，并不会因此更有能力走得更远、更直接地抵达目标和终点；相反，它变得复杂、四处散开，弥漫于精神有机体中。随着神经元有机体被照亮的区域不断扩张，它会依照联想通道开辟的法则，在远处此地或彼地点燃各种表象星丛、*Vorstellungen* 星丛。无意识的观念、*Gedanken* 之间的联想，就由这些星丛按照快乐原则的法则加以调节。
 
+> 参读弗洛伊德　[《心理学草稿》· 兴奋量与神经元组合的复杂性](obsidian://lct-segment?vault=Freud-Chinese-Translation-Project&id=freud-nb-33-0085)
+
 <!-- id: s7-05-0013 -->
 
 这个界限有一个名字。它不同于弗洛伊德所说的 *Lust-Unlust* 两极，代表兴奋量的侵入：在某些条件下，任何机制都无法实行通常在 Ψ 系统功能介入以前便会发生的调节，即依快乐原则法则，通过回避、逃离和运动来调节兴奋量的侵入。最终，运动性受到委派……
+
+> 参读弗洛伊德　[《心理学草稿》· 大量兴奋涌入时的痛](obsidian://lct-segment?vault=Freud-Chinese-Translation-Project&id=freud-nb-33-0052)
 
 <!-- id: s7-05-0014 -->
 
@@ -80,13 +104,19 @@ max_segment_id: 124
 
 我曾经说过，弗洛伊德在某处写 *motorisch*（运动的），而不是 *secretorisch*（分泌的）细胞、细胞核或器官。整理《弗利斯书信》的评论者把这当作普通笔误；我却不确定它真是笔误。
 
+> 参读弗洛伊德　[《心理学草稿》· 运动神经元与分泌神经元](obsidian://lct-segment?vault=Freud-Chinese-Translation-Project&id=freud-nb-33-0103)
+
 <!-- id: s7-05-0018 -->
 
 弗洛伊德告诉我们，在大多数情况下，痛苦反应之所以出现，是因为运动反应、逃离反应不可能实行或遭到阻断；刺激和兴奋来自内部时，尤其如此。
 
+> 参读弗洛伊德　[《心理学草稿》· 大量兴奋涌入时的痛](obsidian://lct-segment?vault=Freud-Chinese-Translation-Project&id=freud-nb-33-0052)
+
 <!-- id: s7-05-0019 -->
 
 在我看来，这个所谓笔误只是向我们指出：在某个层次上，痛苦同运动反应之间存在根本同源性。还有一件事，希望你们不会觉得荒谬；它很早就令我注意到：在脊髓结构中，痛觉神经元和轴突所处的水平和位置，同另一些节段中主要同紧张性运动相连的神经元和轴突相同。
+
+> 参读弗洛伊德　[《心理学草稿》· 运动神经元与分泌神经元](obsidian://lct-segment?vault=Freud-Chinese-Translation-Project&id=freud-nb-33-0103)
 
 <!-- id: s7-05-0020 -->
 
@@ -154,6 +184,10 @@ max_segment_id: 124
 
 这里不只涉及 *Vorstellung*，还涉及弗洛伊德后来在《无意识》中写出的 *Vorstellungsrepräsentanz*（表象代表）。它使 *Vorstellung* 成为联想要素和组合要素，把一个已经依能指自身之可能性组织起来的表象世界交给我们。无意识层面的组织已经遵循一些法则；弗洛伊德清楚说过，它们未必是矛盾律或语法规则，却已经是：
 
+> 参读弗洛伊德　[《压抑》· 原初压抑与表象代表的固着](obsidian://lct-segment?vault=Freud-Chinese-Translation-Project&id=freud-10-13-0008)
+
+> 参读弗洛伊德　[《无意识》· 驱力只能通过表象得到代表](obsidian://lct-segment?vault=Freud-Chinese-Translation-Project&id=freud-10-14-0024)
+
 <!-- id: s7-05-0036 -->
 
 - 凝缩的法则；
@@ -170,9 +204,13 @@ max_segment_id: 124
 
 在知觉与意识之间进行的这些思想过程，弗洛伊德说，若不能通过一种言说、通过能在 *Vorbewußtsein*（前意识）中说明和表述的东西被带到意识面前，对意识就永远什么也不是；那么，在这里出现下面的情况又有什么可奇怪？弗洛伊德没有留下任何疑问：这里涉及词语。当然，我们还必须把这些词表象（*Wortvorstellungen*）放到自己正在阐述的体系中定位。
 
+> 参读弗洛伊德　[《无意识》· 词表象与物表象的区别](obsidian://lct-segment?vault=Freud-Chinese-Translation-Project&id=freud-10-14-0084)
+
 <!-- id: s7-05-0040 -->
 
 弗洛伊德告诉我们，词表象当然不同于那些表象（*Vorstellungen*）；我们刚才追踪的，是后者在无意识机制中发生叠置、隐喻和转喻的过程。二者完全不同。词表象建立了一种言说，对思想过程作出表述。
+
+> 参读弗洛伊德　[《无意识》· 词表象与物表象的区别](obsidian://lct-segment?vault=Freud-Chinese-Translation-Project&id=freud-10-14-0084)
 
 <!-- id: s7-05-0041 -->
 
@@ -182,17 +220,25 @@ max_segment_id: 124
 
 这里确实涉及一种言说。弗洛伊德强调并明确说：我们对此终究一无所知；来到 *Bewußtsein*（意识）的，只是对这套言说的 *Wahrnehmung*（知觉），没有别的。这就是他的确切思想。因此，他倾向于把西尔贝勒所谓“功能现象”贬为毫无价值的表层表象。他说：在梦的某个阶段，确实会有一些东西以形象方式表现精神运作，例如把精神的不同层次画成鹅棋游戏。西尔贝勒正是以这个例子出名。
 
+> 参读弗洛伊德　[《释梦》· 对功能现象的滥用](obsidian://lct-segment?vault=Freud-Chinese-Translation-Project&id=freud-02-01-1277)
+
 <!-- id: s7-05-0043 -->
 
 弗洛伊德怎样回答？这只是一颗偏爱形而上学——也就是偏爱心理学——的心灵所制造的梦。它把言说迫使我们作出的区分表现出来并加以夸大；这些区分只标示我们内在经验的某种节奏，却漏掉了更深层的结构和引力。后者建立在 *Vorstellungen* 层面。另一方面，弗洛伊德明确指出，这些表象的引力、交换方式、经济及其变调，遵循的正是一些法则；只要沿着我的教学走，你们便会认出，那就是能指链运作最根本的法则。
+
+> 参读弗洛伊德　[《释梦》· 对功能现象的滥用](obsidian://lct-segment?vault=Freud-Chinese-Translation-Project&id=freud-02-01-1277)
 
 <!-- id: s7-05-0044 -->
 
 我说明白了吗？我想，在这个根本要点上，很难说得更清楚、更有力了。我们现在必须区分两样东西：一是话语的实际表述，二是诸表象（*Vorstellungen*）作为表象代表（*Vorstellungsrepräsentanz*）而形成的引力，也就是这些无意识表述的引力。我们要看到：
 
+> 参读弗洛伊德　[《压抑》· 后续压抑与被压抑物的吸引](obsidian://lct-segment?vault=Freud-Chinese-Translation-Project&id=freud-10-13-0009)
+
 <!-- id: s7-05-0045 -->
 
 - 在某些情况下，我们所谓事物表象（*Sachvorstellungen*）同文字游戏、同词表象（*Wortvorstellungen*）形成两极对立；但在这一层面，它仍离不开词表象；
+
+> 参读弗洛伊德　[《无意识》· 词表象与物表象的区别](obsidian://lct-segment?vault=Freud-Chinese-Translation-Project&id=freud-10-14-0084)
 
 <!-- id: s7-05-0046 -->
 
@@ -252,13 +298,21 @@ max_segment_id: 124
 
 - 而这里是词表象（*Wortvorstellungen*）。词表象把思想过程层面发生的事情反映为话语；思想过程本身则受 *Unbewusst*（无意识）的法则，也就是快乐原则调节。
 
+> 参读弗洛伊德　[《无意识》· 词表象与物表象的区别](obsidian://lct-segment?vault=Freud-Chinese-Translation-Project&id=freud-10-14-0084)
+
 <!-- id: s7-05-0060 -->
 
 这里，词表象作为话语的反映，同另一边依照言语经济组织起来的表象代表（*Vorstellungsrepräsentanzen*）相对。弗洛伊德在《纲要》中也把后者称为“概念记忆”；这只是对同一概念的第一次逼近。
 
+> 参读弗洛伊德　[《无意识》· 词表象与物表象的区别](obsidian://lct-segment?vault=Freud-Chinese-Translation-Project&id=freud-10-14-0084)
+
+> 参读弗洛伊德　[《心理学草稿》· 言语标志使思维得以记住](obsidian://lct-segment?vault=Freud-Chinese-Translation-Project&id=freud-nb-33-0278)
+
 <!-- id: s7-05-0061 -->
 
 请注意，我们在 φ 系统层面看到的——也就是进入 Ψ 系统、进入 *Bahnung*（通道开辟）及表象组织的广大领域之前发生的——是有机体受神经装置调节时作出的典型反应：省略。事物被 *vermeidet*，被避开了：
+
+> 参读弗洛伊德　[《心理学草稿》· 记忆与易化程度的差别](obsidian://lct-segment?vault=Freud-Chinese-Translation-Project&id=freud-nb-33-0029)
 
 <!-- id: s7-05-0062 -->
 
@@ -271,6 +325,8 @@ max_segment_id: 124
 <!-- id: s7-05-0064 -->
 
 我在这里停一下，说明一个仍让你们一些人感到困难的要点。先来看否定（*Verneinung*）。正如弗洛伊德指出的，它是话语层面一种极其特殊的标记方式，用来标记在别处、确切说在无意识中遭到 *verdrängt*、遭到压抑的东西。在已经说出、已经陈述的言说中，在 *Lautwerden*〔发出声音〕的话语中，那些藏在无意识里的、*verborgen*〔隐匿的〕东西就这样得到定位。被 *verneint*、被否定的东西，以一种悖论的形式自行供认：对主体而言，它既被呈现出来，又遭到否认。
+
+> 参读弗洛伊德　[《否定》· 判断中的否定符号](obsidian://lct-segment?vault=Freud-Chinese-Translation-Project&id=freud-14-02-0004)
 
 <!-- id: s7-05-0065 -->
 
@@ -290,6 +346,8 @@ max_segment_id: 124
 
 弗洛伊德所说的大概正是这个意思。他说无意识层面没有否定，我认为应当这样理解；因为紧接着，他当然又让我们看到，那里确实有否定。也就是说，在无意识中，有种种以隐喻方式表现否定的办法；梦也能以种种方式表现否定，唯独不会用这个小小的 *ne*，因为 *ne* 属于话语。
 
+> 参读弗洛伊德　[《无意识》· 无意识系统中没有否定和怀疑](obsidian://lct-segment?vault=Freud-Chinese-Translation-Project&id=freud-10-14-0044)
+
 <!-- id: s7-05-0069 -->
 
 这些具体例子开始向我们显出一个区别。我正在一个精确的拓扑点上为你们划出它：话语（*discours*）的功能与言语（*parole*）的功能并不相同。
@@ -304,6 +362,8 @@ max_segment_id: 124
 
 如果稍稍考察日常情感表达，还会发现一句“我不说”能够说出多少东西。又或者，像拉辛笔下那句：“不，我一点也不恨您。”你们不妨把它想成一盘鹅棋：从某个角度看，否定（*Verneinung*）是压抑（*Verdrängung*）的倒置形式，但二者围绕“供认”这一功能有着不同的组织。对仍觉得这里困难的人，我只指出另一组对应：一边是在无意识层面得到充分表述的 *Verurteilung*〔判决〕，另一边则是弗洛伊德在《第52封信》中划出的层面——否定最初的能指意义，即拒斥（*Verwerfung*）。
 
+> 参读弗洛伊德　[《否定》· 否定与压抑的解除](obsidian://lct-segment?vault=Freud-Chinese-Translation-Project&id=freud-14-02-0003)
+
 <!-- id: s7-05-0072 -->
 
 你们当中有一位——拉普朗什——在他关于荷尔德林的论文里追问这种拒斥（*Verwerfung*）究竟是什么；我希望有一天能在这里讨论那篇论文。他问我：这涉及的是偏执狂中所说的 *Nom-de-Père*（父名），还是 *Nom-du-Père*（父之名）？[注]
@@ -317,6 +377,8 @@ max_segment_id: 124
 <!-- id: s7-05-0074 -->
 
 但不要忘记：我们面对的是第一个能指系统，是 *Wahrnehmungszeichen*、知觉符号层面的系统。它呈现为能指系统的原初共时性。事情始于 *Gleichzeitigkeit*（同时性）：只有多个能指能同时向主体呈现，一切才开始。正是在这个层面，*Fort*〔不在〕同 *Da*〔在那里〕彼此关联；*Fort* 还只能在交替中表达。换句话说，有某种东西只能从一种根本的共时性出发表达出来。也正由此开始形成一种组织；现在看来，仅凭 *Fort* 与 *Da* 的简单游戏，还不足以构成它。
+
+> 参读弗洛伊德　[《超越快感原则》· 线轴的消失和重现](obsidian://lct-segment?vault=Freud-Chinese-Translation-Project&id=freud-13-01-0017)
 
 <!-- id: s7-05-0075 -->
 

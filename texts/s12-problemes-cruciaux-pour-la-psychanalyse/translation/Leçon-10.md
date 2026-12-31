@@ -124,13 +124,19 @@ max_segment_id: 145
 
 即使不作评论，因为评论会太长；有关内容虽只有三页……我要向你们指出《[群体心理学与自我分析](http://www.textlog.de/sigmund-freud-massenpsychologie-ich-analyse.html)》（*Massenpsychologie und Ich-Analyse*）中的一处。它被译作“群众心理学”……
 
+> 参读弗洛伊德　[《群体心理学与自我分析》· 三种认同的区别](obsidian://lct-segment?vault=Freud-Chinese-Translation-Project&id=freud-13-02-0137)
+
 <!-- id: s12-10-0029 -->
 
 所谈的确实是群体，参照古斯塔夫·勒庞的著作……“*und Ich-Analyse*”即“与自我分析”；第七章题为《认同》。
 
+> 参读弗洛伊德　[《群体心理学与自我分析》· 引述勒庞对群体的界定](obsidian://lct-segment?vault=Freud-Chinese-Translation-Project&id=freud-13-02-0010)
+
 <!-- id: s12-10-0030 -->
 
 我只向你们指出一点：弗洛伊德以如此深刻而明显的诚实，在这三页中停在所有谜面前；他用手指出，自己要为我们交出其拓扑学的钥匙、灵魂与核心时，哪个地方滑动，哪个地方绊倒，使参照无法令人满意。这些谜仿佛都集中在那里。
+
+> 参读弗洛伊德　[《群体心理学与自我分析》· 三种认同的区别](obsidian://lct-segment?vault=Freud-Chinese-Translation-Project&id=freud-13-02-0137)
 
 <!-- id: s12-10-0031 -->
 
@@ -143,6 +149,8 @@ max_segment_id: 145
 <!-- id: s12-10-0033 -->
 
 - 也不像他勾勒认同时的方式，特别是在思想转折点：从意识—无意识主题转向局部论主题，即所谓《自恋导论》之处。
+
+> 参读弗洛伊德　[《论自恋的引入》· 自我力比多与对象力比多](obsidian://lct-segment?vault=Freud-Chinese-Translation-Project&id=freud-10-08-0005)
 
 <!-- id: s12-10-0034 -->
 
@@ -202,6 +210,8 @@ max_segment_id: 145
 
 那么，这个父亲、这个原初父亲——分析最终不再谈他，因为不知拿他怎么办——在我们的经验中究竟具有怎样的地位？我们应当给他什么地位？
 
+> 参读弗洛伊德　[《图腾与禁忌》· 兄弟联合弑父并将他吞食](obsidian://lct-segment?vault=Freud-Chinese-Translation-Project&id=freud-09-01-0420)
+
 <!-- id: s12-10-0048 -->
 
 我们目前对分析经验中的*认同*提出追问，其目标正位于这里。
@@ -222,17 +232,25 @@ max_segment_id: 145
 
 他要谈认同时，首先出现的是对父亲人物的认同；这种在先性本身就是谜，因为他把它作为原初项提出。小男孩对父亲显示的*极特殊兴趣*，被放在解释认同的一切可能方式之*第一个时间*。
 
+> 参读弗洛伊德　[《群体心理学与自我分析》· 男孩最早对父亲的认同](obsidian://lct-segment?vault=Freud-Chinese-Translation-Project&id=freud-13-02-0131)
+
 <!-- id: s12-10-0053 -->
 
 分析家凭借自身经验与此前解释，可能误以为这项最初兴趣中有一种后来被称为主体的被动位置、女性态度的东西。弗洛伊德却强调：不是。这个*第一个时间*严格构成认同，而且典型地是男性的。他说得更强：“卓绝地”男性。英译作 “typically”；德文是 *exquisit männlich*。
+
+> 参读弗洛伊德　[《群体心理学与自我分析》· 男孩最早对父亲的认同](obsidian://lct-segment?vault=Freud-Chinese-Translation-Project&id=freud-13-02-0131)
 
 <!-- id: s12-10-0054 -->
 
 〔“*精神分析把认同理解为对另一个人的情感联结最早的表现。它在俄狄浦斯情结的前史中发挥作用。小男孩对父亲显示特殊兴趣；他想变得像父亲、成为父亲，在一切方面取代父亲的位置。不妨直说：他把父亲当作自己的理想。这种行为同对父亲（乃至一般男人）的被动或女性态度毫无关系；相反，它卓绝地是男性的。*”
 
+> 参读弗洛伊德　[《群体心理学与自我分析》· 男孩最早对父亲的认同](obsidian://lct-segment?vault=Freud-Chinese-Translation-Project&id=freud-13-02-0131)
+
 <!-- id: s12-10-0055 -->
 
 （《群体心理学与自我分析》第七节《认同》）〕
+
+> 参读弗洛伊德　[《群体心理学与自我分析》· 男孩最早对父亲的认同](obsidian://lct-segment?vault=Freud-Chinese-Translation-Project&id=freud-13-02-0131)
 
 <!-- id: s12-10-0056 -->
 
@@ -328,21 +346,31 @@ max_segment_id: 145
 
 为此，让我们继续阅读。可以看到，相对于第一项参照，*要求与挫折的辩证法*是在*第二个时间*建立，也就是弗洛伊德提出的*第二种认同形式*。
 
+> 参读弗洛伊德　[《群体心理学与自我分析》· 退行性认同与单一特征](obsidian://lct-segment?vault=Freud-Chinese-Translation-Project&id=freud-13-02-0135)
+
 <!-- id: s12-10-0079 -->
 
 从*爱之对象*、即对象选择——用他的话说，*Objektwahl*——被引入的时刻起，挫折也引入了*同爱之对象本身认同的可能性*。
+
+> 参读弗洛伊德　[《群体心理学与自我分析》· 退行性认同与单一特征](obsidian://lct-segment?vault=Freud-Chinese-Translation-Project&id=freud-13-02-0135)
 
 <!-- id: s12-10-0080 -->
 
 弗洛伊德给出的第一项认同公式中，*Einverleibung*、即合并／摄入的谜样相关令人醒目；同样，他在这里也停在*一个谜*面前。
 
+> 参读弗洛伊德　[《群体心理学与自我分析》· 父亲认同与母亲的对象投注](obsidian://lct-segment?vault=Freud-Chinese-Translation-Project&id=freud-13-02-0132)
+
 <!-- id: s12-10-0081 -->
 
 他告诉我们，很容易在逻辑上找到参照，说明对象同认同之间的交替：对象成为*挫折的对象*；这无非是某种交替……
 
+> 参读弗洛伊德　[《群体心理学与自我分析》· 想要成为父亲与想要拥有父亲](obsidian://lct-segment?vault=Freud-Chinese-Translation-Project&id=freud-13-02-0134)
+
 <!-- id: s12-10-0082 -->
 
 这是弗洛伊德原文，不是我让它流通……即“存在”与“拥有”两项之间的交替：主体由于没有所选对象，便转而*成为它*。*主体*与*对象*在此被放上天平；弗洛伊德明确把它们表述出来。
+
+> 参读弗洛伊德　[《群体心理学与自我分析》· 想要成为父亲与想要拥有父亲](obsidian://lct-segment?vault=Freud-Chinese-Translation-Project&id=freud-13-02-0134)
 
 <!-- id: s12-10-0083 -->
 
@@ -359,6 +387,8 @@ max_segment_id: 145
 <!-- id: s12-10-0086 -->
 
 弗洛伊德告诉我们，*第三项是欲望对欲望的某种直接认同，是一项根本认同*；*歇斯底里者为我们提供其模型*。她、他、*这一类病人*只须很少线索，就能从某个欲望发生处的*某种征兆*中认出它。歇斯底里者的欲望把一切欲望奠定为歇斯底里欲望：
+
+> 参读弗洛伊德　[《群体心理学与自我分析》· 寄宿学校女孩的认同](obsidian://lct-segment?vault=Freud-Chinese-Translation-Project&id=freud-13-02-0136)
 
 <!-- id: s12-10-0087 -->
 
@@ -383,6 +413,8 @@ max_segment_id: 145
 <!-- id: s12-10-0092 -->
 
 弗洛伊德以后的全部分析经验，都处于越来越深入、越来越细密地探索挫折的层面。人们严格声称，挫折构成例如分析处境与推进的要害，*整个分析都发生在这个层面*。事实上，*概念视域的这项限制*带来最明显的后果：弗洛伊德在经验中指出的*止挡与停止点*变得越来越不可思考。这里又有一个让人满足于此的词——他经验的*停止点*，文本中所谓岩石；可这绝不是解释——即阉割。
+
+> 参读弗洛伊德　[《有尽与无尽的分析》· 分析的限度与天然岩盘](obsidian://lct-segment?vault=Freud-Chinese-Translation-Project&id=freud-16-06-0069)
 
 <!-- id: s12-10-0093 -->
 

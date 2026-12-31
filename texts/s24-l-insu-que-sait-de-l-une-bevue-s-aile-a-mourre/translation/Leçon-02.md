@@ -380,13 +380,19 @@ max_segment_id: 187
 
 - “安娜·O.”；
 
+> 参读弗洛伊德　[《癔症研究》· 布洛伊尔在安娜身上运用宣泄法](obsidian://lct-segment?vault=Freud-Chinese-Translation-Project&id=freud-01-05-0795)
+
 <!-- id: s24-02-0091 -->
 
 - “埃米·冯·N.”，还是无论哪一位；
 
+> 参读弗洛伊德　[《癔症研究》· 埃米夫人的治疗开端](obsidian://lct-segment?vault=Freud-Chinese-Translation-Project&id=freud-01-05-0172)
+
 <!-- id: s24-02-0092 -->
 
 - 另一个：“冯·R.”……其支架都是我刚才标作“链”的东西，也就是世代之链。
+
+> 参读弗洛伊德　[《癔症研究》· 伊丽莎白的腿痛与行走困难](obsidian://lct-segment?vault=Freud-Chinese-Translation-Project&id=freud-01-05-0430)
 
 <!-- id: s24-02-0093 -->
 

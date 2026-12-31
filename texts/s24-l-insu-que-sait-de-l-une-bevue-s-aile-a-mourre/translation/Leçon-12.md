@@ -214,6 +214,8 @@ max_segment_id: 125
 
 在他的《草案》（*Entwurf*）中，弗洛伊德非常确切地阐述了留在记忆中之物的印痕。
 
+> 参读弗洛伊德　[《心理学草稿》· 记忆与接触屏障的易化](obsidian://lct-segment?vault=Freud-Chinese-Translation-Project&id=freud-nb-33-0028)
+
 <!-- id: s24-12-0050 -->
 
 我们知道动物会记得东西，但这不足以成为一个理由，使人也是如此。
@@ -261,6 +263,8 @@ max_segment_id: 125
 <!-- id: s24-12-0061 -->
 
 以 *famillionnaire* 为例，人们把这个词稍稍揉皱了；不过，它的操作效果恰恰处在这份揉皱之中。
+
+> 参读弗洛伊德　[《笑话及其与无意识的关系》· 凝缩与替代形成](obsidian://lct-segment?vault=Freud-Chinese-Translation-Project&id=freud-06-01-0039)
 
 <!-- id: s24-12-0062 -->
 

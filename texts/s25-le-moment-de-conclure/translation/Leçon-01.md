@@ -436,6 +436,8 @@ max_segment_id: 118
 
 人们说，无意识不知道矛盾；正因此，分析家必须借某种不以矛盾为基础的东西来操作。
 
+> 参读弗洛伊德　[《无意识》· 相反的愿望冲动可以并存](obsidian://lct-segment?vault=Freud-Chinese-Translation-Project&id=freud-10-14-0043)
+
 <!-- id: s25-01-0105 -->
 
 这里所涉及的东西，并不被规定为真或假。

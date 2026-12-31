@@ -334,6 +334,8 @@ A 先生却不会令我心生柔情，因为他使这个标题回到我脑中：
 
 > [注] *Triebschicksale* 由 *Trieb*（“驱力”）与 *Schicksale*（“命运、际遇”的复数）构成；这里对应弗洛伊德 1915 年的《驱力及其命运》。
 
+> 参读弗洛伊德　[《驱力及其命运》· 驱力的几种命运](obsidian://lct-segment?vault=Freud-Chinese-Translation-Project&id=freud-10-11-0021)
+
 <!-- id: s27-08-0075 -->
 
 需要形式化的，是欲望的这种*固着*同无意识机制之间的联系。  

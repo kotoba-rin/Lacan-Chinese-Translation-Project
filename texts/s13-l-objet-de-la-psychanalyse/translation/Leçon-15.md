@@ -26,6 +26,12 @@ max_segment_id: 220
 
 > [注1] 这句话出自推罗的波尔菲里（233—305），圣奥古斯丁在《忏悔录》中重新采用。弗洛伊德在《文化中的不适》《爱情生活普遍的贬抑》及“朵拉”个案等多篇文字中引用过它。
 
+> 参读弗洛伊德　[《一例癔症分析的片断》· 以朵拉的病史说明释梦](obsidian://lct-segment?vault=Freud-Chinese-Translation-Project&id=freud-05-05-0016)
+
+> 参读弗洛伊德　[《文明及其不满》· 生于尿粪之间（原注续段）](obsidian://lct-segment?vault=Freud-Chinese-Translation-Project&id=freud-14-15-0085)
+
+> 参读弗洛伊德　[《论爱情生活中最普遍的贬低现象》· 生殖器与排泄器官的位置](obsidian://lct-segment?vault=Freud-Chinese-Translation-Project&id=freud-08-04-0026)
+
 <!-- id: s13-15-0004 -->
 
 正因此，它不只是一段糟糕回忆；至少对在座的我们来说，它促使我们今年眼下热切关注对象(a)，而其中至少有一个恰好与这一带相连。不只一个，甚至有两个；第二个——也就是阴茎——在主体的这种规定中占据完全根本的位置。
@@ -675,6 +681,8 @@ unseen man 这个词出现在琼斯原文中；法语译得很准确，却必然
 <!-- id: s13-15-0145 -->
 
 因为主体说“我享乐”。分析思想的中心，我不说它是隐含的，因为弗洛伊德已经明确表述、明白说出：对主体而言，没有什么比性高潮更有价值。性高潮是一个幸福的特许顶峰得以实现的瞬间。这值得思考。
+
+> 参读弗洛伊德　[《文明及其不满》· 生殖器爱与幸福的原型](obsidian://lct-segment?vault=Freud-Chinese-Translation-Project&id=freud-14-15-0074)
 
 <!-- id: s13-15-0146 -->
 

@@ -122,6 +122,8 @@ max_segment_id: 119
 
 而且，正因为这不可能——弗洛伊德的文本已经说过：分析家的立场不可能——正因为不可能*完整地说出真理*，知识中才由此产生这种长久悬置、虚弱与不连贯；笛卡尔恰恰揭露并表述了它，以便从中分离出主体的确信：
 
+> 参读弗洛伊德　[《有尽与无尽的分析》· 分析是不可能的职业](obsidian://lct-segment?vault=Freud-Chinese-Translation-Project&id=freud-16-06-0060)
+
 <!-- id: s12-19-0028 -->
 
 - 主体由此显现为这份知识欠缺的信号、剩余与残余；
@@ -177,6 +179,8 @@ max_segment_id: 119
 <!-- id: s12-19-0040 -->
 
 不过，问题涉及主体；*对我们而言，主体*既然能够是无意识的，就*不是表象，而是表象〔*Vorstellung*〕的代表项〔*Repräsentanz*〕：它处在欠缺之表象的位置上*。这就是弗洛伊德术语 *Vorstellungsrepräsentanz*〔表象代表〕的意义。
+
+> 参读弗洛伊德　[《压抑》· 原初压抑与表象代表的固着](obsidian://lct-segment?vault=Freud-Chinese-Translation-Project&id=freud-10-13-0008)
 
 <!-- id: s12-19-0041 -->
 

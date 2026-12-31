@@ -20,9 +20,13 @@ max_segment_id: 168
 
 我们已经从诙谐这扇门走了进来。上次，我们开始分析其中的首要例子：弗洛伊德以 “*famillionnaire*” 这则机智语的形式把它嵌合起来，同时把它归给希尔施·亚辛特，也就是归给这项充满意义的诗性创造。
 
+> 参读弗洛伊德　[《笑话及其与无意识的关系》· 海涅笔下的希尔施与罗斯柴尔德](obsidian://lct-segment?vault=Freud-Chinese-Translation-Project&id=freud-06-01-0025)
+
 <!-- id: s5-03-0003 -->
 
 弗洛伊德在诗性创造的背景上选取自己的首要例子，绝非偶然；而我们自己也发现——这种事其实很常见——这个首要例子格外适合表现并证明我们想在这里证明的东西。
+
+> 参读弗洛伊德　[《笑话及其与无意识的关系》· 海涅笔下的希尔施与罗斯柴尔德](obsidian://lct-segment?vault=Freud-Chinese-Translation-Project&id=freud-06-01-0025)
 
 <!-- id: s5-03-0004 -->
 
@@ -166,6 +170,8 @@ max_segment_id: 168
 
 这段导论已经足够困难，所以我要回到 “*famillionnaire*” 的例子，努力把它补全。我们已经得出一个概念：在一段具有明确意图、主体把自己呈现为*想要表达某样东西*的话语过程中，会产生某种超出其意愿的东西；它以意外、悖论与丑闻的面貌呈现。
 
+> 参读弗洛伊德　[《笑话及其与无意识的关系》· 海涅笔下的希尔施与罗斯柴尔德](obsidian://lct-segment?vault=Freud-Chinese-Translation-Project&id=freud-06-01-0025)
+
 <!-- id: s5-03-0038 -->
 
 这项*新形成*所具有的特征，完全不是某种*绊倒*或*失败行为*的负面特征——尽管它本来可能如此；毕竟，我已经在单纯*口误*的秩序中向你们展示过一些等价物、一些同它格外相像的东西。恰恰相反，在这次意外发生的条件下，它得到记录并被提升为一个具有意指作用的现象：意义恰好在能指新形成层面得到*生成*。一些能指发生了某种[*塌缩*](http://www.cnrtl.fr/definition/collapsus)；正如弗洛伊德所说，它们彼此压缩、相互冲压，而这就创造出该项*意指*。我已经向你们指出它的细微层次与谜——它出现在哪两项之间？一边是严格*隐喻性的*“*存在方式*”的召唤：
@@ -174,13 +180,19 @@ max_segment_id: 168
 
 “*他以一种完全 famillionnaire 的方式对待我。*”
 
+> 参读弗洛伊德　[《笑话及其与无意识的关系》· 海涅笔下的希尔施与罗斯柴尔德](obsidian://lct-segment?vault=Freud-Chinese-Translation-Project&id=freud-06-01-0025)
+
 <!-- id: s5-03-0040 -->
 
 ……也就是这项对“*存在方式*”的召唤；另一边则是这个“*语言存在*”。它几乎要取得一种奇特的生命，我已经试着用 “famillionnaire” 的幽灵在你们面前晃动过这种生命：
 
+> 参读弗洛伊德　[《笑话及其与无意识的关系》· 凝缩与替代形成](obsidian://lct-segment?vault=Freud-Chinese-Translation-Project&id=freud-06-01-0039)
+
 <!-- id: s5-03-0041 -->
 
 - “*那个 famillionnaire*”进入世界，代表某样极可能为我们取得现实与分量的东西；它的现实与分量甚至远比百万富翁那个较为褪色的形象更为恒定；
+
+> 参读弗洛伊德　[《笑话及其与无意识的关系》· 凝缩与替代形成](obsidian://lct-segment?vault=Freud-Chinese-Translation-Project&id=freud-06-01-0039)
 
 <!-- id: s5-03-0042 -->
 
@@ -218,6 +230,8 @@ max_segment_id: 168
 
 于是，海涅处在如下位置：他把这个人物创造为背景，却又在人物内部用 “*famillionnaire*” 这个能指*使双重维度涌现*：
 
+> 参读弗洛伊德　[《笑话及其与无意识的关系》· 海涅的家庭经历与笑话](obsidian://lct-segment?vault=Freud-Chinese-Translation-Project&id=freud-06-01-0485)
+
 <!-- id: s5-03-0051 -->
 
 - *隐喻创造*；
@@ -226,13 +240,19 @@ max_segment_id: 168
 
 - 以及一种新的*转喻对象*：“那个 famillionnaire”。总之，我们可以把它们的位置分别放在*这里*［$\gamma$ 处的隐喻创造］与*这里*［$\beta'$ 处的一种转喻对象］。
 
+> 参读弗洛伊德　[《笑话及其与无意识的关系》· 凝缩与替代形成](obsidian://lct-segment?vault=Freud-Chinese-Translation-Project&id=freud-06-01-0039)
+
 <!-- id: s5-03-0053 -->
 
 上次我向你们表明，为了设想名为 “famillionnaire” 的*能指创造*怎样存在，我们可以在这里［$\beta'$］重新找到一切通常由隐喻创造映照在对象上产生的*碎片*与*废余*——尽管注意力自然没有被吸引到这一边。也就是一切底层能指、一切可以把 “famillionnaire” 拆成的能指微粒：*femme*（女人）、*fames*（饥饿）、*fama*（名声）、*infamie*（卑劣），以及你们想要的一切，还有 *famulus*（仆从）——希尔施·亚辛特对他那位漫画式老板克里斯托福罗·迪·贡佩利诺来说，确实就是这一切。
 
+> 参读弗洛伊德　[《笑话及其与无意识的关系》· 凝缩与替代形成](obsidian://lct-segment?vault=Freud-Chinese-Translation-Project&id=freud-06-01-0039)
+
 <!-- id: s5-03-0054 -->
 
 每当我们面对一项作为这种形成的*无意识形成*时，都必须在这个*位置*［$\beta'$］系统寻找我所谓“[<span id="débris_objet" class="anchor"></span>*对象的转喻废墟*](#Reour_débris_objet)”。经验给出的理由十分清楚：当*隐喻创造没有成功*时，这些废墟自然显得格外重要。我的意思是，当隐喻没有产生任何结果时——就像我向你们展示的*名字遗忘*案例——西尼奥雷利这个名字遭到遗忘；为了重新找到隐喻层面那处凹陷、那个洞的痕迹，*转喻废墟*就在这里取得全部重要性。
+
+> 参读弗洛伊德　[《日常生活的精神病理学》· 西尼奥雷利与两个替代名字](obsidian://lct-segment?vault=Freud-Chinese-Translation-Project&id=freud-04-01-0008)
 
 <!-- id: s5-03-0055 -->
 
@@ -246,13 +266,21 @@ max_segment_id: 168
 
 不过，让我们回到 “*famillionnaire*”。这个 “famillionnaire” 是在*讯息层面*产生的。
 
+> 参读弗洛伊德　[《笑话及其与无意识的关系》· 凝缩与替代形成](obsidian://lct-segment?vault=Freud-Chinese-Translation-Project&id=freud-06-01-0039)
+
 <!-- id: s5-03-0058 -->
 
 我已经请你们注意：我们必须在 “famillionnaire” 的层面找到一种转喻对应，呼应西尼奥雷利案例中在*名字遗忘*层面产生的悖论形成。名字遗忘中 “SIGNOR” 被变走或消失的情形，也必须在*诙谐*层面找到某种对应。
 
+> 参读弗洛伊德　[《日常生活的精神病理学》· 名字与受压抑主题的关联图](obsidian://lct-segment?vault=Freud-Chinese-Translation-Project&id=freud-04-01-0013)
+
+> 参读弗洛伊德　[《笑话及其与无意识的关系》· 混合词中留下的痕迹](obsidian://lct-segment?vault=Freud-Chinese-Translation-Project&id=freud-06-01-0033)
+
 <!-- id: s5-03-0059 -->
 
 我们上次就停在这里。既然诙谐性的*隐喻*在这里获得成功，我们应当怎样设想并思考 “famillionnaire” 层面发生的事情？必定有*某样相应的东西*，在某种程度上标出“*残余*”，也就是“*隐喻创造的废余*”。
+
+> 参读弗洛伊德　[《笑话及其与无意识的关系》· 凝缩与替代形成](obsidian://lct-segment?vault=Freud-Chinese-Translation-Project&id=freud-06-01-0039)
 
 <!-- id: s5-03-0060 -->
 
@@ -284,6 +312,8 @@ max_segment_id: 168
 
 既然 “*familier*” 没有出现，而 “famillionnaire” 来到它的位置，我们就必须认为 “familier” 已经去往某处，遭遇了我上次向你们指出的、留给 SIGNORELLI 中 “SIGNOR” 的同一种命运：它在无意识记忆中的某处继续自己的*小小环形回路*。
 
+> 参读弗洛伊德　[《日常生活的精神病理学》· 西尼奥雷利的音节拆分](obsidian://lct-segment?vault=Freud-Chinese-Translation-Project&id=freud-04-01-0015)
+
 <!-- id: s5-03-0067 -->
 
 ![[texts/s5-les-formations-de-l-inconscient/original/assets/image13.jpeg|190]]
@@ -304,17 +334,25 @@ max_segment_id: 168
 
 - 一项早先的历史经验，它一直追溯到很远。到了那里，问题自然不再是希尔施·亚辛特本人的存在，而是其创造者海涅的存在。
 
+> 参读弗洛伊德　[《笑话及其与无意识的关系》· 海涅的家庭经历与笑话](obsidian://lct-segment?vault=Freud-Chinese-Translation-Project&id=freud-06-01-0485)
+
 <!-- id: s5-03-0072 -->
 
 如果 “famillionnaire” 在海涅的诗性创造中如此成功地绽放，我们无须知道他究竟在什么情形下找到它。或许是在约 1830 年间，他同詹姆斯·罗斯柴尔德男爵见面以后，于一次注定孤独结束的巴黎夜间漫步中找到的；这位男爵把他作为平等者对待，而且方式完全是 “famillionnaire” 的。或许他当时就发明了它，而不是后来坐在桌边让它从笔下落出。不过，这无关紧要：他造出这样一项成功的创造，已经很好。
+
+> 参读弗洛伊德　[《笑话及其与无意识的关系》· 海涅的家庭经历与笑话](obsidian://lct-segment?vault=Freud-Chinese-Translation-Project&id=freud-06-01-0485)
 
 <!-- id: s5-03-0073 -->
 
 我在这里没有比弗洛伊德走得更远。在全书约三分之一处，分析完 “famillionnaire” 以后，你们会看到弗洛伊德在所谓“*诙谐的倾向*”层面重新拾起这个例子；他在这项创造、这则诙谐的形成中辨认出某种东西，并把海涅的创造称为“*巧妙的发明*”。它在海涅过去的个人家庭关系中有对应物。这个 “famillionnaire” 对他实在很“熟悉”；因为在他虚构中所指的所罗门·罗斯柴尔德背后，还有另一个属于他家族的 “famillionnaire”，也就是他的舅舅所罗门·海涅。
 
+> 参读弗洛伊德　[《笑话及其与无意识的关系》· 海涅的家庭经历与笑话](obsidian://lct-segment?vault=Freud-Chinese-Translation-Project&id=freud-06-01-0485)
+
 <!-- id: s5-03-0074 -->
 
 这个舅舅一生都在海涅的生活中扮演最压迫性的角色，对他极为恶劣。他不只拒绝给予海涅在任何*具体*层面都可能期待的东西；更进一步，他恰好处于“*那个拒绝的人*”的位置，在海涅生命中阻碍了其*重大爱情*的实现——海涅深爱自己的表妹，却恰恰无法同她结婚，根本原因完全是 “famillionnaire” 式的：舅舅是*百万富翁*，而*他不是*。
+
+> 参读弗洛伊德　[《笑话及其与无意识的关系》· 海涅的家庭经历与笑话](obsidian://lct-segment?vault=Freud-Chinese-Translation-Project&id=freud-06-01-0485)
 
 <!-- id: s5-03-0075 -->
 
@@ -331,6 +369,8 @@ max_segment_id: 168
 <!-- id: s5-03-0078 -->
 
 我顺便作这项观察，只是因为此刻想到，可以借它说明如下辨认：在隐喻形成层面受到压抑的是 “*famille*”（家庭）一词。毕竟，除非读过弗洛伊德，或至少让自己在分析中思考的方式同阅读文本的方式之间稍微保持一致，否则，人不会在 “famillionnaire” 这个词里想到 “famille”。
+
+> 参读弗洛伊德　[《笑话及其与无意识的关系》· 海涅的家庭经历与笑话](obsidian://lct-segment?vault=Freud-Chinese-Translation-Project&id=freud-06-01-0485)
 
 <!-- id: s5-03-0079 -->
 
@@ -351,6 +391,8 @@ max_segment_id: 168
 <!-- id: s5-03-0083 -->
 
 同样，你们越朝 “famillionnaire” 的意义深入，越想到“那个 famillionnaire”——也就是已经生成、甚至可以说已经变得*超越*的百万富翁，变成某种存在于现实存在之中的东西，而不再只是某类符号——作为创造 “famillionnaire” 时积极发挥作用的词项，“famille” 本身就越趋向受压抑、被省略。
+
+> 参读弗洛伊德　[《笑话及其与无意识的关系》· 凝缩与替代形成](obsidian://lct-segment?vault=Freud-Chinese-Translation-Project&id=freud-06-01-0039)
 
 <!-- id: s5-03-0084 -->
 
@@ -404,33 +446,49 @@ max_segment_id: 168
 
 于是，我们又回到了 “*famillionnaire*”。关于在自身语域与秩序中的诙谐创造现象，我想已经大致绕了一圈。这或许使我们能够更紧密地把握上周谈到的*名字遗忘*公式。
 
+> 参读弗洛伊德　[《笑话及其与无意识的关系》· 凝缩与替代形成](obsidian://lct-segment?vault=Freud-Chinese-Translation-Project&id=freud-06-01-0039)
+
 <!-- id: s5-03-0096 -->
 
 *名字遗忘*是什么？在这个场合，主体向大他者、向作为大他者的大他者本人提出了问题：“*奥尔维耶托的壁画是谁画的？*”可是，他什么也找不到。
+
+> 参读弗洛伊德　[《日常生活的精神病理学》· 西尼奥雷利与两个替代名字](obsidian://lct-segment?vault=Freud-Chinese-Translation-Project&id=freud-04-01-0008)
 
 <!-- id: s5-03-0097 -->
 
 我在这里请你们注意，我如此用心给出正确表述有何重要性。分析发现，他之所以无法唤起奥尔维耶托画家的名字，是因为 “SIGNOR” 缺失；你们可能由此以为，受到遗忘的是 “SIGNOR”。这并不正确。首先，他*寻找*的不是 “SIGNOR”，受到遗忘的是 SIGNORELLI；而 “SIGNOR” 是在找不到 SIGNORELLI 的位置所发生之事留下的、受到压抑的能指废余。
 
+> 参读弗洛伊德　[《日常生活的精神病理学》· 西尼奥雷利的音节拆分](obsidian://lct-segment?vault=Freud-Chinese-Translation-Project&id=freud-04-01-0015)
+
 <!-- id: s5-03-0098 -->
 
 请仔细听清我这番话完全严密的性质。回忆起 SIGNORELLI 与回忆起 “SIGNOR” 绝不是同一件事。当你们把 SIGNORELLI 构成它所包含的统一体，也就是把它当作一位作者的专名、一个特殊名字的指称时，你们就不再想到 “SIGNOR”。
+
+> 参读弗洛伊德　[《日常生活的精神病理学》· 西尼奥雷利的音节拆分](obsidian://lct-segment?vault=Freud-Chinese-Translation-Project&id=freud-04-01-0015)
 
 <!-- id: s5-03-0099 -->
 
 “SIGNOR” 之所以能从 SIGNORELLI 中被提取并孤立出来，是相对于*隐喻*自身的分解作用；也因为 SIGNORELLI 被卷入了一场最终导致*名字遗忘*的隐喻游戏，而分析让我们能够重构这场游戏。
 
+> 参读弗洛伊德　[《日常生活的精神病理学》· 西尼奥雷利的音节拆分](obsidian://lct-segment?vault=Freud-Chinese-Translation-Project&id=freud-04-01-0015)
+
 <!-- id: s5-03-0100 -->
 
 分析让我们重构的，是 “SIGNOR” 与 “Herr” 在一项隐喻创造中的对应；这项创造瞄准 “HERR” 彼岸的意义，也就是 “HERR” 在弗洛伊德前往卡塔罗湾的小旅途中、同当时的旅伴交谈时取得的意义。“HERR” 由此成为某种象征：弗洛伊德作为医生的掌控力在它面前失败；它是*绝对主人*，也就是他无法治愈的病痛，是那个尽管受到他照料仍然自杀的人；总而言之，是亲自威胁着弗洛伊德的*死亡与无能*。
+
+> 参读弗洛伊德　[《日常生活的精神病理学》· 波斯尼亚与称呼「先生」](obsidian://lct-segment?vault=Freud-Chinese-Translation-Project&id=freud-04-01-0010)
 
 <!-- id: s5-03-0101 -->
 
 SIGNORELLI 的这项*碎裂*在隐喻创造中发生，让我们确实作为要素重新找到的 “SIGNOR” 能够去往某处。不能说受到*遗忘*的是 “SIGNOR”；受到遗忘的是 SIGNORELLI，而 “SIGNOR” 是我们在*隐喻废余*层面找到的东西，因为*受压抑者就是这项能指废余*。“SIGNOR” 受到*压抑*，却没有被遗忘；它无须被遗忘，因为它在此以前并不存在。
 
+> 参读弗洛伊德　[《日常生活的精神病理学》· 西尼奥雷利的音节拆分](obsidian://lct-segment?vault=Freud-Chinese-Translation-Project&id=freud-04-01-0015)
+
 <!-- id: s5-03-0102 -->
 
 它之所以如此容易碎裂并脱离 SIGNORELLI，是*因为* SIGNORELLI 恰好属于一门对弗洛伊德而言的外语。只要你们有一些*外语*经验，就很容易亲自验证一个格外醒目的事实：人们远比在自己的语言中，更容易在外语中辨认出能指的构成要素。
+
+> 参读弗洛伊德　[《日常生活的精神病理学》· 西尼奥雷利的音节拆分](obsidian://lct-segment?vault=Freud-Chinese-Translation-Project&id=freud-04-01-0015)
 
 <!-- id: s5-03-0103 -->
 
@@ -441,6 +499,8 @@ SIGNORELLI 的这项*碎裂*在隐喻创造中发生，让我们确实作为要�
 <!-- id: s5-03-0104 -->
 
 这只是一个辅助过程的因素；同一过程也可以发生在母语词上。不过，弗洛伊德之所以从考察一个外语名字的遗忘开始，是因为它格外容易接近，也格外具有证明力。那么，在你们找不到 SIGNORELLI 这个名字的位置，究竟有什么？确切说，这意味着有人曾试图在这个位置作一项隐喻创造。*名字遗忘*——作为名字遗忘呈现的东西——正是在 “*famillionnaire*” 的位置得到判断的东西。假如海涅只是说：“他完全把我当作平等者接待，完全……呃……呃……呃……”那就什么也不会出现。
+
+> 参读弗洛伊德　[《日常生活的精神病理学》· 西尼奥雷利与两个替代名字](obsidian://lct-segment?vault=Freud-Chinese-Translation-Project&id=freud-04-01-0008)
 
 <!-- id: s5-03-0105 -->
 
@@ -454,9 +514,13 @@ SIGNORELLI 的这项*碎裂*在隐喻创造中发生，让我们确实作为要�
 
 弗洛伊德拒绝一切末世论，除非以赞叹奥尔维耶托壁画的形式；正因为在把这些事情加工为“*末后之事*”的道路上，*没有任何隐喻来到他那里*，所以什么也没有出现。在他寻找壁画*作者*的位置——归根到底，问题正是作者，正是给*作者*命名——没有任何东西产生，因为没有任何隐喻成功；当时无法给 SIGNORELLI 提供任何等价物。SIGNORELLI 此刻取得了一项必然性，以一种完全不同于单纯专名的能指形式受到召唤；它被要求像 “atterré” 中的词根 “ter” 那样进入游戏，也就是发生碎裂并受到省略。
 
+> 参读弗洛伊德　[《论健忘的心理机制》· 重新得知画家的名字](obsidian://lct-segment?vault=Freud-Chinese-Translation-Project&id=freud-01-14-0005)
+
 <!-- id: s5-03-0108 -->
 
 “SIGNOR” 这个词项在某处存在，是弗洛伊德此刻召来帮助自己的*失败隐喻*之后果。因此，你们会看到我指出的、应当在*转喻对象*层面存在的同样效应；这里的*对象*就是问题所涉、在“*末后之事*”上被表现并画出的对象。弗洛伊德说：
+
+> 参读弗洛伊德　[《论健忘的心理机制》· 忘掉姓名后仍鲜明记得壁画](obsidian://lct-segment?vault=Freud-Chinese-Translation-Project&id=freud-01-14-0003)
 
 <!-- id: s5-03-0109 -->
 
@@ -466,13 +530,19 @@ SIGNORELLI 的这项*碎裂*在隐喻创造中发生，让我们确实作为要�
 
 </div>
 
+> 参读弗洛伊德　[《论健忘的心理机制》· 奥尔维耶托壁画与画家的自画像](obsidian://lct-segment?vault=Freud-Chinese-Translation-Project&id=freud-01-14-0003)
+
 <!-- id: s5-03-0110 -->
 
 弗洛伊德之所以能够作出所有这些发现，很可能因为他对*象征*游戏远比对*想象*游戏更加开放、更易渗透。他本人也指出，记忆中的图像发生了强化：问题所涉对象、也就是画作，以更*强烈*的方式重新出现；甚至连 SIGNORELLI 本人的面孔都清晰呈现——他以那个时代画作中捐赠者、有时也是作者本人出现时的姿态画在其中。
 
+> 参读弗洛伊德　[《论健忘的心理机制》· 奥尔维耶托壁画与画家的自画像](obsidian://lct-segment?vault=Freud-Chinese-Translation-Project&id=freud-01-14-0003)
+
 <!-- id: s5-03-0111 -->
 
 SIGNORELLI 就在画中，而弗洛伊德把他*看见*了。因此，这并不是对*对象*的一种单纯、整体性的遗忘。恰恰相反，一些要素的*复活*与*强化*，同另一些要素、即*象征*层面能指要素的丧失之间存在关系。我们由此找到转喻对象层面所发生之事的标志，同时也可以把名字遗忘中发生的事情大致写成如下公式：
+
+> 参读弗洛伊德　[《论健忘的心理机制》· 奥尔维耶托壁画与画家的自画像](obsidian://lct-segment?vault=Freud-Chinese-Translation-Project&id=freud-01-14-0003)
 
 <!-- id: s5-03-0112 -->
 
@@ -515,6 +585,8 @@ SIGNORELLI 就在画中，而弗洛伊德把他*看见*了。因此，这并不�
 <!-- id: s5-03-0121 -->
 
 请你们理解，问题*并不是 SIGNORELLI 这个名字的丧失*，而是一个我在这里引入的 $x$；我们将学会认出并使用它。这个 $x$ 就是意义创造的召唤；以后，我们会在其他无意识形成的经济中重新找到它的位置。现在就告诉你们：它就是所谓“*梦的欲望*”层面发生的东西。我会说明我们怎样在那里重新找到它；而在这里，我们直接在弗洛伊德本应找到 SIGNORELLI 的位置看见了它。
+
+> 参读弗洛伊德　[《日常生活的精神病理学》· 遗忘与压抑的动机](obsidian://lct-segment?vault=Freud-Chinese-Translation-Project&id=freud-04-01-0012)
 
 <!-- id: s5-03-0122 -->
 
@@ -600,13 +672,19 @@ SIGNORELLI 就在画中，而弗洛伊德把他*看见*了。因此，这并不�
 
 下次，我会给你们另一个同样首要的例子；现在先把这则诙谐预告给你们，让你们在我讲解以前思考。海涅同诗人弗雷德里克·苏利耶（Frédéric Soulié）在一个客厅中；他们再次谈到当时一位颇有分量、*浑身堆满黄金*的人物——你们看，还是这种人物。那个人被许多人簇拥，苏利耶于是说：
 
+> 参读弗洛伊德　[《笑话及其与无意识的关系》· 苏利耶与海涅的金牛犊笑话](obsidian://lct-segment?vault=Freud-Chinese-Translation-Project&id=freud-06-01-0168)
+
 <!-- id: s5-03-0143 -->
 
 - “*你看，亲爱的朋友，对‘金牛犊’的崇拜还没有结束。*”
 
+> 参读弗洛伊德　[《笑话及其与无意识的关系》· 苏利耶与海涅的金牛犊笑话](obsidian://lct-segment?vault=Freud-Chinese-Translation-Project&id=freud-06-01-0168)
+
 <!-- id: s5-03-0144 -->
 
 - 海涅看了看那个人，回答：“*哦……要说他是一头小牛，我觉得他已经过了年纪。*”
+
+> 参读弗洛伊德　[《笑话及其与无意识的关系》· 苏利耶与海涅的金牛犊笑话](obsidian://lct-segment?vault=Freud-Chinese-Translation-Project&id=freud-06-01-0168)
 
 <!-- id: s5-03-0145 -->
 
@@ -615,6 +693,8 @@ SIGNORELLI 就在画中，而弗洛伊德把他*看见*了。因此，这并不�
 <!-- id: s5-03-0146 -->
 
 它之所以是一则*诙谐*，只是因为 “*小牛*”一词被置入两个不同的转喻语境，并且仅以这种身份得到使用。给这则诙谐补出它的意思——这个人物是一头牲畜——其实没有为它的意指增添任何东西。这样说当然很好笑；但它之所以是诙谐，是因为从一句应答到另一句应答，“小牛”被放进并运用了*两个不同语境*。
+
+> 参读弗洛伊德　[《笑话及其与无意识的关系》· 双关与移置](obsidian://lct-segment?vault=Freud-Chinese-Translation-Project&id=freud-06-01-0193)
 
 <!-- id: s5-03-0147 -->
 

@@ -126,6 +126,10 @@ max_segment_id: 134
 
 弗洛伊德在这里当然有一项功劳：他指出，只有引入满足维度，对象的寻找才是可以设想的。
 
+> 参读弗洛伊德　[《释梦》· 满足体验与知觉的重新出现](obsidian://lct-segment?vault=Freud-Chinese-Translation-Project&id=freud-02-01-1410)
+
+> 参读弗洛伊德　[《性学三论》· 发现对象就是重新发现对象](obsidian://lct-segment?vault=Freud-Chinese-Translation-Project&id=freud-05-03-0259)
+
 <!-- id: s14-13-0024 -->
 
 在这里，我们再次撞上一个奇特事实：尽管存在如此多的有机满足模型……

@@ -16,9 +16,13 @@ max_segment_id: 110
 
 我们谈话之初，我曾对你们说：“*我不寻找，我找到。*”这句话的意思是：例如，在弗洛伊德的场域中，*人只须弯腰，就能拾起其中有待发现的东西*。比如 *nachträglich*（事后性），尽管一直在那里，只待人把它拾起，却在其真正分量上遭到了忽略。我还记得，有一天，一位同我循着相同路径前进的人看见我们能怎样运用 *einziger Zug*——*一元特征*——时，是何等惊讶和意外。
 
+> 参读弗洛伊德　[《群体心理学与自我分析》· 退行性认同与单一特征](obsidian://lct-segment?vault=Freud-Chinese-Translation-Project&id=freud-13-02-0135)
+
 <!-- id: s11-17-0002 -->
 
 今天，我想围绕上次引入的内容，向你们展示一个要点的重要性；我上次的图式已经标出了它，也就是弗洛伊德在压抑层面所谓的 *Vorstellungsrepräsentanz*（表象占位者）。*Vorstellungs*：德语有一种裂隙，会使它加入不合常规的 *s*；这个 *s* 无法归入限定词的通常变格，却是连接复合词所必需的。这里有两个词：*Vorstellung* 与 *Repräsentanz*。上次我向你们谈到一种我称作“异化”的形式；我用几个例子说明过它，并告诉你们，它可以被表述为一种性质极为特殊的 *vel*（或）。
+
+> 参读弗洛伊德　[《压抑》· 原初压抑与表象代表的固着](obsidian://lct-segment?vault=Freud-Chinese-Translation-Project&id=freud-10-13-0008)
 
 <!-- id: s11-17-0003 -->
 
@@ -28,13 +32,21 @@ max_segment_id: 110
 
 事情就是这样。说实话，我没有那么*敏感*；我让每个人沿着我所指出的方向走自己的路。我本来很愿意不必指出：有人竟认为，纠正我最初对 *Vorstellungsrepräsentanz* 的译法，是如此珍贵的一件事。
 
+> 参读弗洛伊德　[《压抑》· 原初压抑与表象代表的固着](obsidian://lct-segment?vault=Freud-Chinese-Translation-Project&id=freud-10-13-0008)
+
 <!-- id: s11-17-0005 -->
 
 我曾说：弗洛伊德在谈论*被压抑者*时之所以坚持并着重指出，是因为*压抑作用于属于表象秩序的某种东西*；但他没有说，被压抑的就是表象。他说的是 *Vorstellungsrepräsentanz*。几年前，当我提出这个意见时，它不过是对弗洛伊德题为《压抑》（*Verdrängung*）一文的一种读法——在合称“元心理学”的系列文章中，这篇文章紧接着《无意识》一文。我当时已经强调：弗洛伊德明确说过，并且着重说过，这并不是*被压抑者本身*。
 
+> 参读弗洛伊德　[《压抑》· 原初压抑与表象代表的固着](obsidian://lct-segment?vault=Freud-Chinese-Translation-Project&id=freud-10-13-0008)
+
+> 参读弗洛伊德　[《无意识》· 压抑与无意识的关系](obsidian://lct-segment?vault=Freud-Chinese-Translation-Project&id=freud-10-14-0001)
+
 <!-- id: s11-17-0006 -->
 
 至于 *Verdrängung*——我们将会看到它在我们的理论中意味着什么——则会跑到别处，跑到它能够去的地方。总会有足够多的*心理学教授*同患者一起论证，使它在恰好已不处于自身位置的地方取得意义。我在强调被压抑的是*表象*时，也强调了这一点：被压抑的不是*欲望所表象的东西*，不是意指，而是那个*代表*；我作了字面翻译：“*表象的代表*”。
+
+> 参读弗洛伊德　[《压抑》· 原初压抑与表象代表的固着](obsidian://lct-segment?vault=Freud-Chinese-Translation-Project&id=freud-10-13-0008)
 
 <!-- id: s11-17-0007 -->
 
@@ -48,9 +60,13 @@ max_segment_id: 110
 
 我的学生是否真的写过这句话，我不作讨论——我们一起也没有找到！重要的是：这本内容极为空洞的小书唯一切题的意见，是说：“*我们倒会说，欲望是需要的非表象性代表。*”然而，这恰恰就是我说的——是我想说而且确实说出的，因为我想说的，我就会说出来——我把 *Vorstellungsrepräsentanz* 译作“*表象的代表*”，说的正是这个意思。
 
+> 参读弗洛伊德　[《压抑》· 原初压抑与表象代表的固着](obsidian://lct-segment?vault=Freud-Chinese-Translation-Project&id=freud-10-13-0008)
+
 <!-- id: s11-17-0010 -->
 
 为了把它定位在我们关于异化原初机制之本质的基本图式中，这个 *Vorstellungsrepräsentanz* 正是我们为了把事情讲清楚而称作的东西——并不是要使事情复杂化，也不是要在词汇中再添一项，而是要明确标示我今天的意思：*最初的能指配对*。它使我们得以设想：主体最先是在大他者中出现的，因为第一个能指——一元能指——在大他者场域中涌现，并且作为这样的能指，*为另一个能指表象主体*。
+
+> 参读弗洛伊德　[《压抑》· 原初压抑与表象代表的固着](obsidian://lct-segment?vault=Freud-Chinese-Translation-Project&id=freud-10-13-0008)
 
 <!-- id: s11-17-0011 -->
 
@@ -58,13 +74,19 @@ max_segment_id: 110
 
 > [注] 项目原用的 Staferla 口述转录把“这是其消失的原因”另起为判断句，容易读成“作为二元能指的主体导致自身消失”。米勒整理本（Seuil，第199页）用同位结构把 *cause de sa disparition* 归给“二元能指”；法文底本与译文据此校正。
 
+> 参读弗洛伊德　[《压抑》· 原初压抑与表象代表的固着](obsidian://lct-segment?vault=Freud-Chinese-Translation-Project&id=freud-10-13-0008)
+
 <!-- id: s11-17-0012 -->
 
 它怎样被牵涉进来？它又怎样构成 *Urverdrängung*（原压抑）的中心点？依照弗洛伊德在理论中的指示，进入无意识的这个东西将成为 *Anziehung*——吸引点；一切其他压抑、一切类似的通行才可能由此发生，进入 *unterdrückt* 所在的位置，即作为能指沉到下方的东西。
 
+> 参读弗洛伊德　[《压抑》· 原初压抑与表象代表的固着](obsidian://lct-segment?vault=Freud-Chinese-Translation-Project&id=freud-10-13-0008)
+
 <!-- id: s11-17-0013 -->
 
 这就是 *Vorstellungsrepräsentanz* 这个词所涉及的内容。我曾告诉你们，主体得以从异化之 *vel* 中找到某种返回之路，靠的是我上次称作“*分离*”的操作。主体可以说由此找到了那个原初配对、那个能指接合中的*薄弱点*，因为它凭自身的动力和本质就是*使人异化的*。
+
+> 参读弗洛伊德　[《压抑》· 原初压抑与表象代表的固着](obsidian://lct-segment?vault=Freud-Chinese-Translation-Project&id=freud-10-13-0008)
 
 <!-- id: s11-17-0014 -->
 
@@ -77,6 +99,8 @@ max_segment_id: 110
 <!-- id: s11-17-0016 -->
 
 眼下，我只想停留在欲望这项功能的关键之处：主体正是在这里参与分离这场博弈，那个 S——*二元能指*，即 *Vorstellungsrepräsentanz*——才作为这样的东西被 *unterdrückt*，也就是*坠落到下方*。
+
+> 参读弗洛伊德　[《压抑》· 原初压抑与表象代表的固着](obsidian://lct-segment?vault=Freud-Chinese-Translation-Project&id=freud-10-13-0008)
 
 <!-- id: s11-17-0017 -->
 

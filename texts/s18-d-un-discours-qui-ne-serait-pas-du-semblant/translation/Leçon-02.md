@@ -524,6 +524,8 @@ max_segment_id: 276
 
 > [注3] 西格蒙德·弗洛伊德：《[*Massenpsychologie und Ich-Analyse*](http://www.textlog.de/sigmund-freud-massenpsychologie-ich-analyse.html)》（《[群体心理学与自我分析](http://classiques.uqac.ca/classiques/freud_sigmund/essais_de_psychanalyse/Essai_2_psy_collective/Freud_Psycho_collective.pdf)》），Payot 出版社，1968 年。
 
+> 参读弗洛伊德　[《群体心理学与自我分析》· 共同的自我理想与群体成员的认同](obsidian://lct-segment?vault=Freud-Chinese-Translation-Project&id=freud-13-02-0163)
+
 <!-- id: s18-02-0127 -->
 
 请参看他在这篇文章“认同”一章末尾给出的图式：

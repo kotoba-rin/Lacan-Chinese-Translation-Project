@@ -108,21 +108,31 @@ max_segment_id: 162
 
 </div>
 
+> 参读弗洛伊德　[《群体心理学与自我分析》· 三种认同的区别](obsidian://lct-segment?vault=Freud-Chinese-Translation-Project&id=freud-13-02-0137)
+
 <!-- id: s24-01-0023 -->
 
 - 第一种是认同，他把“爱”这个定性留给了它——我不太清楚为什么。“爱”是他赋予同父亲认同的定性。
+
+> 参读弗洛伊德　[《群体心理学与自我分析》· 男孩最早对父亲的认同](obsidian://lct-segment?vault=Freud-Chinese-Translation-Project&id=freud-13-02-0131)
 
 <!-- id: s24-01-0024 -->
 
 - 另一方面，他提出的那种由参与构成的认同，究竟是什么？
 
+> 参读弗洛伊德　[《群体心理学与自我分析》· 寄宿学校女孩的癔症性认同](obsidian://lct-segment?vault=Freud-Chinese-Translation-Project&id=freud-13-02-0136)
+
 <!-- id: s24-01-0025 -->
 
 他把它称作、标定为“癔症性认同”。
 
+> 参读弗洛伊德　[《群体心理学与自我分析》· 寄宿学校女孩的癔症性认同](obsidian://lct-segment?vault=Freud-Chinese-Translation-Project&id=freud-13-02-0136)
+
 <!-- id: s24-01-0026 -->
 
 - 随后还有第三种认同，它由一道特征构成；我从前曾把这道特征……
+
+> 参读弗洛伊德　[《群体心理学与自我分析》· 退行性认同与单一特征](obsidian://lct-segment?vault=Freud-Chinese-Translation-Project&id=freud-13-02-0135)
 
 <!-- id: s24-01-0027 -->
 
@@ -355,6 +365,8 @@ max_segment_id: 162
 <!-- id: s24-01-0083 -->
 
 *Massenpsychologie* 明明意指群体这个概念，人们却把它译成《集体心理学与自我分析》。怎么说都没用！弗洛伊德明明明确从古斯塔夫·勒庞亲自称作《群体心理学》的东西出发，人们还是译成“集体心理学”：一个集合……想必是一串珍珠的集合，每个人各是一颗。
+
+> 参读弗洛伊德　[《群体心理学与自我分析》· 引述勒庞对群体的界定](obsidian://lct-segment?vault=Freud-Chinese-Translation-Project&id=freud-13-02-0010)
 
 <!-- id: s24-01-0084 -->
 
@@ -655,6 +667,8 @@ max_segment_id: 162
 <!-- id: s24-01-0157 -->
 
 - 以及我将称作“中性”的认同，也就是既非前者、也非后者，而是同一道特别的特征认同——同一道我曾称作“任意一道特征”的特征认同；我就是这样翻译 *Einziger Zug* 的？
+
+> 参读弗洛伊德　[《群体心理学与自我分析》· 退行性认同与单一特征](obsidian://lct-segment?vault=Freud-Chinese-Translation-Project&id=freud-13-02-0135)
 
 <!-- id: s24-01-0158 -->
 

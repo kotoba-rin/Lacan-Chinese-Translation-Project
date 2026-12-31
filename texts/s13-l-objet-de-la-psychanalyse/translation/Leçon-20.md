@@ -156,6 +156,8 @@ max_segment_id: 144
 
 > [注2] 西格蒙德·弗洛伊德：[《防御过程中的自我分裂》](http://www.textlog.de/freud-psychoanalyse-ichspaltung-abwehrvorgang.html)，1940年，《全集》德文版第十七卷。
 
+> 参读弗洛伊德　[《防御过程中的自我分裂》· 彼此矛盾的两种反应同时成立](obsidian://lct-segment?vault=Freud-Chinese-Translation-Project&id=freud-17-08-0002)
+
 <!-- id: s13-20-0036 -->
 
 可以说，他借助“*无意识*”的参照，彻底改造了这一原本相当通行的“*概念*”；最后，他以“*主体分裂*”的形式为它盖上最终印章。
@@ -306,6 +308,8 @@ max_segment_id: 144
 
 > [注4] 西格蒙德·弗洛伊德：《诡异感及其他论文》，巴黎，伽利玛出版社，Folio 丛书，2003年。
 
+> 参读弗洛伊德　[《诡异》· 诡异与恐惧](obsidian://lct-segment?vault=Freud-Chinese-Translation-Project&id=freud-12-07-0003)
+
 <!-- id: s13-20-0071 -->
 
 重新阅读他的研究，你们会注意到：在他用来见证这一维度的作品中，“*凝视以盲眼这种奇怪形式*”发挥怎样的作用与功能——眼睛因为被挖出而盲；或者还有代表其近似等价物的各种属性，例如“*眼镜*”“*玻璃眼*”或“*假眼*”。
@@ -315,6 +319,8 @@ max_segment_id: 144
 这就是霍夫曼[注5]的“*全部主题*”；天知道，它比我在这里能够唤起的还要“*丰富*”得多。
 
 > [注5] 恩斯特·特奥多尔·阿马德乌斯·霍夫曼：《魔鬼的灵液》，巴黎，Phébus 出版社，Libretto 丛书，2005年。
+
+> 参读弗洛伊德　[《诡异》· 霍夫曼小说中的分身](obsidian://lct-segment?vault=Freud-Chinese-Translation-Project&id=freud-12-07-0050)
 
 <!-- id: s13-20-0073 -->
 
