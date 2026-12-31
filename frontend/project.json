@@ -1,0 +1,11 @@
+{
+  "namespace": "lacan",
+  "title": "拉康中文开放翻译计划",
+  "prefix": "lacan-",
+  "rename": {
+    "reader.css": "elegant.css"
+  },
+  "mathDisplay": ".MathJax_Display",
+  "shareTarget": ":target, ",
+  "overrides": []
+}
