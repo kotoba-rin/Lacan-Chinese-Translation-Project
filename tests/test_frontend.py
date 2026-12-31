@@ -1,4 +1,4 @@
-"""Check the pinned reader, including builds on hosts without access to GitLab."""
+"""Check the pinned reader, including builds without an initialized submodule."""
 import os
 from pathlib import Path
 import shutil
@@ -20,6 +20,13 @@ class FrontendTest(unittest.TestCase):
             env.pop(key, None)
         return subprocess.run([sys.executable, "frontend/build.py", *args], cwd=root, env=env,
                               text=True, capture_output=True)
+
+    def test_frontend_is_a_sibling_on_the_parent_remote(self):
+        url = subprocess.check_output(
+            ["git", "config", "--file", ".gitmodules", "--get", "submodule.kotoba-rin-front.url"],
+            cwd=ROOT, text=True,
+        ).strip()
+        self.assertEqual(url, "../kotoba-rin-front.git")
 
     def test_checked_in_assets_match_pin(self):
         result = self.assemble(ROOT, "--prebuilt")
