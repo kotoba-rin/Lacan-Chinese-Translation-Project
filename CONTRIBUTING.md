@@ -132,14 +132,15 @@ mdbook serve --open
 ```sh
 git submodule sync -- frontend/kotoba-rin-front
 git submodule update --init --checkout -- frontend/kotoba-rin-front
+python3 frontend/build.py
 python3 frontend/build.py --check
 ```
 
-常规 Python 构建会核对索引中的 gitlink 和子模块检出版本，再用子模块的 `build.py`、`src/` 和本项目的 `frontend/` 适配生成 `theme/` 中标有 Generated 的文件。只改适配时运行 `python3 frontend/build.py` 即可重新生成，`mdbook serve` 和 `mdbook build` 本身不调用 Python。不要直接改生成文件，不要运行子模块内旧版的 `sync.py`。
+常规 Python 构建和 mdBook 预处理器都会核对父仓索引中的 gitlink 与子模块的实际版本，使用锁定的源码和本书的 `frontend/` 适配生成 `theme/` 中标有 Generated 的文件。Git 忽略这些文件。修改适配后可单独运行 `python3 frontend/build.py`，再用 `--check` 只读检查。单独运行读取主题文件的预览工具前，也请先生成主题。
 
-更新公共代码时先将同一提交推送到共享仓库的 GitLab 和 GitHub，再把子模块检出到该提交，运行 `git add -- frontend/kotoba-rin-front` 记录新版本，然后重新生成。提交父仓库时一并纳入 gitlink、适配改动、`frontend/manifest.json` 和生成的主题文件。构建不跟随远端分支，不读取同级工作区。
+更新公共代码时先将同一提交推送到共享仓库的 GitLab 和 GitHub，再把子模块检出到该提交。用 `git add -- frontend/kotoba-rin-front` 记录新版本，重新生成并测试。只提交版本指针和必要的适配修改，不提交生成的主题。不要运行子模块内的旧版 `sync.py`。
 
-GitHub Actions 从 GitHub 检出子模块并构建主题。Jenkins 从 GitLab 检出父仓库，若未初始化子模块，则使用随书提交的主题成品，不从其他远端下载前端。脚本会核对 gitlink、适配及成品的 SHA-256 校验清单，失败时中止。可用 `python3 frontend/build.py --prebuilt` 单独核验。没有初始化子模块时可设置 `KOTOBA_FRONTEND_PREBUILT=1` 使用同一流程。源码归档没有 Git 索引，显式选择成品模式时只能核对随附清单中的版本与文件内容。
+GitHub Actions 从 GitHub 检出前端，Jenkins 从 GitLab 检出。两者都按父仓库锁定的提交构建。已初始化的子模块支持离线重建。缺少源码、版本不符或子模块内有未提交的受跟踪修改时，构建会停止。Git 源码归档缺少子模块和索引，请使用 Git 检出构建。打包完成的 `book/` 可独立部署。
 
 本书的卷课和段号规则在 `frontend/nav/`，标题、首页与课文排版在 `frontend/reader/`，预生成的显示控件和分享正文在 `frontend/toggle/`，知识卡回跳选择器与 MathJax 2 配置在 `frontend/ebook/`。统计脚本 `theme/lacan-analytics.js` 仅由本书加载。
 
