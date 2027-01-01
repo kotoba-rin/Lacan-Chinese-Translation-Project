@@ -1,0 +1,122 @@
+{
+  "id": "lacan",
+  "label": "拉康研讨班",
+  "endpoint": "https://kotoba-rin.com/wp-json/lctp/v1/lacanseminar",
+  "format": "seminar",
+  "language": "fr",
+  "glossaryPath": "术语表/研讨班与拉康选集完整术语表.csv",
+  "volumes": [
+    {
+      "slug": "s1-les-ecrits-techniques-de-freud",
+      "title": "Les écrits techniques de Freud"
+    },
+    {
+      "slug": "s2-le-moi-dans-la-theorie-et-dans-la-technique-psychanalytique",
+      "title": "Le moi dans la théorie et dans la technique psychanalytique"
+    },
+    {
+      "slug": "s3-les-psychoses",
+      "title": "Les psychoses"
+    },
+    {
+      "slug": "s4-la-relation-d-objet",
+      "title": "La relation d'objet"
+    },
+    {
+      "slug": "s5-les-formations-de-l-inconscient",
+      "title": "Les formations de l'inconscient"
+    },
+    {
+      "slug": "s6-le-desir-et-son-interpretation",
+      "title": "Le désir et son interprétation"
+    },
+    {
+      "slug": "s7-l-ethique-de-la-psychanalyse",
+      "title": "L'éthique de la psychanalyse"
+    },
+    {
+      "slug": "s8-le-transfert",
+      "title": "Le transfert"
+    },
+    {
+      "slug": "s9-l-identification",
+      "title": "L'identification"
+    },
+    {
+      "slug": "s10-l-angoisse",
+      "title": "L'angoisse"
+    },
+    {
+      "slug": "s11-les-quatre-concepts-fondamentaux-de-la-psychanalyse",
+      "title": "Les quatre concepts fondamentaux de la psychanalyse"
+    },
+    {
+      "slug": "s12-problemes-cruciaux-pour-la-psychanalyse",
+      "title": "Problèmes cruciaux pour la psychanalyse"
+    },
+    {
+      "slug": "s13-l-objet-de-la-psychanalyse",
+      "title": "L'objet de la psychanalyse"
+    },
+    {
+      "slug": "s14-la-logique-du-fantasme",
+      "title": "La logique du fantasme"
+    },
+    {
+      "slug": "s15-l-acte-psychanalytique",
+      "title": "L'acte psychanalytique"
+    },
+    {
+      "slug": "s16-d-un-autre-a-l-autre",
+      "title": "D'un Autre à l'autre"
+    },
+    {
+      "slug": "s17-l-envers-de-la-psychanalyse",
+      "title": "L'envers de la psychanalyse"
+    },
+    {
+      "slug": "s18-d-un-discours-qui-ne-serait-pas-du-semblant",
+      "title": "D'un discours qui ne serait pas du semblant"
+    },
+    {
+      "slug": "s19-ou-pire",
+      "title": "... ou pire"
+    },
+    {
+      "slug": "s19b-le-savoir-du-psychanalyste",
+      "title": "Le savoir du psychanalyste"
+    },
+    {
+      "slug": "s20-encore",
+      "title": "Encore"
+    },
+    {
+      "slug": "s21-les-non-dupes-errent",
+      "title": "Les non-dupes errent"
+    },
+    {
+      "slug": "s22-r-s-i",
+      "title": "R.S.I."
+    },
+    {
+      "slug": "s23-le-sinthome",
+      "title": "圣状（Le sinthome）"
+    },
+    {
+      "slug": "s24-l-insu-que-sait-de-l-une-bevue-s-aile-a-mourre",
+      "title": "无意识的失败即是爱（L'insu que sait de l'une-bévue s'aile à mourre）"
+    },
+    {
+      "slug": "s25-le-moment-de-conclure",
+      "title": "Le moment de conclure"
+    },
+    {
+      "slug": "s26-la-topologie-et-le-temps",
+      "title": "La topologie et le temps"
+    },
+    {
+      "slug": "s27-dissolution",
+      "title": "Dissolution"
+    }
+  ]
+}
