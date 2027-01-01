@@ -80,6 +80,7 @@ max_segment_id: 156
 
 > [注] 本项目底本作不合拉丁语形态的 *cursius classici*；罗德里格斯·蓬特综合 ALI/2 等整理本，校作 *cursus classicus*，而 J.L. 版此处听录不清。前面的 *Universitas litterarum* 也不是狭义“文艺”，而是诸学科或学问的总体；两语共同引出 *université/univers*（大学／宇宙）的词形回响。
 
+
 <!-- id: s14-04-0017 -->
 
 至少，把这两个词放到一起并不是徒劳的。

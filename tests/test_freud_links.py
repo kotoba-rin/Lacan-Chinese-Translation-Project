@@ -29,6 +29,19 @@ class FreudPreviewTest(unittest.TestCase):
         self.assertEqual(paragraph_preview("段" * 150), "段" * 120 + "…")
 
 class FreudCatalogTest(unittest.TestCase):
+    def test_scope_is_gw_volumes_but_bad_ids_still_fail_inside_them(self):
+        with tempfile.TemporaryDirectory() as directory:
+            root = Path(directory)
+            for volume in ("texts/s8-le-transfert", "supplement/19_GW-Nachtragsband_1885-1938"):
+                path = root / volume / "translation/01-Test.md"
+                path.parent.mkdir(parents=True)
+                path.write_text("<!-- id: s8-01-0001 -->", encoding="utf-8")
+                if volume.startswith("texts/"):
+                    self.assertEqual(freud_catalog(root), ({}, set()))
+                else:
+                    with self.assertRaisesRegex(ValueError, "malformed Freud"):
+                        freud_catalog(root)
+
     def test_uses_hidden_id_even_for_quoted_continuations(self):
         with tempfile.TemporaryDirectory() as directory:
             root = Path(directory)
