@@ -232,6 +232,8 @@ max_segment_id: 92
 
 > 参读弗洛伊德　[《文明及其不满》· 恶、攻击与破坏的倾向](obsidian://lct-segment?vault=Freud-Chinese-Translation-Project&id=freud-14-15-0107)
 
+> 参读弗洛伊德　[《致弗雷德里克·范·埃登的信》· 人身上的恶的倾向会消失吗？](obsidian://lct-segment?vault=Freud-Chinese-Translation-Project&id=freud-nb-65-0005)
+
 <!-- id: s7-15-0049 -->
 
 “人试图以邻人为代价，满足自己的攻击需要……

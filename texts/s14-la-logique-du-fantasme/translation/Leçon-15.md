@@ -441,6 +441,8 @@ max_segment_id: 227
 
 > [注] 《麦克白》第四幕第一场原句是 *for none of woman born / Shall harm Macbeth*。项目底本作 *for /.../.of woman born shall arm Macbeth*，既缺掉决定句义的 *none*，又将 *harm*（伤害）误录为 *arm*（武装）；正文据莎士比亚原文校正。这句预言的陷阱正在 *woman born*：剖腹取出的麦达夫得以被说成“并非由女人所生”。
 
+> 参读弗洛伊德　[《研究〈麦克白〉的札记》· “凡女人所生者”这句预言的谜底](obsidian://lct-segment?vault=Freud-Chinese-Translation-Project&id=freud-nb-56-0049)
+
 <!-- id: s14-15-0092 -->
 
 你们知道，麦克白正是以此为依据。只要留意女巫的这段话语，就会发现它由两个不同范畴或两种不同风格组成：

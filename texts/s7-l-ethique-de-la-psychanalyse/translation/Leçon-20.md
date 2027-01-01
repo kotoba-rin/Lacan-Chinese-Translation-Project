@@ -412,6 +412,8 @@ max_segment_id: 109
 
 你们尽可确信：当主体向你们讲述一个梦，其中明显显出对其主体构型某个根本项的所谓“攻击性”思想时，他会根据自己的国籍，突然抛出：
 
+> 参读弗洛伊德　[《致弗雷德里克·范·埃登的信》· 从梦里怎样看出仍在活动的敌意？](obsidian://lct-segment?vault=Freud-Chinese-Translation-Project&id=freud-nb-65-0005)
+
 <!-- id: s7-20-0098 -->
 
 - 一段《圣经》引文；

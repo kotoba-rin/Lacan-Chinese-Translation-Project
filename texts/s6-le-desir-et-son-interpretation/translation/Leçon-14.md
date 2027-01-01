@@ -58,6 +58,8 @@ max_segment_id: 351
 
 ……应当是在1601年冬季演出季首次于伦敦上演。《哈姆雷特》的第一个四开本版本……
 
+> 参读弗洛伊德　[《研究〈麦克白〉的札记》· 《哈姆雷特》的四开本和莎士比亚戏剧的对开本](obsidian://lct-segment?vault=Freud-Chinese-Translation-Project&id=freud-nb-56-0022)
+
 <!-- id: s6-14-0012 -->
 
 就是那个著名版本，当时几乎可说是所谓的“*盗版*”：
@@ -111,6 +113,8 @@ max_segment_id: 351
 <!-- id: s6-14-0024 -->
 
 总之，1601年处决了女王的宠臣埃塞克斯伯爵，这同《哈姆雷特》一剧发生在同一年；它已经预示了女王之死，尽管当时当然无人能够预见。
+
+> 参读弗洛伊德　[《致利顿·斯特雷奇的信》· 埃塞克斯之死与莎士比亚的两出戏](obsidian://lct-segment?vault=Freud-Chinese-Translation-Project&id=freud-nb-56-0009)
 
 <!-- id: s6-14-0025 -->
 
@@ -433,6 +437,8 @@ max_segment_id: 351
 <!-- id: s6-14-0100 -->
 
 我甚至要说，其方式使每个人都能在那里找到自己的位置，都能在其中认出自己
+
+> 参读弗洛伊德　[《舞台上的精神病态人物》· 观众怎样在哈姆雷特身上认出自己？](obsidian://lct-segment?vault=Freud-Chinese-Translation-Project&id=freud-nb-54-0010)
 
 <!-- id: s6-14-0101 -->
 

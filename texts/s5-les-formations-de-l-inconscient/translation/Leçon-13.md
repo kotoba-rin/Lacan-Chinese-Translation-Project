@@ -240,6 +240,8 @@ max_segment_id: 223
 
 > 参读弗洛伊德　[《一个孩子挨打》· 第一阶段的嫉妒与满足](obsidian://lct-segment?vault=Freud-Chinese-Translation-Project&id=freud-12-06-0031)
 
+> 参读弗洛伊德　[《研究〈麦克白〉的札记》· 班柯的子孙会做国王，麦克白又能怎样？](obsidian://lct-segment?vault=Freud-Chinese-Translation-Project&id=freud-nb-56-0058)
+
 <!-- id: s5-13-0050 -->
 
 我们恰恰来到弗洛伊德在不久后发表的《*受虐狂的经济问题*》中所界定的东西：它真正联系着*这个第一阶段*，迫使我们设想在*某处*存在某个点……我们目前的位置绝对要求如此；这是 1923 年，也就是《超越快乐原则》以后。……我们必须认为，在原初状态中，至少对一个重要部分而言，存在

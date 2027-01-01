@@ -332,6 +332,8 @@ max_segment_id: 115
 
 > 参读弗洛伊德　[《论自恋的引入》· 自体性欲与自我的形成](obsidian://lct-segment?vault=Freud-Chinese-Translation-Project&id=freud-10-08-0006)
 
+> 参读弗洛伊德　[《致克拉帕雷德的一封信节选》· 力比多指的是哪一种能量？](obsidian://lct-segment?vault=Freud-Chinese-Translation-Project&id=freud-nb-82-0001)
+
 <!-- id: s1-10-0077 -->
 
 第二个问题在我看来也非常重要：“*难道不能限制这一区分吗？*”我不想讨论第二个问题，因为他回答的是第一个。第一个问题是：“*自体性欲中的自恋会变成什么？*”他的回答是，他认为有必要在个体中辨出一个不同的统一体；至少它必然有所不同，因为*自我*必须是某种发展过程的结果，因而在他看来，*自我*已经是某种次级之物。相反，自体性欲驱力……

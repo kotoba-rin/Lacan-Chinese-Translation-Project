@@ -226,6 +226,8 @@ max_segment_id: 265
 
 他是一位著名作家。总之……我从前读过一本译成法语的小书，如果记忆无误，是 Stock 出版社出的，谈的是伊丽莎白和埃塞克斯伯爵……这里有没有人能告诉我？在场有人供职于 Seuil 出版社吗？
 
+> 参读弗洛伊德　[《致利顿·斯特雷奇的信》· 拉康读过的《伊丽莎白与埃塞克斯》，弗洛伊德也收到过](obsidian://lct-segment?vault=Freud-Chinese-Translation-Project&id=freud-nb-56-0004)
+
 <!-- id: s22-06-0053 -->
 
 我想，他们或许可以告诉我，利顿·斯特雷奇写的《*维多利亚女王*》有没有在 Seuil 出版法译本？
@@ -353,6 +355,8 @@ max_segment_id: 265
 <!-- id: s22-06-0082 -->
 
 对埃塞克斯来说，这带来了后果。
+
+> 参读弗洛伊德　[《致利顿·斯特雷奇的信》· 埃塞克斯被处决后，伊丽莎白怎样了？](obsidian://lct-segment?vault=Freud-Chinese-Translation-Project&id=freud-nb-56-0009)
 
 <!-- id: s22-06-0083 -->
 

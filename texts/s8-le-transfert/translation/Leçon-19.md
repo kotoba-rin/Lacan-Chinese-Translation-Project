@@ -426,6 +426,8 @@ max_segment_id: 96
 
 > [注12] 参见1959—1960年研讨班《精神分析的伦理学》1960年5月25日一课。拉康在那里说明，亚里士多德把恐惧、怜悯等激情的宣泄表述为悲剧的 *telos*、终点，并引用：δι᾽ ἐλέου καὶ φόβου περαίνουσα τὴν τῶν τοιούτων παθημάτων κάθαρσιν（*di’ eleou kai phobou perainousa tèn tôn toioutôn pathèmatôn katharsin*），译为：“通过怜悯与恐惧，完成同类激情的宣泄。”参见[亚里士多德《诗学》](http://remacle.org/bloodwolf/philosophes/Aristote/poetique.htm)，巴黎：Seuil，1980年，第6章，第27—28行，R. Dupont-Roc、J. Lallot 校译注。
 
+> 参读弗洛伊德　[《舞台上的精神病态人物》· 恐惧与怜悯在悲剧中起什么作用？](obsidian://lct-segment?vault=Freud-Chinese-Translation-Project&id=freud-nb-54-0001)
+
 <!-- id: s8-19-0092 -->
 
 这是一幅欲望的图像；在它面前，似乎只有萨德式参照仍然有效。“女人的形象”取代“基督教十字架的标志”，你们不觉得诗人不只在这里指出了它……

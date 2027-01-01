@@ -92,6 +92,8 @@ max_segment_id: 129
 
 > [注2] Shakespeare：《哈姆雷特》第三幕第二场。
 
+> 参读弗洛伊德　[《答〈关于读书和好书〉的征询》· 弗洛伊德怎样区分“心爱的书”和“好书”？](obsidian://lct-segment?vault=Freud-Chinese-Translation-Project&id=freud-nb-55-0002)
+
 <!-- id: s10-11-0020 -->
 
 - “*不要太 tame……*”
