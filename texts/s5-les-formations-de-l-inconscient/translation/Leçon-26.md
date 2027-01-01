@@ -880,6 +880,8 @@ max_segment_id: 205
 
 > 参读弗洛伊德　[《评奥古斯特·福雷尔的〈催眠术〉》· 麦斯麦设想从施催眠者身上传出的磁性流体](obsidian://lct-segment?vault=Freud-Chinese-Translation-Project&id=freud-nb-13-0014)
 
+> 参读弗洛伊德　[《伯恩海姆〈暗示及其疗效〉译者序》· 伯恩海姆怎样理解把一个表象“植入”受催眠者的头脑？](obsidian://lct-segment?vault=Freud-Chinese-Translation-Project&id=freud-nb-11-0007)
+
 <!-- id: s5-26-0201 -->
 
 *结论*

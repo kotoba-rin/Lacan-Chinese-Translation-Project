@@ -648,6 +648,8 @@ max_segment_id: 245
 
 > 参读弗洛伊德　[《癔症研究》· 露西的治疗与催眠的困难](obsidian://lct-segment?vault=Freud-Chinese-Translation-Project&id=freud-01-05-0316)
 
+> 参读弗洛伊德　[《催眠》· 病人说“我根本没睡”，医生怎么接话？](obsidian://lct-segment?vault=Freud-Chinese-Translation-Project&id=freud-nb-14-0009)
+
 <!-- id: s1-03-0147 -->
 
 这使他本人陷入极其尴尬的处境。他以一种天真而迷人的方式加以说明，也让实践中的种种歧义显露出来：他不得不说服主体——

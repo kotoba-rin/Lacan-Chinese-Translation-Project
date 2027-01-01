@@ -310,6 +310,8 @@ max_segment_id: 100
 
 > 参读弗洛伊德　[《群体心理学与自我分析》· 凝视发亮的物体与催眠](obsidian://lct-segment?vault=Freud-Chinese-Translation-Project&id=freud-13-02-0190)
 
+> 参读弗洛伊德　[《伯恩海姆〈暗示及其疗效〉译者序》· 检查时的一束反光，怎么会在医患双方都没料到时引起催眠？](obsidian://lct-segment?vault=Freud-Chinese-Translation-Project&id=freud-nb-11-0013)
+
 <!-- id: s11-20-0071 -->
 
 谁不知道，*分析*正是通过同*催眠*区分、分离而建立的？分析操作的根本动力，不正是维持 I 与 *a* 之间的距离和区分吗？

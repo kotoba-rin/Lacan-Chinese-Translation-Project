@@ -474,6 +474,8 @@ max_segment_id: 146
 
 > 参读弗洛伊德　[《夏尔科〈星期二讲课录〉译注选摘》· 癔症的完全麻痹可以只限于一条上肢](obsidian://lct-segment?vault=Freud-Chinese-Translation-Project&id=freud-nb-16-0009)
 
+> 参读弗洛伊德　[《伯恩海姆〈暗示及其疗效〉译者序》· 为什么癔症性麻痹不按神经分支的走向划界？](obsidian://lct-segment?vault=Freud-Chinese-Translation-Project&id=freud-nb-11-0012)
+
 <!-- id: s3-14-0108 -->
 
 女性位置与男性位置有一个共同因素：两者都会——尽管道路和措辞无疑不同——面对生育问题。这已经为我们开启一条道路，让我们难以排除父亲身份和母亲身份的本质所具有的问题性质。

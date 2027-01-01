@@ -338,6 +338,8 @@ max_segment_id: 132
 
 > 参读弗洛伊德　[《性学三论》· 升华与反向形成的区别](obsidian://lct-segment?vault=Freud-Chinese-Translation-Project&id=freud-05-03-0370)
 
+> 参读弗洛伊德　[《〈精神分析引论〉捷克文版序附信，1935 年 6 月 16 日》· 反向形成怎样以相反的态度防御驱力冲动](obsidian://lct-segment?vault=Freud-Chinese-Translation-Project&id=freud-nb-80-0019)
+
 <!-- id: s7-07-0076 -->
 
 同本能倾向相反的构造，无论如何都不能同时化约为直接满足，也不能化约为一种驱力自身得到饱和、只不过无法得到集体认可的东西。说实话，弗洛伊德在升华领域提出的问题，直到第二拓扑才完全显现，也就是《论自恋：一篇导论》（*Zur Einführung des Narzissmus*）问世之时。我们的朋友让·拉普朗什为学会翻译过它，大家很容易读到；德文见《弗洛伊德全集》第十卷第161—162页。那里有如下表述：

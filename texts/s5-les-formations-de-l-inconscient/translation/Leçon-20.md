@@ -416,6 +416,8 @@ max_segment_id: 136
 
 > 参读弗洛伊德　[《群体心理学与自我分析》· 催眠与易受暗示性的谜](obsidian://lct-segment?vault=Freud-Chinese-Translation-Project&id=freud-13-02-0162)
 
+> 参读弗洛伊德　[《伯恩海姆〈暗示及其疗效〉译者序》· 癔症患者容易自我暗示，也就容易接受医生的暗示吗？](obsidian://lct-segment?vault=Freud-Chinese-Translation-Project&id=freud-nb-11-0019)
+
 <!-- id: s5-20-0086 -->
 
 我更愿意说“*力比多态度*”，因为所涉恰恰是我们正尝试阐明的位置与岗位；弗洛伊德谈到的这个*未知要素*，围绕*要求*与*欲望*的这种分节旋转。我们稍后会尝试展示这一点。因此，主体的这种关切、这种必要性——
