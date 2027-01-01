@@ -1117,6 +1117,8 @@ X 女士
 
 > 参读弗洛伊德　[《梦学说的元心理学补充》· 压抑与各系统的投注](obsidian://lct-segment?vault=Freud-Chinese-Translation-Project&id=freud-10-22-0027)
 
+> 参读弗洛伊德　[《移情神经症概览》· 撤回前意识投注与强迫性神经症后期压抑位置的改变](obsidian://lct-segment?vault=Freud-Chinese-Translation-Project&id=freud-nb-53-0005)
+
 <!-- id: s1-13-0253 -->
 
 &nbsp;

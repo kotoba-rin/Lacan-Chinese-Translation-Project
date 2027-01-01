@@ -143,6 +143,8 @@ max_segment_id: 217
 
 如果儿子……
 
+> 参读弗洛伊德　[《移情神经症概览》· 若儿子们都受阉割，谁来接替原父？](obsidian://lct-segment?vault=Freud-Chinese-Translation-Project&id=freud-nb-53-0050)
+
 <!-- id: s17-08-0050 -->
 <!-- ids: s17-08-0050 s17-08-0051 s17-08-0052 -->
 

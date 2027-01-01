@@ -454,6 +454,8 @@ max_segment_id: 245
 
 > 参读弗洛伊德　[《癔症研究》· 宣泄法遇到不能催眠的病人](obsidian://lct-segment?vault=Freud-Chinese-Translation-Project&id=freud-01-05-0801)
 
+> 参读弗洛伊德　[《评奥古斯特·福雷尔的〈催眠术〉》· 福雷尔怎样解释有些人无法受催眠？](obsidian://lct-segment?vault=Freud-Chinese-Translation-Project&id=freud-nb-13-0017)
+
 <!-- id: s1-03-0102 -->
 
 弗洛伊德说：“在这个病例中……它进行得非常顺利，可我从来没有遇到过一个以这种方式奏效的病例。”

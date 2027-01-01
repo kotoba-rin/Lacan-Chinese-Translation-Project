@@ -728,6 +728,8 @@ D → S 这条线一直到 A 点都保持*连续*，代表的就是语言系统�
 
 > 参读弗洛伊德　[《释梦》· 梦是否都要求性的解释](obsidian://lct-segment?vault=Freud-Chinese-Translation-Project&id=freud-02-01-0992)
 
+> 参读弗洛伊德　[《R. 德·索绪尔〈精神分析方法〉序言》· 梦中的愿望一定是性愿望吗？](obsidian://lct-segment?vault=Freud-Chinese-Translation-Project&id=freud-nb-83-0002)
+
 <!-- id: s6-02-0173 -->
 
 尽管如此，我们不要误解。我们要知道，性总会或多或少地牵涉其中；只是它仿佛从侧面、以一种派生方式牵涉进来。

@@ -850,6 +850,8 @@ max_segment_id: 251
 
 > 参读弗洛伊德　[《精神分析工作中所见的几种性格类型》· 丽贝卡与罗斯莫夫妇的故事](obsidian://lct-segment?vault=Freud-Chinese-Translation-Project&id=freud-10-18-0045)
 
+> 参读弗洛伊德　[《致特奥多尔·赖克的信摘录》· 为什么在论陀思妥耶夫斯基的文章里花这么多篇幅谈茨威格？](obsidian://lct-segment?vault=Freud-Chinese-Translation-Project&id=freud-nb-57-0003)
+
 <!-- id: s23-04-0204 -->
 
 它真的会使人认为，小说家的想象——我是说支配《尤利西斯》的想象——应当被扔进废纸篓。

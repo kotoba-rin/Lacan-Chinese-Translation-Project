@@ -34,6 +34,8 @@ max_segment_id: 202
 
 “*一切梦都具有性的意义*”这一断言——更准确地说，“*一切梦都要求性解释*”……
 
+> 参读弗洛伊德　[《R. 德·索绪尔〈精神分析方法〉序言》· “一切梦都有性的含义”是谁的主张？](obsidian://lct-segment?vault=Freud-Chinese-Translation-Project&id=freud-nb-83-0002)
+
 <!-- id: s6-03-0006 -->
 
 整个文献界一直不厌其烦地同这个断言争论，
