@@ -586,6 +586,8 @@ max_segment_id: 89
 
 > 参读弗洛伊德　[《关于一例强迫性神经症的几点意见》· 夜半开门迎接亡父](obsidian://lct-segment?vault=Freud-Chinese-Translation-Project&id=freud-07-13-0072)
 
+> 参读弗洛伊德　[《“鼠人”病例原始笔记》· 以为亡父来敲门，镜前的举动代替了手淫](obsidian://lct-segment?vault=Freud-Chinese-Translation-Project&id=freud-nb-44-0169)
+
 <!-- id: s8-17-0082 -->
 
 强迫症中所谓“攻击性”，总表现为对大他者某种显现形式的攻击；我过去称这种显现为“阳具显现”（*phallophanie*），即大他者恰好能够作为阳具呈现。   

@@ -632,6 +632,8 @@ max_segment_id: 167
 
 > 参读弗洛伊德　[《超越快感原则》· 梦中重返事故现场](obsidian://lct-segment?vault=Freud-Chinese-Translation-Project&id=freud-13-01-0013)
 
+> 参读弗洛伊德　[《梦学说的补充》· 创伤梦给愿望满足说带来的例外](obsidian://lct-segment?vault=Freud-Chinese-Translation-Project&id=freud-nb-52-0002)
+
 <!-- id: s2-05-0144 -->
 
 它仿佛仅凭自身便与快乐原则的规则构成某种矛盾，

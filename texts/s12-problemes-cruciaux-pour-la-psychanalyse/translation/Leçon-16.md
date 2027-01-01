@@ -688,6 +688,10 @@ AULAGNIER 女士将沿这一方向前进；现在我把话交给她。
 
 > 参读弗洛伊德　[《关于一例强迫性神经症的几点意见》· 选择弗洛伊德求治的缘由](obsidian://lct-segment?vault=Freud-Chinese-Translation-Project&id=freud-07-13-0008)
 
+> 参读弗洛伊德　[《“鼠人”病例原始笔记》· 病人还说读过弗洛伊德梦理论的一段摘录](obsidian://lct-segment?vault=Freud-Chinese-Translation-Project&id=freud-nb-44-0012)
+
+> 参读弗洛伊德　[《“鼠人”病例原始笔记》· 还书前翻了翻《日常生活心理学》，他决定来找弗洛伊德](obsidian://lct-segment?vault=Freud-Chinese-Translation-Project&id=freud-nb-44-0026)
+
 <!-- id: s12-16-0137 -->
 
 〔S. FREUD：《鼠人》。〕

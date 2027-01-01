@@ -62,6 +62,8 @@ max_segment_id: 318
 
 > 参读弗洛伊德　[《自我与本我》· 负性治疗反应](obsidian://lct-segment?vault=Freud-Chinese-Translation-Project&id=freud-13-06-0103)
 
+> 参读弗洛伊德　[《梦学说的补充》· 弗洛伊德把创伤梦列为愿望满足说的例外](obsidian://lct-segment?vault=Freud-Chinese-Translation-Project&id=freud-nb-52-0002)
+
 <!-- id: s2-17-0012 -->
 
 *……却不能被设想成对理论大厦的一项附加物，哪怕是为它加冕的附加物。*

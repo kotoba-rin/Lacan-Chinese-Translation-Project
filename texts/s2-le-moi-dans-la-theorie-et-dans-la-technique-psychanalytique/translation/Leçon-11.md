@@ -314,6 +314,8 @@ max_segment_id: 193
 
 > 参读弗洛伊德　[《释梦》· 惩罚梦中的自我与被压抑者](obsidian://lct-segment?vault=Freud-Chinese-Translation-Project&id=freud-02-01-1398)
 
+> 参读弗洛伊德　[《梦学说的补充》· 愿望梦、焦虑梦与惩罚梦](obsidian://lct-segment?vault=Freud-Chinese-Translation-Project&id=freud-nb-52-0002)
+
 <!-- id: s2-11-0061 -->
 
 他的回答中有一句话这样说：

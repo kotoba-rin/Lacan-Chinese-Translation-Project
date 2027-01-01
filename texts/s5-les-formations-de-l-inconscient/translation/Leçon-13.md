@@ -1048,6 +1048,8 @@ max_segment_id: 223
 
 > 参读弗洛伊德　[《一个孩子挨打》· 压抑的动机与性别](obsidian://lct-segment?vault=Freud-Chinese-Translation-Project&id=freud-12-06-0064)
 
+> 参读弗洛伊德　[《致 D. E. 奥本海姆的信》· “神经症的核心情结”与神话的核心](obsidian://lct-segment?vault=Freud-Chinese-Translation-Project&id=freud-nb-46-0006)
+
 <!-- id: s5-13-0220 -->
 
 ［西格蒙德·弗洛伊德：《*防御过程中的自我分裂*》（1939）］

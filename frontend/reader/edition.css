@@ -12,3 +12,10 @@
   .lacan-lesson-number { font-size: 34px; }
   .lacan-lesson-date { font-size: 12px; }
 }
+
+/* A wide transcription table must not move the entire lesson off screen.
+   Raw HTML tables lack the scroll wrapper mdBook gives Markdown tables. */
+@media screen {
+  html:not(.lacan-ebook) .content main .parallel-text { grid-template-columns: minmax(0, 1fr); }
+  html:not(.lacan-ebook) :is(.original-paragraph, .translation-block):has(> table) { overflow-x: auto; }
+}

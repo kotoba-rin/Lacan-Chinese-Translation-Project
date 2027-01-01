@@ -354,6 +354,10 @@ LECLAIRE 的“*POOR (d) J’e-LI*”，首先就是某种像*专名*一样运�
 
 > 参读弗洛伊德　[《关于一例强迫性神经症的几点意见》· 防御时说出的可是](obsidian://lct-segment?vault=Freud-Chinese-Translation-Project&id=freud-07-13-0097)
 
+> 参读弗洛伊德　[《“鼠人”病例原始笔记》· “可是”（Aber）怎么念成了 Abér？](obsidian://lct-segment?vault=Freud-Chinese-Translation-Project&id=freud-nb-44-0151)
+
+> 参读弗洛伊德　[《“鼠人”病例原始笔记》· 怎样从吉塞拉名字里的 s 和 amen 拼出 Samen（精液）](obsidian://lct-segment?vault=Freud-Chinese-Translation-Project&id=freud-nb-44-0111)
+
 <!-- id: s12-15-0082 -->
 
 *这种间隙——专名所表象的缝合在专名中留下的间隙*——只要懂得寻找其实例，你们会在*所有名字*中重新找到它。

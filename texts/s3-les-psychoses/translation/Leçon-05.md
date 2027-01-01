@@ -150,6 +150,8 @@ max_segment_id: 113
 
 > 参读弗洛伊德　[《释梦》· 惩罚梦中的自我与被压抑者](obsidian://lct-segment?vault=Freud-Chinese-Translation-Project&id=freud-02-01-1398)
 
+> 参读弗洛伊德　[《梦学说的补充》· 惩罚梦满足自我中批判机构的愿望](obsidian://lct-segment?vault=Freud-Chinese-Translation-Project&id=freud-nb-52-0002)
+
 <!-- id: s3-05-0030 -->
 
 <div class="text-quotation">

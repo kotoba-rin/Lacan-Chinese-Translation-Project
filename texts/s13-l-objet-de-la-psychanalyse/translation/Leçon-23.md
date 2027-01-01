@@ -86,6 +86,8 @@ max_segment_id: 328
 
 > 参读弗洛伊德　[《论健忘的心理机制》· 奥尔维耶托壁画与画家的自画像](obsidian://lct-segment?vault=Freud-Chinese-Translation-Project&id=freud-01-14-0003)
 
+> 参读弗洛伊德　[《致维特尔斯的信（附勘误表）》· 弗洛伊德初次分析自己忘记人名的经历](obsidian://lct-segment?vault=Freud-Chinese-Translation-Project&id=freud-nb-84-0025)
+
 <!-- id: s13-23-0018 -->
 
 “*在《屏幕记忆》中，两个极点将更多地*”——弗洛伊德也同样明确说出它们——是“*饥饿*”与“*爱*”。

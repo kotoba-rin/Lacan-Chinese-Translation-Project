@@ -336,6 +336,8 @@ max_segment_id: 84
 
 > 参读弗洛伊德　[《关于一例强迫性神经症的几点意见》· 夜半开门迎接亡父](obsidian://lct-segment?vault=Freud-Chinese-Translation-Project&id=freud-07-13-0072)
 
+> 参读弗洛伊德　[《“鼠人”病例原始笔记》· 照镜子和给父亲开门，哪件事在先？](obsidian://lct-segment?vault=Freud-Chinese-Translation-Project&id=freud-nb-44-0169)
+
 <!-- id: s9-16-0077 -->
 
 只须记得这一点，你们就不必惊讶：使用这样的手段，焦虑只会不时浮现，并不始终在场；甚至癔症者比强迫症者更加充分、更好地把它排除在外。因为大他者的迁就远远大于死者的迁就；可以说，死者终究总是很难维持在场。因此，每当那套允许强迫症者应付大他者欲望的安排无法得到尽情重复时，*焦虑情感*当然就会再次涌现，并且多少会泛滥开来。

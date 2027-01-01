@@ -88,6 +88,8 @@ max_segment_id: 112
 
 > 参读弗洛伊德　[《论精神分析》· 伍斯特讲演与精神分析的起源](obsidian://lct-segment?vault=Freud-Chinese-Translation-Project&id=freud-08-01-0003)
 
+> 参读弗洛伊德　[《致维特尔斯的信（附勘误表）》· 弗洛伊德受邀赴伍斯特与荣格无关](obsidian://lct-segment?vault=Freud-Chinese-Translation-Project&id=freud-nb-84-0029)
+
 <!-- id: s1-02-0017 -->
 
 ![[texts/s1-les-ecrits-techniques-de-freud/original/assets/image2.jpeg|296]]

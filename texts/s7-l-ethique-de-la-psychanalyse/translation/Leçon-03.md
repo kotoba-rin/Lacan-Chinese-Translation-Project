@@ -222,6 +222,8 @@ max_segment_id: 147
 
 > 参读弗洛伊德　[《癔症研究》· 初步通报与合著缘起](obsidian://lct-segment?vault=Freud-Chinese-Translation-Project&id=freud-01-05-0002)
 
+> 参读弗洛伊德　[《〈癔症研究〉第一版序言》· 布洛伊尔与弗洛伊德怎样说明两人的见解分歧](obsidian://lct-segment?vault=Freud-Chinese-Translation-Project&id=freud-nb-19-0006)
+
 <!-- id: s7-03-0048 -->
 
 《纲要》的读者却会注意到：弗洛伊德在这份著名的文本中同自己、或同朋友弗利斯交谈时，根本没有谈这些东西。只要翻开书，第一眼便会看到这个悖论。我在这里提到《癔症研究》，主要是为了反驳一种论点：不能把《纲要》扔进弗洛伊德学说的史前时期。

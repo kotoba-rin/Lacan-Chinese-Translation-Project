@@ -718,6 +718,8 @@ max_segment_id: 197
 
 > 参读弗洛伊德　[《关于一例强迫性神经症的几点意见》· 夜半开门迎接亡父](obsidian://lct-segment?vault=Freud-Chinese-Translation-Project&id=freud-07-13-0072)
 
+> 参读弗洛伊德　[《“鼠人”病例原始笔记》· 等候亡父来访，夜读和照镜子有什么关系？](obsidian://lct-segment?vault=Freud-Chinese-Translation-Project&id=freud-nb-44-0169)
+
 <!-- id: s10-07-0154 -->
 
 因此，如果只在对分析家进行*口交*的幻想层面分析问题……

@@ -466,6 +466,8 @@ max_segment_id: 123
 
 > 参读弗洛伊德　[《关于一例强迫性神经症的几点意见》· 夜半开门迎接亡父](obsidian://lct-segment?vault=Freud-Chinese-Translation-Project&id=freud-07-13-0072)
 
+> 参读弗洛伊德　[《“鼠人”病例原始笔记》· 夜半等候亡父，镜前的勃起使他安心](obsidian://lct-segment?vault=Freud-Chinese-Translation-Project&id=freud-nb-44-0169)
+
 <!-- id: s9-14-0104 -->
 
 他拖着拖鞋走到走廊，给亡父的幽灵开门，要向父亲展示什么？展示自己正在勃起。这难道不揭示了一种根本行为吗？神经症患者想要的是：既然已经显明大他者无能为力，那么退一步说，至少大他者应当知道。

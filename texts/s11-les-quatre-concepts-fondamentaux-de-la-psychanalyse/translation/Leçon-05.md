@@ -64,6 +64,8 @@ max_segment_id: 102
 
 > 参读弗洛伊德　[《关于一例强迫性神经症的几点意见》· 杀死一个缺席的人](obsidian://lct-segment?vault=Freud-Chinese-Translation-Project&id=freud-07-13-0040)
 
+> 参读弗洛伊德　[《“鼠人”病例原始笔记》· 要打死一个人，他必须在场吗？笔记和刊本的两种说法](obsidian://lct-segment?vault=Freud-Chinese-Translation-Project&id=freud-nb-44-0035)
+
 <!-- id: s11-05-0012 -->
 
 然而，*转移*不正是作为肖像、作为同缺席的关系交给我们的吗？要厘清转移中所涉现实的这项*歧义*，只有先把握*重复*中*实在*功能究竟涉及什么。
@@ -103,6 +105,8 @@ max_segment_id: 102
 因为，如果创伤本应由引导全部快乐原则运作的主体化稳态来“缓冲”，那么，我们的经验提出的难题恰恰是：正是在这项稳态内部、在初级过程内部，我们看见*创伤坚持着要向我们重申自身*。它以*快乐原则*所推动的形式不断重现，而且往往会以揭去面具的形象重现。这使我们不得不追问：如果梦被界定为一个承载主体欲望的愿望——*Wunsch*——之显现，那么，梦怎样会如此频繁地使创伤再次涌现并一再重复？即使不是创伤本身的形象，至少也是仍在其后标示创伤的那块屏幕。
 
 > 参读弗洛伊德　[《超越快感原则》· 创伤梦对愿望满足说的例外](obsidian://lct-segment?vault=Freud-Chinese-Translation-Project&id=freud-13-01-0050)
+
+> 参读弗洛伊德　[《梦学说的补充》· 创伤反复入梦对愿望满足说的挑战](obsidian://lct-segment?vault=Freud-Chinese-Translation-Project&id=freud-nb-52-0002)
 
 <!-- id: s11-05-0021 -->
 

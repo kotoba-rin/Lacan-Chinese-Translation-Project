@@ -206,6 +206,8 @@ max_segment_id: 114
 
 > 参读弗洛伊德　[《心理学草稿》· 言语联想与思维](obsidian://lct-segment?vault=Freud-Chinese-Translation-Project&id=freud-nb-33-0277)
 
+> 参读弗洛伊德　[《1896 年元旦致弗利斯的信》· 言语联想使无意识的 ψ 过程事后获得次级意识](obsidian://lct-segment?vault=Freud-Chinese-Translation-Project&id=freud-nb-34-0008)
+
 <!-- id: s7-04-0042 -->
 
 可以说，主体只有在自己的言语中，才极其不稳地把握那些计谋：思想里的观念怎样得到安排、怎样彼此接续。这些观念往往以费解的方式向他浮现；而把它们说出并加以表述的必要，又在观念之间引入一种往往非常人为的秩序。弗洛伊德喜欢强调：我们总能找到理由，解释某种倾向和心境为何在自己身上接连出现；可是，没有任何东西能够证实，我们的解释真给出了它们相继浮现的实际机制。分析带给我们经验的，恰恰是这一点。
@@ -261,6 +263,8 @@ max_segment_id: 114
 > [注] 本段同时把意识称作后来由弗洛伊德铸造的装置，并列出“ω 与 ϕ”两套系统，符号关系同前后文的 ϕ—Ψ—ω 三分存在转录冲突。译文保留原文所列符号，不据理论背景静默改字。
 
 > 参读弗洛伊德　[《心理学草稿》· 意识神经元所需的微量兴奋](obsidian://lct-segment?vault=Freud-Chinese-Translation-Project&id=freud-nb-33-0068)
+
+> 参读弗洛伊德　[《1896 年元旦致弗利斯的信》· 1896 年的修订方案把知觉神经元 ω 放在 φ 与 ψ 之间](obsidian://lct-segment?vault=Freud-Chinese-Translation-Project&id=freud-nb-34-0007)
 
 <!-- id: s7-04-0054 -->
 

@@ -442,6 +442,8 @@ max_segment_id: 130
 
 > 参读弗洛伊德　[《释梦》· 同柯尼希施泰因的谈话](obsidian://lct-segment?vault=Freud-Chinese-Translation-Project&id=freud-02-01-0456)
 
+> 参读弗洛伊德　[《致维特尔斯的信（附勘误表）》· 弗洛伊德探望未婚妻前怎样安排可卡因试验](obsidian://lct-segment?vault=Freud-Chinese-Translation-Project&id=freud-nb-84-0018)
+
 <!-- id: s1-22-0099 -->
 
 “*如果她没有紧急叫我回来，我本来会把可卡因研究再推进一些，并成为一个名人。*”
@@ -493,6 +495,8 @@ max_segment_id: 130
 <!-- id: s1-22-0109 -->
 
 不过，他必须在某个转折、某个时刻承认一件事——好吧，对那些什么也不懂的人而言，我可以说，他的话语仿佛带着某种固执，甚至带着颇为惊人的否认式否定——他让步说，终究必须承认存在两类梦：所谓*欲望之梦*与*惩罚之梦*。然而，只要理解问题所在，就会看出他十分清楚：梦中显现的这项欲望、这项遭压抑的欲望，等同于我正在缓缓尝试引你们进入的语域——*等待得到揭示的存在*。
+
+> 参读弗洛伊德　[《梦学说的补充》· 惩罚梦满足的是谁的愿望？](obsidian://lct-segment?vault=Freud-Chinese-Translation-Project&id=freud-nb-52-0002)
 
 <!-- id: s1-22-0110 -->
 

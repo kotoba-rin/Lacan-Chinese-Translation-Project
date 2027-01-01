@@ -688,6 +688,8 @@ max_segment_id: 205
 
 > 参读弗洛伊德　[《关于一例强迫性神经症的几点意见》· 幼时挨打后辱骂父亲](obsidian://lct-segment?vault=Freud-Chinese-Translation-Project&id=freud-07-13-0073)
 
+> 参读弗洛伊德　[《“鼠人”病例原始笔记》· 他不记得自己曾用“灯、毛巾、盘子”骂父亲](obsidian://lct-segment?vault=Freud-Chinese-Translation-Project&id=freud-nb-44-0049)
+
 <!-- id: s5-26-0167 -->
 
 在地上打滚，一边叫他：“*你这毛巾，你这盘子*”，等等。

@@ -222,6 +222,8 @@ Dora 的咳嗽。弗洛伊德在哪里定位 Dora 的咳嗽？请阅读原文：
 
 > 参读弗洛伊德　[《一例癔症分析的片断》· 咳嗽、父亲的财力与性能力](obsidian://lct-segment?vault=Freud-Chinese-Translation-Project&id=freud-05-05-0066)
 
+> 参读弗洛伊德　[《民间传说中的梦》· 奥本海姆把旺盛的性能力与富有相提并论](obsidian://lct-segment?vault=Freud-Chinese-Translation-Project&id=freud-nb-45-0051)
+
 <!-- id: s12-17-0051 -->
 
 没有 *Vermögen*〔财力／性能力〕。还有什么比这场同音词游戏、再加上对其意义的否定性倒转更为纯粹地属于能指？没有它，*Dora 的咳嗽*便不会拥有弗洛伊德赋予它的意义，也不会拥有这个*症状*自身的意义：她父亲与 K 夫人这一对所提供的，是对这份阳痿的替代；特别是弗洛伊德所表述的口—生殖器关系，尽管他没有把事情一直推进到底。
@@ -247,6 +249,8 @@ Dora 的咳嗽。弗洛伊德在哪里定位 Dora 的咳嗽？请阅读原文：
 <!-- id: s12-17-0055 -->
 
 因为同一时刻，他的爱人身边有一个叫 Dick 的人。他想减肥，是为了不成为 *dick*〔肥胖〕。他用尽全部力气减肥——努力减到几乎送命——极其确切地说，就是为了在“*Dick*”这个能指那里意指自己，再没有别的！
+
+> 参读弗洛伊德　[《“鼠人”病例原始笔记》· 跑步是为了不发胖（dick），表兄却叫迪克（Dick）](obsidian://lct-segment?vault=Freud-Chinese-Translation-Project&id=freud-nb-44-0201)
 
 <!-- id: s12-17-0056 -->
 

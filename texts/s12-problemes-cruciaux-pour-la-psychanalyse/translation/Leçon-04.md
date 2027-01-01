@@ -236,6 +236,8 @@ max_segment_id: 204
 
 > 参读弗洛伊德　[《论健忘的心理机制》· 奥尔维耶托壁画与画家的自画像](obsidian://lct-segment?vault=Freud-Chinese-Translation-Project&id=freud-01-14-0003)
 
+> 参读弗洛伊德　[《致维特尔斯的信（附勘误表）》· 1898 年，弗洛伊德分析自己为何忘了西尼奥雷利的名字](obsidian://lct-segment?vault=Freud-Chinese-Translation-Project&id=freud-nb-84-0025)
+
 <!-- id: s12-04-0054 -->
 
 请注意：第一个在他那里显现、结构化其思想并打开道路的效应，正是从这里产生的。他在这篇文章中极其着重地标示、表述了这一点；你们知道，这篇文章后来被收入约六年后出版的《[日常生活精神病理学](http://classiques.uqac.ca/classiques/freud_sigmund/psychopathologie_vie_quotid/Psychopahtologie.pdf)》[注4]开头。

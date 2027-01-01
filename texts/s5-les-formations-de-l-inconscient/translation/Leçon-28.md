@@ -308,6 +308,8 @@ max_segment_id: 171
 
 > 参读弗洛伊德　[《关于一例强迫性神经症的几点意见》· 参加考试与割喉的强迫命令](obsidian://lct-segment?vault=Freud-Chinese-Translation-Project&id=freud-07-13-0047)
 
+> 参读弗洛伊德　[《“鼠人”病例原始笔记》· 从十月第一场考试到取剃刀，再到杀老太太的命令](obsidian://lct-segment?vault=Freud-Chinese-Translation-Project&id=freud-nb-44-0043)
+
 <!-- id: s5-28-0068 -->
 
 你们也知道，当这道命令浮现在他脑海时，他陷入了怎样的恐慌：“*你要割断那个老太太的喉咙。*”当时，正是这位老太太把他的女友留在远离他的地方。我们还看见这些命令出现在另一种语境中，而且在精神病主体那里表现得最为清楚；你们知道——

@@ -126,6 +126,8 @@ max_segment_id: 103
 
 > [注] Staferla 口述转录此处作 *singulier tricentenaire, puisqu’il correspond au tricentenaire de Freud*（“奇特的三百周年，因为它同弗洛伊德的三百周年相应”），后面又有“补足我们的三百周年”，却紧接着注明弗洛伊德生于1856年，年代彼此矛盾。米勒整理本（Seuil，第9页）作 *singulier bicentenaire, puisqu’il correspond à celui de Freud*，把1656年与1856年之间的两百年间隔联系起来，并删去后一个“三百周年”；法文底本与译文据此校正，同时保留口述转录异文。
 
+> 参读弗洛伊德　[《大学讲师资格申请及所附文书》· 弗洛伊德自述出生于 1856 年 5 月 6 日](obsidian://lct-segment?vault=Freud-Chinese-Translation-Project&id=freud-nb-02-0020)
+
 <!-- id: s11-01-0026 -->
 
 同样不要以为，这里只是在玩弄一场比喻游戏，仿佛面对我们必须覆盖的这片——天哪——既漫长又严肃的领域，搬弄这种比喻显得很幼稚。我相信——你们以后会看到——它引入了某种东西……

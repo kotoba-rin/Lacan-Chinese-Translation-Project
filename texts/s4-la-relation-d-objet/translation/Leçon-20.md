@@ -106,6 +106,8 @@ max_segment_id: 127
 
 我们由此走进将支配小汉斯同父亲*整场对话*的种种误解。事实上，会咬、会伤人的东西所涉及的恰恰是*阳具*。这一点如此真实，以至于有一位并非精神分析家的人——一位在神话问题上钻研得相当深入的*神话学者*——读过我交给他的这份小汉斯观察以后，对我说：
 
+> 参读弗洛伊德　[《致 D. E. 奥本海姆的信》· 弗洛伊德为何想找一位熟悉神话的合作者](obsidian://lct-segment?vault=Freud-Chinese-Translation-Project&id=freud-nb-46-0006)
+
 <!-- id: s4-20-0021 -->
 
 <div class="text-quotation">

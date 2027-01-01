@@ -436,6 +436,8 @@ max_segment_id: 91
 
 > 参读弗洛伊德　[《论健忘的心理机制》· 记得壁画却想不起画家姓名](obsidian://lct-segment?vault=Freud-Chinese-Translation-Project&id=freud-01-14-0003)
 
+> 参读弗洛伊德　[《致维特尔斯的信（附勘误表）》· 弗洛伊德何时第一次分析自己忘记西尼奥雷利名字的经历](obsidian://lct-segment?vault=Freud-Chinese-Translation-Project&id=freud-nb-84-0025)
+
 <!-- id: s11-02-0086 -->
 
 我们怎么可能不看见，从文本本身涌现并强加于我们的，并非*隐喻*，而是“*Signor*”、*Herr* 这个词真正的*消失*、*删除*、受到“*压制*”（*Unterdrückung*）并沉到下面——再也无法把它找回来！我曾说，*Signor、Herr、绝对的主人*，归根结底也就是死亡，在这里消失了。但是，在它背后，我们不也看见这样一切逐渐显出轮廓吗：它们迫使弗洛伊德到父亲死亡的神话中去寻找对自身欲望的调节。

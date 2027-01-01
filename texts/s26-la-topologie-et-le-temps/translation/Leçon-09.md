@@ -420,6 +420,8 @@ max_segment_id: 288
 
 > 参读弗洛伊德　[《日常生活的精神病理学》· 西尼奥雷利的音节拆分](obsidian://lct-segment?vault=Freud-Chinese-Translation-Project&id=freud-04-01-0015)
 
+> 参读弗洛伊德　[《致维特尔斯的信（附勘误表）》· 西尼奥雷利一例早在 1898 年就分析过](obsidian://lct-segment?vault=Freud-Chinese-Translation-Project&id=freud-nb-84-0025)
+
 <!-- id: s26-09-0094 -->
 
 在《诙谐及其与无意识的关系》中，同样可以辨认出这个震慑性能指。弗洛伊德标出笑声爆发的辩证过程时，把它描述成一种他称作“震慑与照亮”的辩证法：第一时刻，听者接收到妙语；在他爆发笑声以前、在隐喻完成其工作以前，先有一段震慑时间，主体在其中悬置。

@@ -644,6 +644,8 @@ max_segment_id: 189
 
 > 参读弗洛伊德　[《释梦》· 惩罚梦中的自我与被压抑者](obsidian://lct-segment?vault=Freud-Chinese-Translation-Project&id=freud-02-01-1398)
 
+> 参读弗洛伊德　[《梦学说的补充》· 惩罚梦里，审查者的愿望也能得到满足](obsidian://lct-segment?vault=Freud-Chinese-Translation-Project&id=freud-nb-52-0002)
+
 <!-- id: s6-04-0147 -->
 
 谈到我作为“丁丁迷”的身份，我有一种穿越审查的方式；我可以大声说：

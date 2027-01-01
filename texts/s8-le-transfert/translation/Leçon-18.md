@@ -203,6 +203,8 @@ max_segment_id: 106
 
 > 参读弗洛伊德　[《关于一例强迫性神经症的几点意见》· 上尉所讲的鼠刑](obsidian://lct-segment?vault=Freud-Chinese-Translation-Project&id=freud-07-13-0024)
 
+> 参读弗洛伊德　[《“鼠人”病例原始笔记》· 讲述鼠刑时，他脸上那种古怪的神情](obsidian://lct-segment?vault=Freud-Chinese-Translation-Project&id=freud-nb-44-0003)
+
 <!-- id: s8-18-0049 -->
 
 人们之所以谈“鼠人”，是因为老鼠以增殖的形式在那些奇特交换、替代和永久转喻的整个经济中奔跑，而强迫症症状正具体体现了这种经济。病人自己的公式“多少只老鼠，多少弗罗林”[注7]，出现在分析费支付问题上；它只是所有对象在这种市场中依次受到把握、彼此保持恒常等价的一个具体例子。    
@@ -210,6 +212,8 @@ max_segment_id: 106
 > [注7] 同上，第238—239页。
 
 > 参读弗洛伊德　[《关于一例强迫性神经症的几点意见》· 用老鼠折算分析费](obsidian://lct-segment?vault=Freud-Chinese-Translation-Project&id=freud-07-13-0079)
+
+> 参读弗洛伊德　[《“鼠人”病例原始笔记》· 借钱按古尔登算老鼠，初谈治疗费却按克朗算](obsidian://lct-segment?vault=Freud-Chinese-Translation-Project&id=freud-nb-44-0142)
 
 <!-- id: s8-18-0050 -->
 
@@ -430,6 +434,8 @@ max_segment_id: 106
 这话确实包含真理。强迫症者所谓的投射、防御机制，更准确地说，他在现象学上的禳解机制，处处向你们显示这一点：他总要填满能指中可能出现的一切间隔。弗洛伊德的强迫症者“鼠人”，会强迫自己从闪电亮起一直数到雷声响起。填满能指间隔的需要，真正的结构意义在这里显露出来：一切能够消解全部幻景的东西，都可能由这道间隔进入。
 
 > 参读弗洛伊德　[《关于一例强迫性神经症的几点意见》· 在闪电与雷声之间计数](obsidian://lct-segment?vault=Freud-Chinese-Translation-Project&id=freud-07-13-0050)
+
+> 参读弗洛伊德　[《“鼠人”病例原始笔记》· 雷鸣和闪电之间非得数到四十或五十](obsidian://lct-segment?vault=Freud-Chinese-Translation-Project&id=freud-nb-44-0174)
 
 <!-- id: s8-18-0095 -->
 

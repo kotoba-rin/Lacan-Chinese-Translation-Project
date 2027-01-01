@@ -544,6 +544,8 @@ max_segment_id: 183
 
 > 参读弗洛伊德　[《关于一例强迫性神经症的几点意见》· 还钱时的犹豫与胆怯](obsidian://lct-segment?vault=Freud-Chinese-Translation-Project&id=freud-07-13-0032)
 
+> 参读弗洛伊德　[《“鼠人”病例原始笔记》· 朝弟弟开玩具枪和幻想报复心上人，他都觉得怯懦](obsidian://lct-segment?vault=Freud-Chinese-Translation-Project&id=freud-nb-44-0039)
+
 <!-- id: s14-24-0123 -->
 
 只是不清楚怯懦究竟位于哪里。它同刚才那个*真理*维度一样。

@@ -304,6 +304,8 @@ max_segment_id: 366
 
 > 参读弗洛伊德　[《释梦》· 梦是一个愿望的满足](obsidian://lct-segment?vault=Freud-Chinese-Translation-Project&id=freud-02-01-0346)
 
+> 参读弗洛伊德　[《〈自述〉增补》· 梦为什么只是满足愿望的一种尝试？](obsidian://lct-segment?vault=Freud-Chinese-Translation-Project&id=freud-nb-87-0012)
+
 <!-- id: s19-11-0070 -->
 
 一想到我竟还停在这里，不是吗？*没有人*……

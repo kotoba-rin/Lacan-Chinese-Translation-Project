@@ -368,6 +368,8 @@ max_segment_id: 81
 
 > 参读弗洛伊德　[《超越快感原则》· 梦中重返事故现场](obsidian://lct-segment?vault=Freud-Chinese-Translation-Project&id=freud-13-01-0013)
 
+> 参读弗洛伊德　[《梦学说的补充》· 事故和童年创伤在梦中重现](obsidian://lct-segment?vault=Freud-Chinese-Translation-Project&id=freud-nb-52-0002)
+
 <!-- id: s11-04-0073 -->
 
 如果从*快乐原则*的观点看，根本没有任何东西能够为它提供理由，那么*创伤性重复*的功能是什么？为了掌控痛苦事件吗？是谁在掌控？这里要加以掌控的主人在哪里？当我们恰恰不知道应把那个会借机进行掌控的审级置于何处时，为什么如此迅速地说出这种话？

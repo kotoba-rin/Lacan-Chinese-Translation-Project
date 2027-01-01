@@ -522,6 +522,8 @@ max_segment_id: 196
 
 > 参读弗洛伊德　[《释梦》· 亲人去世后的梦](obsidian://lct-segment?vault=Freud-Chinese-Translation-Project&id=freud-02-01-1094)
 
+> 参读弗洛伊德　[《分析实践中的经验和例子》· 梦里忽然想起那个人已经死了，挡开了哪一种解释？](obsidian://lct-segment?vault=Freud-Chinese-Translation-Project&id=freud-nb-50-0024)
+
 <!-- id: s6-05-0118 -->
 
 ……远没有向我们完全交出它们的秘密，尽管他已经在那里表述了很多东西。这一点至关重要。
