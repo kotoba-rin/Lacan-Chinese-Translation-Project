@@ -359,3 +359,9 @@ $$
 `.github/workflows/mdbook.yml` 会在 PR 中构建检查 mdBook，并在 `main` 分支推送后构建 `book/` 并发布到 GitHub Pages。
 
 在仓库设置中需要将 Pages 的构建来源设置为 **GitHub Actions**，并允许 `main` 分支部署到 `github-pages` 环境。
+
+## 文库项目元数据
+
+根目录的 `lctp-project.json` 维护本库的显示名、语言、卷名、可选篇名与分组、术语表路径和公开同步地址。保留稳定的项目编号、目录名和文件名。调整卷目时一并核对原译文配对。知识卡标题、标签、别名和摘录仍由文库快照从原文件提取。
+
+提交到 `main` 后，流水线在同步正文时核对与当前 `main` 对应的 `reading` 快照，更新[共享目录](https://kotoba-rin.com/wp-json/lctp/v1/catalog)中的本项目，并回读验证。其他项目和跨库关联由共享目录保留。
