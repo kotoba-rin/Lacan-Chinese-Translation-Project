@@ -44,7 +44,8 @@ def freud_catalog(freud: Path) -> tuple[dict[str, str], set[str]]:
     works = {}
     segments = set()
     for folder in ("texts", "supplement"):
-        for path in sorted((freud / folder).glob("*/translation/*.md")):
+        # Match freud_corpus.LOCATIONS, including in vaults with local seminar drafts.
+        for path in sorted((freud / folder).glob("*_GW-*/translation/*.md")):
             source = path.read_text(encoding="utf-8")
             ids = re.findall(r"(?m)^(?:> )?<!-- id: ([\w-]+) -->$", source)
             if not ids or any(not FREUD_ID.fullmatch(pid) for pid in ids):

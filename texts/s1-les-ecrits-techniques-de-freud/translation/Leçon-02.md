@@ -86,6 +86,7 @@ max_segment_id: 112
 > [注3] 1909年，弗洛伊德应克拉克大学校长格兰维尔·斯坦利·霍尔邀请，前往美国马萨诸塞州伍斯特市访问并[发表演讲](http://classiques.uqac.ca/classiques/freud_sigmund/cinq_lecons_psychanalyse/cinq_lecons/cinq_lecons_psychanalyse.pdf)；同行者有卡尔·古斯塔夫·荣格——一度被视为他的“精神之子”——以及欧内斯特·琼斯和桑多尔·费伦齐。照片中霍尔位于中央。
 
 
+
 <!-- id: s1-02-0017 -->
 
 ![[texts/s1-les-ecrits-techniques-de-freud/original/assets/image2.jpeg|296]]

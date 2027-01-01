@@ -235,6 +235,7 @@ max_segment_id: 204
 > [注3] 西格蒙德·弗洛伊德：《论遗忘的心理机制》，载《成果、思想、问题》第1卷，巴黎，法国大学出版社，2001年。
 
 
+
 <!-- id: s12-04-0054 -->
 
 请注意：第一个在他那里显现、结构化其思想并打开道路的效应，正是从这里产生的。他在这篇文章中极其着重地标示、表述了这一点；你们知道，这篇文章后来被收入约六年后出版的《[日常生活精神病理学](http://classiques.uqac.ca/classiques/freud_sigmund/psychopathologie_vie_quotid/Psychopahtologie.pdf)》[注4]开头。
